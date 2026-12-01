@@ -1,0 +1,3874 @@
+[
+ {
+  "id": "1A-07-001",
+  "exam": "CME-1A",
+  "chapter": 7,
+  "topic": "7.1 Collective investment",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 7.1.1",
+  "answer": "D",
+  "en": {
+   "stem": "An investor buys units in a mutual fund that holds shares in many companies. What kind of investment is this?",
+   "options": {
+    "A": "Direct investment",
+    "B": "Private equity",
+    "C": "Proprietary trading",
+    "D": "Indirect investment"
+   },
+   "explanation": "Buying shares in a company yourself is direct investment. Buying a stake in a fund that invests in many companies is indirect investment."
+  },
+  "ar": {
+   "stem": "اشترى مستثمر وحدات في صندوق استثمار مشترك يملك أسهمًا في شركات كثيرة. ما نوع هذا الاستثمار؟",
+   "options": {
+    "A": "استثمار مباشر",
+    "B": "ملكية خاصة",
+    "C": "تداول لحساب الشركة",
+    "D": "استثمار غير مباشر"
+   },
+   "explanation": "شراء أسهم شركة بنفسك استثمار مباشر، أما شراء حصة في صندوق يستثمر في شركات كثيرة فهو استثمار غير مباشر."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-07-002",
+  "exam": "CME-1A",
+  "chapter": 7,
+  "topic": "7.1 Collective investment",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 7.2.1",
+  "answer": "B",
+  "en": {
+   "stem": "What is an open-ended fund?",
+   "options": {
+    "A": "A fund that is open only to institutional investors",
+    "B": "A fund that can create new shares when investors buy and cancel them when they sell",
+    "C": "A fund that has no investment restrictions",
+    "D": "A fund with a fixed number of shares traded on a stock exchange"
+   },
+   "explanation": "An open-ended fund creates shares in response to demand and cancels them when sold, so its capital expands and contracts. A mutual fund is an example."
+  },
+  "ar": {
+   "stem": "ما الصندوق المفتوح؟",
+   "options": {
+    "A": "صندوق مفتوح للمستثمرين المؤسسيين فقط",
+    "B": "صندوق يستطيع إنشاء وحدات جديدة عند الشراء وإلغاءها عند البيع",
+    "C": "صندوق بلا قيود استثمارية",
+    "D": "صندوق بعدد ثابت من الأسهم يُتداول في البورصة"
+   },
+   "explanation": "ينشئ الصندوق المفتوح وحدات استجابة للطلب ويلغيها عند البيع، فيتوسع رأس ماله وينكمش، ومثاله صندوق الاستثمار المشترك."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-07-003",
+  "exam": "CME-1A",
+  "chapter": 7,
+  "topic": "7.1 Collective investment",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 7.3.1",
+  "answer": "B",
+  "en": {
+   "stem": "An investor wants to buy shares in a closed-ended fund after its launch. How do they do this?",
+   "options": {
+    "A": "Wait for the fund to redeem existing shares",
+    "B": "Buy them on the stock exchange from another investor",
+    "C": "Subscribe directly with the fund manager at NAV",
+    "D": "Ask the fund to create new shares"
+   },
+   "explanation": "A closed-ended fund has a fixed capital base. New buyers purchase shares on the stock exchange from investors who want to sell."
+  },
+  "ar": {
+   "stem": "يريد مستثمر شراء أسهم في صندوق مغلق بعد طرحه. كيف يفعل ذلك؟",
+   "options": {
+    "A": "ينتظر أن يسترد الصندوق أسهمًا قائمة",
+    "B": "يشتريها من البورصة من مستثمر آخر",
+    "C": "يكتتب مباشرة لدى مدير الصندوق بصافي قيمة الأصول",
+    "D": "يطلب من الصندوق إنشاء أسهم جديدة"
+   },
+   "explanation": "للصندوق المغلق رأس مال ثابت، فيشتري المستثمرون الجدد الأسهم من البورصة ممن يريدون البيع."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-07-004",
+  "exam": "CME-1A",
+  "chapter": 7,
+  "topic": "7.1 Collective investment",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 7.2.1",
+  "answer": "B",
+  "en": {
+   "stem": "What does the label UCITS mean for a fund?",
+   "options": {
+    "A": "It is an unregulated hedge fund",
+    "B": "It complies with the EU UCITS directive and can be sold across the UCITS area once registered in one member country",
+    "C": "It is a US mutual fund registered with the SEC",
+    "D": "It is a closed-ended fund listed in Luxembourg"
+   },
+   "explanation": "UCITS funds comply with the EU directive, so once registered in any one member country they can be sold throughout the UCITS area. The brand is seen as a mark of quality in many countries."
+  },
+  "ar": {
+   "stem": "ماذا يعني وصف الصندوق بأنه UCITS؟",
+   "options": {
+    "A": "صندوق تحوط غير منظم",
+    "B": "يلتزم بتوجيه UCITS الأوروبي ويمكن بيعه في منطقة UCITS بعد تسجيله في دولة عضو واحدة",
+    "C": "صندوق أمريكي مسجل لدى هيئة الأوراق المالية الأمريكية",
+    "D": "صندوق مغلق مدرج في لوكسمبورغ"
+   },
+   "explanation": "تلتزم صناديق UCITS بالتوجيه الأوروبي، فبعد تسجيلها في أي دولة عضو يمكن بيعها في منطقة UCITS كلها، وتُعد علامتها دليل جودة في دول كثيرة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-07-005",
+  "exam": "CME-1A",
+  "chapter": 7,
+  "topic": "7.1 Collective investment",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 7.2.1",
+  "answer": "C",
+  "en": {
+   "stem": "Why are UCITS funds widely accepted for sale in parts of the Middle East and Asia?",
+   "options": {
+    "A": "UCITS funds pay no fees",
+    "B": "UCITS funds invest only in local markets",
+    "C": "UCITS is seen as a brand signifying quality of management, administration and supervision",
+    "D": "UCITS funds are guaranteed by the EU"
+   },
+   "explanation": "UCITS rules do not apply directly outside the EU, but many countries treat UCITS as a brand signifying the quality of how a fund is managed, administered and supervised."
+  },
+  "ar": {
+   "stem": "لماذا تُقبل صناديق UCITS على نطاق واسع للبيع في الشرق الأوسط وآسيا؟",
+   "options": {
+    "A": "لأن صناديق UCITS لا تتقاضى رسومًا",
+    "B": "لأن صناديق UCITS تستثمر في الأسواق المحلية فقط",
+    "C": "لأن UCITS تُعد علامة تدل على جودة الإدارة والتشغيل والرقابة",
+    "D": "لأن الاتحاد الأوروبي يضمن صناديق UCITS"
+   },
+   "explanation": "لا تنطبق قواعد UCITS مباشرة خارج الاتحاد الأوروبي، لكن دولًا كثيرة تعامل UCITS كعلامة تدل على جودة إدارة الصندوق وتشغيله والرقابة عليه."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-07-006",
+  "exam": "CME-1A",
+  "chapter": 7,
+  "topic": "7.1 Collective investment",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 7.2.1",
+  "answer": "B",
+  "en": {
+   "stem": "Which European centre is the main one for establishing funds marketed internationally?",
+   "options": {
+    "A": "Paris",
+    "B": "Luxembourg",
+    "C": "Frankfurt",
+    "D": "Madrid"
+   },
+   "explanation": "Luxembourg is the main European centre for funds marketed internationally, where funds are often structured as a SICAV."
+  },
+  "ar": {
+   "stem": "ما المركز الأوروبي الرئيسي لتأسيس الصناديق المسوقة دوليًا؟",
+   "options": {
+    "A": "باريس",
+    "B": "لوكسمبورغ",
+    "C": "فرانكفورت",
+    "D": "مدريد"
+   },
+   "explanation": "لوكسمبورغ هي المركز الأوروبي الرئيسي للصناديق المسوقة دوليًا، وغالبًا ما تُهيكل فيها الصناديق بصيغة SICAV."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-07-007",
+  "exam": "CME-1A",
+  "chapter": 7,
+  "topic": "7.1 Collective investment",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 7.1.1",
+  "answer": "B",
+  "en": {
+   "stem": "Which of these is a benefit of pooling money in a collective investment scheme?",
+   "options": {
+    "A": "Guaranteed returns",
+    "B": "Diversification",
+    "C": "No charges",
+    "D": "Control over each investment decision"
+   },
+   "explanation": "Pooling brings economies of scale, diversification, professional management, access to markets that may otherwise be out of reach, and in some cases regulatory oversight and tax deferral."
+  },
+  "ar": {
+   "stem": "أي مما يلي من مزايا تجميع الأموال في برنامج استثمار جماعي؟",
+   "options": {
+    "A": "عوائد مضمونة",
+    "B": "التنويع",
+    "C": "عدم وجود رسوم",
+    "D": "التحكم في كل قرار استثماري"
+   },
+   "explanation": "يحقق التجميع وفورات الحجم والتنويع والإدارة الاحترافية والوصول إلى أسواق قد يتعذر الوصول إليها، وأحيانًا الرقابة التنظيمية وتأجيل الضريبة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-07-008",
+  "exam": "CME-1A",
+  "chapter": 7,
+  "topic": "7.1 Collective investment",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 7.1.1",
+  "answer": "C",
+  "en": {
+   "stem": "How does diversification reduce risk in a fund?",
+   "options": {
+    "A": "It increases the chance of startling outperformance",
+    "B": "It guarantees that no holding will fall",
+    "C": "A sharp fall in one holding can be offset by better performance from others",
+    "D": "It removes market risk completely"
+   },
+   "explanation": "In a diversified pool, a spectacular fall in one investment can be offset by others. The chance of a startling outperformance is diversified away too, which many investors accept for lower risk."
+  },
+  "ar": {
+   "stem": "كيف يقلل التنويع المخاطر في الصندوق؟",
+   "options": {
+    "A": "يزيد فرصة التفوق الكبير في الأداء",
+    "B": "يضمن عدم انخفاض أي أصل",
+    "C": "يمكن تعويض الهبوط الحاد في أحد الأصول بأداء أفضل لأصول أخرى",
+    "D": "يزيل مخاطر السوق تمامًا"
+   },
+   "explanation": "في المجمع المتنوع يمكن تعويض الهبوط الكبير في استثمار بغيره، كما تتلاشى فرصة التفوق الكبير، وهو ما يقبله كثير من المستثمرين مقابل مخاطر أقل."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-07-009",
+  "exam": "CME-1A",
+  "chapter": 7,
+  "topic": "7.1 Collective investment",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 7.1.1",
+  "answer": "D",
+  "en": {
+   "stem": "An investor with US$3,000 wants to hold 30 companies directly, with a minimum commission of US$10 per purchase. What is the main problem?",
+   "options": {
+    "A": "The investor would pay no commission at all",
+    "B": "Diversification is not possible with shares",
+    "C": "The shares cannot be held in one account",
+    "D": "A large share of the money goes on commission"
+   },
+   "explanation": "Each holding would be just US$100, so US$10 commission is 10% of each purchase and US$300 in total. In a fund, the commission is spread across many investors and is tiny as a proportion."
+  },
+  "ar": {
+   "stem": "مستثمر لديه 3,000 دولار يريد امتلاك 30 شركة مباشرة، والحد الأدنى للعمولة 10 دولارات لكل شراء. ما المشكلة الرئيسية؟",
+   "options": {
+    "A": "لن يدفع المستثمر أي عمولة",
+    "B": "التنويع غير ممكن بالأسهم",
+    "C": "لا يمكن حفظ الأسهم في حساب واحد",
+    "D": "جزء كبير من المال يذهب للعمولات"
+   },
+   "explanation": "سيكون كل استثمار 100 دولار فقط، فالعمولة 10 دولارات تمثل 10% من كل شراء و300 دولار إجمالًا، أما في الصندوق فتتوزع العمولة على مستثمرين كثيرين فتصبح نسبتها ضئيلة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-07-010",
+  "exam": "CME-1A",
+  "chapter": 7,
+  "topic": "7.1 Collective investment",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 7.1.1",
+  "answer": "D",
+  "en": {
+   "stem": "Which is a disadvantage of investing through a fund?",
+   "options": {
+    "A": "Funds cannot invest overseas",
+    "B": "Investors cannot diversify",
+    "C": "Investors cannot sell their holdings",
+    "D": "Charges are payable and professional management does not guarantee superior results"
+   },
+   "explanation": "Managers charge initial, exit and annual fees, and there is no guarantee that professional management will beat the market or avoid losses in downturns. Many active funds fail to beat their benchmarks."
+  },
+  "ar": {
+   "stem": "ما أحد عيوب الاستثمار عبر صندوق؟",
+   "options": {
+    "A": "لا تستطيع الصناديق الاستثمار في الخارج",
+    "B": "لا يستطيع المستثمرون التنويع",
+    "C": "لا يستطيع المستثمرون بيع حصصهم",
+    "D": "تُدفع رسوم ولا تضمن الإدارة الاحترافية نتائج متفوقة"
+   },
+   "explanation": "يتقاضى المديرون رسومًا أولية ورسوم خروج ورسومًا سنوية، ولا ضمان أن تتفوق الإدارة الاحترافية على السوق أو تتجنب الخسائر في فترات الهبوط، وكثير من الصناديق النشطة لا تتفوق على مؤشراتها."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-07-011",
+  "exam": "CME-1A",
+  "chapter": 7,
+  "topic": "7.1 Active and passive management",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 7.1.2",
+  "answer": "B",
+  "en": {
+   "stem": "What is passive (index-tracking) management?",
+   "options": {
+    "A": "Investing only in cash",
+    "B": "Building a portfolio to mimic the performance of a recognised index",
+    "C": "Selecting shares that are out of favour",
+    "D": "Trying to beat a benchmark through research"
+   },
+   "explanation": "Indexation constructs a portfolio that tracks a recognised index. It assumes markets are efficiently priced and so makes no attempt to forecast or outperform."
+  },
+  "ar": {
+   "stem": "ما الإدارة الخاملة (تتبع المؤشر)؟",
+   "options": {
+    "A": "الاستثمار في النقد فقط",
+    "B": "بناء محفظة تحاكي أداء مؤشر معروف",
+    "C": "اختيار أسهم غير مرغوبة",
+    "D": "محاولة التفوق على مؤشر عبر البحث"
+   },
+   "explanation": "يبني تتبع المؤشر محفظة تحاكي مؤشرًا معروفًا، على افتراض أن الأسواق مسعرة بكفاءة، فلا يحاول التنبؤ أو التفوق."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-07-012",
+  "exam": "CME-1A",
+  "chapter": 7,
+  "topic": "7.1 Active and passive management",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 7.1.2",
+  "answer": "A",
+  "en": {
+   "stem": "On what assumption is index-tracking based?",
+   "options": {
+    "A": "Markets are efficiently priced and cannot be consistently outperformed",
+    "B": "Small companies always outperform",
+    "C": "Markets always rise over time",
+    "D": "Fund managers can forecast company earnings"
+   },
+   "explanation": "Indexation assumes securities markets are efficiently priced and cannot be consistently outperformed, so no attempt is made to forecast events."
+  },
+  "ar": {
+   "stem": "على أي افتراض يقوم تتبع المؤشر؟",
+   "options": {
+    "A": "الأسواق مسعرة بكفاءة ولا يمكن التفوق عليها باستمرار",
+    "B": "الشركات الصغيرة تتفوق دائمًا",
+    "C": "الأسواق ترتفع دائمًا مع الوقت",
+    "D": "يستطيع مديرو الصناديق توقع أرباح الشركات"
+   },
+   "explanation": "يفترض تتبع المؤشر أن أسواق الأوراق المالية مسعرة بكفاءة ولا يمكن التفوق عليها باستمرار، فلا يُحاول التنبؤ بالأحداث."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-07-013",
+  "exam": "CME-1A",
+  "chapter": 7,
+  "topic": "7.1 Active and passive management",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 7.1.2",
+  "answer": "C",
+  "en": {
+   "stem": "Which is an advantage of passive management?",
+   "options": {
+    "A": "It always beats the index",
+    "B": "It never has tracking error",
+    "C": "Lower running costs, because of fewer staff and lower portfolio turnover",
+    "D": "It protects against falls in bear markets"
+   },
+   "explanation": "Once set up, passive portfolios are cheaper to run than active ones, with a lower ratio of staff to funds and lower turnover. Relatively few active managers consistently beat their benchmark."
+  },
+  "ar": {
+   "stem": "ما ميزة الإدارة الخاملة؟",
+   "options": {
+    "A": "تتفوق دائمًا على المؤشر",
+    "B": "لا يحدث فيها خطأ تتبع أبدًا",
+    "C": "تكاليف تشغيل أقل بسبب قلة الموظفين وانخفاض دوران المحفظة",
+    "D": "تحمي من الهبوط في الأسواق الهابطة"
+   },
+   "explanation": "بعد إنشائها تكون المحافظ الخاملة أرخص تشغيلًا من النشطة، بنسبة موظفين أقل ودوران أقل، كما أن قلة من المديرين النشطين يتفوقون باستمرار على مؤشراتهم."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-07-014",
+  "exam": "CME-1A",
+  "chapter": 7,
+  "topic": "7.1 Active and passive management",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 7.1.2",
+  "answer": "C",
+  "en": {
+   "stem": "What is 'tracking error'?",
+   "options": {
+    "A": "When a fund is priced late",
+    "B": "When an index provider miscalculates the index",
+    "C": "When a tracker fund's performance does not match its index",
+    "D": "When a fund buys the wrong share by mistake"
+   },
+   "explanation": "Managing cash flows, rebalancing for weighting changes, and handling stocks entering or leaving the index can make a tracker's performance differ from the index. That gap is tracking error."
+  },
+  "ar": {
+   "stem": "ما 'خطأ التتبع'؟",
+   "options": {
+    "A": "عندما يُسعّر الصندوق متأخرًا",
+    "B": "عندما يخطئ مزود المؤشر في حسابه",
+    "C": "عندما لا يطابق أداء صندوق التتبع أداء مؤشره",
+    "D": "عندما يشتري الصندوق سهمًا خطأً"
+   },
+   "explanation": "إدارة التدفقات النقدية وإعادة التوازن لتغير الأوزان والتعامل مع الأسهم الداخلة والخارجة من المؤشر قد تجعل أداء صندوق التتبع يختلف عن المؤشر، وهذا الفرق هو خطأ التتبع."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-07-015",
+  "exam": "CME-1A",
+  "chapter": 7,
+  "topic": "7.1 Active and passive management",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 7.1.2",
+  "answer": "B",
+  "en": {
+   "stem": "Why can a tracker fund lag its index because of dividends?",
+   "options": {
+    "A": "Indices ignore dividends completely",
+    "B": "Indices assume dividends are reinvested on the ex-dividend date, but the fund can only reinvest when it receives them",
+    "C": "Funds must pay out all dividends immediately",
+    "D": "Funds are not allowed to receive dividends"
+   },
+   "explanation": "Most indices assume dividends are reinvested on the ex-dividend date, but a fund can only reinvest when the cash arrives, which may be up to six weeks later."
+  },
+  "ar": {
+   "stem": "لماذا قد يتأخر صندوق التتبع عن مؤشره بسبب التوزيعات؟",
+   "options": {
+    "A": "تتجاهل المؤشرات التوزيعات تمامًا",
+    "B": "تفترض المؤشرات إعادة استثمار التوزيعات في تاريخ الاستحقاق، بينما لا يستطيع الصندوق ذلك إلا عند استلامها",
+    "C": "يجب على الصناديق توزيع كل الأرباح فورًا",
+    "D": "لا يُسمح للصناديق باستلام التوزيعات"
+   },
+   "explanation": "تفترض معظم المؤشرات إعادة استثمار التوزيعات في تاريخ الاستحقاق، لكن الصندوق لا يستطيع إعادة استثمارها إلا عند وصول النقد، وقد يتأخر ذلك حتى ستة أسابيع."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-07-016",
+  "exam": "CME-1A",
+  "chapter": 7,
+  "topic": "7.1 Active and passive management",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 7.1.2",
+  "answer": "A",
+  "en": {
+   "stem": "What does active management try to do?",
+   "options": {
+    "A": "Outperform a predetermined benchmark over a set period",
+    "B": "Match the index exactly",
+    "C": "Hold only cash in falling markets",
+    "D": "Avoid all research costs"
+   },
+   "explanation": "Active management seeks to outperform a benchmark, using fundamental and technical analysis to decide holdings and the timing of trades. Active funds usually charge more than passive ones."
+  },
+  "ar": {
+   "stem": "ماذا تحاول الإدارة النشطة أن تفعل؟",
+   "options": {
+    "A": "التفوق على مؤشر محدد مسبقًا خلال فترة محددة",
+    "B": "مطابقة المؤشر تمامًا",
+    "C": "الاحتفاظ بالنقد فقط في الأسواق الهابطة",
+    "D": "تجنب كل تكاليف البحث"
+   },
+   "explanation": "تسعى الإدارة النشطة للتفوق على مؤشر مرجعي، مستخدمة التحليل الأساسي والفني لتحديد الأصول وتوقيت الصفقات، وعادة تكون رسومها أعلى من الخاملة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-07-017",
+  "exam": "CME-1A",
+  "chapter": 7,
+  "topic": "7.1 Active and passive management",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 7.1.2",
+  "answer": "D",
+  "en": {
+   "stem": "A manager focuses on economic and industry trends rather than individual company prospects. This approach is:",
+   "options": {
+    "A": "Bottom-up",
+    "B": "Contrarian",
+    "C": "Index-tracking",
+    "D": "Top-down"
+   },
+   "explanation": "Top-down focuses on economic and industry trends. Bottom-up puts company-specific analysis, such as net assets, profits and cash flow, first."
+  },
+  "ar": {
+   "stem": "مدير يركز على الاتجاهات الاقتصادية والقطاعية بدلًا من آفاق الشركات الفردية. هذا الأسلوب هو:",
+   "options": {
+    "A": "من الأسفل إلى الأعلى",
+    "B": "المعاكس",
+    "C": "تتبع المؤشر",
+    "D": "من الأعلى إلى الأسفل"
+   },
+   "explanation": "أسلوب من الأعلى إلى الأسفل يركز على الاتجاهات الاقتصادية والقطاعية، أما من الأسفل إلى الأعلى فيقدّم تحليل الشركة نفسها مثل صافي الأصول والأرباح والتدفق النقدي."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-07-018",
+  "exam": "CME-1A",
+  "chapter": 7,
+  "topic": "7.1 Active and passive management",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 7.1.2",
+  "answer": "D",
+  "en": {
+   "stem": "A manager buys shares of companies that look undervalued relative to their current and future profits. This style is:",
+   "options": {
+    "A": "Growth investing",
+    "B": "Passive investing",
+    "C": "Momentum investing",
+    "D": "Value investing"
+   },
+   "explanation": "Value investing picks shares undervalued relative to present and future profits or cash flows. Growth investing picks companies with opportunities to grow significantly."
+  },
+  "ar": {
+   "stem": "مدير يشتري أسهم شركات تبدو مقومة بأقل من قيمتها قياسًا بأرباحها الحالية والمستقبلية. هذا الأسلوب هو:",
+   "options": {
+    "A": "الاستثمار في النمو",
+    "B": "الاستثمار الخامل",
+    "C": "الاستثمار بالزخم",
+    "D": "الاستثمار في القيمة"
+   },
+   "explanation": "الاستثمار في القيمة يختار أسهمًا مقومة بأقل من قيمتها قياسًا بالأرباح أو التدفقات النقدية، أما الاستثمار في النمو فيختار شركات لديها فرص نمو كبيرة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-07-019",
+  "exam": "CME-1A",
+  "chapter": 7,
+  "topic": "7.1 Active and passive management",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 7.1.2",
+  "answer": "B",
+  "en": {
+   "stem": "A manager buys shares whose prices are rising, expecting the rise to continue. This style is:",
+   "options": {
+    "A": "Contrarian investing",
+    "B": "Momentum investing",
+    "C": "Top-down investing",
+    "D": "Value investing"
+   },
+   "explanation": "Momentum investing picks shares whose price is rising on the basis that the rise will continue. Contrarian investing is the opposite."
+  },
+  "ar": {
+   "stem": "مدير يشتري أسهمًا ترتفع أسعارها متوقعًا استمرار الارتفاع. هذا الأسلوب هو:",
+   "options": {
+    "A": "الاستثمار المعاكس",
+    "B": "الاستثمار بالزخم",
+    "C": "الاستثمار من الأعلى إلى الأسفل",
+    "D": "الاستثمار في القيمة"
+   },
+   "explanation": "الاستثمار بالزخم يختار أسهمًا ترتفع أسعارها على أساس استمرار الارتفاع، والاستثمار المعاكس هو عكسه."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-07-020",
+  "exam": "CME-1A",
+  "chapter": 7,
+  "topic": "7.1 Active and passive management",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 7.1.2",
+  "answer": "A",
+  "en": {
+   "stem": "What is contrarian investing?",
+   "options": {
+    "A": "Picking shares that are out of favour and may have hidden value",
+    "B": "Tracking an index",
+    "C": "Picking shares with rising prices",
+    "D": "Investing only in bonds"
+   },
+   "explanation": "Contrarian investing is the flip side of momentum: it picks shares that are out of favour and may have hidden value."
+  },
+  "ar": {
+   "stem": "ما الاستثمار المعاكس؟",
+   "options": {
+    "A": "اختيار أسهم غير مرغوبة قد تكون لها قيمة خفية",
+    "B": "تتبع مؤشر",
+    "C": "اختيار أسهم ترتفع أسعارها",
+    "D": "الاستثمار في السندات فقط"
+   },
+   "explanation": "الاستثمار المعاكس عكس الزخم: يختار أسهمًا غير مرغوبة قد تكون لها قيمة خفية."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-07-021",
+  "exam": "CME-1A",
+  "chapter": 7,
+  "topic": "7.1 Active and passive management",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 7.1.2",
+  "answer": "D",
+  "en": {
+   "stem": "What is core-satellite management?",
+   "options": {
+    "A": "Using only satellite-country markets",
+    "B": "Investing the core in cash and satellites in bonds",
+    "C": "Holding equal amounts in active and passive funds",
+    "D": "Indexing most of the portfolio (say 70–80%) and investing the rest in specialist active funds or securities"
+   },
+   "explanation": "Core-satellite indexes perhaps 70% to 80% of the portfolio to limit underperformance risk, then fine-tunes returns with specialist active funds or individual securities."
+  },
+  "ar": {
+   "stem": "ما إدارة النواة والأقمار؟",
+   "options": {
+    "A": "استخدام أسواق الدول التابعة فقط",
+    "B": "استثمار النواة في النقد والأقمار في السندات",
+    "C": "توزيع متساوٍ بين الصناديق النشطة والخاملة",
+    "D": "تتبع المؤشر في معظم المحفظة (70–80% مثلًا) واستثمار الباقي في صناديق نشطة متخصصة أو أوراق مالية"
+   },
+   "explanation": "تتبع إدارة النواة والأقمار المؤشر في 70% إلى 80% تقريبًا من المحفظة للحد من خطر ضعف الأداء، ثم تحسن العوائد بصناديق نشطة متخصصة أو أوراق مالية فردية."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-07-022",
+  "exam": "CME-1A",
+  "chapter": 7,
+  "topic": "7.1 Active and passive management",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 7.1.2",
+  "answer": "B",
+  "en": {
+   "stem": "What are smart beta (systematic) funds?",
+   "options": {
+    "A": "Funds that invest only in technology shares",
+    "B": "Funds that apply rules and tilts to conventional indices, combining elements of passive and active investing",
+    "C": "Funds that track an index exactly",
+    "D": "Hedge funds using high gearing"
+   },
+   "explanation": "Smart beta strategies apply rules and tilts to conventional indices, such as value, momentum or minimum volatility, to try to improve returns or reduce risk."
+  },
+  "ar": {
+   "stem": "ما صناديق 'البيتا الذكية' (المنهجية)؟",
+   "options": {
+    "A": "صناديق تستثمر في أسهم التقنية فقط",
+    "B": "صناديق تطبق قواعد وميولًا على المؤشرات التقليدية فتجمع بين عناصر الاستثمار الخامل والنشط",
+    "C": "صناديق تتبع مؤشرًا بدقة",
+    "D": "صناديق تحوط برافعة عالية"
+   },
+   "explanation": "تطبق استراتيجيات البيتا الذكية قواعد وميولًا على المؤشرات التقليدية، مثل القيمة أو الزخم أو أدنى تقلب، سعيًا لتحسين العوائد أو تقليل المخاطر."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-07-023",
+  "exam": "CME-1A",
+  "chapter": 7,
+  "topic": "7.1 Fund classification",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 7.1.3",
+  "answer": "B",
+  "en": {
+   "stem": "Why are funds classified into groups with similar objectives?",
+   "options": {
+    "A": "To decide which funds are tax-free",
+    "B": "So investors can match funds to their objectives and compare similar funds",
+    "C": "To set the fees each fund may charge",
+    "D": "To meet stock exchange listing rules"
+   },
+   "explanation": "Classification groups funds with similar objectives so investors can find funds that meet their goals and compare funds with each other. Most are broadly income or growth funds."
+  },
+  "ar": {
+   "stem": "لماذا تُصنف الصناديق في مجموعات ذات أهداف متشابهة؟",
+   "options": {
+    "A": "لتحديد الصناديق المعفاة من الضريبة",
+    "B": "ليتمكن المستثمرون من مطابقة الصناديق مع أهدافهم ومقارنة الصناديق المتشابهة",
+    "C": "لتحديد الرسوم المسموحة لكل صندوق",
+    "D": "للوفاء بقواعد الإدراج في البورصة"
+   },
+   "explanation": "يجمع التصنيف الصناديق ذات الأهداف المتشابهة ليجد المستثمرون ما يناسب أهدافهم ويقارنوا الصناديق ببعضها، ومعظمها صناديق دخل أو نمو بشكل عام."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-07-024",
+  "exam": "CME-1A",
+  "chapter": 7,
+  "topic": "7.2 US mutual funds",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 7.2.1",
+  "answer": "A",
+  "en": {
+   "stem": "Which law defines a US mutual fund?",
+   "options": {
+    "A": "The Investment Company Act of 1940",
+    "B": "The UCITS directive",
+    "C": "The Dodd-Frank Act",
+    "D": "The Securities Exchange Act of 1934"
+   },
+   "explanation": "A US mutual fund is defined by the Investment Company Act of 1940, the '40 Act'. Legally it is an 'open-end company'."
+  },
+  "ar": {
+   "stem": "أي قانون يعرّف صندوق الاستثمار المشترك الأمريكي؟",
+   "options": {
+    "A": "قانون شركات الاستثمار لعام 1940",
+    "B": "توجيه UCITS",
+    "C": "قانون دود-فرانك",
+    "D": "قانون تداول الأوراق المالية لعام 1934"
+   },
+   "explanation": "يعرّف قانون شركات الاستثمار لعام 1940 صندوق الاستثمار المشترك الأمريكي، وهو قانونيًا 'شركة مفتوحة'."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-07-025",
+  "exam": "CME-1A",
+  "chapter": 7,
+  "topic": "7.2 US mutual funds",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 7.2.1",
+  "answer": "C",
+  "en": {
+   "stem": "How do investors buy shares in a US mutual fund?",
+   "options": {
+    "A": "Only at the fund's initial offering",
+    "B": "Through an auction run by the SEC",
+    "C": "From the fund itself, at NAV plus any charges",
+    "D": "From other investors on the NYSE"
+   },
+   "explanation": "Investors buy mutual fund shares directly from the fund, not on a secondary market, at the NAV per share plus any charges. In practice most are sold through brokers, banks and advisers."
+  },
+  "ar": {
+   "stem": "كيف يشتري المستثمرون أسهم صندوق استثمار مشترك أمريكي؟",
+   "options": {
+    "A": "فقط عند الطرح الأولي للصندوق",
+    "B": "عبر مزاد تديره هيئة الأوراق المالية",
+    "C": "من الصندوق نفسه بصافي قيمة الأصول مضافًا إليها أي رسوم",
+    "D": "من مستثمرين آخرين في بورصة نيويورك"
+   },
+   "explanation": "يشتري المستثمرون أسهم الصندوق المشترك منه مباشرة لا من سوق ثانوية، بصافي قيمة الأصول للسهم مضافًا إليها الرسوم، وعمليًا يُباع معظمها عبر الوسطاء والبنوك والمستشارين."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-07-026",
+  "exam": "CME-1A",
+  "chapter": 7,
+  "topic": "7.2 US mutual funds",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 7.2.1",
+  "answer": "A",
+  "en": {
+   "stem": "What is a fund's net asset value (NAV)?",
+   "options": {
+    "A": "The value of the underlying investment portfolio",
+    "B": "The total of all dividends paid",
+    "C": "The price at which its shares trade on an exchange",
+    "D": "The fund's annual management fee"
+   },
+   "explanation": "The NAV is the value of the fund's underlying investment portfolio. Mutual fund dealing prices are based on the NAV per share."
+  },
+  "ar": {
+   "stem": "ما صافي قيمة أصول الصندوق؟",
+   "options": {
+    "A": "قيمة المحفظة الاستثمارية الأساسية",
+    "B": "مجموع التوزيعات المدفوعة",
+    "C": "سعر تداول أسهمه في البورصة",
+    "D": "رسوم الإدارة السنوية للصندوق"
+   },
+   "explanation": "صافي قيمة الأصول هو قيمة المحفظة الاستثمارية الأساسية للصندوق، وتعتمد أسعار التعامل في الصناديق المشتركة على صافي قيمة الأصول للسهم."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-07-027",
+  "exam": "CME-1A",
+  "chapter": 7,
+  "topic": "7.2 US mutual funds",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 7.2.1",
+  "answer": "A",
+  "en": {
+   "stem": "Within how many days must a US mutual fund pay an investor who redeems shares?",
+   "options": {
+    "A": "Seven days",
+    "B": "30 days",
+    "C": "90 days",
+    "D": "Two days"
+   },
+   "explanation": "Mutual funds must redeem shares on any business day and send payment within seven days. The investor receives the NAV less any redemption charges."
+  },
+  "ar": {
+   "stem": "خلال كم يومًا يجب على الصندوق المشترك الأمريكي الدفع للمستثمر الذي يسترد أسهمه؟",
+   "options": {
+    "A": "سبعة أيام",
+    "B": "30 يومًا",
+    "C": "90 يومًا",
+    "D": "يومان"
+   },
+   "explanation": "يجب على الصناديق المشتركة استرداد الأسهم في أي يوم عمل وإرسال المبلغ خلال سبعة أيام، ويحصل المستثمر على صافي قيمة الأصول مخصومًا منها رسوم الاسترداد."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-07-028",
+  "exam": "CME-1A",
+  "chapter": 7,
+  "topic": "7.2 US mutual funds",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 7.2.1",
+  "answer": "A",
+  "en": {
+   "stem": "Who typically manages the portfolio of a US mutual fund?",
+   "options": {
+    "A": "A separate investment adviser registered with the SEC",
+    "B": "The Federal Reserve",
+    "C": "The fund's shareholders",
+    "D": "The NYSE"
+   },
+   "explanation": "Mutual fund portfolios are typically managed by separate entities called investment advisers, registered with the SEC."
+  },
+  "ar": {
+   "stem": "من يدير عادة محفظة صندوق الاستثمار المشترك الأمريكي؟",
+   "options": {
+    "A": "مستشار استثمار مستقل مسجل لدى هيئة الأوراق المالية الأمريكية",
+    "B": "الاحتياطي الفيدرالي",
+    "C": "مساهمو الصندوق",
+    "D": "بورصة نيويورك"
+   },
+   "explanation": "تُدار محافظ الصناديق المشتركة عادة من جهات مستقلة تسمى مستشاري الاستثمار، مسجلة لدى هيئة الأوراق المالية الأمريكية."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-07-029",
+  "exam": "CME-1A",
+  "chapter": 7,
+  "topic": "7.2 US mutual funds",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 7.2.1",
+  "answer": "A",
+  "en": {
+   "stem": "Where must a US mutual fund disclose its shareholder fees and operating expenses?",
+   "options": {
+    "A": "In a fee table near the front of the prospectus",
+    "B": "Only on request",
+    "C": "In the fund's tax return",
+    "D": "Only in the annual report"
+   },
+   "explanation": "SEC rules require mutual funds to disclose both shareholder fees and operating expenses in a fee table near the front of the prospectus."
+  },
+  "ar": {
+   "stem": "أين يجب على الصندوق المشترك الأمريكي الإفصاح عن رسوم المساهمين ومصاريف التشغيل؟",
+   "options": {
+    "A": "في جدول رسوم قرب بداية نشرة الإصدار",
+    "B": "عند الطلب فقط",
+    "C": "في الإقرار الضريبي للصندوق",
+    "D": "في التقرير السنوي فقط"
+   },
+   "explanation": "تلزم قواعد هيئة الأوراق المالية الأمريكية الصناديق المشتركة بالإفصاح عن رسوم المساهمين ومصاريف التشغيل في جدول رسوم قرب بداية نشرة الإصدار."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-07-030",
+  "exam": "CME-1A",
+  "chapter": 7,
+  "topic": "7.2 US mutual funds",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 7.2.1",
+  "answer": "D",
+  "en": {
+   "stem": "Why might a US mutual fund investor pay tax on capital gains even without selling their shares?",
+   "options": {
+    "A": "The SEC charges a yearly gains tax",
+    "B": "Funds pay tax only on behalf of foreign investors",
+    "C": "Mutual funds cannot hold gains",
+    "D": "US law requires funds to distribute net gains made from selling securities"
+   },
+   "explanation": "US law requires mutual funds to distribute capital gains to shareholders when they sell securities at a profit that cannot be offset by a loss, so investors may be taxed each year."
+  },
+  "ar": {
+   "stem": "لماذا قد يدفع مستثمر في صندوق مشترك أمريكي ضريبة على أرباح رأسمالية دون أن يبيع أسهمه؟",
+   "options": {
+    "A": "لأن الهيئة تفرض ضريبة أرباح سنوية",
+    "B": "لأن الصناديق تدفع الضريبة عن المستثمرين الأجانب فقط",
+    "C": "لأن الصناديق المشتركة لا تحتفظ بالأرباح",
+    "D": "لأن القانون الأمريكي يلزم الصناديق بتوزيع صافي الأرباح المحققة من بيع الأوراق المالية"
+   },
+   "explanation": "يلزم القانون الأمريكي الصناديق المشتركة بتوزيع الأرباح الرأسمالية على المساهمين عند بيع أوراق بربح لا تقابله خسارة، فقد يُفرض على المستثمرين ضريبة كل عام."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-07-031",
+  "exam": "CME-1A",
+  "chapter": 7,
+  "topic": "7.2 US mutual funds",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 7.2.1",
+  "answer": "D",
+  "en": {
+   "stem": "What is the tax position of dividends from a US municipal bond fund?",
+   "options": {
+    "A": "Taxed only at state level",
+    "B": "Fully taxable",
+    "C": "Exempt from all taxes including on gains",
+    "D": "Exempt from federal and sometimes state income tax, though capital gains are taxed"
+   },
+   "explanation": "A municipal bond fund is a tax-exempt fund: its dividends are exempt from federal and sometimes state income tax, but tax is due on any capital gains."
+  },
+  "ar": {
+   "stem": "ما الوضع الضريبي لتوزيعات صندوق السندات البلدية الأمريكي؟",
+   "options": {
+    "A": "تُفرض عليها ضريبة الولاية فقط",
+    "B": "خاضعة للضريبة بالكامل",
+    "C": "معفاة من كل الضرائب بما فيها الأرباح الرأسمالية",
+    "D": "معفاة من ضريبة الدخل الفيدرالية وأحيانًا ضريبة الولاية، لكن الأرباح الرأسمالية خاضعة للضريبة"
+   },
+   "explanation": "صندوق السندات البلدية صندوق معفى: توزيعاته معفاة من ضريبة الدخل الفيدرالية وأحيانًا ضريبة الولاية، لكن الأرباح الرأسمالية خاضعة للضريبة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-07-032",
+  "exam": "CME-1A",
+  "chapter": 7,
+  "topic": "7.2 European open-ended funds",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 7.2.1",
+  "answer": "A",
+  "en": {
+   "stem": "What does SICAV stand for in English terms?",
+   "options": {
+    "A": "An investment company with variable capital, ie an OEIC",
+    "B": "A hedge fund structure",
+    "C": "A closed-ended investment trust",
+    "D": "A unit investment trust"
+   },
+   "explanation": "Société d'Investissement à Capital Variable translates as an investment company with variable capital (ICVC), in other words an OEIC."
+  },
+  "ar": {
+   "stem": "ما معنى SICAV بالمصطلحات الإنجليزية؟",
+   "options": {
+    "A": "شركة استثمار ذات رأس مال متغير، أي شركة استثمار مفتوحة",
+    "B": "هيكل صندوق تحوط",
+    "C": "صندوق استثمار مغلق",
+    "D": "صندوق استثمار بوحدات ثابتة"
+   },
+   "explanation": "تعني Société d'Investissement à Capital Variable شركة استثمار ذات رأس مال متغير، أي شركة استثمار مفتوحة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-07-033",
+  "exam": "CME-1A",
+  "chapter": 7,
+  "topic": "7.2 European open-ended funds",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 7.2.1",
+  "answer": "C",
+  "en": {
+   "stem": "How are SICAVs priced?",
+   "options": {
+    "A": "Dual-priced, with bid and offer prices",
+    "B": "Once a year at the fund's anniversary",
+    "C": "Single-priced, with the same price for buying and selling and charges added separately",
+    "D": "By supply and demand on a stock exchange"
+   },
+   "explanation": "SICAVs are valued daily and are single-priced: the same NAV-based price applies when buying or selling, and any purchase charges are added on afterwards."
+  },
+  "ar": {
+   "stem": "كيف تُسعّر صناديق SICAV؟",
+   "options": {
+    "A": "بسعرين للشراء والبيع",
+    "B": "مرة في السنة في ذكرى تأسيس الصندوق",
+    "C": "بسعر واحد للشراء والبيع وتُضاف الرسوم بشكل منفصل",
+    "D": "بالعرض والطلب في البورصة"
+   },
+   "explanation": "تُقيّم صناديق SICAV يوميًا وتُسعّر بسعر واحد: يُطبق السعر نفسه المبني على صافي قيمة الأصول عند الشراء والبيع، وتُضاف رسوم الشراء بعد ذلك."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-07-034",
+  "exam": "CME-1A",
+  "chapter": 7,
+  "topic": "7.2 European open-ended funds",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 7.2.1",
+  "answer": "B",
+  "en": {
+   "stem": "What is an umbrella fund?",
+   "options": {
+    "A": "A fund of hedge funds",
+    "B": "Several funds under one legal entity, often allowing cheap or free switches between them",
+    "C": "A fund guaranteed by its parent bank",
+    "D": "A fund that invests only in insurance companies"
+   },
+   "explanation": "SICAVs are usually umbrella funds: multiple sub-funds sit under one legal entity, so switches between them can often be made at a reduced charge or free."
+  },
+  "ar": {
+   "stem": "ما الصندوق المظلي؟",
+   "options": {
+    "A": "صندوق صناديق تحوط",
+    "B": "عدة صناديق تحت كيان قانوني واحد، تسمح غالبًا بالتحويل بينها برسوم منخفضة أو مجانًا",
+    "C": "صندوق يضمنه البنك الأم",
+    "D": "صندوق يستثمر في شركات التأمين فقط"
+   },
+   "explanation": "تكون صناديق SICAV عادة مظلية: صناديق فرعية متعددة تحت كيان قانوني واحد، فيمكن التحويل بينها غالبًا برسوم مخفضة أو مجانًا."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-07-035",
+  "exam": "CME-1A",
+  "chapter": 7,
+  "topic": "7.2 European open-ended funds",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 7.2.1",
+  "answer": "D",
+  "en": {
+   "stem": "How does an FCP differ from a SICAV?",
+   "options": {
+    "A": "An FCP is dual-priced by law",
+    "B": "An FCP is closed-ended",
+    "C": "An FCP is listed on a stock exchange",
+    "D": "An FCP has no legal personality and is based on a contract, so it needs a management company"
+   },
+   "explanation": "Like unit trusts, FCPs have no legal personality. Their structure is a contract between the manager and investors, so a management company must administer them."
+  },
+  "ar": {
+   "stem": "كيف يختلف صندوق FCP عن SICAV؟",
+   "options": {
+    "A": "صندوق FCP يُسعّر بسعرين بحكم القانون",
+    "B": "صندوق FCP مغلق",
+    "C": "صندوق FCP مدرج في البورصة",
+    "D": "ليس لصندوق FCP شخصية قانونية ويقوم على عقد، لذا يحتاج شركة إدارة"
+   },
+   "explanation": "مثل صناديق الوحدات، ليس لصناديق FCP شخصية قانونية، فهيكلها عقد بين المدير والمستثمرين، لذا يجب أن تديرها شركة إدارة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-07-036",
+  "exam": "CME-1A",
+  "chapter": 7,
+  "topic": "7.2 European open-ended funds",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 7.2.1",
+  "answer": "B",
+  "en": {
+   "stem": "In a unit trust, who is the legal owner of the underlying assets?",
+   "options": {
+    "A": "The unitholders",
+    "B": "The trustee",
+    "C": "The investment adviser",
+    "D": "The unit trust manager"
+   },
+   "explanation": "In a unit trust the trustee is the legal owner of the assets and the unitholders are the beneficial owners."
+  },
+  "ar": {
+   "stem": "في صندوق الوحدات، من المالك القانوني للأصول الأساسية؟",
+   "options": {
+    "A": "حملة الوحدات",
+    "B": "الأمين",
+    "C": "مستشار الاستثمار",
+    "D": "مدير الصندوق"
+   },
+   "explanation": "في صندوق الوحدات يكون الأمين هو المالك القانوني للأصول، وحملة الوحدات هم المالكون المستفيدون."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-07-037",
+  "exam": "CME-1A",
+  "chapter": 7,
+  "topic": "7.2 European open-ended funds",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 7.2.1",
+  "answer": "C",
+  "en": {
+   "stem": "What is a role of the unit trust manager?",
+   "options": {
+    "A": "Creating new units",
+    "B": "Monitoring the trustee on behalf of investors",
+    "C": "Deciding which investments to buy and sell, and pricing and dealing in units",
+    "D": "Holding the assets as legal owner"
+   },
+   "explanation": "The manager decides what to buy and sell within the trust's rules, makes a market in units for investors, and prices the units daily based on NAV."
+  },
+  "ar": {
+   "stem": "ما دور مدير صندوق الوحدات؟",
+   "options": {
+    "A": "إنشاء الوحدات الجديدة",
+    "B": "مراقبة الأمين نيابة عن المستثمرين",
+    "C": "تحديد الاستثمارات المشتراة والمباعة، وتسعير الوحدات والتعامل فيها",
+    "D": "حفظ الأصول كمالك قانوني"
+   },
+   "explanation": "يحدد المدير ما يُشترى ويُباع ضمن قواعد الصندوق، ويتعامل مع المستثمرين في الوحدات، ويسعّرها يوميًا بناءً على صافي قيمة الأصول."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-07-038",
+  "exam": "CME-1A",
+  "chapter": 7,
+  "topic": "7.2 European open-ended funds",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 7.2.1",
+  "answer": "B",
+  "en": {
+   "stem": "In a unit trust, who creates new units?",
+   "options": {
+    "A": "The stock exchange",
+    "B": "The trustee",
+    "C": "The investment adviser",
+    "D": "The manager"
+   },
+   "explanation": "New units are created by the trustee, which is normally a large bank or insurance company that holds the assets for unitholders and monitors the manager."
+  },
+  "ar": {
+   "stem": "في صندوق الوحدات، من ينشئ الوحدات الجديدة؟",
+   "options": {
+    "A": "البورصة",
+    "B": "الأمين",
+    "C": "مستشار الاستثمار",
+    "D": "المدير"
+   },
+   "explanation": "ينشئ الأمين الوحدات الجديدة، وهو عادة بنك كبير أو شركة تأمين يحفظ الأصول لحملة الوحدات ويراقب المدير."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-07-039",
+  "exam": "CME-1A",
+  "chapter": 7,
+  "topic": "7.2 European open-ended funds",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 7.2.1",
+  "answer": "B",
+  "en": {
+   "stem": "A fund quotes a bid price and an offer price. Which type of fund is most likely?",
+   "options": {
+    "A": "A SICAV",
+    "B": "A unit trust",
+    "C": "A single-priced OEIC",
+    "D": "A US mutual fund"
+   },
+   "explanation": "Unit trusts are generally dual-priced. The portfolio is valued at bid and offer prices, giving a bid price for sellers and an offer price for buyers. SICAVs and most OEICs are single-priced."
+  },
+  "ar": {
+   "stem": "صندوق يعلن سعر شراء وسعر بيع. ما النوع الأرجح لهذا الصندوق؟",
+   "options": {
+    "A": "SICAV",
+    "B": "صندوق وحدات",
+    "C": "شركة استثمار مفتوحة بسعر واحد",
+    "D": "صندوق مشترك أمريكي"
+   },
+   "explanation": "صناديق الوحدات تُسعّر عادة بسعرين، فتُقيّم المحفظة بأسعار الشراء والبيع لتعطي سعرًا للبائعين وآخر للمشترين، أما SICAV ومعظم شركات الاستثمار المفتوحة فبسعر واحد."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-07-040",
+  "exam": "CME-1A",
+  "chapter": 7,
+  "topic": "7.2 European open-ended funds",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 7.2.1",
+  "answer": "B",
+  "en": {
+   "stem": "In a dual-priced unit trust, where is the initial charge for buying included?",
+   "options": {
+    "A": "Within the bid price",
+    "B": "Within the offer price",
+    "C": "It is invoiced separately",
+    "D": "It is deducted from dividends"
+   },
+   "explanation": "In a dual-priced unit trust, any initial charge is included within the quoted offer price, the price the investor pays to buy."
+  },
+  "ar": {
+   "stem": "في صندوق الوحدات ثنائي السعر، أين تُدرج الرسوم الأولية للشراء؟",
+   "options": {
+    "A": "ضمن سعر الشراء من المستثمر",
+    "B": "ضمن سعر البيع للمستثمر (سعر العرض)",
+    "C": "تُفوتر بشكل منفصل",
+    "D": "تُخصم من التوزيعات"
+   },
+   "explanation": "في صندوق الوحدات ثنائي السعر تُدرج أي رسوم أولية ضمن سعر العرض المعلن، وهو السعر الذي يدفعه المستثمر للشراء."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-07-041",
+  "exam": "CME-1A",
+  "chapter": 7,
+  "topic": "7.2 European open-ended funds",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 7.2.1",
+  "answer": "A",
+  "en": {
+   "stem": "What is the difference between the bid and offer prices of a unit trust called?",
+   "options": {
+    "A": "The bid-offer spread",
+    "B": "The discount",
+    "C": "The premium",
+    "D": "Tracking error"
+   },
+   "explanation": "The difference between the bid price (received when selling) and the offer price (paid when buying) is the bid-offer spread."
+  },
+  "ar": {
+   "stem": "ماذا يسمى الفرق بين سعري الشراء والبيع لصندوق الوحدات؟",
+   "options": {
+    "A": "هامش الشراء والبيع",
+    "B": "الخصم",
+    "C": "العلاوة",
+    "D": "خطأ التتبع"
+   },
+   "explanation": "الفرق بين سعر الشراء (الذي يُستلم عند البيع) وسعر العرض (الذي يُدفع عند الشراء) هو هامش الشراء والبيع."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-07-042",
+  "exam": "CME-1A",
+  "chapter": 7,
+  "topic": "7.2 European open-ended funds",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 7.2.1",
+  "answer": "C",
+  "en": {
+   "stem": "Which two parties must be appointed when an OEIC is set up?",
+   "options": {
+    "A": "A sponsor and an authorised participant",
+    "B": "A general partner and limited partners",
+    "C": "An authorised corporate director (ACD) and a depositary",
+    "D": "A trustee and a unit trust manager"
+   },
+   "explanation": "An OEIC must appoint an ACD, responsible for day-to-day management, and an independent depositary that looks after the investments and oversees the ACD."
+  },
+  "ar": {
+   "stem": "ما الطرفان اللذان يجب تعيينهما عند تأسيس شركة استثمار مفتوحة؟",
+   "options": {
+    "A": "راعٍ ومشارك معتمد",
+    "B": "شريك عام وشركاء محدودون",
+    "C": "مدير مؤسسي معتمد وأمين حفظ",
+    "D": "أمين ومدير صندوق وحدات"
+   },
+   "explanation": "يجب أن تعين شركة الاستثمار المفتوحة مديرًا مؤسسيًا معتمدًا مسؤولًا عن الإدارة اليومية، وأمين حفظ مستقلًا يحفظ الاستثمارات ويراقب المدير."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-07-043",
+  "exam": "CME-1A",
+  "chapter": 7,
+  "topic": "7.2 European open-ended funds",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 7.2.1",
+  "answer": "D",
+  "en": {
+   "stem": "Who is the legal owner of the investments held in an OEIC?",
+   "options": {
+    "A": "The ACD",
+    "B": "The shareholders",
+    "C": "The investment manager",
+    "D": "The depositary"
+   },
+   "explanation": "The depositary is the legal owner of an OEIC's investments, and the OEIC itself, not the shareholders, is the beneficial owner. The ACD keeps the shareholder register."
+  },
+  "ar": {
+   "stem": "من المالك القانوني لاستثمارات شركة الاستثمار المفتوحة؟",
+   "options": {
+    "A": "المدير المؤسسي المعتمد",
+    "B": "المساهمون",
+    "C": "مدير الاستثمار",
+    "D": "أمين الحفظ"
+   },
+   "explanation": "أمين الحفظ هو المالك القانوني لاستثمارات شركة الاستثمار المفتوحة، والشركة نفسها لا المساهمون هي المالك المستفيد، ويحتفظ المدير المؤسسي بسجل المساهمين."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-07-044",
+  "exam": "CME-1A",
+  "chapter": 7,
+  "topic": "7.2 European open-ended funds",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 7.2.1",
+  "answer": "C",
+  "en": {
+   "stem": "How are most OEICs priced?",
+   "options": {
+    "A": "At a fixed price set at launch",
+    "B": "By auction on a stock exchange",
+    "C": "Single-priced, using mid-market values with charges shown separately",
+    "D": "Dual-priced, with charges inside the offer price"
+   },
+   "explanation": "An OEIC may be single- or dual-priced, but most use single pricing: the assets are valued at mid-market and dealing charges are identified separately for each transaction."
+  },
+  "ar": {
+   "stem": "كيف تُسعّر معظم شركات الاستثمار المفتوحة؟",
+   "options": {
+    "A": "بسعر ثابت يحدد عند الطرح",
+    "B": "بالمزاد في البورصة",
+    "C": "بسعر واحد باستخدام القيم الوسطى للسوق مع إظهار الرسوم منفصلة",
+    "D": "بسعرين مع الرسوم ضمن سعر العرض"
+   },
+   "explanation": "يمكن أن تكون شركة الاستثمار المفتوحة بسعر واحد أو بسعرين، لكن معظمها بسعر واحد: تُقيّم الأصول بالقيمة الوسطى وتُحدد رسوم التعامل منفصلة لكل صفقة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-07-045",
+  "exam": "CME-1A",
+  "chapter": 7,
+  "topic": "7.2 European open-ended funds",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 7.2.1",
+  "answer": "A",
+  "en": {
+   "stem": "What is an OEIC called in Ireland?",
+   "options": {
+    "A": "A variable capital company (VCC)",
+    "B": "A SICAV",
+    "C": "An FCP",
+    "D": "A unit investment trust"
+   },
+   "explanation": "The term OEIC is used mostly in the UK. In Ireland these funds are known as variable capital companies (VCCs)."
+  },
+  "ar": {
+   "stem": "ماذا تسمى شركة الاستثمار المفتوحة في أيرلندا؟",
+   "options": {
+    "A": "شركة رأس مال متغير (VCC)",
+    "B": "SICAV",
+    "C": "FCP",
+    "D": "صندوق استثمار بوحدات ثابتة"
+   },
+   "explanation": "يُستخدم مصطلح OEIC غالبًا في المملكة المتحدة، أما في أيرلندا فتسمى هذه الصناديق شركات رأس المال المتغير."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-07-046",
+  "exam": "CME-1A",
+  "chapter": 7,
+  "topic": "7.3 Closed-ended funds",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 7.3.1",
+  "answer": "A",
+  "en": {
+   "stem": "Why are closed-ended funds so called?",
+   "options": {
+    "A": "Their capital is fixed and does not expand or contract with investor demand",
+    "B": "They close on a fixed date each year",
+    "C": "They are closed to new investors forever",
+    "D": "They cannot be sold once bought"
+   },
+   "explanation": "A set number of shares is issued at launch and then traded on a stock market. The fund's capital is fixed, unlike an open-ended fund's."
+  },
+  "ar": {
+   "stem": "لماذا تسمى الصناديق المغلقة بهذا الاسم؟",
+   "options": {
+    "A": "لأن رأس مالها ثابت ولا يتوسع أو ينكمش مع طلب المستثمرين",
+    "B": "لأنها تُغلق في تاريخ محدد كل عام",
+    "C": "لأنها مغلقة أمام المستثمرين الجدد للأبد",
+    "D": "لأنه لا يمكن بيعها بعد شرائها"
+   },
+   "explanation": "يُصدر عدد محدد من الأسهم عند التأسيس ثم تُتداول في البورصة، فيكون رأس مال الصندوق ثابتًا بخلاف الصندوق المفتوح."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-07-047",
+  "exam": "CME-1A",
+  "chapter": 7,
+  "topic": "7.3 Closed-ended funds",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 7.3.1",
+  "answer": "D",
+  "en": {
+   "stem": "Why are funds investing in illiquid markets often organised as US closed-end funds?",
+   "options": {
+    "A": "Closed-end funds are exempt from SEC oversight",
+    "B": "Closed-end funds must redeem daily",
+    "C": "Closed-end funds cannot hold bonds",
+    "D": "Closed-end funds may hold more illiquid securities than mutual funds"
+   },
+   "explanation": "US closed-end funds are permitted to hold more illiquid securities, those that cannot be sold within seven days at about the price used for NAV, than mutual funds."
+  },
+  "ar": {
+   "stem": "لماذا تُنظم غالبًا الصناديق التي تستثمر في أسواق غير سائلة كصناديق مغلقة أمريكية؟",
+   "options": {
+    "A": "لأن الصناديق المغلقة معفاة من رقابة الهيئة",
+    "B": "لأن الصناديق المغلقة يجب أن تسترد يوميًا",
+    "C": "لأن الصناديق المغلقة لا تستطيع حيازة السندات",
+    "D": "لأن الصناديق المغلقة يُسمح لها بحيازة أوراق غير سائلة أكثر من الصناديق المشتركة"
+   },
+   "explanation": "يُسمح للصناديق المغلقة الأمريكية بحيازة قدر أكبر من الأوراق غير السائلة، وهي التي لا يمكن بيعها خلال سبعة أيام بسعر قريب من المستخدم في صافي قيمة الأصول، مقارنة بالصناديق المشتركة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-07-048",
+  "exam": "CME-1A",
+  "chapter": 7,
+  "topic": "7.3 Closed-ended funds",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 7.3.1",
+  "answer": "D",
+  "en": {
+   "stem": "What is a US unit investment trust (UIT)?",
+   "options": {
+    "A": "A hedge fund with a lock-in",
+    "B": "An actively traded mutual fund",
+    "C": "An exchange-traded commodity",
+    "D": "A fund that buys a relatively fixed portfolio and holds it with little change for its life"
+   },
+   "explanation": "A UIT does not actively trade. It buys a relatively fixed set of, say, five, ten or 20 stocks or bonds and holds them for the life of the fund. Sponsors keep a secondary market in the units."
+  },
+  "ar": {
+   "stem": "ما صندوق الاستثمار بالوحدات الأمريكي (UIT)؟",
+   "options": {
+    "A": "صندوق تحوط بفترة حجز",
+    "B": "صندوق مشترك يُتداول بنشاط",
+    "C": "سلعة متداولة في البورصة",
+    "D": "صندوق يشتري محفظة شبه ثابتة ويحتفظ بها بتغيير طفيف طوال عمره"
+   },
+   "explanation": "لا يتداول صندوق UIT بنشاط، بل يشتري مجموعة شبه ثابتة من 5 أو 10 أو 20 سهمًا أو سندًا مثلًا ويحتفظ بها طوال عمر الصندوق، ويحافظ الرعاة على سوق ثانوية للوحدات."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-07-049",
+  "exam": "CME-1A",
+  "chapter": 7,
+  "topic": "7.3 Closed-ended funds",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 7.3.1",
+  "answer": "D",
+  "en": {
+   "stem": "Despite its name, what is a UK investment trust legally?",
+   "options": {
+    "A": "A bank account",
+    "B": "A partnership",
+    "C": "A trust with a trustee",
+    "D": "A company with directors and shareholders"
+   },
+   "explanation": "An investment trust is a company, not a trust. It has directors and shareholders and invests in a range of assets to give diversification."
+  },
+  "ar": {
+   "stem": "رغم اسمه، ما الصندوق الاستثماري البريطاني (investment trust) قانونيًا؟",
+   "options": {
+    "A": "حساب مصرفي",
+    "B": "شراكة",
+    "C": "صندوق ائتماني له أمين",
+    "D": "شركة لها مجلس إدارة ومساهمون"
+   },
+   "explanation": "الصندوق الاستثماري البريطاني شركة وليس صندوقًا ائتمانيًا، له مجلس إدارة ومساهمون ويستثمر في أصول متنوعة لتحقيق التنويع."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-07-050",
+  "exam": "CME-1A",
+  "chapter": 7,
+  "topic": "7.3 Closed-ended funds",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 7.3.1",
+  "answer": "C",
+  "en": {
+   "stem": "What can an investment trust company do that OEICs and unit trusts cannot?",
+   "options": {
+    "A": "Issue new shares on demand",
+    "B": "Hold cash",
+    "C": "Borrow long-term to invest more, known as gearing",
+    "D": "Redeem shares directly from investors"
+   },
+   "explanation": "Investment trust companies can borrow long-term through bank loans or bonds and invest the money in more securities. This is gearing or leverage."
+  },
+  "ar": {
+   "stem": "ماذا تستطيع شركة الصندوق الاستثماري أن تفعل ولا تستطيعه شركات الاستثمار المفتوحة وصناديق الوحدات؟",
+   "options": {
+    "A": "إصدار أسهم جديدة عند الطلب",
+    "B": "الاحتفاظ بالنقد",
+    "C": "الاقتراض طويل الأجل لاستثمار المزيد، وهو ما يسمى الرافعة المالية",
+    "D": "استرداد الأسهم مباشرة من المستثمرين"
+   },
+   "explanation": "تستطيع شركات الصناديق الاستثمارية الاقتراض طويل الأجل عبر القروض أو السندات واستثمار المال في أوراق إضافية، وهذا هو الرافعة المالية."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-07-051",
+  "exam": "CME-1A",
+  "chapter": 7,
+  "topic": "7.3 Closed-ended funds",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 7.3.1",
+  "answer": "D",
+  "en": {
+   "stem": "What is a split capital investment trust?",
+   "options": {
+    "A": "A trust whose capital is split between cash and bonds",
+    "B": "A trust split between two stock exchanges",
+    "C": "A trust with two fund managers",
+    "D": "A trust with more than one class of share, such as ordinary and preference shares"
+   },
+   "explanation": "Investment trusts with more than one type of share, such as ordinary and preference shares, are called split capital investment trusts. They usually have a limited life."
+  },
+  "ar": {
+   "stem": "ما الصندوق الاستثماري ذو رأس المال المنقسم؟",
+   "options": {
+    "A": "صندوق مقسم رأس ماله بين النقد والسندات",
+    "B": "صندوق مدرج في بورصتين",
+    "C": "صندوق له مديران",
+    "D": "صندوق له أكثر من فئة أسهم، مثل الأسهم العادية والممتازة"
+   },
+   "explanation": "تسمى الصناديق الاستثمارية التي لها أكثر من نوع من الأسهم، مثل العادية والممتازة، صناديق رأس المال المنقسم، وعادة يكون عمرها محدودًا."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-07-052",
+  "exam": "CME-1A",
+  "chapter": 7,
+  "topic": "7.3 Closed-ended funds",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 7.3.1",
+  "answer": "B",
+  "en": {
+   "stem": "How does an investor in a zero dividend preference (ZDP) share earn a return?",
+   "options": {
+    "A": "From conversion into ordinary shares",
+    "B": "From the difference between the price paid and the fixed amount repaid at a set date",
+    "C": "From a share of the trust's income",
+    "D": "From quarterly dividends"
+   },
+   "explanation": "ZDP shares pay no dividends. The return is the difference between the purchase price and the amount repaid at a fixed future date."
+  },
+  "ar": {
+   "stem": "كيف يحقق المستثمر عائدًا من سهم ممتاز بلا توزيعات (ZDP)؟",
+   "options": {
+    "A": "من التحويل إلى أسهم عادية",
+    "B": "من الفرق بين سعر الشراء والمبلغ الثابت المسترد في تاريخ محدد",
+    "C": "من حصة في دخل الصندوق",
+    "D": "من توزيعات ربع سنوية"
+   },
+   "explanation": "لا تدفع أسهم ZDP توزيعات، ويكون العائد هو الفرق بين سعر الشراء والمبلغ المسترد في تاريخ مستقبلي محدد."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-07-053",
+  "exam": "CME-1A",
+  "chapter": 7,
+  "topic": "7.3 Closed-ended funds",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 7.3.2",
+  "answer": "A",
+  "en": {
+   "stem": "What determines the share price of a closed-ended investment company?",
+   "options": {
+    "A": "Supply and demand for its shares on the stock exchange",
+    "B": "The central bank",
+    "C": "The fund manager each day",
+    "D": "Its NAV, by law"
+   },
+   "explanation": "The fund publishes its NAV, but its shares trade on the exchange at prices set by supply and demand, which can be above or below NAV."
+  },
+  "ar": {
+   "stem": "ما الذي يحدد سعر سهم شركة الاستثمار المغلقة؟",
+   "options": {
+    "A": "العرض والطلب على أسهمها في البورصة",
+    "B": "البنك المركزي",
+    "C": "مدير الصندوق كل يوم",
+    "D": "صافي قيمة أصولها بحكم القانون"
+   },
+   "explanation": "ينشر الصندوق صافي قيمة أصوله، لكن أسهمه تُتداول في البورصة بأسعار يحددها العرض والطلب، وقد تكون أعلى أو أدنى من صافي القيمة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-07-054",
+  "exam": "CME-1A",
+  "chapter": 7,
+  "topic": "7.3 Closed-ended funds",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 7.3.2",
+  "answer": "D",
+  "en": {
+   "stem": "An investment trust's share price is below its NAV per share. It is trading at:",
+   "options": {
+    "A": "Par",
+    "B": "A premium",
+    "C": "Its offer price",
+    "D": "A discount"
+   },
+   "explanation": "A share price below NAV is a discount. A price above NAV is a premium. Investment trust shares generally trade at a discount."
+  },
+  "ar": {
+   "stem": "سعر سهم صندوق استثماري أقل من صافي قيمة أصوله للسهم. يُتداول:",
+   "options": {
+    "A": "بالقيمة الاسمية",
+    "B": "بعلاوة",
+    "C": "بسعر العرض",
+    "D": "بخصم"
+   },
+   "explanation": "السعر الأقل من صافي قيمة الأصول خصم، والأعلى منه علاوة، وأسهم الصناديق الاستثمارية تُتداول عمومًا بخصم."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-07-055",
+  "exam": "CME-1A",
+  "chapter": 7,
+  "topic": "7.3 Closed-ended funds",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 7.3.2",
+  "answer": "C",
+  "en": {
+   "stem": "How do investment trust shares generally trade relative to NAV?",
+   "options": {
+    "A": "At a premium",
+    "B": "At double NAV",
+    "C": "At a discount",
+    "D": "Exactly at NAV"
+   },
+   "explanation": "Investment trust shares generally trade at a discount to NAV. The discount can enhance the dividend yield for buyers."
+  },
+  "ar": {
+   "stem": "كيف تُتداول أسهم الصناديق الاستثمارية عمومًا مقارنة بصافي قيمة الأصول؟",
+   "options": {
+    "A": "بعلاوة",
+    "B": "بضعف صافي القيمة",
+    "C": "بخصم",
+    "D": "بصافي القيمة تمامًا"
+   },
+   "explanation": "تُتداول أسهم الصناديق الاستثمارية عمومًا بخصم من صافي قيمة الأصول، وقد يرفع الخصم عائد التوزيعات للمشترين."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-07-056",
+  "exam": "CME-1A",
+  "chapter": 7,
+  "topic": "7.3 Closed-ended funds",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 7.3.2",
+  "answer": "C",
+  "en": {
+   "stem": "Which is a suggested cause of discounts on investment trusts?",
+   "options": {
+    "A": "Too much demand for the shares",
+    "B": "Daily redemptions at NAV",
+    "C": "Poor management performance or management fees that add no value",
+    "D": "Government price controls"
+   },
+   "explanation": "Suggested causes include poor management or fees that add no value, potential tax on unrealised gains inside the fund, and agency costs between managers and shareholders."
+  },
+  "ar": {
+   "stem": "ما أحد الأسباب المقترحة لخصم أسعار الصناديق الاستثمارية؟",
+   "options": {
+    "A": "طلب مفرط على الأسهم",
+    "B": "الاسترداد اليومي بصافي القيمة",
+    "C": "ضعف أداء الإدارة أو رسوم إدارة لا تضيف قيمة",
+    "D": "ضوابط حكومية على الأسعار"
+   },
+   "explanation": "من الأسباب المقترحة ضعف الإدارة أو رسوم لا تضيف قيمة، والضريبة المحتملة على الأرباح غير المحققة داخل الصندوق، وتكاليف الوكالة بين المديرين والمساهمين."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-07-057",
+  "exam": "CME-1A",
+  "chapter": 7,
+  "topic": "7.3 Closed-ended funds",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 7.3.2",
+  "answer": "D",
+  "en": {
+   "stem": "When does an investment trust's discount usually narrow, or even become a premium?",
+   "options": {
+    "A": "When it cuts its dividend",
+    "B": "When markets fall sharply",
+    "C": "When it increases its gearing",
+    "D": "When the trust nears winding-up or faces a merger or takeover"
+   },
+   "explanation": "A smaller discount, or even a premium, is generally seen when a trust is nearing its winding-up or is about to undergo corporate activity such as a merger or takeover."
+  },
+  "ar": {
+   "stem": "متى يضيق خصم الصندوق الاستثماري عادة أو يتحول إلى علاوة؟",
+   "options": {
+    "A": "عند خفض التوزيعات",
+    "B": "عند هبوط الأسواق بشدة",
+    "C": "عند زيادة الرافعة المالية",
+    "D": "عند اقتراب تصفية الصندوق أو عند اندماج أو استحواذ"
+   },
+   "explanation": "يُلاحظ عادة خصم أصغر أو حتى علاوة عندما يقترب الصندوق من التصفية أو يوشك على نشاط مؤسسي مثل اندماج أو استحواذ."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-07-058",
+  "exam": "CME-1A",
+  "chapter": 7,
+  "topic": "7.3 Closed-ended funds",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 7.3.3",
+  "answer": "D",
+  "en": {
+   "stem": "How are shares in investment trust companies bought and sold?",
+   "options": {
+    "A": "Directly from the fund manager at NAV",
+    "B": "Only through the trustee",
+    "C": "Only at the annual general meeting",
+    "D": "On a stock exchange, like other listed shares"
+   },
+   "explanation": "Investment trust shares are traded on stock exchanges such as the NYSE or London Stock Exchange in the same way as other listed shares."
+  },
+  "ar": {
+   "stem": "كيف تُشترى وتُباع أسهم شركات الصناديق الاستثمارية؟",
+   "options": {
+    "A": "مباشرة من مدير الصندوق بصافي القيمة",
+    "B": "عبر الأمين فقط",
+    "C": "في الجمعية العامة السنوية فقط",
+    "D": "في البورصة مثل الأسهم المدرجة الأخرى"
+   },
+   "explanation": "تُتداول أسهم الصناديق الاستثمارية في البورصات مثل بورصة نيويورك أو لندن بالطريقة نفسها كالأسهم المدرجة الأخرى."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-07-059",
+  "exam": "CME-1A",
+  "chapter": 7,
+  "topic": "7.3 Closed-ended funds",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 7.3.1",
+  "answer": "B",
+  "en": {
+   "stem": "When were the first investment trusts set up in the UK?",
+   "options": {
+    "A": "The 1940s",
+    "B": "The 1860s",
+    "C": "The 1970s",
+    "D": "The 1990s"
+   },
+   "explanation": "Investment trusts were among the first funds. The first were set up in the UK in the 1860s, and the very first, Foreign & Colonial Investment Trust, still operates today."
+  },
+  "ar": {
+   "stem": "متى أُنشئت أولى الصناديق الاستثمارية في المملكة المتحدة؟",
+   "options": {
+    "A": "أربعينيات القرن العشرين",
+    "B": "ستينيات القرن التاسع عشر",
+    "C": "سبعينيات القرن العشرين",
+    "D": "تسعينيات القرن العشرين"
+   },
+   "explanation": "كانت الصناديق الاستثمارية من أوائل الصناديق، وأُنشئت أولاها في بريطانيا في ستينيات القرن التاسع عشر، وأولها Foreign & Colonial لا يزال يعمل حتى اليوم."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-07-060",
+  "exam": "CME-1A",
+  "chapter": 7,
+  "topic": "7.3 REITs",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 7.3.1",
+  "answer": "B",
+  "en": {
+   "stem": "What is a real estate investment trust (REIT)?",
+   "options": {
+    "A": "A government property bond",
+    "B": "An investment company that pools investors' money to invest in property",
+    "C": "A fund that develops only residential homes",
+    "D": "A mortgage provided by a bank"
+   },
+   "explanation": "REITs pool investors' funds to invest in commercial, and possibly residential, property. They are closed-ended and quoted on stock exchanges."
+  },
+  "ar": {
+   "stem": "ما صندوق الاستثمار العقاري المتداول (ريت)؟",
+   "options": {
+    "A": "سند عقاري حكومي",
+    "B": "شركة استثمار تجمع أموال المستثمرين للاستثمار في العقار",
+    "C": "صندوق يطور المنازل السكنية فقط",
+    "D": "قرض عقاري من بنك"
+   },
+   "explanation": "تجمع صناديق الريت أموال المستثمرين للاستثمار في العقار التجاري وربما السكني، وهي صناديق مغلقة مدرجة في البورصات."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-07-061",
+  "exam": "CME-1A",
+  "chapter": 7,
+  "topic": "7.3 REITs",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 7.3.1",
+  "answer": "A",
+  "en": {
+   "stem": "What tax advantage do REITs offer compared with property company shares?",
+   "options": {
+    "A": "No corporation tax if conditions are met, so there is no double taxation",
+    "B": "They receive a government subsidy",
+    "C": "Investors pay no tax on distributions",
+    "D": "They are exempt from all taxes everywhere"
+   },
+   "explanation": "Property company profits used to be taxed in the company and again on the investor. Under REIT rules no corporation tax is payable if conditions are met, and distributions are taxed on the investor."
+  },
+  "ar": {
+   "stem": "ما الميزة الضريبية لصناديق الريت مقارنة بأسهم الشركات العقارية؟",
+   "options": {
+    "A": "لا ضريبة شركات إذا استوفيت الشروط، فلا يوجد ازدواج ضريبي",
+    "B": "تحصل على دعم حكومي",
+    "C": "لا يدفع المستثمرون ضريبة على التوزيعات",
+    "D": "معفاة من كل الضرائب في كل مكان"
+   },
+   "explanation": "كانت أرباح الشركات العقارية تُفرض عليها ضريبة في الشركة ثم على المستثمر، أما بموجب قواعد الريت فلا ضريبة شركات إذا استوفيت الشروط، وتُفرض الضريبة على التوزيعات لدى المستثمر."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-07-062",
+  "exam": "CME-1A",
+  "chapter": 7,
+  "topic": "7.3 REITs",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 7.3.1",
+  "answer": "A",
+  "en": {
+   "stem": "Which risk of direct property ownership does a REIT reduce?",
+   "options": {
+    "A": "Liquidity risk, because REIT shares trade on a stock exchange",
+    "B": "Market risk, because REIT prices never fall",
+    "C": "Inflation risk, because rents are fixed",
+    "D": "Interest rate risk, because REITs hold no debt"
+   },
+   "explanation": "Direct property can be hard to sell. REIT shares are listed and traded like other investment trusts, so they remove much of that liquidity risk and allow diversification."
+  },
+  "ar": {
+   "stem": "أي خطر من مخاطر التملك العقاري المباشر يقلله الريت؟",
+   "options": {
+    "A": "خطر السيولة لأن أسهم الريت تُتداول في البورصة",
+    "B": "خطر السوق لأن أسعار الريت لا تنخفض",
+    "C": "خطر التضخم لأن الإيجارات ثابتة",
+    "D": "خطر سعر الفائدة لأن الريت لا يحمل دينًا"
+   },
+   "explanation": "قد يصعب بيع العقار المباشر، أما أسهم الريت فمدرجة وتُتداول كالصناديق الاستثمارية الأخرى، فتزيل جزءًا كبيرًا من خطر السيولة وتتيح التنويع."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-07-063",
+  "exam": "CME-1A",
+  "chapter": 7,
+  "topic": "7.4 Exchange-traded funds",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 7.4.1",
+  "answer": "C",
+  "en": {
+   "stem": "What is an exchange-traded fund (ETF)?",
+   "options": {
+    "A": "A money market deposit account",
+    "B": "A closed-ended fund with high gearing",
+    "C": "An investment fund whose shares trade on a stock exchange, usually tracking an index or basket of assets",
+    "D": "A private equity partnership"
+   },
+   "explanation": "An ETF is an investment fund with shares traded on a stock exchange, designed to track the performance of an index, commodity, bond or basket of assets."
+  },
+  "ar": {
+   "stem": "ما الصندوق المتداول في البورصة؟",
+   "options": {
+    "A": "حساب ودائع سوق نقد",
+    "B": "صندوق مغلق برافعة عالية",
+    "C": "صندوق استثماري تُتداول أسهمه في البورصة ويتتبع عادة مؤشرًا أو سلة أصول",
+    "D": "شراكة ملكية خاصة"
+   },
+   "explanation": "الصندوق المتداول صندوق استثماري تُتداول أسهمه في البورصة، مصمم لتتبع أداء مؤشر أو سلعة أو سند أو سلة أصول."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-07-064",
+  "exam": "CME-1A",
+  "chapter": 7,
+  "topic": "7.4 Exchange-traded funds",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 7.4.1",
+  "answer": "C",
+  "en": {
+   "stem": "What role do authorised participants (APs) play in an ETF?",
+   "options": {
+    "A": "They set the index the ETF tracks",
+    "B": "They hold the ETF's assets in safekeeping",
+    "C": "They create and redeem ETF shares, keeping the market price close to NAV",
+    "D": "They design the ETF's strategy"
+   },
+   "explanation": "APs are large institutions authorised to create or redeem ETF shares. Their activity keeps the ETF's market price in line with its NAV."
+  },
+  "ar": {
+   "stem": "ما دور المشاركين المعتمدين في الصندوق المتداول؟",
+   "options": {
+    "A": "يحددون المؤشر الذي يتتبعه الصندوق",
+    "B": "يحفظون أصول الصندوق",
+    "C": "ينشئون أسهم الصندوق ويستردونها، فيبقى سعره السوقي قريبًا من صافي قيمة الأصول",
+    "D": "يصممون استراتيجية الصندوق"
+   },
+   "explanation": "المشاركون المعتمدون مؤسسات كبيرة مخولة بإنشاء أسهم الصندوق واستردادها، ويحافظ نشاطهم على تقارب سعر الصندوق السوقي مع صافي قيمة أصوله."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-07-065",
+  "exam": "CME-1A",
+  "chapter": 7,
+  "topic": "7.4 Exchange-traded funds",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 7.4.1",
+  "answer": "B",
+  "en": {
+   "stem": "How are new ETF shares created?",
+   "options": {
+    "A": "The custodian buys shares in the market",
+    "B": "An AP delivers a basket of the underlying securities to the custodian in exchange for a creation unit",
+    "C": "Investors subscribe directly with the sponsor at NAV",
+    "D": "The stock exchange issues them in an auction"
+   },
+   "explanation": "The AP assembles the basket listed by the sponsor and delivers it to the custodian for a block of ETF shares called a creation unit, which is split and sold on the exchange."
+  },
+  "ar": {
+   "stem": "كيف تُنشأ أسهم جديدة في الصندوق المتداول؟",
+   "options": {
+    "A": "يشتري أمين الحفظ أسهمًا من السوق",
+    "B": "يسلم المشارك المعتمد سلة الأوراق الأساسية لأمين الحفظ مقابل وحدة إنشاء",
+    "C": "يكتتب المستثمرون مباشرة لدى الراعي بصافي القيمة",
+    "D": "تصدرها البورصة في مزاد"
+   },
+   "explanation": "يجمع المشارك المعتمد السلة التي يحددها الراعي ويسلمها لأمين الحفظ مقابل كتلة أسهم تسمى وحدة إنشاء، تُقسم ثم تُباع في البورصة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-07-066",
+  "exam": "CME-1A",
+  "chapter": 7,
+  "topic": "7.4 Exchange-traded funds",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 7.4.1",
+  "answer": "D",
+  "en": {
+   "stem": "An ETF trades at a discount to its NAV. What will APs tend to do?",
+   "options": {
+    "A": "Nothing, as discounts are permanent",
+    "B": "Create more ETF shares and sell them",
+    "C": "Ask the sponsor to cut fees",
+    "D": "Buy ETF shares and redeem them for the more valuable underlying securities"
+   },
+   "explanation": "When the ETF is cheap relative to its assets, APs profit by buying ETF shares and redeeming them for the underlying securities. This reduces supply and pushes the price back toward NAV."
+  },
+  "ar": {
+   "stem": "يُتداول صندوق متداول بخصم من صافي قيمة أصوله. ماذا يميل المشاركون المعتمدون إلى فعله؟",
+   "options": {
+    "A": "لا شيء لأن الخصم دائم",
+    "B": "إنشاء أسهم جديدة وبيعها",
+    "C": "مطالبة الراعي بخفض الرسوم",
+    "D": "شراء أسهم الصندوق واستردادها مقابل الأوراق الأساسية الأعلى قيمة"
+   },
+   "explanation": "عندما يكون الصندوق رخيصًا مقارنة بأصوله، يربح المشاركون المعتمدون بشراء أسهمه واستردادها مقابل الأوراق الأساسية، فيقل المعروض ويعود السعر نحو صافي القيمة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-07-067",
+  "exam": "CME-1A",
+  "chapter": 7,
+  "topic": "7.4 Exchange-traded funds",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 7.4.1",
+  "answer": "C",
+  "en": {
+   "stem": "Who holds the underlying assets of an ETF?",
+   "options": {
+    "A": "The stock exchange",
+    "B": "The authorised participant",
+    "C": "The custodian",
+    "D": "The market maker"
+   },
+   "explanation": "The custodian is responsible for the safekeeping of the securities in the ETF's portfolio."
+  },
+  "ar": {
+   "stem": "من يحفظ الأصول الأساسية للصندوق المتداول؟",
+   "options": {
+    "A": "البورصة",
+    "B": "المشارك المعتمد",
+    "C": "أمين الحفظ",
+    "D": "صانع السوق"
+   },
+   "explanation": "أمين الحفظ مسؤول عن حفظ الأوراق المالية في محفظة الصندوق المتداول."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-07-068",
+  "exam": "CME-1A",
+  "chapter": 7,
+  "topic": "7.4 Exchange-traded funds",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 7.4.1",
+  "answer": "A",
+  "en": {
+   "stem": "Which physical replication method holds every index constituent at its index weight?",
+   "options": {
+    "A": "Full replication",
+    "B": "Synthetic replication",
+    "C": "Stratified sampling",
+    "D": "Optimisation"
+   },
+   "explanation": "Full replication holds every constituent in line with its index weighting. It is accurate but the most expensive method, so it suits large portfolios."
+  },
+  "ar": {
+   "stem": "أي طريقة تكرار مادي تحتفظ بكل مكونات المؤشر بأوزانها؟",
+   "options": {
+    "A": "التكرار الكامل",
+    "B": "التكرار الاصطناعي",
+    "C": "العينة الطبقية",
+    "D": "التحسين"
+   },
+   "explanation": "يحتفظ التكرار الكامل بكل مكون وفق وزنه في المؤشر، وهو دقيق لكنه الأعلى تكلفة، لذا يناسب المحافظ الكبيرة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-07-069",
+  "exam": "CME-1A",
+  "chapter": 7,
+  "topic": "7.4 Exchange-traded funds",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 7.4.1",
+  "answer": "C",
+  "en": {
+   "stem": "Which replication method holds a representative sample from each sector, but risks subjective bias?",
+   "options": {
+    "A": "Optimisation",
+    "B": "Full replication",
+    "C": "Stratified sampling",
+    "D": "Synthetic replication"
+   },
+   "explanation": "Stratified sampling holds a representative sample from each sector. It is cheaper, but without statistical analysis it is subjective and may favour stocks with the best perceived prospects."
+  },
+  "ar": {
+   "stem": "أي طريقة تكرار تحتفظ بعينة ممثلة من كل قطاع لكنها معرضة للتحيز الذاتي؟",
+   "options": {
+    "A": "التحسين",
+    "B": "التكرار الكامل",
+    "C": "العينة الطبقية",
+    "D": "التكرار الاصطناعي"
+   },
+   "explanation": "تحتفظ العينة الطبقية بعينة ممثلة من كل قطاع، وهي أرخص، لكنها بلا تحليل إحصائي فتكون ذاتية وقد تميل للأسهم الأفضل آفاقًا في نظر المدير."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-07-070",
+  "exam": "CME-1A",
+  "chapter": 7,
+  "topic": "7.4 Exchange-traded funds",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 7.4.1",
+  "answer": "B",
+  "en": {
+   "stem": "Which replication method uses computer modelling to find a sample that mimics the index's characteristics?",
+   "options": {
+    "A": "Stratified sampling",
+    "B": "Optimisation",
+    "C": "Full replication",
+    "D": "Core-satellite"
+   },
+   "explanation": "Optimisation uses sophisticated computer modelling to find a representative sample that mimics the index. It costs less than full replication but is statistically more complex."
+  },
+  "ar": {
+   "stem": "أي طريقة تكرار تستخدم النمذجة الحاسوبية لإيجاد عينة تحاكي خصائص المؤشر؟",
+   "options": {
+    "A": "العينة الطبقية",
+    "B": "التحسين",
+    "C": "التكرار الكامل",
+    "D": "النواة والأقمار"
+   },
+   "explanation": "يستخدم التحسين نمذجة حاسوبية متقدمة لإيجاد عينة ممثلة تحاكي المؤشر، وهو أقل تكلفة من التكرار الكامل لكنه أعقد إحصائيًا."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-07-071",
+  "exam": "CME-1A",
+  "chapter": 7,
+  "topic": "7.4 Exchange-traded funds",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 7.4.1",
+  "answer": "B",
+  "en": {
+   "stem": "How does synthetic replication work?",
+   "options": {
+    "A": "The fund buys call options on each share",
+    "B": "The fund enters a swap with a counterparty that pays it the index return",
+    "C": "The fund buys every share in the index",
+    "D": "The fund buys a sample of index shares"
+   },
+   "explanation": "In synthetic replication the fund enters a swap with a counterparty to exchange the index return for a payment. Tracking is the swap provider's responsibility and costs are lower."
+  },
+  "ar": {
+   "stem": "كيف يعمل التكرار الاصطناعي؟",
+   "options": {
+    "A": "يشتري الصندوق خيارات شراء على كل سهم",
+    "B": "يدخل الصندوق في مبادلة مع طرف مقابل يدفع له عائد المؤشر",
+    "C": "يشتري الصندوق كل أسهم المؤشر",
+    "D": "يشتري الصندوق عينة من أسهم المؤشر"
+   },
+   "explanation": "في التكرار الاصطناعي يدخل الصندوق في مبادلة مع طرف مقابل لتبادل عائد المؤشر مقابل دفعة، فيتحمل مزود المبادلة مسؤولية التتبع وتكون التكاليف أقل."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-07-072",
+  "exam": "CME-1A",
+  "chapter": 7,
+  "topic": "7.4 Exchange-traded funds",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 7.4.1",
+  "answer": "B",
+  "en": {
+   "stem": "What is the main risk of a synthetic ETF?",
+   "options": {
+    "A": "Lock-in periods for investors",
+    "B": "Counterparty risk, if the swap provider fails to meet its obligations",
+    "C": "Tracking error from holding every share",
+    "D": "High full-replication costs"
+   },
+   "explanation": "A synthetic ETF depends on the swap counterparty. If that counterparty fails, the investor is exposed."
+  },
+  "ar": {
+   "stem": "ما الخطر الرئيسي في الصندوق المتداول الاصطناعي؟",
+   "options": {
+    "A": "فترات حجز للمستثمرين",
+    "B": "خطر الطرف المقابل إذا عجز مزود المبادلة عن الوفاء بالتزاماته",
+    "C": "خطأ التتبع بسبب حيازة كل الأسهم",
+    "D": "تكاليف التكرار الكامل المرتفعة"
+   },
+   "explanation": "يعتمد الصندوق الاصطناعي على الطرف المقابل في المبادلة، فإذا عجز تعرض المستثمر للخسارة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-07-073",
+  "exam": "CME-1A",
+  "chapter": 7,
+  "topic": "7.4 Exchange-traded funds",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 7.4.1",
+  "answer": "A",
+  "en": {
+   "stem": "Which charges does an ETF investor face?",
+   "options": {
+    "A": "A small dealing spread, an annual management charge and broker's commission",
+    "B": "A large initial charge and an exit fee",
+    "C": "No charges at all",
+    "D": "A performance fee of 20%"
+   },
+   "explanation": "ETF investors pay a small bid-ask spread (perhaps 0.1% or 0.2% for a large index), an annual management charge typically 0.5% or less, and stockbroker commission."
+  },
+  "ar": {
+   "stem": "ما الرسوم التي يتحملها المستثمر في الصندوق المتداول؟",
+   "options": {
+    "A": "هامش تداول صغير ورسوم إدارة سنوية وعمولة الوسيط",
+    "B": "رسوم أولية كبيرة ورسوم خروج",
+    "C": "لا رسوم إطلاقًا",
+    "D": "رسوم أداء 20%"
+   },
+   "explanation": "يدفع المستثمر في الصناديق المتداولة هامش شراء وبيع صغيرًا (ربما 0.1% أو 0.2% لمؤشر كبير)، ورسوم إدارة سنوية عادة 0.5% أو أقل، وعمولة الوسيط."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-07-074",
+  "exam": "CME-1A",
+  "chapter": 7,
+  "topic": "7.4 Exchange-traded funds",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 7.4.1",
+  "answer": "D",
+  "en": {
+   "stem": "How does trading in an ETF differ from dealing in a unit trust?",
+   "options": {
+    "A": "Both are dealt only with the fund manager",
+    "B": "Unit trusts trade on exchanges, ETFs do not",
+    "C": "ETFs are dealt once a day at NAV, unit trusts continuously",
+    "D": "ETF shares are bought through a broker on an exchange, while unit trust units are dealt directly with the fund"
+   },
+   "explanation": "ETF shares trade through a stockbroker on a stock exchange throughout the day. Unit trust investors deal directly with the fund at prices based on a daily valuation."
+  },
+  "ar": {
+   "stem": "كيف يختلف تداول الصندوق المتداول عن التعامل في صندوق الوحدات؟",
+   "options": {
+    "A": "كلاهما يُتعامل فيه مع مدير الصندوق فقط",
+    "B": "صناديق الوحدات تُتداول في البورصة والمتداولة لا",
+    "C": "الصناديق المتداولة يُتعامل فيها مرة يوميًا بصافي القيمة والوحدات باستمرار",
+    "D": "تُشترى أسهم الصندوق المتداول عبر وسيط في البورصة، بينما يُتعامل في وحدات صندوق الوحدات مباشرة مع الصندوق"
+   },
+   "explanation": "تُتداول أسهم الصناديق المتداولة عبر وسيط في البورصة طوال اليوم، بينما يتعامل مستثمرو صناديق الوحدات مباشرة مع الصندوق بأسعار مبنية على تقييم يومي."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-07-075",
+  "exam": "CME-1A",
+  "chapter": 7,
+  "topic": "7.5 Hedge funds",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 7.5.1",
+  "answer": "C",
+  "en": {
+   "stem": "What were hedge funds originally designed to do?",
+   "options": {
+    "A": "Track an index cheaply",
+    "B": "Take the highest possible risk",
+    "C": "Eliminate or reduce market risk",
+    "D": "Invest only in property"
+   },
+   "explanation": "In their original form, hedge funds sought to eliminate or reduce market risk. Today styles vary widely, from risk-averse to highly risky, so generalising is unwise."
+  },
+  "ar": {
+   "stem": "ماذا كان الهدف الأصلي لصناديق التحوط؟",
+   "options": {
+    "A": "تتبع مؤشر بتكلفة منخفضة",
+    "B": "تحمل أعلى مخاطر ممكنة",
+    "C": "إزالة مخاطر السوق أو تقليلها",
+    "D": "الاستثمار في العقار فقط"
+   },
+   "explanation": "في صورتها الأصلية سعت صناديق التحوط لإزالة مخاطر السوق أو تقليلها، أما اليوم فأساليبها متنوعة جدًا من المتحفظة إلى عالية المخاطر، فلا يصح التعميم."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-07-076",
+  "exam": "CME-1A",
+  "chapter": 7,
+  "topic": "7.5 Hedge funds",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 7.5.1",
+  "answer": "A",
+  "en": {
+   "stem": "What does an 'absolute return' hedge fund aim for?",
+   "options": {
+    "A": "Positive returns whatever the general direction of the market",
+    "B": "A guaranteed fixed income",
+    "C": "Returns that match an index",
+    "D": "Returns higher than cash only in rising markets"
+   },
+   "explanation": "Absolute return funds try to profit regardless of market direction by combining asset classes, including derivatives, and holding both long and short positions."
+  },
+  "ar": {
+   "stem": "ماذا يستهدف صندوق التحوط ذو 'العائد المطلق'؟",
+   "options": {
+    "A": "عوائد إيجابية بغض النظر عن اتجاه السوق العام",
+    "B": "دخل ثابت مضمون",
+    "C": "عوائد تطابق مؤشرًا",
+    "D": "عوائد أعلى من النقد في الأسواق الصاعدة فقط"
+   },
+   "explanation": "تحاول صناديق العائد المطلق الربح بغض النظر عن اتجاه السوق بالجمع بين فئات أصول منها المشتقات، وحيازة مراكز شراء وبيع على المكشوف."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-07-077",
+  "exam": "CME-1A",
+  "chapter": 7,
+  "topic": "7.5 Hedge funds",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 7.5.1",
+  "answer": "A",
+  "en": {
+   "stem": "What type of investment vehicle makes extensive use of short positions?",
+   "options": {
+    "A": "Hedge funds",
+    "B": "Money market funds",
+    "C": "Unit trusts",
+    "D": "Index-tracking ETFs"
+   },
+   "explanation": "Hedge funds commonly hold short as well as long positions, for example selling shares they do not own in the hope of buying them back more cheaply."
+  },
+  "ar": {
+   "stem": "أي نوع من أدوات الاستثمار يستخدم مراكز البيع على المكشوف بكثرة؟",
+   "options": {
+    "A": "صناديق التحوط",
+    "B": "صناديق سوق النقد",
+    "C": "صناديق الوحدات",
+    "D": "الصناديق المتداولة المتتبعة للمؤشرات"
+   },
+   "explanation": "تحتفظ صناديق التحوط عادة بمراكز بيع على المكشوف إلى جانب مراكز الشراء، مثل بيع أسهم لا تملكها أملًا في إعادة شرائها بسعر أقل."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-07-078",
+  "exam": "CME-1A",
+  "chapter": 7,
+  "topic": "7.5 Hedge funds",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 7.5.1",
+  "answer": "B",
+  "en": {
+   "stem": "Why can most hedge funds not be generally marketed to private individuals?",
+   "options": {
+    "A": "They invest only in government bonds",
+    "B": "They are usually unauthorised, unregulated schemes considered too risky for less sophisticated investors",
+    "C": "They are banned in all countries",
+    "D": "They have no minimum investment"
+   },
+   "explanation": "Most hedge funds are set up as unauthorised and therefore unregulated schemes, so they cannot be generally marketed to private individuals."
+  },
+  "ar": {
+   "stem": "لماذا لا يمكن تسويق معظم صناديق التحوط للأفراد بشكل عام؟",
+   "options": {
+    "A": "لأنها تستثمر في السندات الحكومية فقط",
+    "B": "لأنها عادة برامج غير مرخصة وغير منظمة تُعد خطرة جدًا على المستثمرين الأقل خبرة",
+    "C": "لأنها محظورة في كل الدول",
+    "D": "لأنه ليس لها حد أدنى للاستثمار"
+   },
+   "explanation": "تُنشأ معظم صناديق التحوط كبرامج غير مرخصة وبالتالي غير منظمة، فلا يمكن تسويقها للأفراد بشكل عام."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-07-079",
+  "exam": "CME-1A",
+  "chapter": 7,
+  "topic": "7.5 Hedge funds",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 7.5.1",
+  "answer": "D",
+  "en": {
+   "stem": "What minimum investment do most hedge funds require?",
+   "options": {
+    "A": "Around US$1,000",
+    "B": "There is no minimum",
+    "C": "Around US$10,000",
+    "D": "More than US$500,000, and some over US$1 million"
+   },
+   "explanation": "Most hedge funds require minimum investments above US$500,000, and some exceed US$1 million, effectively limiting access to wealthy investors and institutions."
+  },
+  "ar": {
+   "stem": "ما الحد الأدنى للاستثمار الذي تشترطه معظم صناديق التحوط؟",
+   "options": {
+    "A": "نحو 1,000 دولار",
+    "B": "لا يوجد حد أدنى",
+    "C": "نحو 10,000 دولار",
+    "D": "أكثر من 500,000 دولار، وبعضها أكثر من مليون دولار"
+   },
+   "explanation": "تشترط معظم صناديق التحوط حدًا أدنى يتجاوز 500,000 دولار، وبعضها يتجاوز مليون دولار، مما يقصر الوصول فعليًا على الأثرياء والمؤسسات."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-07-080",
+  "exam": "CME-1A",
+  "chapter": 7,
+  "topic": "7.5 Hedge funds",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 7.5.1",
+  "answer": "C",
+  "en": {
+   "stem": "What lock-in period do hedge funds usually impose?",
+   "options": {
+    "A": "One to three years",
+    "B": "Seven days",
+    "C": "One to three months",
+    "D": "None"
+   },
+   "explanation": "Hedge funds usually impose an initial lock-in of one to three months before investors can sell, giving the manager more freedom to build market exposure."
+  },
+  "ar": {
+   "stem": "ما فترة الحجز التي تفرضها صناديق التحوط عادة؟",
+   "options": {
+    "A": "من سنة إلى ثلاث سنوات",
+    "B": "سبعة أيام",
+    "C": "من شهر إلى ثلاثة أشهر",
+    "D": "لا شيء"
+   },
+   "explanation": "تفرض صناديق التحوط عادة فترة حجز أولية من شهر إلى ثلاثة أشهر قبل أن يستطيع المستثمرون البيع، مما يمنح المدير حرية أكبر لبناء تعرضه للسوق."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-07-081",
+  "exam": "CME-1A",
+  "chapter": 7,
+  "topic": "7.5 Hedge funds",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 7.5.1",
+  "answer": "D",
+  "en": {
+   "stem": "How are hedge fund performance fees commonly set?",
+   "options": {
+    "A": "A fixed fee per trade",
+    "B": "A flat 0.5% a year",
+    "C": "Nothing is charged unless the fund doubles",
+    "D": "20% or more of net new highs, above a 'high water mark'"
+   },
+   "explanation": "Hedge funds typically charge performance fees when set levels are reached, commonly 20% or more of net new highs, known as the high water mark."
+  },
+  "ar": {
+   "stem": "كيف تُحدد عادة رسوم الأداء في صناديق التحوط؟",
+   "options": {
+    "A": "رسم ثابت لكل صفقة",
+    "B": "0.5% سنويًا ثابتة",
+    "C": "لا رسوم ما لم يتضاعف الصندوق",
+    "D": "20% أو أكثر من القمم الجديدة الصافية فوق 'علامة الماء العالية'"
+   },
+   "explanation": "تتقاضى صناديق التحوط عادة رسوم أداء عند بلوغ مستويات محددة، وغالبًا 20% أو أكثر من القمم الجديدة الصافية، المعروفة بعلامة الماء العالية."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-07-082",
+  "exam": "CME-1A",
+  "chapter": 7,
+  "topic": "7.5 Hedge funds",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 7.5.1",
+  "answer": "A",
+  "en": {
+   "stem": "Why can hedge funds invest in a wider range of assets than regulated funds?",
+   "options": {
+    "A": "Lack of regulation, subject only to their own constitutional documents and prospectus",
+    "B": "They are exchange-traded",
+    "C": "They have no investors",
+    "D": "They are guaranteed by governments"
+   },
+   "explanation": "Because they are unregulated, hedge funds can invest in whatever their constitutional documents and prospectus allow, including long and short positions, commodities and currencies."
+  },
+  "ar": {
+   "stem": "لماذا تستطيع صناديق التحوط الاستثمار في نطاق أوسع من الأصول مقارنة بالصناديق المنظمة؟",
+   "options": {
+    "A": "لعدم خضوعها للتنظيم، مع التقيد فقط بوثائقها التأسيسية ونشرة إصدارها",
+    "B": "لأنها متداولة في البورصة",
+    "C": "لأنه ليس لها مستثمرون",
+    "D": "لأن الحكومات تضمنها"
+   },
+   "explanation": "لأنها غير منظمة، تستطيع صناديق التحوط الاستثمار فيما تسمح به وثائقها التأسيسية ونشرة إصدارها، بما في ذلك مراكز الشراء والبيع على المكشوف والسلع والعملات."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-07-083",
+  "exam": "CME-1A",
+  "chapter": 7,
+  "topic": "7.5 Private equity",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 7.5.2",
+  "answer": "A",
+  "en": {
+   "stem": "What is private equity?",
+   "options": {
+    "A": "Medium- to long-term finance in return for an equity stake in potentially high-growth companies",
+    "B": "Shares listed on a stock exchange",
+    "C": "A government grant for start-ups",
+    "D": "A short-term bank loan to a private company"
+   },
+   "explanation": "Private equity is medium- to long-term finance provided for an equity stake in potentially high-growth companies, ranging from venture capital to complete buy-outs."
+  },
+  "ar": {
+   "stem": "ما الملكية الخاصة؟",
+   "options": {
+    "A": "تمويل متوسط إلى طويل الأجل مقابل حصة ملكية في شركات يُحتمل نموها بسرعة",
+    "B": "أسهم مدرجة في البورصة",
+    "C": "منحة حكومية للشركات الناشئة",
+    "D": "قرض مصرفي قصير الأجل لشركة خاصة"
+   },
+   "explanation": "الملكية الخاصة تمويل متوسط إلى طويل الأجل مقابل حصة ملكية في شركات يُحتمل نموها بسرعة، ويتراوح من رأس المال الجريء إلى الاستحواذ الكامل."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-07-084",
+  "exam": "CME-1A",
+  "chapter": 7,
+  "topic": "7.5 Private equity",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 7.5.2",
+  "answer": "A",
+  "en": {
+   "stem": "How does private equity finance differ from a bank loan for the company?",
+   "options": {
+    "A": "The investor takes a stake and shares the risk of failure, with returns depending on growth",
+    "B": "The company must repay the money on a set date",
+    "C": "The investor is a creditor with priority",
+    "D": "The investor receives fixed interest"
+   },
+   "explanation": "Private equity buys a stake in the company. As shareholders, the investors' returns depend on growth and profitability, and they face the risk of failure like other shareholders."
+  },
+  "ar": {
+   "stem": "كيف يختلف تمويل الملكية الخاصة عن القرض المصرفي للشركة؟",
+   "options": {
+    "A": "يأخذ المستثمر حصة ويشارك في خطر الفشل، وتعتمد عوائده على النمو",
+    "B": "يجب على الشركة سداد المال في تاريخ محدد",
+    "C": "المستثمر دائن له الأولوية",
+    "D": "يحصل المستثمر على فائدة ثابتة"
+   },
+   "explanation": "تشتري الملكية الخاصة حصة في الشركة، وبصفتهم مساهمين تعتمد عوائد المستثمرين على النمو والربحية، ويتحملون خطر الفشل كباقي المساهمين."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-07-085",
+  "exam": "CME-1A",
+  "chapter": 7,
+  "topic": "7.5 Private equity",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 7.5.2",
+  "answer": "A",
+  "en": {
+   "stem": "How does a private equity firm generally make its main return?",
+   "options": {
+    "A": "By realising a capital gain on exit",
+    "B": "From dividends paid each quarter",
+    "C": "From regular interest payments",
+    "D": "From management fees charged to the investee"
+   },
+   "explanation": "The firm's principal return is a capital gain on exit, for example selling back to management, to another investor, through a trade sale, or by a stock market listing."
+  },
+  "ar": {
+   "stem": "كيف تحقق شركة الملكية الخاصة عائدها الرئيسي عادة؟",
+   "options": {
+    "A": "بتحقيق ربح رأسمالي عند الخروج",
+    "B": "من توزيعات ربع سنوية",
+    "C": "من دفعات فائدة منتظمة",
+    "D": "من رسوم إدارة تفرضها على الشركة المستثمر فيها"
+   },
+   "explanation": "العائد الرئيسي للشركة هو الربح الرأسمالي عند الخروج، مثل البيع للإدارة أو لمستثمر آخر أو البيع لشركة أخرى أو الإدراج في البورصة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-07-086",
+  "exam": "CME-1A",
+  "chapter": 7,
+  "topic": "7.5 Private equity",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 7.5.2",
+  "answer": "D",
+  "en": {
+   "stem": "Which of these is NOT a usual private equity exit route?",
+   "options": {
+    "A": "A trade sale to another firm",
+    "B": "A stock market listing",
+    "C": "Selling the shares back to management",
+    "D": "Receiving fixed coupons until maturity"
+   },
+   "explanation": "Exit routes include selling to management, selling to another investor such as another private equity firm, a trade sale, or a listing. Fixed coupons are a feature of bonds, not equity."
+  },
+  "ar": {
+   "stem": "أي مما يلي ليس من طرق الخروج المعتادة للملكية الخاصة؟",
+   "options": {
+    "A": "البيع لشركة أخرى",
+    "B": "الإدراج في البورصة",
+    "C": "بيع الأسهم للإدارة",
+    "D": "استلام كوبونات ثابتة حتى الاستحقاق"
+   },
+   "explanation": "تشمل طرق الخروج البيع للإدارة أو لمستثمر آخر مثل شركة ملكية خاصة أخرى أو البيع لشركة أو الإدراج، أما الكوبونات الثابتة فمن خصائص السندات لا الملكية."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-07-087",
+  "exam": "CME-1A",
+  "chapter": 7,
+  "topic": "7.5 Private equity",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 7.5.2",
+  "answer": "D",
+  "en": {
+   "stem": "Where do private equity firms mainly raise their capital?",
+   "options": {
+    "A": "Central banks",
+    "B": "Retail bank depositors",
+    "C": "Stock exchange IPOs only",
+    "D": "Large investing institutions"
+   },
+   "explanation": "Private equity firms raise capital from various sources, but mainly from large investing institutions that value their expertise in finding businesses with good potential."
+  },
+  "ar": {
+   "stem": "من أين تجمع شركات الملكية الخاصة رأس مالها أساسًا؟",
+   "options": {
+    "A": "البنوك المركزية",
+    "B": "مودعو البنوك من الأفراد",
+    "C": "الطروحات العامة الأولية فقط",
+    "D": "المؤسسات الاستثمارية الكبيرة"
+   },
+   "explanation": "تجمع شركات الملكية الخاصة رأس مالها من مصادر مختلفة، لكن أساسًا من المؤسسات الاستثمارية الكبيرة التي تقدر خبرتها في إيجاد شركات واعدة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-07-088",
+  "exam": "CME-1A",
+  "chapter": 7,
+  "topic": "7.5 Private equity",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 7.5.2",
+  "answer": "A",
+  "en": {
+   "stem": "How are private equity funds usually structured today?",
+   "options": {
+    "A": "As limited partnerships with high minimums, or private placement funds",
+    "B": "As bank deposit accounts",
+    "C": "As daily-dealing UCITS funds",
+    "D": "As exchange-traded funds"
+   },
+   "explanation": "Private equity is now usually structured as limited partnerships with high minimum investments or as private placement funds, and there are usually restrictions on when investors can exit."
+  },
+  "ar": {
+   "stem": "كيف تُهيكل صناديق الملكية الخاصة عادة اليوم؟",
+   "options": {
+    "A": "كشراكات محدودة بحدود دنيا مرتفعة أو صناديق طرح خاص",
+    "B": "كحسابات ودائع مصرفية",
+    "C": "كصناديق UCITS بتعامل يومي",
+    "D": "كصناديق متداولة في البورصة"
+   },
+   "explanation": "تُهيكل الملكية الخاصة اليوم عادة كشراكات محدودة بحدود دنيا مرتفعة أو كصناديق طرح خاص، مع قيود عادة على توقيت خروج المستثمرين."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-07-089",
+  "exam": "CME-1A",
+  "chapter": 7,
+  "topic": "7.3 Closed-ended funds",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 7.3.2",
+  "answer": "A",
+  "en": {
+   "stem": "An investment trust's shares trade at US$2.30 and its NAV per share is US$2.00. How is it trading relative to NAV?",
+   "options": {
+    "A": "A premium of 15.00%",
+    "B": "A premium of 13.04%",
+    "C": "A discount of 15.00%",
+    "D": "A discount of 13.04%"
+   },
+   "explanation": "The price is above NAV, so it is a premium. Measured against NAV: (US$2.30 − US$2.00) ÷ US$2.00 × 100 = +15.00%, a premium of 15.00%."
+  },
+  "ar": {
+   "stem": "تُتداول أسهم صندوق استثماري بسعر 2.30 دولار وصافي قيمة أصوله للسهم 2.00 دولار. كيف يُتداول مقارنة بصافي القيمة؟",
+   "options": {
+    "A": "علاوة بنسبة 15.00%",
+    "B": "علاوة بنسبة 13.04%",
+    "C": "خصم بنسبة 15.00%",
+    "D": "خصم بنسبة 13.04%"
+   },
+   "explanation": "السعر أعلى من صافي القيمة فهو علاوة، ويُقاس بالنسبة لصافي القيمة: (2.30 − 2.00) ÷ 2.00 × 100 = +15.00%، أي علاوة بنسبة 15.00%."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-07-090",
+  "exam": "CME-1A",
+  "chapter": 7,
+  "topic": "7.3 Closed-ended funds",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 7.3.2",
+  "answer": "A",
+  "en": {
+   "stem": "An investment trust's shares trade at US$1.00 and its NAV per share is US$1.05. How is it trading relative to NAV?",
+   "options": {
+    "A": "A discount of 4.76%",
+    "B": "A discount of 5.00%",
+    "C": "A premium of 5.00%",
+    "D": "A premium of 4.76%"
+   },
+   "explanation": "The price is below NAV, so it is a discount. Measured against NAV: (US$1.00 − US$1.05) ÷ US$1.05 × 100 = -4.76%, a discount of 4.76%."
+  },
+  "ar": {
+   "stem": "تُتداول أسهم صندوق استثماري بسعر 1.00 دولار وصافي قيمة أصوله للسهم 1.05 دولار. كيف يُتداول مقارنة بصافي القيمة؟",
+   "options": {
+    "A": "خصم بنسبة 4.76%",
+    "B": "خصم بنسبة 5.00%",
+    "C": "علاوة بنسبة 5.00%",
+    "D": "علاوة بنسبة 4.76%"
+   },
+   "explanation": "السعر أقل من صافي القيمة فهو خصم، ويُقاس بالنسبة لصافي القيمة: (1.00 − 1.05) ÷ 1.05 × 100 = -4.76%، أي خصم بنسبة 4.76%."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-07-091",
+  "exam": "CME-1A",
+  "chapter": 7,
+  "topic": "7.3 Closed-ended funds",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 7.3.2",
+  "answer": "B",
+  "en": {
+   "stem": "An investment trust's shares trade at US$4.50 and its NAV per share is US$5.00. How is it trading relative to NAV?",
+   "options": {
+    "A": "A premium of 11.11%",
+    "B": "A discount of 10.00%",
+    "C": "A discount of 11.11%",
+    "D": "A premium of 10.00%"
+   },
+   "explanation": "The price is below NAV, so it is a discount. Measured against NAV: (US$4.50 − US$5.00) ÷ US$5.00 × 100 = -10.00%, a discount of 10.00%."
+  },
+  "ar": {
+   "stem": "تُتداول أسهم صندوق استثماري بسعر 4.50 دولار وصافي قيمة أصوله للسهم 5.00 دولار. كيف يُتداول مقارنة بصافي القيمة؟",
+   "options": {
+    "A": "علاوة بنسبة 11.11%",
+    "B": "خصم بنسبة 10.00%",
+    "C": "خصم بنسبة 11.11%",
+    "D": "علاوة بنسبة 10.00%"
+   },
+   "explanation": "السعر أقل من صافي القيمة فهو خصم، ويُقاس بالنسبة لصافي القيمة: (4.50 − 5.00) ÷ 5.00 × 100 = -10.00%، أي خصم بنسبة 10.00%."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-07-092",
+  "exam": "CME-1A",
+  "chapter": 7,
+  "topic": "7.3 Closed-ended funds",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 7.3.2",
+  "answer": "D",
+  "en": {
+   "stem": "An investment trust's shares trade at US$3.30 and its NAV per share is US$3.00. How is it trading relative to NAV?",
+   "options": {
+    "A": "A discount of 9.09%",
+    "B": "A premium of 9.09%",
+    "C": "A discount of 10.00%",
+    "D": "A premium of 10.00%"
+   },
+   "explanation": "The price is above NAV, so it is a premium. Measured against NAV: (US$3.30 − US$3.00) ÷ US$3.00 × 100 = +10.00%, a premium of 10.00%."
+  },
+  "ar": {
+   "stem": "تُتداول أسهم صندوق استثماري بسعر 3.30 دولار وصافي قيمة أصوله للسهم 3.00 دولار. كيف يُتداول مقارنة بصافي القيمة؟",
+   "options": {
+    "A": "خصم بنسبة 9.09%",
+    "B": "علاوة بنسبة 9.09%",
+    "C": "خصم بنسبة 10.00%",
+    "D": "علاوة بنسبة 10.00%"
+   },
+   "explanation": "السعر أعلى من صافي القيمة فهو علاوة، ويُقاس بالنسبة لصافي القيمة: (3.30 − 3.00) ÷ 3.00 × 100 = +10.00%، أي علاوة بنسبة 10.00%."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-07-093",
+  "exam": "CME-1A",
+  "chapter": 7,
+  "topic": "7.3 Closed-ended funds",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 7.3.2",
+  "answer": "A",
+  "en": {
+   "stem": "An investment trust's shares trade at US$0.85 and its NAV per share is US$1.00. How is it trading relative to NAV?",
+   "options": {
+    "A": "A discount of 15.00%",
+    "B": "A discount of 17.65%",
+    "C": "A premium of 17.65%",
+    "D": "A premium of 15.00%"
+   },
+   "explanation": "The price is below NAV, so it is a discount. Measured against NAV: (US$0.85 − US$1.00) ÷ US$1.00 × 100 = -15.00%, a discount of 15.00%."
+  },
+  "ar": {
+   "stem": "تُتداول أسهم صندوق استثماري بسعر 0.85 دولار وصافي قيمة أصوله للسهم 1.00 دولار. كيف يُتداول مقارنة بصافي القيمة؟",
+   "options": {
+    "A": "خصم بنسبة 15.00%",
+    "B": "خصم بنسبة 17.65%",
+    "C": "علاوة بنسبة 17.65%",
+    "D": "علاوة بنسبة 15.00%"
+   },
+   "explanation": "السعر أقل من صافي القيمة فهو خصم، ويُقاس بالنسبة لصافي القيمة: (0.85 − 1.00) ÷ 1.00 × 100 = -15.00%، أي خصم بنسبة 15.00%."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-07-101",
+  "exam": "CME-1A",
+  "chapter": 7,
+  "topic": "7.1 Collective investment",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 7.1.1",
+  "answer": "D",
+  "en": {
+   "stem": "Which of these is another name commonly used for a collective investment scheme?",
+   "options": {
+    "A": "Treasury bill",
+    "B": "Covered bond",
+    "C": "Debenture",
+    "D": "Unit trust"
+   },
+   "explanation": "'Collective investment scheme' is the internationally recognised term, but such funds are also known as mutual funds, unit trusts or open-ended investment companies (OEICs)."
+  },
+  "ar": {
+   "stem": "أيٌّ مما يلي اسم آخر شائع لبرنامج الاستثمار الجماعي؟",
+   "options": {
+    "A": "إذن خزانة",
+    "B": "سند مغطى",
+    "C": "سند دين غير مضمون (ديبنتشر)",
+    "D": "صندوق الوحدات الاستثمارية (Unit trust)"
+   },
+   "explanation": "مصطلح «برنامج الاستثمار الجماعي» معترف به دوليًا، لكن هذه الصناديق تُعرف أيضًا بالصناديق المشتركة أو صناديق الوحدات الاستثمارية أو شركات الاستثمار مفتوحة رأس المال (OEICs)."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-07-102",
+  "exam": "CME-1A",
+  "chapter": 7,
+  "topic": "7.1 Collective investment",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 7.1.1",
+  "answer": "A",
+  "en": {
+   "stem": "Besides diversification and professional management, which benefit can pooling in a fund provide in some cases?",
+   "options": {
+    "A": "Tax deferral",
+    "B": "A guaranteed minimum return",
+    "C": "Voting control over investee companies",
+    "D": "Freedom from all charges"
+   },
+   "explanation": "Pooling brings economies of scale, diversification, professional management and access to markets, plus, in some cases, regulatory oversight and tax deferral. Returns are not guaranteed and charges apply."
+  },
+  "ar": {
+   "stem": "إلى جانب التنويع والإدارة المهنية، ما الميزة التي قد يوفرها التجميع في صندوق في بعض الحالات؟",
+   "options": {
+    "A": "تأجيل الضريبة",
+    "B": "عائد أدنى مضمون",
+    "C": "السيطرة التصويتية على الشركات المستثمر فيها",
+    "D": "الإعفاء من جميع الرسوم"
+   },
+   "explanation": "يحقق التجميع وفورات الحجم والتنويع والإدارة المهنية والوصول إلى الأسواق، وفي بعض الحالات الرقابة التنظيمية وتأجيل الضريبة، أما العوائد فليست مضمونة والرسوم مستحقة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-07-103",
+  "exam": "CME-1A",
+  "chapter": 7,
+  "topic": "7.1 Collective investment",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 7.1.1",
+  "answer": "D",
+  "en": {
+   "stem": "What is the charge a fund may make when an investor leaves it usually called?",
+   "options": {
+    "A": "A performance fee",
+    "B": "A bid-offer spread",
+    "C": "An initial charge",
+    "D": "An exit charge"
+   },
+   "explanation": "Fund managers may charge fees to enter a scheme (entry fees or initial charges), to leave it (exit charges), and annual management fees."
+  },
+  "ar": {
+   "stem": "ما الاسم المعتاد للرسم الذي قد يفرضه الصندوق عند خروج المستثمر منه؟",
+   "options": {
+    "A": "رسم الأداء",
+    "B": "فرق سعري الشراء والبيع",
+    "C": "الرسم المبدئي",
+    "D": "رسم الخروج"
+   },
+   "explanation": "قد يفرض مديرو الصناديق رسومًا عند الدخول (رسوم الدخول أو الرسوم المبدئية)، وعند الخروج (رسوم الخروج)، إضافة إلى رسوم الإدارة السنوية."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-07-104",
+  "exam": "CME-1A",
+  "chapter": 7,
+  "topic": "7.1 Active and passive management",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 7.1.2",
+  "answer": "C",
+  "en": {
+   "stem": "A manager picks shares in companies that have present opportunities to grow significantly over the long term. Which style is this?",
+   "options": {
+    "A": "Momentum investing",
+    "B": "Value investing",
+    "C": "Growth investing",
+    "D": "Contrarian investing"
+   },
+   "explanation": "Growth investing is a bottom-up style that picks shares of companies with present opportunities to grow significantly in the long term."
+  },
+  "ar": {
+   "stem": "يختار مدير أسهم شركات لديها فرص حالية للنمو بشكل كبير على المدى الطويل. ما هذا الأسلوب؟",
+   "options": {
+    "A": "الاستثمار في الزخم",
+    "B": "الاستثمار في القيمة",
+    "C": "الاستثمار في النمو",
+    "D": "الاستثمار المعاكس"
+   },
+   "explanation": "الاستثمار في النمو أسلوب من القاعدة إلى القمة يختار أسهم شركات لديها فرص حالية للنمو بشكل كبير على المدى الطويل."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1A-07-105",
+  "exam": "CME-1A",
+  "chapter": 7,
+  "topic": "7.1 Fund classification",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 7.1.3",
+  "answer": "D",
+  "en": {
+   "stem": "Most funds are broadly classified into which two main categories?",
+   "options": {
+    "A": "Domestic and foreign",
+    "B": "Active and synthetic",
+    "C": "Open and closed",
+    "D": "Income and growth"
+   },
+   "explanation": "Most funds are broadly categorised as designed to provide either income or growth. Funds that do not fit easily go into categories such as capital protection, specialist or absolute/target return."
+  },
+  "ar": {
+   "stem": "تُصنف معظم الصناديق بوجه عام ضمن أي فئتين رئيسيتين؟",
+   "options": {
+    "A": "المحلية والأجنبية",
+    "B": "النشطة والتركيبية",
+    "C": "المفتوحة والمقفلة",
+    "D": "الدخل والنمو"
+   },
+   "explanation": "تُصنف معظم الصناديق بوجه عام بحسب هدفها: توفير الدخل أو النمو، أما ما لا ينطبق عليه ذلك بسهولة فيندرج تحت فئات مثل حماية رأس المال أو المتخصصة أو العائد المطلق/المستهدف."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-07-106",
+  "exam": "CME-1A",
+  "chapter": 7,
+  "topic": "7.1 Active and passive management",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 7.1.2",
+  "answer": "B",
+  "en": {
+   "stem": "What happens to an index-tracking fund in a bear market?",
+   "options": {
+    "A": "It outperforms by holding short positions",
+    "B": "It follows the index down",
+    "C": "It switches automatically into cash",
+    "D": "It is protected by its tracking error"
+   },
+   "explanation": "A tracker mirrors its index and makes no attempt to forecast the market, so one of its disadvantages is that it follows the index down in bear markets."
+  },
+  "ar": {
+   "stem": "ماذا يحدث لصندوق تتبع المؤشر في السوق الهابطة؟",
+   "options": {
+    "A": "يتفوق على المؤشر بالاحتفاظ بمراكز بيع على المكشوف",
+    "B": "ينخفض مع المؤشر",
+    "C": "يتحول تلقائيًا إلى النقد",
+    "D": "يحميه خطأ التتبع"
+   },
+   "explanation": "يحاكي صندوق التتبع مؤشره ولا يحاول التنبؤ بالسوق، ومن عيوبه أنه ينخفض مع المؤشر في الأسواق الهابطة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-07-107",
+  "exam": "CME-1A",
+  "chapter": 7,
+  "topic": "7.1 Active and passive management",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 7.1.2",
+  "answer": "D",
+  "en": {
+   "stem": "How do the charges of actively managed funds usually compare with those of passive funds?",
+   "options": {
+    "A": "Active funds make no charges",
+    "B": "They are usually lower",
+    "C": "They are always identical",
+    "D": "They are usually higher"
+   },
+   "explanation": "Active funds employ analysis to try to beat a benchmark and usually have higher charges than passive funds, which are cheaper to run."
+  },
+  "ar": {
+   "stem": "كيف تُقارن رسوم الصناديق المدارة بنشاط عادة برسوم الصناديق الخاملة (السلبية)؟",
+   "options": {
+    "A": "الصناديق النشطة لا تفرض رسومًا",
+    "B": "أقل عادة",
+    "C": "متطابقة دائمًا",
+    "D": "أعلى عادة"
+   },
+   "explanation": "تستخدم الصناديق النشطة التحليل لمحاولة التفوق على المؤشر المرجعي، ورسومها عادة أعلى من الصناديق الخاملة الأقل تكلفة في التشغيل."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-07-108",
+  "exam": "CME-1A",
+  "chapter": 7,
+  "topic": "7.4 Exchange-traded funds",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 7.4.1",
+  "answer": "B",
+  "en": {
+   "stem": "Who designs the investment strategy of an ETF and manages its portfolio?",
+   "options": {
+    "A": "The stock exchange",
+    "B": "The ETF sponsor",
+    "C": "The custodian",
+    "D": "The market maker"
+   },
+   "explanation": "The ETF sponsor creates and manages the ETF: it designs the strategy, manages the portfolio and ensures regulatory compliance, working with custodians and administrators."
+  },
+  "ar": {
+   "stem": "من يصمم الاستراتيجية الاستثمارية لصندوق المؤشر المتداول ويدير محفظته؟",
+   "options": {
+    "A": "البورصة",
+    "B": "راعي الصندوق (Sponsor)",
+    "C": "أمين الحفظ",
+    "D": "صانع السوق"
+   },
+   "explanation": "راعي الصندوق هو من ينشئ صندوق المؤشر المتداول ويديره، فيصمم الاستراتيجية ويدير المحفظة ويضمن الامتثال التنظيمي بالتعاون مع أمناء الحفظ والإداريين."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-07-109",
+  "exam": "CME-1A",
+  "chapter": 7,
+  "topic": "7.4 Exchange-traded funds",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 7.4.1",
+  "answer": "A",
+  "en": {
+   "stem": "What do market makers do for an ETF?",
+   "options": {
+    "A": "Quote bid and ask prices and trade the shares to keep the market liquid",
+    "B": "Hold the underlying assets in safekeeping",
+    "C": "Approve the ETF's prospectus on behalf of the regulator",
+    "D": "Design the index the ETF tracks"
+   },
+   "explanation": "Market makers facilitate buying and selling of ETF shares on the exchange by quoting bid and ask prices and actively trading, which maintains liquidity. They may also be authorised participants."
+  },
+  "ar": {
+   "stem": "ما دور صانعي السوق في صندوق المؤشر المتداول؟",
+   "options": {
+    "A": "تقديم أسعار شراء وبيع وتداول الوحدات للحفاظ على سيولة السوق",
+    "B": "حفظ الأصول الأساسية",
+    "C": "اعتماد نشرة إصدار الصندوق نيابة عن الجهة التنظيمية",
+    "D": "تصميم المؤشر الذي يتتبعه الصندوق"
+   },
+   "explanation": "يسهّل صانعو السوق شراء وحدات الصندوق وبيعها في البورصة بتقديم أسعار شراء وبيع والتداول بنشاط، مما يحافظ على السيولة، وقد يكونون أيضًا مشاركين معتمدين."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-07-110",
+  "exam": "CME-1A",
+  "chapter": 7,
+  "topic": "7.4 Exchange-traded funds",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 7.4.1",
+  "answer": "C",
+  "en": {
+   "stem": "On what type of index are most index tracker funds based?",
+   "options": {
+    "A": "Equally weighted indices of small companies",
+    "B": "Indices weighted by dividend yield",
+    "C": "Market capitalisation-weighted indices, such as the S&P 500",
+    "D": "Price indices of commodities only"
+   },
+   "explanation": "Most trackers follow market capitalisation-weighted indices such as the FTSE 100 or S&P 500, where the largest stocks by market value have the biggest influence on the index."
+  },
+  "ar": {
+   "stem": "على أي نوع من المؤشرات تقوم معظم صناديق تتبع المؤشرات؟",
+   "options": {
+    "A": "مؤشرات متساوية الأوزان للشركات الصغيرة",
+    "B": "مؤشرات مرجحة بعائد التوزيعات",
+    "C": "مؤشرات مرجحة بالقيمة السوقية مثل S&P 500",
+    "D": "مؤشرات أسعار السلع فقط"
+   },
+   "explanation": "تتبع معظم صناديق المؤشرات مؤشرات مرجحة بالقيمة السوقية مثل فوتسي 100 أو S&P 500، حيث يكون للأسهم الأكبر قيمة سوقية التأثير الأكبر في المؤشر."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-07-111",
+  "exam": "CME-1A",
+  "chapter": 7,
+  "topic": "7.1 Collective investment",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 7.1.1",
+  "answer": "B",
+  "en": {
+   "stem": "In an open-ended fund, what does each investor own?",
+   "options": {
+    "A": "Specific securities chosen by the investor",
+    "B": "A pro rata share of the underlying portfolio",
+    "C": "A loan to the fund manager",
+    "D": "A fixed claim to a set amount at maturity"
+   },
+   "explanation": "Each investor in an open-ended fund has a pro rata share of the underlying portfolio, so the value of each share is in proportion to the total portfolio value and shares in any growth."
+  },
+  "ar": {
+   "stem": "في الصندوق مفتوح رأس المال، ماذا يملك كل مستثمر؟",
+   "options": {
+    "A": "أوراقًا مالية محددة يختارها المستثمر",
+    "B": "حصة نسبية من المحفظة الأساسية",
+    "C": "قرضًا لمدير الصندوق",
+    "D": "حقًا ثابتًا في مبلغ محدد عند الاستحقاق"
+   },
+   "explanation": "يملك كل مستثمر في الصندوق المفتوح حصة نسبية من المحفظة الأساسية، فتتناسب قيمة كل حصة مع إجمالي قيمة المحفظة ويشارك في أي نمو لها."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-07-112",
+  "exam": "CME-1A",
+  "chapter": 7,
+  "topic": "7.2 US mutual funds",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 7.2.1",
+  "answer": "A",
+  "en": {
+   "stem": "In practice, how are most US mutual fund shares sold?",
+   "options": {
+    "A": "Mainly through brokers, banks, financial planners or insurance agents",
+    "B": "Only by post directly from the SEC",
+    "C": "Mainly on the New York Stock Exchange",
+    "D": "Only through authorised participants"
+   },
+   "explanation": "Investors can deal directly with a mutual fund, but in practice most shares are sold through brokers, banks, financial planners or insurance agents. They do not trade on an exchange."
+  },
+  "ar": {
+   "stem": "عمليًا، كيف تُباع معظم حصص الصناديق المشتركة الأمريكية؟",
+   "options": {
+    "A": "أساسًا عبر الوسطاء والبنوك والمخططين الماليين ووكلاء التأمين",
+    "B": "بالبريد فقط مباشرة من هيئة الأوراق المالية والبورصات",
+    "C": "أساسًا في بورصة نيويورك",
+    "D": "عبر المشاركين المعتمدين فقط"
+   },
+   "explanation": "يمكن للمستثمرين التعامل مباشرة مع الصندوق المشترك، لكن عمليًا تُباع معظم الحصص عبر الوسطاء والبنوك والمخططين الماليين ووكلاء التأمين، ولا تُتداول في البورصة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-07-113",
+  "exam": "CME-1A",
+  "chapter": 7,
+  "topic": "7.2 US mutual funds",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 7.2.1",
+  "answer": "C",
+  "en": {
+   "stem": "Which are the three basic types of investment company in the US?",
+   "options": {
+    "A": "Mutual funds, SICAVs and OEICs",
+    "B": "Unit trusts, FCPs and investment trust companies",
+    "C": "Mutual funds, closed-end funds and unit investment trusts",
+    "D": "Hedge funds, REITs and ETFs"
+   },
+   "explanation": "In the US, closed-end funds are one of the three basic types of investment company, alongside mutual funds and unit investment trusts. SICAVs, OEICs, unit trusts and FCPs are European structures."
+  },
+  "ar": {
+   "stem": "ما الأنواع الثلاثة الأساسية لشركات الاستثمار في الولايات المتحدة؟",
+   "options": {
+    "A": "الصناديق المشتركة وSICAV وOEIC",
+    "B": "صناديق الوحدات وFCP وشركات صناديق الاستثمار المقفلة",
+    "C": "الصناديق المشتركة والصناديق المقفلة وصناديق وحدات الاستثمار (UITs)",
+    "D": "صناديق التحوط وصناديق الاستثمار العقاري المتداولة وصناديق المؤشرات المتداولة"
+   },
+   "explanation": "في الولايات المتحدة تمثل الصناديق المقفلة أحد الأنواع الثلاثة الأساسية لشركات الاستثمار إلى جانب الصناديق المشتركة وصناديق وحدات الاستثمار، أما SICAV وOEIC وصناديق الوحدات وFCP فهي هياكل أوروبية."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-07-114",
+  "exam": "CME-1A",
+  "chapter": 7,
+  "topic": "7.2 US mutual funds",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 7.2.1",
+  "answer": "C",
+  "en": {
+   "stem": "Why are funds domiciled in Europe or elsewhere often more suitable than US mutual funds for non-US residents?",
+   "options": {
+    "A": "Because US law bars non-residents from redeeming shares",
+    "B": "Because US mutual funds are not priced daily",
+    "C": "Because of how US mutual funds are taxed for non-US residents",
+    "D": "Because US mutual funds cannot invest outside the US"
+   },
+   "explanation": "The tax treatment of US mutual funds for non-US residents means that, in practice, funds domiciled in Europe or elsewhere are more likely to be suitable for them."
+  },
+  "ar": {
+   "stem": "لماذا تكون الصناديق المسجلة في أوروبا أو غيرها أنسب غالبًا من الصناديق المشتركة الأمريكية لغير المقيمين في الولايات المتحدة؟",
+   "options": {
+    "A": "لأن القانون الأمريكي يمنع غير المقيمين من استرداد حصصهم",
+    "B": "لأن الصناديق المشتركة الأمريكية لا تُسعّر يوميًا",
+    "C": "بسبب المعاملة الضريبية للصناديق المشتركة الأمريكية لغير المقيمين",
+    "D": "لأن الصناديق المشتركة الأمريكية لا تستطيع الاستثمار خارج الولايات المتحدة"
+   },
+   "explanation": "تعني المعاملة الضريبية للصناديق المشتركة الأمريكية لغير المقيمين أن الصناديق المسجلة في أوروبا أو غيرها تكون عمليًا أنسب لهم."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-07-115",
+  "exam": "CME-1A",
+  "chapter": 7,
+  "topic": "7.2 European open-ended funds",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 7.2.1",
+  "answer": "B",
+  "en": {
+   "stem": "How does a dual-priced unit trust arrive at separate bid and offer prices?",
+   "options": {
+    "A": "It lets supply and demand on the stock exchange set two prices",
+    "B": "It values the portfolio daily at both the bid and offer prices of its investments, producing two NAVs",
+    "C": "It asks the trustee to set one price for buyers and the manager one for sellers",
+    "D": "It adds the same fixed percentage to and from a mid-market NAV each week"
+   },
+   "explanation": "The unit trust's portfolio is valued daily at both the bid and offer prices of the underlying investments. This gives two NAVs, which are used to calculate the bid price (for sellers) and the offer price (for buyers)."
+  },
+  "ar": {
+   "stem": "كيف يصل صندوق الوحدات ذو التسعير المزدوج إلى سعرين منفصلين للبيع والشراء؟",
+   "options": {
+    "A": "يترك العرض والطلب في البورصة يحددان سعرين",
+    "B": "يقيّم المحفظة يوميًا بسعري الشراء والبيع لاستثماراتها، فينتج صافيا قيمة أصول",
+    "C": "يطلب من أمين الصندوق تحديد سعر للمشترين ومن المدير سعرًا للبائعين",
+    "D": "يضيف نسبة ثابتة ويطرحها من صافي قيمة الأصول بالسعر المتوسط أسبوعيًا"
+   },
+   "explanation": "تُقيَّم محفظة صندوق الوحدات يوميًا بسعري الشراء والبيع للاستثمارات الأساسية، فينتج صافيا قيمة أصول يُستخدمان لحساب سعر البيع للمستثمر البائع وسعر الشراء للمستثمر المشتري."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-07-116",
+  "exam": "CME-1A",
+  "chapter": 7,
+  "topic": "7.2 European open-ended funds",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 7.2.1",
+  "answer": "C",
+  "en": {
+   "stem": "Which of these is a responsibility of a unit trust's trustee rather than its manager?",
+   "options": {
+    "A": "Carrying out the daily pricing of units",
+    "B": "Deciding which investments to buy and sell",
+    "C": "Monitoring the manager's actions to protect unitholders",
+    "D": "Dealing with investors who want to buy or sell units"
+   },
+   "explanation": "The trustee is the legal owner of the assets, creates new units, and protects investors by, among other things, monitoring the unit trust manager. Investment decisions, dealing and pricing are the manager's job."
+  },
+  "ar": {
+   "stem": "أيٌّ مما يلي من مسؤوليات أمين صندوق الوحدات وليس مديره؟",
+   "options": {
+    "A": "إجراء التسعير اليومي للوحدات",
+    "B": "تحديد الاستثمارات التي تُشترى وتُباع",
+    "C": "مراقبة تصرفات المدير لحماية حملة الوحدات",
+    "D": "التعامل مع المستثمرين الراغبين في شراء الوحدات أو بيعها"
+   },
+   "explanation": "أمين الصندوق هو المالك القانوني للأصول وينشئ الوحدات الجديدة ويحمي المستثمرين بأمور منها مراقبة مدير الصندوق، أما قرارات الاستثمار والتعامل والتسعير فمن مهام المدير."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1A-07-117",
+  "exam": "CME-1A",
+  "chapter": 7,
+  "topic": "7.2 European open-ended funds",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 7.2.1",
+  "answer": "C",
+  "en": {
+   "stem": "Who maintains the register of shareholders in an OEIC?",
+   "options": {
+    "A": "The depositary",
+    "B": "The stock exchange",
+    "C": "The authorised corporate director (ACD)",
+    "D": "The trustee"
+   },
+   "explanation": "The ACD runs the OEIC day to day, including managing, valuing and pricing the fund and dealing with investors, and it maintains the register of shareholders. The depositary holds the investments."
+  },
+  "ar": {
+   "stem": "من يحتفظ بسجل المساهمين في شركة الاستثمار مفتوحة رأس المال (OEIC)؟",
+   "options": {
+    "A": "أمين الحفظ (Depositary)",
+    "B": "البورصة",
+    "C": "المدير المؤسسي المعتمد (ACD)",
+    "D": "أمين الصندوق (Trustee)"
+   },
+   "explanation": "يتولى المدير المؤسسي المعتمد الإدارة اليومية للشركة، ومنها إدارة الصندوق وتقييمه وتسعيره والتعامل مع المستثمرين، ويحتفظ بسجل المساهمين، أما أمين الحفظ فيحتفظ بالاستثمارات."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-07-118",
+  "exam": "CME-1A",
+  "chapter": 7,
+  "topic": "7.3 Closed-ended funds",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 7.3.1",
+  "answer": "C",
+  "en": {
+   "stem": "An investor holds units in a US unit investment trust (UIT) and wants to sell. How is this usually done?",
+   "options": {
+    "A": "Only by waiting until the trust is wound up",
+    "B": "By asking the SEC to cancel the units",
+    "C": "By selling them back to the sponsors, who maintain a secondary market",
+    "D": "By converting them into mutual fund shares"
+   },
+   "explanation": "A UIT usually makes an initial public offering, after which its sponsors maintain a secondary market, allowing owners to sell units back to them and other investors to buy from them."
+  },
+  "ar": {
+   "stem": "يملك مستثمر وحدات في صندوق وحدات استثمار أمريكي (UIT) ويريد بيعها. كيف يتم ذلك عادة؟",
+   "options": {
+    "A": "بالانتظار حتى تصفية الصندوق فقط",
+    "B": "بطلب إلغاء الوحدات من هيئة الأوراق المالية والبورصات",
+    "C": "ببيعها للرعاة الذين يوفرون سوقًا ثانوية",
+    "D": "بتحويلها إلى حصص في صندوق مشترك"
+   },
+   "explanation": "يطرح صندوق وحدات الاستثمار وحداته عادة في طرح عام أولي، ثم يوفر رعاته سوقًا ثانوية تتيح للمالكين بيع وحداتهم لهم وللمستثمرين الآخرين الشراء منهم."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-07-119",
+  "exam": "CME-1A",
+  "chapter": 7,
+  "topic": "7.3 Closed-ended funds",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 7.3.1",
+  "answer": "A",
+  "en": {
+   "stem": "Which feature may some investment trusts have that open-ended funds normally lack?",
+   "options": {
+    "A": "A fixed date for winding up",
+    "B": "A trustee who creates new units",
+    "C": "Dealing directly with the fund manager",
+    "D": "Daily creation of new shares to meet demand"
+   },
+   "explanation": "Unlike OEICs and unit trusts, investment trust companies can borrow long-term, and some have a fixed date for their winding-up. Creating shares on demand and dealing directly with the manager are features of open-ended funds."
+  },
+  "ar": {
+   "stem": "ما الخاصية التي قد تتوفر في بعض صناديق الاستثمار المقفلة ولا تتوفر عادة في الصناديق المفتوحة؟",
+   "options": {
+    "A": "تاريخ محدد للتصفية",
+    "B": "أمين صندوق ينشئ وحدات جديدة",
+    "C": "التعامل المباشر مع مدير الصندوق",
+    "D": "إنشاء حصص جديدة يوميًا لتلبية الطلب"
+   },
+   "explanation": "خلافًا لشركات OEIC وصناديق الوحدات، يمكن لشركات صناديق الاستثمار المقفلة الاقتراض طويل الأجل، ولبعضها تاريخ محدد للتصفية، أما إنشاء الحصص حسب الطلب والتعامل المباشر مع المدير فمن خصائص الصناديق المفتوحة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-07-120",
+  "exam": "CME-1A",
+  "chapter": 7,
+  "topic": "7.3 Closed-ended funds",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 7.3.1",
+  "answer": "A",
+  "en": {
+   "stem": "For US closed-end funds, how is an illiquid security generally defined?",
+   "options": {
+    "A": "One that cannot be sold within seven days at about the price used in calculating NAV",
+    "B": "One that is not listed on any stock exchange",
+    "C": "One that has traded less than once a month",
+    "D": "One rated below investment grade"
+   },
+   "explanation": "An illiquid security is generally one that cannot be sold within seven days at approximately the price the fund uses to determine NAV. Closed-end funds may hold more of these than mutual funds."
+  },
+  "ar": {
+   "stem": "بالنسبة إلى الصناديق المقفلة الأمريكية، كيف تُعرَّف الورقة المالية غير السائلة عمومًا؟",
+   "options": {
+    "A": "ورقة لا يمكن بيعها خلال سبعة أيام بسعر قريب من السعر المستخدم في حساب صافي قيمة الأصول",
+    "B": "ورقة غير مدرجة في أي بورصة",
+    "C": "ورقة تُتداول أقل من مرة شهريًا",
+    "D": "ورقة مصنفة دون الدرجة الاستثمارية"
+   },
+   "explanation": "الورقة غير السائلة عمومًا هي التي لا يمكن بيعها خلال سبعة أيام بسعر يقارب السعر الذي يستخدمه الصندوق لتحديد صافي قيمة الأصول، ويجوز للصناديق المقفلة الاحتفاظ بقدر أكبر منها مقارنة بالصناديق المشتركة."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1A-07-121",
+  "exam": "CME-1A",
+  "chapter": 7,
+  "topic": "7.4 Exchange-traded funds",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 7.4.1",
+  "answer": "B",
+  "en": {
+   "stem": "In the ETF redemption process, what does an authorised participant do?",
+   "options": {
+    "A": "Delivers the underlying securities to the sponsor in exchange for a swap",
+    "B": "Delivers a creation unit of ETF shares to the custodian in exchange for the underlying securities",
+    "C": "Asks the sponsor to issue new shares in exchange for cash",
+    "D": "Sells ETF shares on the exchange to retail investors for cash"
+   },
+   "explanation": "Redemption reverses creation: the AP delivers a creation unit of ETF shares to the custodian and receives the underlying securities, and the sponsor cancels the redeemed shares."
+  },
+  "ar": {
+   "stem": "في عملية الاسترداد في صناديق المؤشرات المتداولة، ماذا يفعل المشارك المعتمد؟",
+   "options": {
+    "A": "يسلّم الأوراق الأساسية للراعي مقابل عقد مبادلة",
+    "B": "يسلّم وحدة إنشاء من حصص الصندوق إلى أمين الحفظ مقابل الأوراق المالية الأساسية",
+    "C": "يطلب من الراعي إصدار حصص جديدة مقابل النقد",
+    "D": "يبيع حصص الصندوق في البورصة للمستثمرين الأفراد مقابل النقد"
+   },
+   "explanation": "الاسترداد عكس الإنشاء، إذ يسلّم المشارك المعتمد وحدة إنشاء من حصص الصندوق إلى أمين الحفظ ويتسلم الأوراق المالية الأساسية، ثم يلغي الراعي الحصص المستردة."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1A-07-122",
+  "exam": "CME-1A",
+  "chapter": 7,
+  "topic": "7.4 Exchange-traded funds",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 7.4.1",
+  "answer": "A",
+  "en": {
+   "stem": "What is an advantage of synthetic replication for an ETF?",
+   "options": {
+    "A": "Responsibility for tracking the index passes to the swap provider and costs are lower",
+    "B": "The investor faces no counterparty risk",
+    "C": "The fund can choose stocks with the best perceived prospects",
+    "D": "The fund holds every index constituent at its exact weight"
+   },
+   "explanation": "In synthetic replication the fund enters a swap to receive the index return. Tracking becomes the swap provider's responsibility and costs are lower, but the investor is exposed to counterparty risk."
+  },
+  "ar": {
+   "stem": "ما ميزة التكرار التركيبي لصندوق المؤشر المتداول؟",
+   "options": {
+    "A": "تنتقل مسؤولية تتبع المؤشر إلى مزود المبادلة وتنخفض التكاليف",
+    "B": "لا يتعرض المستثمر لمخاطر الطرف المقابل",
+    "C": "يمكن للصندوق اختيار الأسهم ذات الآفاق الأفضل في نظره",
+    "D": "يحتفظ الصندوق بكل مكونات المؤشر بأوزانها الدقيقة"
+   },
+   "explanation": "في التكرار التركيبي يدخل الصندوق في عقد مبادلة ليحصل على عائد المؤشر، فتنتقل مسؤولية التتبع إلى مزود المبادلة وتنخفض التكاليف، لكن المستثمر يتعرض لمخاطر الطرف المقابل."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-07-123",
+  "exam": "CME-1A",
+  "chapter": 7,
+  "topic": "7.5 Private equity",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 7.5.2",
+  "answer": "A",
+  "en": {
+   "stem": "Traditionally, how did investors who could not afford direct buy-out risk gain pooled exposure to private equity?",
+   "options": {
+    "A": "Through investment trusts such as 3i or Electra Private Equity",
+    "B": "Through index-tracking ETFs on the S&P 500",
+    "C": "Through government savings bonds",
+    "D": "Through US money market mutual funds"
+   },
+   "explanation": "Few can afford the risk of investing directly in individual buy-outs, so they use pooled vehicles. Traditionally this was through investment trusts such as 3i or Electra Private Equity; today limited partnerships and private placement funds are usual."
+  },
+  "ar": {
+   "stem": "تقليديًا، كيف حصل المستثمرون غير القادرين على تحمل مخاطر الاستحواذ المباشر على تعرض مجمّع للملكية الخاصة؟",
+   "options": {
+    "A": "عبر صناديق الاستثمار المقفلة مثل 3i أو Electra Private Equity",
+    "B": "عبر صناديق المؤشرات المتداولة التي تتبع S&P 500",
+    "C": "عبر سندات الادخار الحكومية",
+    "D": "عبر صناديق أسواق النقد المشتركة الأمريكية"
+   },
+   "explanation": "قلة من المستثمرين يمكنهم تحمل مخاطر الاستثمار المباشر في صفقات استحواذ فردية، فيلجؤون إلى الأدوات المجمّعة، وكان ذلك تقليديًا عبر صناديق استثمار مقفلة مثل 3i أو Electra Private Equity، أما اليوم فالشائع هو الشراكات المحدودة وصناديق الطرح الخاص."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-07-124",
+  "exam": "CME-1A",
+  "chapter": 7,
+  "topic": "7.4 Exchange-traded funds",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 7.4.1",
+  "answer": "D",
+  "en": {
+   "stem": "An ETF's shares are trading at a premium to its NAV. What will authorised participants tend to do?",
+   "options": {
+    "A": "Stop all trading until the premium disappears",
+    "B": "Buy ETF shares on the exchange and redeem them for the underlying securities",
+    "C": "Ask the custodian to raise the NAV to match the share price",
+    "D": "Buy the underlying securities, exchange them for new ETF shares and sell those shares"
+   },
+   "explanation": "When ETF shares are dearer than the underlying assets, APs profit by buying the underlying securities, exchanging them for newly created ETF shares and selling them. The extra supply pushes the price back towards NAV. Buying and redeeming is the response to a discount."
+  },
+  "ar": {
+   "stem": "تُتداول حصص صندوق مؤشر متداول بعلاوة على صافي قيمة أصوله. ما الذي يميل المشاركون المعتمدون إلى فعله؟",
+   "options": {
+    "A": "إيقاف التداول كليًا حتى تزول العلاوة",
+    "B": "شراء حصص الصندوق من البورصة واستردادها مقابل الأوراق الأساسية",
+    "C": "مطالبة أمين الحفظ برفع صافي قيمة الأصول ليطابق سعر الحصة",
+    "D": "شراء الأوراق المالية الأساسية ومبادلتها بحصص جديدة من الصندوق ثم بيع تلك الحصص"
+   },
+   "explanation": "حين تكون حصص الصندوق أغلى من أصوله الأساسية، يربح المشاركون المعتمدون بشراء الأوراق الأساسية ومبادلتها بحصص جديدة ثم بيعها، فيدفع العرض الإضافي السعر نحو صافي قيمة الأصول، أما الشراء والاسترداد فهو الاستجابة للخصم."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-07-125",
+  "exam": "CME-1A",
+  "chapter": 7,
+  "topic": "7.5 Hedge funds",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 7.5.1",
+  "answer": "D",
+  "en": {
+   "stem": "Hedge funds usually impose an initial lock-in period of one to three months. What does this allow the manager to do?",
+   "options": {
+    "A": "Avoid publishing a NAV during the period",
+    "B": "Charge performance fees without a high water mark",
+    "C": "Market the fund freely to retail investors",
+    "D": "Increase the fund's notional market exposure, for example through derivatives"
+   },
+   "explanation": "The lock-in maximises the manager's investment freedom, allowing them to increase notional market exposure, for example using derivatives or carry trades, to many multiples of the cash invested."
+  },
+  "ar": {
+   "stem": "تفرض صناديق التحوط عادة فترة حظر أولية من شهر إلى ثلاثة أشهر. ماذا يتيح ذلك للمدير؟",
+   "options": {
+    "A": "تجنب نشر صافي قيمة الأصول خلال الفترة",
+    "B": "فرض رسوم أداء دون مستوى «علامة الماء العالية»",
+    "C": "تسويق الصندوق بحرية للمستثمرين الأفراد",
+    "D": "زيادة التعرض السوقي الافتراضي للصندوق، مثلًا عبر المشتقات"
+   },
+   "explanation": "تعزز فترة الحظر حرية المدير الاستثمارية، فتتيح له زيادة التعرض السوقي الافتراضي، مثلًا عبر المشتقات أو صفقات الفائدة (Carry trades)، إلى أضعاف القيمة النقدية المستثمرة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-07-126",
+  "exam": "CME-1A",
+  "chapter": 7,
+  "topic": "7.1 Active and passive management",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 7.1.2",
+  "answer": "D",
+  "en": {
+   "stem": "A smart beta fund applies a 'minimum volatility' tilt to a conventional index. What is it seeking?",
+   "options": {
+    "A": "Following a trend",
+    "B": "Exact replication of the index",
+    "C": "Bargains",
+    "D": "Safety"
+   },
+   "explanation": "Smart beta funds apply rules and tilts to conventional indices. Examples are finding bargains (value), following a trend (momentum) or seeking safety (minimum volatility)."
+  },
+  "ar": {
+   "stem": "يطبق صندوق «بيتا الذكية» ميلًا نحو «أدنى تقلب» على مؤشر تقليدي. ما الذي يسعى إليه؟",
+   "options": {
+    "A": "اتباع الاتجاه",
+    "B": "التكرار الدقيق للمؤشر",
+    "C": "الفرص الرخيصة",
+    "D": "الأمان"
+   },
+   "explanation": "تطبق صناديق بيتا الذكية قواعد وميولًا على المؤشرات التقليدية، ومن أمثلتها البحث عن الفرص الرخيصة (القيمة) واتباع الاتجاه (الزخم) والسعي إلى الأمان (أدنى تقلب)."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-07-127",
+  "exam": "CME-1A",
+  "chapter": 7,
+  "topic": "7.1 Fund classification",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 7.1.3",
+  "answer": "A",
+  "en": {
+   "stem": "A fund does not fit easily into either the income or the growth category. Which of these could it be classified as?",
+   "options": {
+    "A": "Absolute/target return",
+    "B": "Open-ended",
+    "C": "Bottom-up",
+    "D": "Single-priced"
+   },
+   "explanation": "Funds not easily classed as income or growth go into other categories: capital protection, specialist, volatility-managed, absolute/target return or unclassified. The other options describe management styles, structures or pricing, not classification categories."
+  },
+  "ar": {
+   "stem": "صندوق لا يندرج بسهولة ضمن فئة الدخل أو فئة النمو. ضمن أي مما يلي يمكن تصنيفه؟",
+   "options": {
+    "A": "العائد المطلق/المستهدف",
+    "B": "مفتوح رأس المال",
+    "C": "من القاعدة إلى القمة",
+    "D": "ذو التسعير الموحد"
+   },
+   "explanation": "الصناديق التي لا تندرج بسهولة ضمن الدخل أو النمو تُصنف في فئات أخرى: حماية رأس المال، أو المتخصصة، أو المدارة التقلب، أو العائد المطلق/المستهدف، أو غير المصنفة، أما الخيارات الأخرى فتصف أساليب إدارة أو هياكل أو تسعيرًا لا فئات تصنيف."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-07-128",
+  "exam": "CME-1A",
+  "chapter": 7,
+  "topic": "7.1 Active and passive management",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 7.1.2",
+  "answer": "A",
+  "en": {
+   "stem": "Why does combining active and passive management, for example in core-satellite portfolios, have merit?",
+   "options": {
+    "A": "Active management increasingly beats indices only in certain sectors, while passive works efficiently in a limited set of asset classes",
+    "B": "Active and passive funds always have identical charges, so mixing them is free",
+    "C": "Regulators require every fund to hold both active and passive elements",
+    "D": "Passive management outperforms in all markets, so active funds are only used to cut costs"
+   },
+   "explanation": "Active management increasingly outperforms indices consistently only in certain sectors, while passive investing is constrained by benchmark development and works efficiently in a relatively concentrated set of asset classes and sectors. Combining them, for example by indexing a core and adding active satellites, draws on both."
+  },
+  "ar": {
+   "stem": "لماذا يُعد الجمع بين الإدارة النشطة والخاملة، كما في محافظ النواة والأقمار، أمرًا مفيدًا؟",
+   "options": {
+    "A": "لأن الإدارة النشطة باتت تتفوق على المؤشرات في قطاعات معينة فقط، بينما تعمل الإدارة الخاملة بكفاءة في عدد محدود من فئات الأصول",
+    "B": "لأن رسوم الصناديق النشطة والخاملة متطابقة دائمًا فلا تكلفة للخلط بينهما",
+    "C": "لأن الجهات التنظيمية تلزم كل صندوق بالجمع بين عناصر نشطة وخاملة",
+    "D": "لأن الإدارة الخاملة تتفوق في جميع الأسواق فتُستخدم الصناديق النشطة لخفض التكاليف فقط"
+   },
+   "explanation": "باتت الإدارة النشطة تتفوق على المؤشرات بثبات في قطاعات معينة فقط، بينما يتقيد الاستثمار الخامل بتطور المؤشرات المرجعية ويعمل بكفاءة في عدد محدود نسبيًا من فئات الأصول والقطاعات، فيستفيد الجمع بينهما، كتتبع المؤشر في النواة وإضافة أقمار نشطة، من مزايا الأسلوبين."
+  },
+  "status": "draft",
+  "origin": "new"
+ }
+]

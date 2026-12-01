@@ -1,0 +1,3842 @@
+[
+ {
+  "id": "1B-07-001",
+  "exam": "CME-1B",
+  "chapter": 7,
+  "topic": "7.1 Registrable functions",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "CMI Regulations Art.19",
+  "answer": "A",
+  "en": {
+   "stem": "What is a registrable function?",
+   "options": {
+    "A": "A function within a Capital Market Institution that must be performed by a registered person",
+    "B": "A role held only by shareholders",
+    "C": "Any job advertised by a Capital Market Institution",
+    "D": "A function performed only by the Authority"
+   },
+   "explanation": "A registrable function is a function within a Capital Market Institution that must be carried out by a registered person. These roles matter most for the stability of, and trust in, the financial system."
+  },
+  "ar": {
+   "stem": "ما المقصود بالوظيفة واجبة التسجيل؟",
+   "options": {
+    "A": "وظيفة داخل مؤسسة السوق المالية يجب أن يؤديها شخص مسجل",
+    "B": "دور يشغله المساهمون فقط",
+    "C": "أي وظيفة تعلن عنها مؤسسة السوق المالية",
+    "D": "وظيفة تؤديها الهيئة فقط"
+   },
+   "explanation": "الوظيفة واجبة التسجيل وظيفة داخل مؤسسة السوق المالية يجب أن يؤديها شخص مسجل، وهي الأدوار الأكثر أهمية لاستقرار النظام المالي والثقة فيه."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-07-002",
+  "exam": "CME-1B",
+  "chapter": 7,
+  "topic": "7.1 Registrable functions",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "CMI Regulations Art.19",
+  "answer": "B",
+  "en": {
+   "stem": "Which of these is NOT a registrable function?",
+   "options": {
+    "A": "Compliance officer",
+    "B": "Receptionist",
+    "C": "Chief finance officer",
+    "D": "Money laundering reporting officer"
+   },
+   "explanation": "Registrable functions include the CEO or managing director, CFO, board members or partners, senior executives linked to securities business, the compliance officer, the MLRO, and staff who provide securities business to clients. Reception work is not one of them."
+  },
+  "ar": {
+   "stem": "أيٌّ مما يلي ليس وظيفة واجبة التسجيل؟",
+   "options": {
+    "A": "مسؤول المطابقة والالتزام",
+    "B": "موظف الاستقبال",
+    "C": "المدير المالي",
+    "D": "مسؤول التبليغ عن غسل الأموال"
+   },
+   "explanation": "تشمل الوظائف واجبة التسجيل الرئيس التنفيذي أو العضو المنتدب، والمدير المالي، وأعضاء مجلس الإدارة أو الشركاء، وكبار التنفيذيين المرتبطين بأعمال الأوراق المالية، ومسؤول المطابقة والالتزام، ومسؤول التبليغ عن غسل الأموال، والموظفين الذين يقدمون أعمال الأوراق المالية للعملاء، وليس عمل الاستقبال منها."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-07-003",
+  "exam": "CME-1B",
+  "chapter": 7,
+  "topic": "7.1 Registrable functions",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "CMI Regulations Art.19",
+  "answer": "D",
+  "en": {
+   "stem": "Which client-facing employees perform registrable functions?",
+   "options": {
+    "A": "Only staff who work at head office",
+    "B": "Only staff earning above a set salary",
+    "C": "Only portfolio managers",
+    "D": "Sales representatives, investment advisers, portfolio managers, fund managers, corporate finance and brokerage professionals"
+   },
+   "explanation": "Employees who provide securities business to clients, such as sales representatives, investment advisers, portfolio managers, fund managers, corporate finance professionals and brokerage professionals, perform registrable functions."
+  },
+  "ar": {
+   "stem": "أي الموظفين الذين يتعاملون مع العملاء يؤدون وظائف واجبة التسجيل؟",
+   "options": {
+    "A": "موظفو المقر الرئيسي فقط",
+    "B": "الموظفون الذين يتجاوز راتبهم حدًا معينًا فقط",
+    "C": "مديرو المحافظ فقط",
+    "D": "ممثلو المبيعات ومستشارو الاستثمار ومديرو المحافظ ومديرو الصناديق ومختصو تمويل الشركات والوساطة"
+   },
+   "explanation": "يؤدي الموظفون الذين يقدمون أعمال الأوراق المالية للعملاء، كممثلي المبيعات ومستشاري الاستثمار ومديري المحافظ ومديري الصناديق ومختصي تمويل الشركات والوساطة، وظائف واجبة التسجيل."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-07-004",
+  "exam": "CME-1B",
+  "chapter": 7,
+  "topic": "7.1 Registrable functions",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "CMI Regulations Art.20",
+  "answer": "C",
+  "en": {
+   "stem": "A firm's compliance officer resigns suddenly. What must the firm do to avoid action by the Authority?",
+   "options": {
+    "A": "Stop all business until a replacement starts",
+    "B": "Ask the CEO to cover the role without telling the Authority",
+    "C": "Actively seek a suitable replacement and tell the Authority which registered person is covering the role temporarily",
+    "D": "Nothing, as there is a 12-month grace period"
+   },
+   "explanation": "The Authority will not act over a temporary gap as long as the firm actively seeks an appropriate substitute and notifies the Authority which registered person is temporarily responsible for the function."
+  },
+  "ar": {
+   "stem": "استقال مسؤول المطابقة والالتزام في مؤسسة فجأة. ماذا يجب على المؤسسة فعله لتجنب أي إجراء من الهيئة؟",
+   "options": {
+    "A": "إيقاف جميع الأعمال حتى يباشر البديل",
+    "B": "تكليف الرئيس التنفيذي بالوظيفة دون إبلاغ الهيئة",
+    "C": "السعي الجاد لإيجاد بديل مناسب وإبلاغ الهيئة بالشخص المسجل الذي سيتولى الوظيفة مؤقتًا",
+    "D": "لا شيء، فهناك مهلة 12 شهرًا"
+   },
+   "explanation": "لن تتخذ الهيئة أي إجراء بشأن الشغور المؤقت ما دامت المؤسسة تسعى جديًا لإيجاد بديل مناسب، وتبلغ الهيئة بالشخص المسجل الذي يتولى مسؤولية الوظيفة مؤقتًا."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-07-005",
+  "exam": "CME-1B",
+  "chapter": 7,
+  "topic": "7.1 Registrable functions",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "CMI Regulations Art.20",
+  "answer": "A",
+  "en": {
+   "stem": "Which four functions must a Capital Market Institution have filled at all times?",
+   "options": {
+    "A": "CEO or managing director, finance manager, compliance officer and MLRO",
+    "B": "Finance manager, sales head, IT manager and MLRO",
+    "C": "Board chairman, compliance officer, fund manager and custodian",
+    "D": "CEO, chairman, auditor and legal advisor"
+   },
+   "explanation": "At all times a Capital Market Institution must have at least a CEO or managing director, a finance manager, a compliance officer and a money laundering reporting officer."
+  },
+  "ar": {
+   "stem": "ما الوظائف الأربع التي يجب أن تكون مشغولة في مؤسسة السوق المالية في جميع الأوقات؟",
+   "options": {
+    "A": "الرئيس التنفيذي أو العضو المنتدب، والمدير المالي، ومسؤول المطابقة والالتزام، ومسؤول التبليغ عن غسل الأموال",
+    "B": "المدير المالي ورئيس المبيعات ومدير تقنية المعلومات ومسؤول التبليغ",
+    "C": "رئيس مجلس الإدارة ومسؤول المطابقة ومدير الصندوق وأمين الحفظ",
+    "D": "الرئيس التنفيذي ورئيس مجلس الإدارة والمراجع الخارجي والمستشار القانوني"
+   },
+   "explanation": "يجب أن يكون لدى مؤسسة السوق المالية في جميع الأوقات على الأقل رئيس تنفيذي أو عضو منتدب، ومدير مالي، ومسؤول مطابقة والتزام، ومسؤول تبليغ عن غسل الأموال."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-07-006",
+  "exam": "CME-1B",
+  "chapter": 7,
+  "topic": "7.1 Registrable functions",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "CMI Regulations Art.20",
+  "answer": "B",
+  "en": {
+   "stem": "Unless the Authority approves otherwise, which roles must always be held by separate people?",
+   "options": {
+    "A": "Compliance officer and MLRO",
+    "B": "CEO, finance manager and compliance officer",
+    "C": "Finance manager and MLRO",
+    "D": "CEO and board chairman"
+   },
+   "explanation": "To avoid conflicts of interest, the CEO, finance manager and compliance officer must be separate people unless the Authority approves otherwise."
+  },
+  "ar": {
+   "stem": "ما الأدوار التي يجب أن يشغلها دائمًا أشخاص مختلفون، ما لم توافق الهيئة على خلاف ذلك؟",
+   "options": {
+    "A": "مسؤول المطابقة والالتزام ومسؤول التبليغ عن غسل الأموال",
+    "B": "الرئيس التنفيذي والمدير المالي ومسؤول المطابقة والالتزام",
+    "C": "المدير المالي ومسؤول التبليغ عن غسل الأموال",
+    "D": "الرئيس التنفيذي ورئيس مجلس الإدارة"
+   },
+   "explanation": "لتجنب تعارض المصالح، يجب أن يكون الرئيس التنفيذي والمدير المالي ومسؤول المطابقة والالتزام أشخاصًا مختلفين، ما لم توافق الهيئة على خلاف ذلك."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-07-007",
+  "exam": "CME-1B",
+  "chapter": 7,
+  "topic": "7.1 Registrable functions",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "CMI Regulations Art.20",
+  "answer": "A",
+  "en": {
+   "stem": "A firm wants its compliance officer to also advise a few clients. Is this allowed?",
+   "options": {
+    "A": "No, the compliance officer may not perform a client function",
+    "B": "Yes, if the CEO approves",
+    "C": "Yes, for up to five clients",
+    "D": "Yes, if the clients agree"
+   },
+   "explanation": "The compliance officer may not also perform a client function. Combining the two would mean the officer checks their own work."
+  },
+  "ar": {
+   "stem": "ترغب مؤسسة في أن يقدم مسؤول المطابقة والالتزام لديها المشورة لعدد من العملاء أيضًا. هل يجوز ذلك؟",
+   "options": {
+    "A": "لا، لا يجوز لمسؤول المطابقة والالتزام أداء وظيفة تتعامل مع العملاء",
+    "B": "نعم، إذا وافق الرئيس التنفيذي",
+    "C": "نعم، لخمسة عملاء كحد أقصى",
+    "D": "نعم، إذا وافق العملاء"
+   },
+   "explanation": "لا يجوز لمسؤول المطابقة والالتزام أداء وظيفة تتعامل مع العملاء، لأن الجمع بينهما يعني أنه يراقب عمله بنفسه."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-07-008",
+  "exam": "CME-1B",
+  "chapter": 7,
+  "topic": "7.1 Registrable functions",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "CMI Regulations Art.20",
+  "answer": "C",
+  "en": {
+   "stem": "Which Capital Market Institutions may delegate the CFO, compliance officer or MLRO functions to an external party?",
+   "options": {
+    "A": "Only firms with capital above SAR 50 million",
+    "B": "Any firm licensed for dealing",
+    "C": "Firms whose activity is limited to managing investments, arranging and advising",
+    "D": "Only foreign-owned firms"
+   },
+   "explanation": "Firms limited to managing investments, arranging and advising are partly exempt and may delegate the CFO, compliance officer or MLRO function to a qualified external party."
+  },
+  "ar": {
+   "stem": "أي مؤسسات السوق المالية يجوز لها إسناد وظائف المدير المالي أو مسؤول المطابقة أو مسؤول التبليغ عن غسل الأموال إلى طرف خارجي؟",
+   "options": {
+    "A": "المؤسسات التي يزيد رأس مالها على 50 مليون ريال فقط",
+    "B": "أي مؤسسة مرخص لها في التعامل",
+    "C": "المؤسسات التي يقتصر نشاطها على إدارة الاستثمارات والترتيب والمشورة",
+    "D": "المؤسسات المملوكة لأجانب فقط"
+   },
+   "explanation": "المؤسسات التي يقتصر نشاطها على إدارة الاستثمارات والترتيب والمشورة معفاة جزئيًا، ويجوز لها إسناد وظيفة المدير المالي أو مسؤول المطابقة أو مسؤول التبليغ عن غسل الأموال إلى طرف خارجي مؤهل."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-07-009",
+  "exam": "CME-1B",
+  "chapter": 7,
+  "topic": "7.1 Registrable functions",
+  "difficulty": 3,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "CMI Regulations Art.20",
+  "answer": "B",
+  "en": {
+   "stem": "An advisory firm outsources its finance function. Who can perform it?",
+   "options": {
+    "A": "Any other Capital Market Institution",
+    "B": "A certified accounting firm licensed by the Saudi Organization for Certified Public Accountants (SOCPA)",
+    "C": "A bank's branch manager",
+    "D": "Any law firm"
+   },
+   "explanation": "An external party performing the finance officer function must be a certified accounting firm licensed by SOCPA. Law firms and other Capital Market Institutions can only take on the compliance or MLRO function."
+  },
+  "ar": {
+   "stem": "أسندت مؤسسة تقدم المشورة وظيفتها المالية إلى طرف خارجي. من يجوز له أداء هذه الوظيفة؟",
+   "options": {
+    "A": "أي مؤسسة سوق مالية أخرى",
+    "B": "مكتب محاسبة قانونية مرخص من الهيئة السعودية للمراجعين والمحاسبين",
+    "C": "مدير فرع بنك",
+    "D": "أي مكتب محاماة"
+   },
+   "explanation": "يجب أن يكون الطرف الخارجي الذي يؤدي وظيفة المدير المالي مكتب محاسبة قانونية مرخصًا من الهيئة السعودية للمراجعين والمحاسبين، أما مكاتب المحاماة ومؤسسات السوق المالية الأخرى فيجوز لها تولي وظيفة المطابقة والالتزام أو التبليغ عن غسل الأموال فقط."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-07-010",
+  "exam": "CME-1B",
+  "chapter": 7,
+  "topic": "7.1 Registrable functions",
+  "difficulty": 3,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "CMI Regulations Art.20",
+  "answer": "B",
+  "en": {
+   "stem": "Which external party may NOT take on the compliance officer or MLRO function for an advisory firm?",
+   "options": {
+    "A": "A licensed law firm",
+    "B": "A marketing agency",
+    "C": "A certified accounting firm",
+    "D": "Another Capital Market Institution"
+   },
+   "explanation": "The compliance or MLRO function can be outsourced only to a Capital Market Institution, a certified accounting firm or an authorised law firm, which appoints one of its staff to the role."
+  },
+  "ar": {
+   "stem": "أي الأطراف الخارجية التالية لا يجوز له تولي وظيفة مسؤول المطابقة أو مسؤول التبليغ عن غسل الأموال لمؤسسة تقدم المشورة؟",
+   "options": {
+    "A": "مكتب محاماة مرخص",
+    "B": "وكالة تسويق",
+    "C": "مكتب محاسبة قانونية",
+    "D": "مؤسسة سوق مالية أخرى"
+   },
+   "explanation": "لا يجوز إسناد وظيفة المطابقة والالتزام أو التبليغ عن غسل الأموال إلا إلى مؤسسة سوق مالية أو مكتب محاسبة قانونية أو مكتب محاماة مرخص، يعين أحد موظفيه لهذا الدور."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-07-011",
+  "exam": "CME-1B",
+  "chapter": 7,
+  "topic": "7.2 Client classification",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "CMI Regulations Art.36",
+  "answer": "D",
+  "en": {
+   "stem": "Into which categories must a Capital Market Institution classify each client?",
+   "options": {
+    "A": "Active or passive",
+    "B": "Local or foreign",
+    "C": "Small, medium or large",
+    "D": "Retail, qualified or institutional"
+   },
+   "explanation": "Before any transaction, each client must be classified as a retail client, a qualified client or an institutional client, and the classification is noted on the client's record."
+  },
+  "ar": {
+   "stem": "في أي الفئات يجب على مؤسسة السوق المالية تصنيف كل عميل؟",
+   "options": {
+    "A": "نشط أو خامل",
+    "B": "محلي أو أجنبي",
+    "C": "صغير أو متوسط أو كبير",
+    "D": "عميل تجزئة أو عميل مؤهل أو عميل مؤسسي"
+   },
+   "explanation": "قبل أي عملية، يجب تصنيف كل عميل بأنه عميل تجزئة أو عميل مؤهل أو عميل مؤسسي، ويُسجل التصنيف في ملف العميل."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-07-012",
+  "exam": "CME-1B",
+  "chapter": 7,
+  "topic": "7.2 Client classification",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "CMI Regulations Art.36",
+  "answer": "B",
+  "en": {
+   "stem": "Can a client be classified as both qualified and institutional at the same time?",
+   "options": {
+    "A": "Yes, for different products",
+    "B": "No, the categories are mutually exclusive",
+    "C": "Only for government entities",
+    "D": "Yes, if the client asks"
+   },
+   "explanation": "The classifications are mutually exclusive, so a client can fall into only one category."
+  },
+  "ar": {
+   "stem": "هل يجوز تصنيف العميل عميلًا مؤهلًا وعميلًا مؤسسيًا في الوقت نفسه؟",
+   "options": {
+    "A": "نعم، لمنتجات مختلفة",
+    "B": "لا، فالفئات متنافية",
+    "C": "للجهات الحكومية فقط",
+    "D": "نعم، إذا طلب العميل ذلك"
+   },
+   "explanation": "التصنيفات متنافية، فلا يجوز أن يقع العميل إلا في فئة واحدة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-07-013",
+  "exam": "CME-1B",
+  "chapter": 7,
+  "topic": "7.2 Client classification",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "CMI Regulations Art.36",
+  "answer": "C",
+  "en": {
+   "stem": "When must a client be classified?",
+   "options": {
+    "A": "Only when the client asks for a complex product",
+    "B": "At the first annual review",
+    "C": "Before entering into any transaction with or for the client",
+    "D": "Within 30 days of the first trade"
+   },
+   "explanation": "Classification must happen before the firm enters into any transaction with or for the client, and it must be recorded."
+  },
+  "ar": {
+   "stem": "متى يجب تصنيف العميل؟",
+   "options": {
+    "A": "فقط عندما يطلب العميل منتجًا معقدًا",
+    "B": "في أول مراجعة سنوية",
+    "C": "قبل الدخول في أي عملية مع العميل أو لصالحه",
+    "D": "خلال 30 يومًا من أول صفقة"
+   },
+   "explanation": "يجب أن يتم التصنيف قبل أن تدخل المؤسسة في أي عملية مع العميل أو لصالحه، ويجب تسجيله."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-07-014",
+  "exam": "CME-1B",
+  "chapter": 7,
+  "topic": "7.2 Client acceptance and wire transfers",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "CMI Regulations Art.37",
+  "answer": "C",
+  "en": {
+   "stem": "What must a Capital Market Institution obtain for every wire transfer?",
+   "options": {
+    "A": "Nothing, if the amount is small",
+    "B": "Only the beneficiary's bank code",
+    "C": "Information on the originator and the beneficiary, kept with the transfer or message",
+    "D": "A signed letter from the Authority"
+   },
+   "explanation": "For each wire transfer, the firm must obtain originator and beneficiary information and keep it with the transfer or related message."
+  },
+  "ar": {
+   "stem": "ما الذي يجب على مؤسسة السوق المالية الحصول عليه لكل حوالة برقية؟",
+   "options": {
+    "A": "لا شيء إذا كان المبلغ صغيرًا",
+    "B": "رمز بنك المستفيد فقط",
+    "C": "معلومات عن المحوِّل والمستفيد، تُحفظ مع الحوالة أو الرسالة المرتبطة بها",
+    "D": "خطاب موقع من الهيئة"
+   },
+   "explanation": "يجب على المؤسسة لكل حوالة برقية الحصول على معلومات المحوِّل والمستفيد، وحفظها مع الحوالة أو الرسالة المرتبطة بها."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-07-015",
+  "exam": "CME-1B",
+  "chapter": 7,
+  "topic": "7.2 Client acceptance and wire transfers",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "CMI Regulations Art.37",
+  "answer": "A",
+  "en": {
+   "stem": "A client asks for an urgent wire transfer, but the beneficiary's details cannot be obtained. What should the firm do?",
+   "options": {
+    "A": "Not execute the transfer",
+    "B": "Execute it with the compliance officer's verbal approval",
+    "C": "Execute it if under SAR 10,000",
+    "D": "Execute it and collect the details later"
+   },
+   "explanation": "If the required originator and beneficiary information cannot be obtained, the wire transfer should not be executed."
+  },
+  "ar": {
+   "stem": "طلب عميل تنفيذ حوالة برقية عاجلة، لكن تعذر الحصول على بيانات المستفيد. ماذا يجب على المؤسسة فعله؟",
+   "options": {
+    "A": "عدم تنفيذ الحوالة",
+    "B": "تنفيذها بموافقة شفهية من مسؤول المطابقة",
+    "C": "تنفيذها إذا كانت أقل من 10,000 ريال",
+    "D": "تنفيذها واستكمال البيانات لاحقًا"
+   },
+   "explanation": "إذا تعذر الحصول على المعلومات المطلوبة عن المحوِّل والمستفيد، فلا يجوز تنفيذ الحوالة البرقية."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-07-016",
+  "exam": "CME-1B",
+  "chapter": 7,
+  "topic": "7.2 Client acceptance and wire transfers",
+  "difficulty": 3,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "CMI Regulations Art.37",
+  "answer": "B",
+  "en": {
+   "stem": "A life insurance-linked investment names the beneficiary as 'the policyholder's children'. When must the beneficiaries' identity be verified?",
+   "options": {
+    "A": "Only if the payout exceeds SAR 1 million",
+    "B": "Before any payout or exercise of rights under the policy",
+    "C": "Never, as children are low risk",
+    "D": "When the policy is sold"
+   },
+   "explanation": "When beneficiaries are designated by class, the firm gathers enough information to identify them at payout, and must verify their identity before any payout or exercise of rights under the policy."
+  },
+  "ar": {
+   "stem": "حددت وثيقة تأمين مرتبطة بالاستثمار المستفيدين بأنهم «أبناء حامل الوثيقة». متى يجب التحقق من هوية المستفيدين؟",
+   "options": {
+    "A": "فقط إذا تجاوز المبلغ المصروف مليون ريال",
+    "B": "قبل صرف أي مبلغ أو ممارسة أي حق بموجب الوثيقة",
+    "C": "لا حاجة لذلك لأن الأبناء منخفضو المخاطر",
+    "D": "عند بيع الوثيقة"
+   },
+   "explanation": "عندما يُحدد المستفيدون بالفئة، تجمع المؤسسة معلومات كافية لتحديدهم عند الصرف، ويجب التحقق من هويتهم قبل أي صرف أو ممارسة أي حق بموجب الوثيقة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-07-017",
+  "exam": "CME-1B",
+  "chapter": 7,
+  "topic": "7.2 Client acceptance and wire transfers",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "CMI Regulations Art.37",
+  "answer": "B",
+  "en": {
+   "stem": "Before any securities business with a client, which laws must a Capital Market Institution make sure it complies with?",
+   "options": {
+    "A": "Only the Zakat rules",
+    "B": "The Anti-Money Laundering Law and the counter-terrorist financing law, with their Implementing Regulations",
+    "C": "Only the Exchange's listing rules",
+    "D": "Only the Companies Law"
+   },
+   "explanation": "Client acceptance requires full compliance with the AML Law, the Combating Terrorism Crimes and its Financing Law, and their Implementing Regulations before any securities business starts."
+  },
+  "ar": {
+   "stem": "قبل ممارسة أي عمل في الأوراق المالية مع عميل، ما الأنظمة التي يجب على مؤسسة السوق المالية التأكد من الالتزام بها؟",
+   "options": {
+    "A": "قواعد الزكاة فقط",
+    "B": "نظام مكافحة غسل الأموال ونظام مكافحة جرائم الإرهاب وتمويله ولائحتاهما التنفيذيتان",
+    "C": "قواعد الإدراج فقط",
+    "D": "نظام الشركات فقط"
+   },
+   "explanation": "يتطلب قبول العميل الالتزام الكامل بنظام مكافحة غسل الأموال ونظام مكافحة جرائم الإرهاب وتمويله ولائحتيهما التنفيذيتين قبل بدء أي عمل في الأوراق المالية."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-07-018",
+  "exam": "CME-1B",
+  "chapter": 7,
+  "topic": "7.2 Terms of business",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "CMI Regulations Art.38",
+  "answer": "C",
+  "en": {
+   "stem": "When must a Capital Market Institution give a client its terms of business?",
+   "options": {
+    "A": "After the first trade",
+    "B": "Only if the client asks",
+    "C": "Before undertaking any business with the client",
+    "D": "At the end of the first year"
+   },
+   "explanation": "The terms of business must be provided before any business is done. The client signs them and the firm keeps a copy."
+  },
+  "ar": {
+   "stem": "متى يجب على مؤسسة السوق المالية تزويد العميل بشروط التعامل؟",
+   "options": {
+    "A": "بعد أول صفقة",
+    "B": "فقط إذا طلبها العميل",
+    "C": "قبل ممارسة أي عمل مع العميل",
+    "D": "في نهاية السنة الأولى"
+   },
+   "explanation": "يجب تقديم شروط التعامل قبل ممارسة أي عمل، ويوقعها العميل وتحتفظ المؤسسة بنسخة منها."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-07-019",
+  "exam": "CME-1B",
+  "chapter": 7,
+  "topic": "7.2 Terms of business",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "CMI Regulations Art.38",
+  "answer": "A",
+  "en": {
+   "stem": "A firm changes its terms of business. What must it do?",
+   "options": {
+    "A": "Send the new terms to all clients",
+    "B": "Notify the Exchange only",
+    "C": "Post them on its website only",
+    "D": "Send them only to new clients"
+   },
+   "explanation": "If the terms of business change, the new terms must be sent to all clients."
+  },
+  "ar": {
+   "stem": "عدلت مؤسسة شروط التعامل لديها. ماذا يجب عليها أن تفعل؟",
+   "options": {
+    "A": "إرسال الشروط الجديدة إلى جميع العملاء",
+    "B": "إبلاغ السوق فقط",
+    "C": "نشرها على موقعها الإلكتروني فقط",
+    "D": "إرسالها للعملاء الجدد فقط"
+   },
+   "explanation": "إذا تغيرت شروط التعامل، يجب إرسال الشروط الجديدة إلى جميع العملاء."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-07-020",
+  "exam": "CME-1B",
+  "chapter": 7,
+  "topic": "7.2 Terms of business",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "CMI Regulations Art.38, Annex 5.2",
+  "answer": "C",
+  "en": {
+   "stem": "Which item is NOT normally required in a firm's terms of business?",
+   "options": {
+    "A": "Complaints procedures",
+    "B": "Risk warnings",
+    "C": "A guaranteed annual return",
+    "D": "Fees for the services"
+   },
+   "explanation": "Terms of business cover the firm's details, the client's objectives and restrictions, services, fees, cancellation and termination, risk warnings, complaints, default rights, custody, commissions, pooling and client money. A guaranteed return is not part of them."
+  },
+  "ar": {
+   "stem": "أيٌّ مما يلي لا يُشترط عادة تضمينه في شروط التعامل؟",
+   "options": {
+    "A": "إجراءات الشكاوى",
+    "B": "تحذيرات المخاطر",
+    "C": "عائد سنوي مضمون",
+    "D": "رسوم الخدمات"
+   },
+   "explanation": "تشمل شروط التعامل بيانات المؤسسة، وأهداف العميل وقيوده، والخدمات، والرسوم، والإلغاء والإنهاء، وتحذيرات المخاطر، والشكاوى، وحقوق المؤسسة عند التعثر، والحفظ، والعمولات، ودمج الأصول، وأموال العملاء، ولا تتضمن عائدًا مضمونًا."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-07-021",
+  "exam": "CME-1B",
+  "chapter": 7,
+  "topic": "7.2 Terms of business",
+  "difficulty": 3,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "CMI Regulations Art.38, Annex 5.2",
+  "answer": "D",
+  "en": {
+   "stem": "A firm intends to pool client assets. Where must this be stated?",
+   "options": {
+    "A": "Nowhere, as pooling is the firm's internal matter",
+    "B": "Only in the annual report",
+    "C": "Only in a press release",
+    "D": "In the terms of business"
+   },
+   "explanation": "The terms of business must include details of custody, commissions, client money, and pooling of assets if the firm intends to pool."
+  },
+  "ar": {
+   "stem": "تعتزم مؤسسة دمج أصول العملاء. أين يجب ذكر ذلك؟",
+   "options": {
+    "A": "لا حاجة لذكره لأنه شأن داخلي للمؤسسة",
+    "B": "في التقرير السنوي فقط",
+    "C": "في بيان صحفي فقط",
+    "D": "في شروط التعامل"
+   },
+   "explanation": "يجب أن تتضمن شروط التعامل تفاصيل الحفظ والعمولات وأموال العملاء، ودمج الأصول إذا كانت المؤسسة تعتزم ذلك."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-07-022",
+  "exam": "CME-1B",
+  "chapter": 7,
+  "topic": "7.2 Know your customer",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "CMI Regulations Art.39",
+  "answer": "C",
+  "en": {
+   "stem": "Beyond identity details, what must a firm learn about a client under know-your-customer rules before any transaction?",
+   "options": {
+    "A": "Their political views",
+    "B": "Their social media accounts",
+    "C": "Their financial situation, investment experience and investment objectives",
+    "D": "Their employer's revenue"
+   },
+   "explanation": "KYC adds information on the client's financial situation, investment experience and investment objectives to the identity data collected for due diligence."
+  },
+  "ar": {
+   "stem": "إضافة إلى بيانات الهوية، ما الذي يجب على المؤسسة معرفته عن العميل وفق قواعد «اعرف عميلك» قبل أي عملية؟",
+   "options": {
+    "A": "آراؤه السياسية",
+    "B": "حساباته على وسائل التواصل الاجتماعي",
+    "C": "وضعه المالي وخبرته الاستثمارية وأهدافه الاستثمارية",
+    "D": "إيرادات جهة عمله"
+   },
+   "explanation": "تضيف قواعد «اعرف عميلك» معلومات عن الوضع المالي للعميل وخبرته وأهدافه الاستثمارية إلى بيانات الهوية التي تُجمع ضمن العناية الواجبة."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-07-023",
+  "exam": "CME-1B",
+  "chapter": 7,
+  "topic": "7.2 Know your customer",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "CMI Regulations Art.39",
+  "answer": "C",
+  "en": {
+   "stem": "How often at minimum must a client's KYC information be updated?",
+   "options": {
+    "A": "Every year",
+    "B": "Every two years",
+    "C": "Every three years, and whenever there is a change",
+    "D": "Every five years"
+   },
+   "explanation": "KYC information must be updated whenever there is a change, and at least once every three years."
+  },
+  "ar": {
+   "stem": "ما الحد الأدنى لتكرار تحديث معلومات «اعرف عميلك» للعميل؟",
+   "options": {
+    "A": "كل سنة",
+    "B": "كل سنتين",
+    "C": "كل ثلاث سنوات، وعند حدوث أي تغيير",
+    "D": "كل خمس سنوات"
+   },
+   "explanation": "يجب تحديث معلومات «اعرف عميلك» عند حدوث أي تغيير، ومرة كل ثلاث سنوات على الأقل."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-07-024",
+  "exam": "CME-1B",
+  "chapter": 7,
+  "topic": "7.2 Know your customer",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "CMI Regulations Art.39",
+  "answer": "B",
+  "en": {
+   "stem": "A client refuses to give details of their financial situation. What must the firm do?",
+   "options": {
+    "A": "Allow only small trades",
+    "B": "Refuse to transact with the client",
+    "C": "Estimate the figures itself",
+    "D": "Proceed and note the refusal"
+   },
+   "explanation": "If a client refuses to provide the required KYC information, the firm must refuse to transact with them."
+  },
+  "ar": {
+   "stem": "رفض عميل تقديم بيانات عن وضعه المالي. ماذا يجب على المؤسسة أن تفعل؟",
+   "options": {
+    "A": "السماح بصفقات صغيرة فقط",
+    "B": "رفض التعامل مع العميل",
+    "C": "تقدير الأرقام بنفسها",
+    "D": "المضي في التعامل وتدوين الرفض"
+   },
+   "explanation": "إذا رفض العميل تقديم معلومات «اعرف عميلك» المطلوبة، يجب على المؤسسة رفض التعامل معه."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-07-025",
+  "exam": "CME-1B",
+  "chapter": 7,
+  "topic": "7.2 Know your customer",
+  "difficulty": 3,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "CMI Regulations Art.39",
+  "answer": "B",
+  "en": {
+   "stem": "A client's KYC was last updated in January 2024 and nothing has changed since. By when must it be updated at the latest?",
+   "options": {
+    "A": "January 2029",
+    "B": "January 2027",
+    "C": "January 2025",
+    "D": "January 2026"
+   },
+   "explanation": "Without a change, KYC must still be refreshed at least once every three years, so the latest date is January 2027."
+  },
+  "ar": {
+   "stem": "حُدثت معلومات «اعرف عميلك» لأحد العملاء آخر مرة في يناير 2024 ولم يتغير شيء منذ ذلك الحين. ما آخر موعد لتحديثها؟",
+   "options": {
+    "A": "يناير 2029",
+    "B": "يناير 2027",
+    "C": "يناير 2025",
+    "D": "يناير 2026"
+   },
+   "explanation": "حتى دون أي تغيير، يجب تحديث معلومات «اعرف عميلك» مرة كل ثلاث سنوات على الأقل، فيكون آخر موعد يناير 2027."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-07-026",
+  "exam": "CME-1B",
+  "chapter": 7,
+  "topic": "7.2 Confidentiality",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "CMI Regulations Art.29",
+  "answer": "C",
+  "en": {
+   "stem": "In which case may a firm disclose a client's confidential information?",
+   "options": {
+    "A": "When an employee wants to share it with family",
+    "B": "When a competitor offers to pay",
+    "C": "When the client has consented",
+    "D": "When a journalist asks"
+   },
+   "explanation": "Client information may be disclosed on a lawful request from the Authority, the dispute committees or the General Directorate of Financial Intelligence, with the client's consent, where reasonably needed to serve the client, or when it is no longer confidential."
+  },
+  "ar": {
+   "stem": "في أي الحالات التالية يجوز للمؤسسة الإفصاح عن معلومات العميل السرية؟",
+   "options": {
+    "A": "عندما يرغب موظف في مشاركتها مع أسرته",
+    "B": "عندما يعرض منافس دفع مقابل",
+    "C": "عندما يوافق العميل",
+    "D": "عندما يطلبها صحفي"
+   },
+   "explanation": "يجوز الإفصاح عن معلومات العميل بناءً على طلب نظامي من الهيئة أو لجان الفصل في المنازعات أو الإدارة العامة للتحريات المالية، أو بموافقة العميل، أو إذا كان ذلك ضروريًا بشكل معقول لتقديم خدمة له، أو إذا لم تعد المعلومات سرية."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-07-027",
+  "exam": "CME-1B",
+  "chapter": 7,
+  "topic": "7.2 Confidentiality",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "CMI Regulations Art.29",
+  "answer": "A",
+  "en": {
+   "stem": "Which body's request does NOT, by itself, allow a firm to disclose client information?",
+   "options": {
+    "A": "A private company carrying out market research",
+    "B": "The General Directorate of Financial Intelligence",
+    "C": "The Committee for the Resolution of Securities Disputes",
+    "D": "The Capital Market Authority"
+   },
+   "explanation": "Requests from the Authority, the dispute committees and the General Directorate of Financial Intelligence, made under the relevant laws, permit disclosure. A private research firm has no such power."
+  },
+  "ar": {
+   "stem": "طلب أي جهة من الجهات التالية لا يجيز بذاته للمؤسسة الإفصاح عن معلومات العميل؟",
+   "options": {
+    "A": "شركة خاصة تجري أبحاث السوق",
+    "B": "الإدارة العامة للتحريات المالية",
+    "C": "لجنة الفصل في منازعات الأوراق المالية",
+    "D": "هيئة السوق المالية"
+   },
+   "explanation": "تجيز الطلبات المقدمة من الهيئة ولجان الفصل في المنازعات والإدارة العامة للتحريات المالية وفق الأنظمة ذات الصلة الإفصاح، أما شركة الأبحاث الخاصة فلا تملك هذه الصلاحية."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-07-028",
+  "exam": "CME-1B",
+  "chapter": 7,
+  "topic": "7.2 Confidentiality",
+  "difficulty": 3,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "CMI Regulations Art.29",
+  "answer": "C",
+  "en": {
+   "stem": "A firm shares a client's account details with a custodian so it can settle the client's trade. Is this a breach of confidentiality?",
+   "options": {
+    "A": "No, but only for institutional clients",
+    "B": "Yes, it always needs written consent",
+    "C": "No, disclosure reasonably necessary to perform a service for the client is allowed",
+    "D": "Yes, unless the Authority approves"
+   },
+   "explanation": "Disclosure that is reasonably necessary to perform a particular service for the client is one of the exceptions to confidentiality."
+  },
+  "ar": {
+   "stem": "شاركت مؤسسة بيانات حساب عميل مع أمين حفظ لتسوية صفقته. هل يُعد ذلك إخلالًا بالسرية؟",
+   "options": {
+    "A": "لا، لكن للعملاء المؤسسيين فقط",
+    "B": "نعم، يتطلب ذلك دائمًا موافقة كتابية",
+    "C": "لا، فالإفصاح الضروري بشكل معقول لتقديم خدمة للعميل مسموح",
+    "D": "نعم، ما لم توافق الهيئة"
+   },
+   "explanation": "الإفصاح الضروري بشكل معقول لتقديم خدمة معينة للعميل من الاستثناءات على مبدأ السرية."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-07-029",
+  "exam": "CME-1B",
+  "chapter": 7,
+  "topic": "7.3 Inducements",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "CMI Regulations Art.27",
+  "answer": "B",
+  "en": {
+   "stem": "What is an inducement?",
+   "options": {
+    "A": "A discount on custody fees available to all clients",
+    "B": "Something that persuades a person to do something, such as an expensive gift in return for business",
+    "C": "A regulatory incentive from the Authority",
+    "D": "A fee disclosed in the terms of business"
+   },
+   "explanation": "An inducement persuades someone to act, for example an all-expenses-paid trip or expensive jewellery offered in return for doing business."
+  },
+  "ar": {
+   "stem": "ما المقصود بالحافز (الإغراء)؟",
+   "options": {
+    "A": "خصم على رسوم الحفظ متاح لجميع العملاء",
+    "B": "شيء يدفع الشخص إلى فعل أمر ما، كهدية باهظة مقابل التعامل",
+    "C": "حافز تنظيمي من الهيئة",
+    "D": "رسم مفصح عنه في شروط التعامل"
+   },
+   "explanation": "الحافز هو ما يدفع الشخص إلى التصرف، كرحلة مدفوعة التكاليف بالكامل أو مجوهرات ثمينة تُقدم مقابل التعامل."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-07-030",
+  "exam": "CME-1B",
+  "chapter": 7,
+  "topic": "7.3 Inducements",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "CMI Regulations Art.27",
+  "answer": "D",
+  "en": {
+   "stem": "Which of these is treated as an inducement?",
+   "options": {
+    "A": "Disclosing commission rates",
+    "B": "Providing research to all clients",
+    "C": "Sending a client a quarterly statement",
+    "D": "Offering to make good some or all of a client's losses"
+   },
+   "explanation": "Offering to make good some or all of a client's losses is an inducement and is prohibited."
+  },
+  "ar": {
+   "stem": "أيٌّ مما يلي يُعد حافزًا (إغراءً)؟",
+   "options": {
+    "A": "الإفصاح عن نسب العمولات",
+    "B": "تقديم الأبحاث لجميع العملاء",
+    "C": "إرسال كشف ربع سنوي للعميل",
+    "D": "عرض تعويض العميل عن بعض خسائره أو كلها"
+   },
+   "explanation": "يُعد عرض تعويض العميل عن بعض خسائره أو كلها حافزًا محظورًا."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-07-031",
+  "exam": "CME-1B",
+  "chapter": 7,
+  "topic": "7.3 Inducements",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "CMI Regulations Art.27",
+  "answer": "C",
+  "en": {
+   "stem": "When is a firm prohibited from accepting a gift?",
+   "options": {
+    "A": "Only when it comes from a client",
+    "B": "Never, gifts are always allowed",
+    "C": "When accepting it would conflict to a material extent with a duty owed to a client",
+    "D": "Whenever the gift is worth more than SAR 500"
+   },
+   "explanation": "A firm may not offer or give inducements to get a client to trade, or accept gifts or inducements where that would conflict to a material extent with a duty owed to a client."
+  },
+  "ar": {
+   "stem": "متى يُحظر على المؤسسة قبول هدية؟",
+   "options": {
+    "A": "فقط عندما تأتي من عميل",
+    "B": "لا يُحظر أبدًا، فالهدايا مسموحة دائمًا",
+    "C": "عندما يتعارض قبولها بشكل جوهري مع واجب مستحق للعميل",
+    "D": "متى زادت قيمة الهدية على 500 ريال"
+   },
+   "explanation": "لا يجوز للمؤسسة تقديم حوافز لدفع العميل إلى التداول، ولا قبول هدايا أو حوافز إذا كان ذلك يتعارض بشكل جوهري مع واجب مستحق للعميل."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-07-032",
+  "exam": "CME-1B",
+  "chapter": 7,
+  "topic": "7.3 Inducements",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "CMI Regulations Art.28",
+  "answer": "B",
+  "en": {
+   "stem": "What is a special commission arrangement?",
+   "options": {
+    "A": "A bonus paid to staff",
+    "B": "An arrangement where a firm receives execution plus other goods or services in return for a share of the commission on trades directed through an intermediary",
+    "C": "A fee charged by the Exchange",
+    "D": "A discount for large clients"
+   },
+   "explanation": "In a special commission arrangement, the firm receives trade execution and other goods or services in return for part of the commission paid on trades sent through the intermediary."
+  },
+  "ar": {
+   "stem": "ما المقصود بترتيبات العمولة الخاصة؟",
+   "options": {
+    "A": "مكافأة تُدفع للموظفين",
+    "B": "ترتيب تحصل بموجبه المؤسسة على خدمات تنفيذ وسلع أو خدمات أخرى مقابل حصة من العمولة على الصفقات الموجهة عبر وسيط",
+    "C": "رسم تفرضه السوق",
+    "D": "خصم لكبار العملاء"
+   },
+   "explanation": "في ترتيبات العمولة الخاصة، تحصل المؤسسة على خدمات تنفيذ الصفقات وسلع أو خدمات أخرى مقابل جزء من العمولة المدفوعة على الصفقات الموجهة عبر الوسيط."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-07-033",
+  "exam": "CME-1B",
+  "chapter": 7,
+  "topic": "7.3 Inducements",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "CMI Regulations Art.28",
+  "answer": "D",
+  "en": {
+   "stem": "Which is NOT a condition for a special commission arrangement to be allowed?",
+   "options": {
+    "A": "The goods or services benefit the firm's clients",
+    "B": "The arrangement is disclosed in the terms of business",
+    "C": "Execution is best execution",
+    "D": "The Exchange approves each trade"
+   },
+   "explanation": "The four conditions are best execution, goods or services that justifiably benefit clients, disclosure in the terms of business, and reasonable fees or commission. Exchange approval of trades is not a condition."
+  },
+  "ar": {
+   "stem": "أيٌّ مما يلي ليس شرطًا للسماح بترتيبات العمولة الخاصة؟",
+   "options": {
+    "A": "أن تعود السلع أو الخدمات بالفائدة على عملاء المؤسسة",
+    "B": "أن يُفصح عن الترتيب في شروط التعامل",
+    "C": "أن يكون التنفيذ أفضل تنفيذ",
+    "D": "أن توافق السوق على كل صفقة"
+   },
+   "explanation": "الشروط الأربعة هي أفضل تنفيذ، وأن تعود السلع أو الخدمات بالفائدة المبررة على العملاء، والإفصاح في شروط التعامل، ومعقولية الرسوم أو العمولة، وليست موافقة السوق على الصفقات من بينها."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-07-034",
+  "exam": "CME-1B",
+  "chapter": 7,
+  "topic": "7.3 Inducements",
+  "difficulty": 3,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "CMI Regulations Art.28",
+  "answer": "D",
+  "en": {
+   "stem": "A broker offers a fund manager free research tools that help analyse client portfolios, in return for routing trades. Execution is best execution, fees are reasonable, but the arrangement is not mentioned in the terms of business. Is it allowed?",
+   "options": {
+    "A": "Yes, because clients benefit",
+    "B": "No, because research can never be part of such an arrangement",
+    "C": "Yes, if the compliance officer approves",
+    "D": "No, because it must be disclosed in the terms of business"
+   },
+   "explanation": "All four conditions must be met. Without disclosure in the terms of business, the arrangement is not allowed, even if the other conditions are satisfied."
+  },
+  "ar": {
+   "stem": "عرض وسيط على مدير صندوق أدوات بحثية مجانية تساعد في تحليل محافظ العملاء، مقابل توجيه الصفقات إليه. التنفيذ أفضل تنفيذ والرسوم معقولة، لكن الترتيب غير مذكور في شروط التعامل. هل هو مسموح؟",
+   "options": {
+    "A": "نعم، لأن العملاء يستفيدون",
+    "B": "لا، لأن الأبحاث لا يجوز أن تكون جزءًا من هذه الترتيبات أبدًا",
+    "C": "نعم، إذا وافق مسؤول المطابقة",
+    "D": "لا، لأنه يجب الإفصاح عنه في شروط التعامل"
+   },
+   "explanation": "يجب استيفاء الشروط الأربعة جميعًا، ودون الإفصاح في شروط التعامل لا يجوز الترتيب حتى لو استوفيت الشروط الأخرى."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-07-035",
+  "exam": "CME-1B",
+  "chapter": 7,
+  "topic": "7.4 Suitability",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "CMI Regulations Art.43",
+  "answer": "C",
+  "en": {
+   "stem": "Which factor must a firm consider when assessing suitability?",
+   "options": {
+    "A": "The share's popularity on social media",
+    "B": "The client's nationality only",
+    "C": "The client's knowledge, financial standing and investment objectives",
+    "D": "The firm's sales targets"
+   },
+   "explanation": "Suitability takes account of the client's knowledge, financial standing, time active in the relevant markets, the size and nature of the transaction, and the client's investment objectives."
+  },
+  "ar": {
+   "stem": "أي العوامل التالية يجب على المؤسسة مراعاتها عند تقييم الملاءمة؟",
+   "options": {
+    "A": "شعبية السهم على وسائل التواصل الاجتماعي",
+    "B": "جنسية العميل فقط",
+    "C": "معرفة العميل ووضعه المالي وأهدافه الاستثمارية",
+    "D": "مستهدفات المبيعات لدى المؤسسة"
+   },
+   "explanation": "يراعي تقييم الملاءمة معرفة العميل ووضعه المالي ومدة نشاطه في الأسواق ذات الصلة وحجم العملية وطبيعتها وأهدافه الاستثمارية."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-07-036",
+  "exam": "CME-1B",
+  "chapter": 7,
+  "topic": "7.4 Suitability",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "CMI Regulations Art.43",
+  "answer": "A",
+  "en": {
+   "stem": "A client insists on a trade the firm's suitability report says is unsuitable. What may the firm do?",
+   "options": {
+    "A": "Execute it after obtaining the client's acknowledgement, recorded in the suitability report and kept on file",
+    "B": "Execute it without any record",
+    "C": "Refuse in all cases",
+    "D": "Ask the Authority for approval"
+   },
+   "explanation": "The firm may execute an unsuitable transaction if the client insists, provided it obtains the client's acknowledgement, records this in the suitability report and keeps the acknowledgement."
+  },
+  "ar": {
+   "stem": "أصر عميل على صفقة يشير تقرير الملاءمة إلى أنها غير ملائمة له. ماذا يجوز للمؤسسة أن تفعل؟",
+   "options": {
+    "A": "تنفيذها بعد الحصول على إقرار من العميل، مع تسجيل ذلك في تقرير الملاءمة والاحتفاظ بالإقرار",
+    "B": "تنفيذها دون أي توثيق",
+    "C": "الرفض في جميع الأحوال",
+    "D": "طلب موافقة الهيئة"
+   },
+   "explanation": "يجوز للمؤسسة تنفيذ عملية غير ملائمة إذا أصر العميل، بشرط الحصول على إقراره وتسجيل ذلك في تقرير الملاءمة والاحتفاظ بالإقرار."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-07-037",
+  "exam": "CME-1B",
+  "chapter": 7,
+  "topic": "7.4 Client borrowing and margin",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "CMI Regulations Art.44",
+  "answer": "D",
+  "en": {
+   "stem": "When may a firm lend money to a client to buy securities?",
+   "options": {
+    "A": "Only for institutional clients",
+    "B": "Never",
+    "C": "Whenever the client asks",
+    "D": "When specifically agreed, the client consents in writing, and the firm has recorded an assessment showing the amount and terms are suitable"
+   },
+   "explanation": "Lending or extending credit is allowed only if specifically agreed, the client gives written consent, and the firm has made and recorded an assessment of the client's financial standing and is satisfied the amount and arrangements are suitable."
+  },
+  "ar": {
+   "stem": "متى يجوز للمؤسسة إقراض العميل لشراء أوراق مالية؟",
+   "options": {
+    "A": "للعملاء المؤسسيين فقط",
+    "B": "لا يجوز أبدًا",
+    "C": "متى طلب العميل ذلك",
+    "D": "عند الاتفاق صراحة وموافقة العميل كتابيًا وتوثيق المؤسسة تقييمًا يبين ملاءمة المبلغ والشروط"
+   },
+   "explanation": "لا يجوز الإقراض أو منح الائتمان إلا عند الاتفاق صراحة، وموافقة العميل كتابيًا، وإجراء المؤسسة تقييمًا موثقًا لوضعه المالي واقتناعها بملاءمة المبلغ والترتيبات."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-07-038",
+  "exam": "CME-1B",
+  "chapter": 7,
+  "topic": "7.4 Client borrowing and margin",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "CMI Regulations Art.45",
+  "answer": "A",
+  "en": {
+   "stem": "Where must the arrangements for margin transactions be set out?",
+   "options": {
+    "A": "In the client's terms of business",
+    "B": "Only in a verbal agreement",
+    "C": "In the Exchange's rulebook",
+    "D": "In the firm's annual report"
+   },
+   "explanation": "Margin transactions are allowed only if specifically agreed in the terms of business, which must state when margin may be required, in what form, and the firm's recourse if the client does not pay."
+  },
+  "ar": {
+   "stem": "أين يجب تحديد ترتيبات صفقات الهامش؟",
+   "options": {
+    "A": "في شروط التعامل مع العميل",
+    "B": "في اتفاق شفهي فقط",
+    "C": "في قواعد السوق",
+    "D": "في التقرير السنوي للمؤسسة"
+   },
+   "explanation": "لا تُنفذ صفقات الهامش إلا إذا اتُفق عليها صراحة في شروط التعامل، التي يجب أن تحدد متى يُطلب الهامش وشكله وحقوق المؤسسة إذا لم يدفع العميل."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-07-039",
+  "exam": "CME-1B",
+  "chapter": 7,
+  "topic": "7.4 Client borrowing and margin",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "CMI Regulations Art.45",
+  "answer": "D",
+  "en": {
+   "stem": "After a client fails to meet a margin call, when may the firm close out the position?",
+   "options": {
+    "A": "Immediately",
+    "B": "After 2 days",
+    "C": "After 30 days",
+    "D": "After 5 days"
+   },
+   "explanation": "The firm is entitled to close out the position in any event after five days from the client's failure to pay."
+  },
+  "ar": {
+   "stem": "بعد إخفاق العميل في الوفاء بطلب الهامش، متى يجوز للمؤسسة تصفية المركز؟",
+   "options": {
+    "A": "فورًا",
+    "B": "بعد يومين",
+    "C": "بعد 30 يومًا",
+    "D": "بعد 5 أيام"
+   },
+   "explanation": "يحق للمؤسسة تصفية المركز في جميع الأحوال بعد خمسة أيام من إخفاق العميل في الدفع."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-07-040",
+  "exam": "CME-1B",
+  "chapter": 7,
+  "topic": "7.4 Client borrowing and margin",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "CMI Regulations Art.45",
+  "answer": "B",
+  "en": {
+   "stem": "For margin trades in listed shares, what is the minimum margin as a share of the current value of each position?",
+   "options": {
+    "A": "50%",
+    "B": "25%",
+    "C": "20%",
+    "D": "10%"
+   },
+   "explanation": "The firm monitors margin daily and makes sure it is not less than 25% of the current value of each position."
+  },
+  "ar": {
+   "stem": "في صفقات الهامش على الأسهم المدرجة، ما الحد الأدنى للهامش كنسبة من القيمة الحالية لكل مركز؟",
+   "options": {
+    "A": "50%",
+    "B": "25%",
+    "C": "20%",
+    "D": "10%"
+   },
+   "explanation": "تراقب المؤسسة الهامش يوميًا وتتأكد من ألا يقل عن 25% من القيمة الحالية لكل مركز."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-07-041",
+  "exam": "CME-1B",
+  "chapter": 7,
+  "topic": "7.4 Client borrowing and margin",
+  "difficulty": 3,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "CMI Regulations Art.45",
+  "answer": "A",
+  "en": {
+   "stem": "A client's margin position in listed shares is now worth SAR 400,000. What is the minimum margin the client must keep?",
+   "options": {
+    "A": "SAR 100,000",
+    "B": "SAR 80,000",
+    "C": "SAR 200,000",
+    "D": "SAR 40,000"
+   },
+   "explanation": "Margin must be at least 25% of the current value of the position. 25% of SAR 400,000 is SAR 100,000."
+  },
+  "ar": {
+   "stem": "أصبحت قيمة مركز هامش لعميل في أسهم مدرجة 400,000 ريال. ما الحد الأدنى للهامش الذي يجب أن يحتفظ به العميل؟",
+   "options": {
+    "A": "100,000 ريال",
+    "B": "80,000 ريال",
+    "C": "200,000 ريال",
+    "D": "40,000 ريال"
+   },
+   "explanation": "يجب ألا يقل الهامش عن 25% من القيمة الحالية للمركز، و25% من 400,000 ريال تساوي 100,000 ريال."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-07-042",
+  "exam": "CME-1B",
+  "chapter": 7,
+  "topic": "7.4 Client borrowing and margin",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "CMI Regulations Art.45",
+  "answer": "B",
+  "en": {
+   "stem": "In what form can margin be provided?",
+   "options": {
+    "A": "Only cash",
+    "B": "Cash, fully paid securities or other acceptable collateral",
+    "C": "Only government bonds",
+    "D": "A personal cheque post-dated by 30 days"
+   },
+   "explanation": "Margin must be in the form of cash, fully paid securities positions or other acceptable collateral."
+  },
+  "ar": {
+   "stem": "ما الأشكال التي يجوز تقديم الهامش بها؟",
+   "options": {
+    "A": "النقد فقط",
+    "B": "النقد أو الأوراق المالية المدفوعة بالكامل أو ضمانات أخرى مقبولة",
+    "C": "السندات الحكومية فقط",
+    "D": "شيك شخصي مؤجل 30 يومًا"
+   },
+   "explanation": "يجب أن يكون الهامش نقدًا أو مراكز أوراق مالية مدفوعة بالكامل أو ضمانات أخرى مقبولة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-07-043",
+  "exam": "CME-1B",
+  "chapter": 7,
+  "topic": "7.4 Client borrowing and margin",
+  "difficulty": 3,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "CMI Regulations Art.45",
+  "answer": "D",
+  "en": {
+   "stem": "A firm wants to give a client credit for more than five days to cover margin payments. What is required?",
+   "options": {
+    "A": "Nothing, it is never allowed",
+    "B": "Approval from the Exchange",
+    "C": "A guarantee from the client's employer",
+    "D": "Appropriate credit assessments and the client's approval"
+   },
+   "explanation": "Secured or unsecured credit for more than five days to cover margin payments is allowed if the appropriate credit assessments are done and the client's approval is obtained."
+  },
+  "ar": {
+   "stem": "ترغب مؤسسة في منح عميل ائتمانًا لأكثر من خمسة أيام لتغطية مدفوعات الهامش. ما المطلوب؟",
+   "options": {
+    "A": "لا شيء، فهو غير مسموح أبدًا",
+    "B": "موافقة السوق",
+    "C": "ضمان من جهة عمل العميل",
+    "D": "إجراء تقييمات ائتمانية مناسبة والحصول على موافقة العميل"
+   },
+   "explanation": "يجوز منح ائتمان مضمون أو غير مضمون لأكثر من خمسة أيام لتغطية مدفوعات الهامش، بشرط إجراء التقييمات الائتمانية المناسبة والحصول على موافقة العميل."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-07-101",
+  "exam": "CME-1B",
+  "chapter": 7,
+  "topic": "7.1 Registrable functions",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 7.1.1",
+  "answer": "C",
+  "en": {
+   "stem": "Which of the following is listed as a registrable function in a Capital Market Institution?",
+   "options": {
+    "A": "A shareholder with no management role",
+    "B": "An external IT contractor",
+    "C": "A member of the board of directors or a partner",
+    "D": "The firm's office receptionist"
+   },
+   "explanation": "Board members and partners appear on the list of registrable functions, alongside the CEO, CFO, relevant senior executives, the compliance officer, the MLRO and client-facing securities staff. Passive shareholders and support staff are not on the list."
+  },
+  "ar": {
+   "stem": "أيٌّ مما يلي مدرج ضمن الوظائف واجبة التسجيل في مؤسسة السوق المالية؟",
+   "options": {
+    "A": "مساهم ليس له أي دور إداري",
+    "B": "متعاقد خارجي لتقنية المعلومات",
+    "C": "عضو مجلس الإدارة أو الشريك",
+    "D": "موظف الاستقبال في مكتب المؤسسة"
+   },
+   "explanation": "عضو مجلس الإدارة أو الشريك من الوظائف واجبة التسجيل، إلى جانب الرئيس التنفيذي والمدير المالي وكبار التنفيذيين ذوي الصلة ومسؤول المطابقة والالتزام ومسؤول التبليغ عن غسل الأموال والموظفين الذين يقدمون أعمال الأوراق المالية للعملاء. أما المساهم غير المشارك في الإدارة وموظفو الدعم فليسوا ضمن القائمة."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-07-102",
+  "exam": "CME-1B",
+  "chapter": 7,
+  "topic": "7.1 Registrable functions",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 7.1.1",
+  "answer": "B",
+  "en": {
+   "stem": "Which role, responsible for reporting suspected money laundering, is a registrable function?",
+   "options": {
+    "A": "Head of facilities management",
+    "B": "Money laundering reporting officer (MLRO)",
+    "C": "Marketing coordinator",
+    "D": "Head of human resources"
+   },
+   "explanation": "The money laundering reporting officer (MLRO) is one of the registrable functions, so the role must be performed by a registered person. HR, facilities and marketing roles are not on the list."
+  },
+  "ar": {
+   "stem": "أي وظيفة، مسؤولة عن التبليغ عن الاشتباه في غسل الأموال، تُعد من الوظائف واجبة التسجيل؟",
+   "options": {
+    "A": "مدير إدارة المرافق",
+    "B": "مسؤول التبليغ عن غسل الأموال",
+    "C": "منسق التسويق",
+    "D": "مدير الموارد البشرية"
+   },
+   "explanation": "مسؤول التبليغ عن غسل الأموال من الوظائف واجبة التسجيل، لذا يجب أن يشغله شخص مسجل. أما وظائف الموارد البشرية والمرافق والتسويق فليست ضمن القائمة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-07-103",
+  "exam": "CME-1B",
+  "chapter": 7,
+  "topic": "7.1 Registrable functions",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 7.1.1",
+  "answer": "A",
+  "en": {
+   "stem": "When does a senior executive of a Capital Market Institution perform a registrable function?",
+   "options": {
+    "A": "When their role is directly related to securities business",
+    "B": "When they have worked at the firm for over five years",
+    "C": "When their salary exceeds a set threshold",
+    "D": "When they hold shares in the firm"
+   },
+   "explanation": "The list of registrable functions covers senior executives who are directly related to securities business. Pay, length of service or share ownership do not decide whether the role is registrable."
+  },
+  "ar": {
+   "stem": "متى يؤدي أحد كبار التنفيذيين في مؤسسة السوق المالية وظيفة واجبة التسجيل؟",
+   "options": {
+    "A": "عندما يكون دوره مرتبطًا مباشرة بأعمال الأوراق المالية",
+    "B": "عندما يكون قد عمل في المؤسسة أكثر من خمس سنوات",
+    "C": "عندما يتجاوز راتبه حدًا معينًا",
+    "D": "عندما يملك أسهمًا في المؤسسة"
+   },
+   "explanation": "تشمل الوظائف واجبة التسجيل كبار التنفيذيين المرتبطين مباشرة بأعمال الأوراق المالية، ولا يحدد الراتب أو مدة الخدمة أو تملك الأسهم ما إذا كانت الوظيفة واجبة التسجيل."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-07-104",
+  "exam": "CME-1B",
+  "chapter": 7,
+  "topic": "7.1 Registrable functions",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 7.1.1",
+  "answer": "C",
+  "en": {
+   "stem": "Why are certain roles in a Capital Market Institution made registrable functions?",
+   "options": {
+    "A": "Company law requires every job to be registered",
+    "B": "They are the highest-paid roles in the firm",
+    "C": "They matter most for the stability of the financial system and trust in it",
+    "D": "They involve managing the firm's office premises"
+   },
+   "explanation": "Registrable functions are those with higher importance for the stability of the financial system and for maintaining trust in it, which is why they must be performed by registered persons."
+  },
+  "ar": {
+   "stem": "لماذا تُصنَّف بعض الأدوار في مؤسسة السوق المالية وظائف واجبة التسجيل؟",
+   "options": {
+    "A": "لأن نظام الشركات يشترط تسجيل كل وظيفة",
+    "B": "لأنها الوظائف الأعلى أجرًا في المؤسسة",
+    "C": "لأنها الأكثر أهمية لاستقرار النظام المالي والثقة فيه",
+    "D": "لأنها تتعلق بإدارة مقر المؤسسة"
+   },
+   "explanation": "الوظائف واجبة التسجيل هي الوظائف ذات الأهمية الأكبر لاستقرار النظام المالي والمحافظة على الثقة فيه، ولهذا يجب أن يؤديها أشخاص مسجلون."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-07-105",
+  "exam": "CME-1B",
+  "chapter": 7,
+  "topic": "7.1 Registrable functions",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 7.1.1",
+  "answer": "D",
+  "en": {
+   "stem": "Which job title is a registrable function?",
+   "options": {
+    "A": "Internal events coordinator",
+    "B": "Call centre agent",
+    "C": "Head of procurement",
+    "D": "Chief finance officer (CFO)"
+   },
+   "explanation": "The chief finance officer (finance manager) is on the list of registrable functions. Procurement, events and call centre roles are support functions and are not listed."
+  },
+  "ar": {
+   "stem": "أي من المسميات الوظيفية التالية يُعد وظيفة واجبة التسجيل؟",
+   "options": {
+    "A": "منسق الفعاليات الداخلية",
+    "B": "موظف مركز الاتصال",
+    "C": "مدير المشتريات",
+    "D": "المدير المالي"
+   },
+   "explanation": "المدير المالي من الوظائف واجبة التسجيل، أما وظائف المشتريات والفعاليات ومركز الاتصال فهي وظائف مساندة وليست ضمن القائمة."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-07-106",
+  "exam": "CME-1B",
+  "chapter": 7,
+  "topic": "7.1 Registrable functions",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 7.1.1",
+  "answer": "B",
+  "en": {
+   "stem": "Which pair of roles are BOTH registrable functions?",
+   "options": {
+    "A": "Chief executive officer and office driver",
+    "B": "Chief executive officer and compliance officer",
+    "C": "Compliance officer and IT help-desk technician",
+    "D": "Receptionist and MLRO"
+   },
+   "explanation": "The CEO (or managing board member) and the compliance officer are both registrable functions. Drivers, help-desk technicians and receptionists are not, so every other pair includes a non-registrable role."
+  },
+  "ar": {
+   "stem": "أي زوج من الأدوار التالية يُعد كلاهما من الوظائف واجبة التسجيل؟",
+   "options": {
+    "A": "الرئيس التنفيذي وسائق المكتب",
+    "B": "الرئيس التنفيذي ومسؤول المطابقة والالتزام",
+    "C": "مسؤول المطابقة والالتزام وفني الدعم التقني",
+    "D": "موظف الاستقبال ومسؤول التبليغ عن غسل الأموال"
+   },
+   "explanation": "الرئيس التنفيذي (أو العضو المنتدب) ومسؤول المطابقة والالتزام كلاهما من الوظائف واجبة التسجيل، أما السائق وفني الدعم وموظف الاستقبال فليسوا كذلك، لذا تتضمن الأزواج الأخرى دورًا غير واجب التسجيل."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-07-107",
+  "exam": "CME-1B",
+  "chapter": 7,
+  "topic": "7.1 Registrable functions",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 7.1.2",
+  "answer": "D",
+  "en": {
+   "stem": "As a general rule, may one registered person perform more than one registrable function?",
+   "options": {
+    "A": "Only if the person is also a board member",
+    "B": "Yes, with no limits of any kind",
+    "C": "No, each person may hold only one",
+    "D": "Yes, but with limits that prevent conflicts of interest"
+   },
+   "explanation": "A person may generally perform more than one registrable function, but there are limits to avoid conflicts of interest. For example, the CEO, finance manager and compliance officer must be separate people unless the Authority approves otherwise."
+  },
+  "ar": {
+   "stem": "كقاعدة عامة، هل يجوز لشخص مسجل واحد أداء أكثر من وظيفة واجبة التسجيل؟",
+   "options": {
+    "A": "فقط إذا كان الشخص عضوًا في مجلس الإدارة أيضًا",
+    "B": "نعم، دون أي قيود",
+    "C": "لا، يشغل كل شخص وظيفة واحدة فقط",
+    "D": "نعم، مع قيود تمنع تعارض المصالح"
+   },
+   "explanation": "يجوز عمومًا للشخص أداء أكثر من وظيفة واجبة التسجيل، لكن توجد قيود لتجنب تعارض المصالح؛ فمثلًا يجب أن يكون الرئيس التنفيذي والمدير المالي ومسؤول المطابقة أشخاصًا مختلفين ما لم توافق الهيئة على غير ذلك."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-07-108",
+  "exam": "CME-1B",
+  "chapter": 7,
+  "topic": "7.1 Registrable functions",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 7.1.2",
+  "answer": "D",
+  "en": {
+   "stem": "A firm plans for its CEO to also act as its compliance officer, without any approval from the Authority. Is this allowed?",
+   "options": {
+    "A": "Yes, as long as the CEO is registered",
+    "B": "Yes, if the firm has fewer than ten staff",
+    "C": "Yes, for up to twelve months",
+    "D": "No, the CEO, finance manager and compliance officer must be separate people"
+   },
+   "explanation": "Unless the Authority approves otherwise, the CEO, the finance manager and the compliance officer must at all times be different people. Combining the CEO and compliance roles without approval breaches this rule."
+  },
+  "ar": {
+   "stem": "تخطط مؤسسة لأن يتولى رئيسها التنفيذي أيضًا مهام مسؤول المطابقة والالتزام دون أي موافقة من الهيئة. هل يجوز ذلك؟",
+   "options": {
+    "A": "نعم، ما دام الرئيس التنفيذي مسجلًا",
+    "B": "نعم، إذا كان عدد موظفي المؤسسة أقل من عشرة",
+    "C": "نعم، لمدة أقصاها اثنا عشر شهرًا",
+    "D": "لا، يجب أن يكون الرئيس التنفيذي والمدير المالي ومسؤول المطابقة أشخاصًا مختلفين"
+   },
+   "explanation": "ما لم توافق الهيئة على غير ذلك، يجب أن يكون الرئيس التنفيذي والمدير المالي ومسؤول المطابقة والالتزام أشخاصًا مختلفين في جميع الأوقات، والجمع بين دور الرئيس التنفيذي والمطابقة دون موافقة يخالف هذه القاعدة."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-07-109",
+  "exam": "CME-1B",
+  "chapter": 7,
+  "topic": "7.1 Registrable functions",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 7.1.2",
+  "answer": "C",
+  "en": {
+   "stem": "Who may approve an exception allowing the CEO, finance manager and compliance officer roles to be held by fewer than three people?",
+   "options": {
+    "A": "The firm's general assembly",
+    "B": "The Exchange",
+    "C": "The Authority",
+    "D": "The firm's external auditor"
+   },
+   "explanation": "The separation rule applies 'unless otherwise approved by the Authority', so only the Capital Market Authority can allow these roles to be combined."
+  },
+  "ar": {
+   "stem": "من الجهة التي يجوز لها الموافقة على استثناء يسمح بأن يشغل أدوار الرئيس التنفيذي والمدير المالي ومسؤول المطابقة أقل من ثلاثة أشخاص؟",
+   "options": {
+    "A": "الجمعية العامة للمؤسسة",
+    "B": "السوق",
+    "C": "الهيئة",
+    "D": "المراجع الخارجي للمؤسسة"
+   },
+   "explanation": "تنطبق قاعدة الفصل بين هذه الأدوار \"ما لم توافق الهيئة على غير ذلك\"، لذا فإن هيئة السوق المالية وحدها هي التي يمكنها السماح بالجمع بينها."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-07-110",
+  "exam": "CME-1B",
+  "chapter": 7,
+  "topic": "7.1 Registrable functions",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 7.1.2",
+  "answer": "D",
+  "en": {
+   "stem": "A firm has a registered CEO, finance manager and compliance officer, but no one has been named as MLRO. Which requirement is it failing?",
+   "options": {
+    "A": "None, because an MLRO is optional for small firms",
+    "B": "It must have at least two compliance officers",
+    "C": "It must have a registered sales representative at all times",
+    "D": "It must have an MLRO at all times as one of its four minimum roles"
+   },
+   "explanation": "A Capital Market Institution must at all times have at least a CEO or managing director, a finance manager, a compliance officer and an MLRO. Missing the MLRO breaches this minimum."
+  },
+  "ar": {
+   "stem": "لدى مؤسسة رئيس تنفيذي ومدير مالي ومسؤول مطابقة مسجلون، لكن لم يُسمَّ أحد مسؤولًا للتبليغ عن غسل الأموال. أي متطلب تخالفه المؤسسة؟",
+   "options": {
+    "A": "لا شيء، لأن مسؤول التبليغ اختياري للمؤسسات الصغيرة",
+    "B": "يجب أن يكون لديها مسؤولا مطابقة على الأقل",
+    "C": "يجب أن يكون لديها مندوب مبيعات مسجل في جميع الأوقات",
+    "D": "يجب أن يكون لديها في جميع الأوقات مسؤول تبليغ عن غسل الأموال بوصفه أحد الأدوار الأربعة الدنيا"
+   },
+   "explanation": "يجب أن يكون لدى مؤسسة السوق المالية في جميع الأوقات على الأقل رئيس تنفيذي أو عضو منتدب، ومدير مالي، ومسؤول مطابقة والتزام، ومسؤول تبليغ عن غسل الأموال، وغياب الأخير يخالف هذا الحد الأدنى."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-07-111",
+  "exam": "CME-1B",
+  "chapter": 7,
+  "topic": "7.1 Registrable functions",
+  "difficulty": 3,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 7.1.2",
+  "answer": "C",
+  "en": {
+   "stem": "A Capital Market Institution licensed for dealing and custody wants to outsource its compliance officer function to a law firm. Which statement is correct?",
+   "options": {
+    "A": "Any Capital Market Institution may outsource the role to a law firm",
+    "B": "It is allowed if the firm's clients consent in writing",
+    "C": "The outsourcing option is only for firms limited to managing, arranging and advising",
+    "D": "It is allowed as long as the law firm is licensed"
+   },
+   "explanation": "Only Capital Market Institutions whose activity is limited to managing investments, arranging and advising are partly exempt and may delegate the CFO, compliance officer or MLRO function to an external party. A firm that deals and holds custody does not qualify."
+  },
+  "ar": {
+   "stem": "ترغب مؤسسة سوق مالية مرخص لها في التعامل والحفظ في إسناد وظيفة مسؤول المطابقة والالتزام إلى مكتب محاماة. أي العبارات التالية صحيحة؟",
+   "options": {
+    "A": "يجوز لأي مؤسسة سوق مالية إسناد الدور إلى مكتب محاماة",
+    "B": "يجوز ذلك إذا وافق عملاء المؤسسة كتابيًا",
+    "C": "خيار الإسناد متاح فقط للمؤسسات التي يقتصر نشاطها على الإدارة والترتيب والمشورة",
+    "D": "يجوز ذلك ما دام مكتب المحاماة مرخصًا"
+   },
+   "explanation": "المؤسسات التي يقتصر نشاطها على إدارة الاستثمارات والترتيب والمشورة هي وحدها المعفاة جزئيًا، ويجوز لها إسناد وظيفة المدير المالي أو مسؤول المطابقة أو مسؤول التبليغ عن غسل الأموال إلى طرف خارجي، ولا تستفيد من ذلك مؤسسة تمارس التعامل والحفظ."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-07-112",
+  "exam": "CME-1B",
+  "chapter": 7,
+  "topic": "7.1 Registrable functions",
+  "difficulty": 3,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 7.1.2",
+  "answer": "B",
+  "en": {
+   "stem": "An arranging firm proposes to use a law firm as its outsourced finance officer (CFO). Is this acceptable?",
+   "options": {
+    "A": "Yes, if one of the law firm's partners is registered",
+    "B": "No, an outsourced finance officer must be a SOCPA-licensed certified accounting firm",
+    "C": "Yes, but only for the firm's first year",
+    "D": "Yes, a law firm may take any outsourced registrable function"
+   },
+   "explanation": "Law firms may take on the compliance officer or MLRO function, but the external party performing the finance officer function must be a certified accounting firm licensed by the Saudi Organization for Certified Public Accountants (SOCPA)."
+  },
+  "ar": {
+   "stem": "تقترح مؤسسة تمارس نشاط الترتيب الاستعانة بمكتب محاماة ليتولى وظيفة المدير المالي لديها. هل هذا مقبول؟",
+   "options": {
+    "A": "نعم، إذا كان أحد شركاء مكتب المحاماة مسجلًا",
+    "B": "لا، يجب أن يكون المدير المالي الخارجي مكتب محاسبة قانونية مرخصًا من الهيئة السعودية للمراجعين والمحاسبين",
+    "C": "نعم، ولكن للسنة الأولى للمؤسسة فقط",
+    "D": "نعم، يجوز لمكتب المحاماة تولي أي وظيفة واجبة التسجيل مسندة"
+   },
+   "explanation": "يجوز لمكاتب المحاماة تولي وظيفة مسؤول المطابقة أو مسؤول التبليغ عن غسل الأموال، أما الطرف الخارجي الذي يتولى وظيفة المدير المالي فيجب أن يكون مكتب محاسبة قانونية مرخصًا من الهيئة السعودية للمراجعين والمحاسبين."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-07-113",
+  "exam": "CME-1B",
+  "chapter": 7,
+  "topic": "7.1 Registrable functions",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 7.1.2",
+  "answer": "C",
+  "en": {
+   "stem": "When a certified accounting firm takes on the outsourced compliance officer and MLRO role for an advisory firm, how is the role filled?",
+   "options": {
+    "A": "All the accounting firm's staff share the role",
+    "B": "The accounting firm's founder must join the client firm's board",
+    "C": "The accounting firm appoints one of its staff to the role",
+    "D": "The Authority assigns one of its own employees"
+   },
+   "explanation": "The external Capital Market Institution, accounting firm or law firm is authorised to appoint one of its staff as the compliance officer responsible for reporting money laundering and terrorism financing to the Capital Market Institution."
+  },
+  "ar": {
+   "stem": "عندما يتولى مكتب محاسبة قانونية وظيفة مسؤول المطابقة والتبليغ عن غسل الأموال لمؤسسة تقدم المشورة، كيف تُشغل هذه الوظيفة؟",
+   "options": {
+    "A": "يتقاسم جميع موظفي مكتب المحاسبة هذا الدور",
+    "B": "يجب أن ينضم مؤسس مكتب المحاسبة إلى مجلس إدارة المؤسسة",
+    "C": "يعيّن مكتب المحاسبة أحد موظفيه لهذا الدور",
+    "D": "تعيّن الهيئة أحد موظفيها"
+   },
+   "explanation": "يُخوَّل الطرف الخارجي، سواء كان مؤسسة سوق مالية أو مكتب محاسبة قانونية أو مكتب محاماة، بتعيين أحد موظفيه مسؤولًا للمطابقة ومسؤولًا عن التبليغ عن غسل الأموال وتمويل الإرهاب لدى مؤسسة السوق المالية."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-07-114",
+  "exam": "CME-1B",
+  "chapter": 7,
+  "topic": "7.1 Registrable functions",
+  "difficulty": 3,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 7.1.2",
+  "answer": "A",
+  "en": {
+   "stem": "A firm's MLRO leaves. The firm makes no effort to find a replacement and does not tell the Authority who is covering the role. Which statement is correct?",
+   "options": {
+    "A": "The firm loses the protection given to firms that seek a substitute and notify the Authority",
+    "B": "The firm is automatically protected for six months",
+    "C": "The Authority never acts on temporary gaps in registrable functions",
+    "D": "Only the departed MLRO can be held responsible"
+   },
+   "explanation": "The Authority will not take action over a temporary gap only as long as the firm actively seeks a suitable substitute and notifies the Authority which registered person is temporarily responsible. A firm that does neither is exposed to action."
+  },
+  "ar": {
+   "stem": "غادر مسؤول التبليغ عن غسل الأموال مؤسسةً ما، ولم تبذل المؤسسة أي جهد لإيجاد بديل ولم تبلغ الهيئة بمن يتولى الدور. أي العبارات التالية صحيحة؟",
+   "options": {
+    "A": "تفقد المؤسسة الحماية الممنوحة للمؤسسات التي تسعى لإيجاد بديل وتبلغ الهيئة",
+    "B": "تتمتع المؤسسة تلقائيًا بحماية لمدة ستة أشهر",
+    "C": "لا تتخذ الهيئة أي إجراء أبدًا بشأن الشغور المؤقت في الوظائف واجبة التسجيل",
+    "D": "لا يُسأل إلا مسؤول التبليغ الذي غادر"
+   },
+   "explanation": "لا تتخذ الهيئة إجراءً بشأن الشغور المؤقت إلا ما دامت المؤسسة تسعى جديًا لإيجاد بديل مناسب وتبلغ الهيئة بالشخص المسجل الذي يتولى المسؤولية مؤقتًا، والمؤسسة التي لا تفعل أيًا من ذلك تعرض نفسها للإجراءات."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-07-115",
+  "exam": "CME-1B",
+  "chapter": 7,
+  "topic": "7.2 Client classification",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 7.2.1",
+  "answer": "C",
+  "en": {
+   "stem": "Which of these is NOT one of the client categories a Capital Market Institution must use?",
+   "options": {
+    "A": "Qualified client",
+    "B": "Retail client",
+    "C": "Professional client",
+    "D": "Institutional client"
+   },
+   "explanation": "Every client must be classified as a retail, qualified or institutional client. 'Professional client' is not one of the categories used in the Capital Market Institutions Regulations."
+  },
+  "ar": {
+   "stem": "أيٌّ مما يلي ليس من فئات العملاء التي يجب على مؤسسة السوق المالية استخدامها؟",
+   "options": {
+    "A": "عميل مؤهل",
+    "B": "عميل تجزئة",
+    "C": "عميل محترف",
+    "D": "عميل مؤسسي"
+   },
+   "explanation": "يجب تصنيف كل عميل إما عميل تجزئة أو عميلًا مؤهلًا أو عميلًا مؤسسيًا، و\"العميل المحترف\" ليس من الفئات المستخدمة في لائحة مؤسسات السوق المالية."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-07-116",
+  "exam": "CME-1B",
+  "chapter": 7,
+  "topic": "7.2 Client classification",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 7.2.1",
+  "answer": "A",
+  "en": {
+   "stem": "Once a client has been classified, where must the classification be noted?",
+   "options": {
+    "A": "On the customer's record",
+    "B": "Only in the firm's annual report",
+    "C": "On the Exchange's website",
+    "D": "Only on the client's contract notes"
+   },
+   "explanation": "The client's classification as retail, qualified or institutional must be noted on the customer's record."
+  },
+  "ar": {
+   "stem": "بعد تصنيف العميل، أين يجب تدوين هذا التصنيف؟",
+   "options": {
+    "A": "في سجل العميل",
+    "B": "في التقرير السنوي للمؤسسة فقط",
+    "C": "على الموقع الإلكتروني للسوق",
+    "D": "في إشعارات التنفيذ الخاصة بالعميل فقط"
+   },
+   "explanation": "يجب تدوين تصنيف العميل، سواء كان عميل تجزئة أو مؤهلًا أو مؤسسيًا، في سجل العميل."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-07-117",
+  "exam": "CME-1B",
+  "chapter": 7,
+  "topic": "7.2 Client acceptance and wire transfers",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 7.2.2",
+  "answer": "A",
+  "en": {
+   "stem": "A Capital Market Institution must not enter into or continue a correspondent relationship with which of these?",
+   "options": {
+    "A": "A shell bank, or an institution that lets shell banks use its accounts",
+    "B": "A licensed bank in the Kingdom",
+    "C": "An institutional client",
+    "D": "A foreign broker regulated in its home country"
+   },
+   "explanation": "A Capital Market Institution will not enter into, or continue, a correspondent relationship with a shell bank or with an institution that permits its accounts to be used by shell banks."
+  },
+  "ar": {
+   "stem": "مع أيٍّ مما يلي يُحظر على مؤسسة السوق المالية الدخول في علاقة مراسلة أو الاستمرار فيها؟",
+   "options": {
+    "A": "بنك صوري، أو مؤسسة تسمح للبنوك الصورية باستخدام حساباتها",
+    "B": "بنك مرخص في المملكة",
+    "C": "عميل مؤسسي",
+    "D": "وسيط أجنبي خاضع للرقابة في بلده"
+   },
+   "explanation": "لا يجوز لمؤسسة السوق المالية الدخول في علاقة مراسلة أو الاستمرار فيها مع بنك صوري أو مع مؤسسة تسمح باستخدام حساباتها من قبل بنوك صورية."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-07-118",
+  "exam": "CME-1B",
+  "chapter": 7,
+  "topic": "7.2 Client acceptance and wire transfers",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 7.2.2",
+  "answer": "C",
+  "en": {
+   "stem": "Before entering into a cross-border correspondent relationship, what must a Capital Market Institution do?",
+   "options": {
+    "A": "Obtain written consent from each of its clients",
+    "B": "Obtain the Exchange's approval for the relationship",
+    "C": "Apply risk-mitigating measures and check the correspondent does not let shell banks use its account",
+    "D": "Deposit collateral with the correspondent bank"
+   },
+   "explanation": "Appropriate risk-mitigating measures must be applied before a cross-border correspondent relationship begins, and the institution must satisfy itself that the correspondent does not permit its account to be used by a shell bank."
+  },
+  "ar": {
+   "stem": "ما الذي يجب على مؤسسة السوق المالية فعله قبل الدخول في علاقة مراسلة عابرة للحدود؟",
+   "options": {
+    "A": "الحصول على موافقة كتابية من كل عميل من عملائها",
+    "B": "الحصول على موافقة السوق على العلاقة",
+    "C": "تطبيق تدابير مناسبة للحد من المخاطر والتحقق من أن المراسل لا يسمح للبنوك الصورية باستخدام حسابه",
+    "D": "إيداع ضمانات لدى البنك المراسل"
+   },
+   "explanation": "يجب تطبيق تدابير مناسبة للحد من المخاطر قبل بدء علاقة المراسلة العابرة للحدود، وأن تتحقق المؤسسة من أن المراسل لا يسمح باستخدام حسابه من قبل بنك صوري."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-07-119",
+  "exam": "CME-1B",
+  "chapter": 7,
+  "topic": "7.2 Client acceptance and wire transfers",
+  "difficulty": 3,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 7.2.2",
+  "answer": "C",
+  "en": {
+   "stem": "A firm has had a correspondent relationship for years. It now discovers that the correspondent allows a shell bank to use its accounts. What must the firm do?",
+   "options": {
+    "A": "Continue it but monitor it more closely",
+    "B": "Continue it until the contract expires",
+    "C": "Not continue the relationship",
+    "D": "Continue it if the correspondent is licensed"
+   },
+   "explanation": "The ban applies to continuing a relationship as well as starting one: a Capital Market Institution will not continue a correspondent relationship with an institution that permits its accounts to be used by shell banks."
+  },
+  "ar": {
+   "stem": "لدى مؤسسة علاقة مراسلة منذ سنوات، ثم اكتشفت أن المراسل يسمح لبنك صوري باستخدام حساباته. ما الذي يجب على المؤسسة فعله؟",
+   "options": {
+    "A": "الاستمرار فيها مع تشديد المراقبة",
+    "B": "الاستمرار فيها حتى انتهاء العقد",
+    "C": "عدم الاستمرار في العلاقة",
+    "D": "الاستمرار فيها إذا كان المراسل مرخصًا"
+   },
+   "explanation": "يسري الحظر على الاستمرار في العلاقة كما يسري على بدئها، فلا يجوز لمؤسسة السوق المالية الاستمرار في علاقة مراسلة مع مؤسسة تسمح باستخدام حساباتها من قبل بنوك صورية."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-07-120",
+  "exam": "CME-1B",
+  "chapter": 7,
+  "topic": "7.2 Client acceptance and wire transfers",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 7.2.2",
+  "answer": "D",
+  "en": {
+   "stem": "For at least how long must records relating to a wire transfer be kept after the transaction is concluded or the account is closed?",
+   "options": {
+    "A": "3 years",
+    "B": "5 years",
+    "C": "7 years",
+    "D": "10 years"
+   },
+   "explanation": "All records, documents, data and files must be kept for at least ten years after the transaction is concluded or the account is closed."
+  },
+  "ar": {
+   "stem": "ما الحد الأدنى لمدة الاحتفاظ بالسجلات المتعلقة بالحوالة البرقية بعد إتمام العملية أو إغلاق الحساب؟",
+   "options": {
+    "A": "3 سنوات",
+    "B": "5 سنوات",
+    "C": "7 سنوات",
+    "D": "10 سنوات"
+   },
+   "explanation": "يجب الاحتفاظ بجميع السجلات والمستندات والبيانات والملفات مدة لا تقل عن عشر سنوات بعد إتمام العملية أو إغلاق الحساب."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-07-121",
+  "exam": "CME-1B",
+  "chapter": 7,
+  "topic": "7.2 Client acceptance and wire transfers",
+  "difficulty": 3,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 7.2.2",
+  "answer": "D",
+  "en": {
+   "stem": "A client's account, which was used for wire transfers, is closed on 30 June 2025. Until at least which date must the related records be kept?",
+   "options": {
+    "A": "30 June 2028",
+    "B": "30 June 2030",
+    "C": "30 June 2032",
+    "D": "30 June 2035"
+   },
+   "explanation": "Wire transfer records must be kept for at least ten years after the account is closed. Ten years from 30 June 2025 is 30 June 2035."
+  },
+  "ar": {
+   "stem": "أُغلق في 30 يونيو 2025 حساب عميل كان يُستخدم في الحوالات البرقية. حتى أي تاريخ على الأقل يجب الاحتفاظ بالسجلات المتعلقة به؟",
+   "options": {
+    "A": "30 يونيو 2028",
+    "B": "30 يونيو 2030",
+    "C": "30 يونيو 2032",
+    "D": "30 يونيو 2035"
+   },
+   "explanation": "يجب الاحتفاظ بسجلات الحوالات البرقية مدة لا تقل عن عشر سنوات بعد إغلاق الحساب، وعشر سنوات من 30 يونيو 2025 تنتهي في 30 يونيو 2035."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-07-122",
+  "exam": "CME-1B",
+  "chapter": 7,
+  "topic": "7.2 Due diligence",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 7.2.2",
+  "answer": "C",
+  "en": {
+   "stem": "In which situation must a Capital Market Institution carry out due diligence?",
+   "options": {
+    "A": "Only after the client's first year",
+    "B": "Only for transactions above SAR 1 million",
+    "C": "Before opening a new account or starting a new relationship",
+    "D": "Only when the client asks for it"
+   },
+   "explanation": "Due diligence is required before opening a new account or establishing a new business relationship, among other triggers. It is not tied to a monetary threshold or to the client's request."
+  },
+  "ar": {
+   "stem": "في أي الحالات التالية يجب على مؤسسة السوق المالية إجراء العناية الواجبة؟",
+   "options": {
+    "A": "فقط بعد مرور السنة الأولى للعميل",
+    "B": "فقط للعمليات التي تزيد على مليون ريال",
+    "C": "قبل فتح حساب جديد أو إنشاء علاقة جديدة",
+    "D": "فقط عندما يطلب العميل ذلك"
+   },
+   "explanation": "تجب العناية الواجبة قبل فتح حساب جديد أو إنشاء علاقة عمل جديدة، إلى جانب حالات أخرى، ولا ترتبط بحد مالي معين أو بطلب العميل."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-07-123",
+  "exam": "CME-1B",
+  "chapter": 7,
+  "topic": "7.2 Due diligence",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 7.2.2",
+  "answer": "C",
+  "en": {
+   "stem": "A firm suspects money laundering on a very small transaction. Is due diligence required?",
+   "options": {
+    "A": "Only if the Authority instructs the firm",
+    "B": "No, only above a set monetary threshold",
+    "C": "Yes, whenever there is suspicion, regardless of the amount",
+    "D": "Only if the client is not a Saudi national"
+   },
+   "explanation": "Due diligence is required whenever there is a suspicion of money laundering, regardless of the amount involved."
+  },
+  "ar": {
+   "stem": "اشتبهت مؤسسة في وجود غسل أموال في عملية صغيرة جدًا. هل تجب العناية الواجبة؟",
+   "options": {
+    "A": "فقط إذا وجهت الهيئة المؤسسة بذلك",
+    "B": "لا، فقط فوق حد مالي معين",
+    "C": "نعم، كلما وُجد اشتباه بغض النظر عن المبلغ",
+    "D": "فقط إذا كان العميل غير سعودي"
+   },
+   "explanation": "تجب العناية الواجبة كلما وُجد اشتباه في غسل الأموال، بغض النظر عن المبلغ المعني."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-07-124",
+  "exam": "CME-1B",
+  "chapter": 7,
+  "topic": "7.2 Due diligence",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 7.2.2",
+  "answer": "D",
+  "en": {
+   "stem": "A person with no established business relationship asks a firm to carry out several transactions that appear to be linked. When is due diligence required?",
+   "options": {
+    "A": "Never, as long as each transaction is small",
+    "B": "Only after the third transaction",
+    "C": "Only if the person later opens an account",
+    "D": "Before carrying them out, whether single or a series of apparently linked transactions"
+   },
+   "explanation": "Due diligence must be carried out before a transaction for a customer with no established business relationship, whether it is a single transaction or a series of transactions that appear to be linked."
+  },
+  "ar": {
+   "stem": "طلب شخص ليست له علاقة عمل قائمة مع مؤسسة تنفيذ عدة عمليات يبدو أنها مترابطة. متى تجب العناية الواجبة؟",
+   "options": {
+    "A": "لا تجب أبدًا ما دامت كل عملية صغيرة",
+    "B": "فقط بعد العملية الثالثة",
+    "C": "فقط إذا فتح الشخص حسابًا لاحقًا",
+    "D": "قبل تنفيذها، سواء كانت عملية واحدة أو سلسلة عمليات تبدو مترابطة"
+   },
+   "explanation": "يجب إجراء العناية الواجبة قبل تنفيذ أي عملية لعميل ليست له علاقة عمل قائمة، سواء كانت عملية واحدة أو سلسلة عمليات تبدو مترابطة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-07-125",
+  "exam": "CME-1B",
+  "chapter": 7,
+  "topic": "7.2 Due diligence",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 7.2.2",
+  "answer": "B",
+  "en": {
+   "stem": "A firm begins to doubt whether identification data it collected years ago for a long-standing client is accurate. What applies?",
+   "options": {
+    "A": "It can wait until the next three-yearly KYC update",
+    "B": "Due diligence is required because of doubts over previously obtained information",
+    "C": "Nothing, as due diligence applies only when the account is opened",
+    "D": "Due diligence is needed only if the client agrees"
+   },
+   "explanation": "Due diligence is required whenever there are doubts about the veracity or adequacy of previously obtained customer information or identification data."
+  },
+  "ar": {
+   "stem": "بدأت مؤسسة تشك في صحة بيانات الهوية التي جمعتها قبل سنوات لعميل قديم. ما الذي ينطبق؟",
+   "options": {
+    "A": "يمكن الانتظار حتى التحديث الدوري لمعلومات اعرف عميلك كل ثلاث سنوات",
+    "B": "تجب العناية الواجبة بسبب الشك في المعلومات التي سبق الحصول عليها",
+    "C": "لا شيء، لأن العناية الواجبة تنطبق فقط عند فتح الحساب",
+    "D": "تجب العناية الواجبة فقط إذا وافق العميل"
+   },
+   "explanation": "تجب العناية الواجبة كلما وُجدت شكوك حول صحة أو كفاية معلومات العميل أو بيانات الهوية التي سبق الحصول عليها."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-07-126",
+  "exam": "CME-1B",
+  "chapter": 7,
+  "topic": "7.2 Due diligence",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 7.2.2",
+  "answer": "A",
+  "en": {
+   "stem": "Which situation does NOT, by itself, trigger due diligence?",
+   "options": {
+    "A": "A routine order from an established client whose records are up to date, with no suspicion",
+    "B": "Opening a new account for a new client",
+    "C": "A wire transfer for a customer with no established relationship",
+    "D": "A suspicion of money laundering on any transaction"
+   },
+   "explanation": "The listed triggers are new accounts or relationships, transactions and wire transfers for customers with no established relationship, any suspicion of money laundering, and doubts about earlier information. A routine order from an established, up-to-date client with no suspicion is not one of them."
+  },
+  "ar": {
+   "stem": "أي الحالات التالية لا تستلزم بحد ذاتها إجراء العناية الواجبة؟",
+   "options": {
+    "A": "أمر روتيني من عميل قائم سجلاته محدثة دون أي اشتباه",
+    "B": "فتح حساب جديد لعميل جديد",
+    "C": "حوالة برقية لعميل ليست له علاقة قائمة",
+    "D": "اشتباه في غسل الأموال في أي عملية"
+   },
+   "explanation": "الحالات المحددة هي فتح الحسابات أو العلاقات الجديدة، والعمليات والحوالات البرقية لعملاء ليست لهم علاقة قائمة، وأي اشتباه في غسل الأموال، والشك في المعلومات السابقة. والأمر الروتيني من عميل قائم محدث البيانات دون اشتباه ليس منها."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-07-127",
+  "exam": "CME-1B",
+  "chapter": 7,
+  "topic": "7.2 Due diligence",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 7.2.2",
+  "answer": "B",
+  "en": {
+   "stem": "How must a Capital Market Institution verify a customer's identity?",
+   "options": {
+    "A": "Using an unsigned statement written by the customer",
+    "B": "Using reliable, independent source documents, data or information",
+    "C": "Using the customer's social media profiles",
+    "D": "Using only what the customer says verbally"
+   },
+   "explanation": "The minimum CDD measures require the firm to identify the customer and verify their identity using reliable, independent source documents, data or information."
+  },
+  "ar": {
+   "stem": "كيف يجب على مؤسسة السوق المالية التحقق من هوية العميل؟",
+   "options": {
+    "A": "باستخدام إقرار غير موقع كتبه العميل",
+    "B": "باستخدام وثائق أو بيانات أو معلومات موثوقة من مصدر مستقل",
+    "C": "باستخدام حسابات العميل على وسائل التواصل الاجتماعي",
+    "D": "بالاعتماد فقط على ما يقوله العميل شفهيًا"
+   },
+   "explanation": "تشترط تدابير العناية الواجبة الدنيا أن تتعرف المؤسسة على العميل وتتحقق من هويته باستخدام وثائق أو بيانات أو معلومات موثوقة من مصدر مستقل."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-07-128",
+  "exam": "CME-1B",
+  "chapter": 7,
+  "topic": "7.2 Due diligence",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 7.2.2",
+  "answer": "D",
+  "en": {
+   "stem": "Which item is collected to identify an individual customer?",
+   "options": {
+    "A": "Their social media usernames",
+    "B": "Their vehicle registration number",
+    "C": "Their school grades",
+    "D": "Date and place of birth"
+   },
+   "explanation": "Identification information for individuals includes full legal name, residential or national address, date and place of birth, and nationality."
+  },
+  "ar": {
+   "stem": "أيٌّ مما يلي يُجمع للتعرف على هوية العميل الفرد؟",
+   "options": {
+    "A": "أسماء حساباته على وسائل التواصل الاجتماعي",
+    "B": "رقم تسجيل مركبته",
+    "C": "درجاته الدراسية",
+    "D": "تاريخ ومكان الميلاد"
+   },
+   "explanation": "تشمل معلومات هوية الأفراد الاسم القانوني الكامل، والعنوان السكني أو الوطني، وتاريخ ومكان الميلاد، والجنسية."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-07-129",
+  "exam": "CME-1B",
+  "chapter": 7,
+  "topic": "7.2 Due diligence",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 7.2.2",
+  "answer": "A",
+  "en": {
+   "stem": "Which item is collected to identify a legal entity customer?",
+   "options": {
+    "A": "Proof of its existence",
+    "B": "Its share price history",
+    "C": "Its full staff list",
+    "D": "Its marketing plan"
+   },
+   "explanation": "Identification of a legal entity includes its name and legal form, proof of its existence, the names of directors, senior managers or trustees, its addresses and the powers that regulate and bind it."
+  },
+  "ar": {
+   "stem": "أيٌّ مما يلي يُجمع للتعرف على هوية العميل من الكيانات الاعتبارية؟",
+   "options": {
+    "A": "إثبات وجوده",
+    "B": "تاريخ سعر سهمه",
+    "C": "القائمة الكاملة لموظفيه",
+    "D": "خطته التسويقية"
+   },
+   "explanation": "تشمل هوية الكيان الاعتباري اسمه وشكله القانوني، وإثبات وجوده، وأسماء المديرين أو كبار المسؤولين أو الأمناء، وعناوينه، والصلاحيات التي تنظمه وتلزمه."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-07-130",
+  "exam": "CME-1B",
+  "chapter": 7,
+  "topic": "7.2 Due diligence",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 7.2.2",
+  "answer": "D",
+  "en": {
+   "stem": "Whose names must be obtained when identifying a legal entity customer?",
+   "options": {
+    "A": "All its suppliers",
+    "B": "Every employee in its branches",
+    "C": "All its customers",
+    "D": "Its directors, senior managers or trustees"
+   },
+   "explanation": "For legal entities, the identification information includes the names of directors, senior managers or trustees. Customers, suppliers and ordinary staff are not part of it."
+  },
+  "ar": {
+   "stem": "أسماء من يجب الحصول عليها عند التعرف على هوية عميل من الكيانات الاعتبارية؟",
+   "options": {
+    "A": "جميع مورديه",
+    "B": "كل موظف في فروعه",
+    "C": "جميع عملائه",
+    "D": "مديريه أو كبار المسؤولين فيه أو أمنائه"
+   },
+   "explanation": "تشمل معلومات هوية الكيانات الاعتبارية أسماء المديرين أو كبار المسؤولين أو الأمناء، ولا تشمل العملاء أو الموردين أو الموظفين العاديين."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-07-131",
+  "exam": "CME-1B",
+  "chapter": 7,
+  "topic": "7.2 Due diligence",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 7.2.2",
+  "answer": "C",
+  "en": {
+   "stem": "Which of these must a firm obtain when identifying a legal person or legal arrangement?",
+   "options": {
+    "A": "A list of its own customers",
+    "B": "Its corporate credit card statements",
+    "C": "The powers that regulate and bind it",
+    "D": "Its five-year profit forecast"
+   },
+   "explanation": "The identification information for legal entities includes the powers that regulate and bind the legal person or legal arrangement."
+  },
+  "ar": {
+   "stem": "أيٌّ مما يلي يجب على المؤسسة الحصول عليه عند التعرف على هوية شخص اعتباري أو ترتيب قانوني؟",
+   "options": {
+    "A": "قائمة بعملائه",
+    "B": "كشوف بطاقاته الائتمانية",
+    "C": "الصلاحيات التي تنظمه وتلزمه",
+    "D": "توقعات أرباحه لخمس سنوات"
+   },
+   "explanation": "تشمل معلومات هوية الكيانات الاعتبارية الصلاحيات التي تنظم الشخص الاعتباري أو الترتيب القانوني وتلزمه."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-07-132",
+  "exam": "CME-1B",
+  "chapter": 7,
+  "topic": "7.2 Due diligence",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 7.2.2",
+  "answer": "A",
+  "en": {
+   "stem": "Beyond the minimum identification data, who decides whether more information must be collected and verified for a customer?",
+   "options": {
+    "A": "The financial institution, based on the risk the customer poses",
+    "B": "The customer",
+    "C": "The Securities Depository Center",
+    "D": "The Exchange"
+   },
+   "explanation": "Depending on the risk posed by a specific customer, the financial institution decides whether any additional information must be collected and verified."
+  },
+  "ar": {
+   "stem": "بعد بيانات الهوية الدنيا، من يقرر ما إذا كان يجب جمع معلومات إضافية عن العميل والتحقق منها؟",
+   "options": {
+    "A": "المؤسسة المالية، بناءً على المخاطر التي يمثلها العميل",
+    "B": "العميل",
+    "C": "مركز إيداع الأوراق المالية",
+    "D": "السوق"
+   },
+   "explanation": "تحدد المؤسسة المالية، بحسب المخاطر التي يمثلها كل عميل، ما إذا كان يجب جمع معلومات إضافية والتحقق منها."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-07-133",
+  "exam": "CME-1B",
+  "chapter": 7,
+  "topic": "7.2 Due diligence",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 7.2.2",
+  "answer": "A",
+  "en": {
+   "stem": "A company's finance director comes to open an account on the company's behalf. What must the firm do about the finance director?",
+   "options": {
+    "A": "Verify they are authorised by the company, and identify and verify them",
+    "B": "Nothing, only the company is verified",
+    "C": "Verify them only if they are a shareholder",
+    "D": "Accept their business card as proof"
+   },
+   "explanation": "CDD requires the firm to verify that any person acting on behalf of the customer is authorised to do so, and to identify and verify that person in the same way as a customer."
+  },
+  "ar": {
+   "stem": "حضر المدير المالي لشركة لفتح حساب نيابة عنها. ما الذي يجب على المؤسسة فعله بشأن المدير المالي؟",
+   "options": {
+    "A": "التحقق من أنه مفوض من الشركة، والتعرف على هويته والتحقق منها",
+    "B": "لا شيء، يُتحقق من الشركة فقط",
+    "C": "التحقق منه فقط إذا كان مساهمًا",
+    "D": "قبول بطاقة عمله دليلًا كافيًا"
+   },
+   "explanation": "تشترط العناية الواجبة أن تتحقق المؤسسة من أن أي شخص يتصرف نيابة عن العميل مفوض بذلك، وأن تتعرف على هويته وتتحقق منها كما تفعل مع العميل."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-07-134",
+  "exam": "CME-1B",
+  "chapter": 7,
+  "topic": "7.2 Due diligence",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 7.2.2",
+  "answer": "B",
+  "en": {
+   "stem": "A natural person who ultimately owns or controls at least what share of a legal entity is treated as a beneficial owner?",
+   "options": {
+    "A": "50%",
+    "B": "25%",
+    "C": "10%",
+    "D": "5%"
+   },
+   "explanation": "A beneficial owner includes any natural person who ultimately owns or controls 25% or more of the legal entity's shares, as well as anyone exercising control over it."
+  },
+  "ar": {
+   "stem": "الشخص الطبيعي الذي يملك أو يسيطر في النهاية على نسبة لا تقل عن كم من الكيان الاعتباري يُعد مستفيدًا حقيقيًا؟",
+   "options": {
+    "A": "50%",
+    "B": "25%",
+    "C": "10%",
+    "D": "5%"
+   },
+   "explanation": "يشمل المستفيد الحقيقي أي شخص طبيعي يملك أو يسيطر في النهاية على 25% أو أكثر من أسهم الكيان الاعتباري، وكذلك أي شخص يمارس السيطرة عليه."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-07-135",
+  "exam": "CME-1B",
+  "chapter": 7,
+  "topic": "7.2 Due diligence",
+  "difficulty": 3,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 7.2.2",
+  "answer": "D",
+  "en": {
+   "stem": "A company is owned as follows: Person A holds 30%; Person B holds 15% but controls the company through an agreement; Person C holds 10% with no control. Who are beneficial owners?",
+   "options": {
+    "A": "A, B and C",
+    "B": "A only",
+    "C": "B only",
+    "D": "A and B"
+   },
+   "explanation": "A owns at least 25%, so A is a beneficial owner. B owns less than 25% but exercises control over the company, which also makes B a beneficial owner. C neither meets the 25% test nor has control."
+  },
+  "ar": {
+   "stem": "ملكية شركة كالتالي: الشخص (أ) يملك 30%، والشخص (ب) يملك 15% لكنه يسيطر على الشركة بموجب اتفاقية، والشخص (ج) يملك 10% دون سيطرة. من هم المستفيدون الحقيقيون؟",
+   "options": {
+    "A": "(أ) و(ب) و(ج)",
+    "B": "(أ) فقط",
+    "C": "(ب) فقط",
+    "D": "(أ) و(ب)"
+   },
+   "explanation": "يملك (أ) 25% أو أكثر فهو مستفيد حقيقي، ويملك (ب) أقل من 25% لكنه يمارس السيطرة على الشركة فيُعد مستفيدًا حقيقيًا كذلك، أما (ج) فلا يبلغ نسبة 25% ولا يملك السيطرة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-07-136",
+  "exam": "CME-1B",
+  "chapter": 7,
+  "topic": "7.2 Due diligence",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 7.2.2",
+  "answer": "A",
+  "en": {
+   "stem": "A firm cannot resolve doubts about who the beneficial owners of a corporate client are. As a last resort, whom must it identify and verify?",
+   "options": {
+    "A": "The person holding the position of senior managing official",
+    "B": "The longest-serving board member",
+    "C": "The company's external auditor",
+    "D": "The company's main bank relationship manager"
+   },
+   "explanation": "If there is doubt over the identity of the beneficial owners, the firm must, as a last resort, identify and verify the natural person who holds the position of senior managing official."
+  },
+  "ar": {
+   "stem": "لم تتمكن مؤسسة من إزالة الشك حول هوية المستفيدين الحقيقيين لعميل من الشركات. كملاذ أخير، من يجب عليها التعرف على هويته والتحقق منها؟",
+   "options": {
+    "A": "الشخص الذي يشغل منصب كبير المسؤولين الإداريين",
+    "B": "أقدم أعضاء مجلس الإدارة",
+    "C": "المراجع الخارجي للشركة",
+    "D": "مدير العلاقة في البنك الرئيسي للشركة"
+   },
+   "explanation": "إذا وُجد شك في هوية المستفيدين الحقيقيين، يجب على المؤسسة كملاذ أخير التعرف على هوية الشخص الطبيعي الذي يشغل منصب كبير المسؤولين الإداريين والتحقق منها."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-07-137",
+  "exam": "CME-1B",
+  "chapter": 7,
+  "topic": "7.2 Due diligence",
+  "difficulty": 3,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 7.2.2",
+  "answer": "D",
+  "en": {
+   "stem": "The customer is a legal arrangement rather than a company. Whom must the firm identify and take reasonable measures to verify?",
+   "options": {
+    "A": "Only beneficiaries entitled to 25% or more",
+    "B": "Only the lawyer who drafted the arrangement",
+    "C": "Only the beholder who signs the account forms",
+    "D": "The endower, the beholder, the beneficiaries or classes of beneficiaries, and anyone with ultimate effective control"
+   },
+   "explanation": "For a legal arrangement, the firm must identify and take reasonable measures to verify the endower, the beholder, the beneficiaries or classes of beneficiaries, and any other natural person exercising ultimate effective control over the arrangement."
+  },
+  "ar": {
+   "stem": "العميل ترتيب قانوني وليس شركة. من يجب على المؤسسة التعرف على هويته واتخاذ تدابير معقولة للتحقق منها؟",
+   "options": {
+    "A": "المستفيدين الذين يستحقون 25% أو أكثر فقط",
+    "B": "المحامي الذي صاغ الترتيب فقط",
+    "C": "الناظر الذي يوقع نماذج الحساب فقط",
+    "D": "المُنشئ والناظر والمستفيدين أو فئات المستفيدين وأي شخص يمارس السيطرة الفعلية النهائية"
+   },
+   "explanation": "في حالة الترتيب القانوني، يجب على المؤسسة التعرف على هوية المُنشئ والناظر والمستفيدين أو فئات المستفيدين وأي شخص طبيعي آخر يمارس السيطرة الفعلية النهائية على الترتيب، واتخاذ تدابير معقولة للتحقق منها."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-07-138",
+  "exam": "CME-1B",
+  "chapter": 7,
+  "topic": "7.2 Due diligence",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 7.2.2",
+  "answer": "B",
+  "en": {
+   "stem": "As part of customer due diligence, what must a firm understand and obtain information about?",
+   "options": {
+    "A": "The client's opinion of competitor firms",
+    "B": "The purpose and intended nature of the business relationship",
+    "C": "The client's holiday plans",
+    "D": "The client's preferred branch location"
+   },
+   "explanation": "CDD includes understanding, and obtaining additional information on, the purpose and intended nature of the business relationship."
+  },
+  "ar": {
+   "stem": "ضمن العناية الواجبة تجاه العميل، ما الذي يجب على المؤسسة فهمه والحصول على معلومات عنه؟",
+   "options": {
+    "A": "رأي العميل في المؤسسات المنافسة",
+    "B": "الغرض من علاقة العمل وطبيعتها المقصودة",
+    "C": "خطط العميل للعطلات",
+    "D": "الفرع المفضل لدى العميل"
+   },
+   "explanation": "تشمل العناية الواجبة فهم الغرض من علاقة العمل وطبيعتها المقصودة والحصول على معلومات إضافية عنهما."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-07-139",
+  "exam": "CME-1B",
+  "chapter": 7,
+  "topic": "7.2 Due diligence",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 7.2.2",
+  "answer": "A",
+  "en": {
+   "stem": "For a customer that is a legal person or legal arrangement, what must the firm understand?",
+   "options": {
+    "A": "Its ownership and control structure",
+    "B": "Its marketing strategy",
+    "C": "Only its latest share price",
+    "D": "Only the name of its chief executive"
+   },
+   "explanation": "For legal persons and legal arrangements, CDD requires the firm to understand the customer's ownership and control structure."
+  },
+  "ar": {
+   "stem": "ما الذي يجب على المؤسسة فهمه إذا كان العميل شخصًا اعتباريًا أو ترتيبًا قانونيًا؟",
+   "options": {
+    "A": "هيكل الملكية والسيطرة فيه",
+    "B": "استراتيجيته التسويقية",
+    "C": "آخر سعر لسهمه فقط",
+    "D": "اسم رئيسه التنفيذي فقط"
+   },
+   "explanation": "تشترط العناية الواجبة في حالة الأشخاص الاعتباريين والترتيبات القانونية أن تفهم المؤسسة هيكل الملكية والسيطرة لدى العميل."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-07-140",
+  "exam": "CME-1B",
+  "chapter": 7,
+  "topic": "7.2 Due diligence",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 7.2.2",
+  "answer": "D",
+  "en": {
+   "stem": "The beneficiary of an investment-related insurance policy is identified by name. What due diligence step applies?",
+   "options": {
+    "A": "Obtain their credit score",
+    "B": "Obtain consent from their employer",
+    "C": "Check their family tree",
+    "D": "Take the name of that person"
+   },
+   "explanation": "If the beneficiary is identified by name, the firm takes the name of that person as soon as the beneficiary is identified."
+  },
+  "ar": {
+   "stem": "سُمّي المستفيد من وثيقة تأمين مرتبطة بالاستثمار باسمه. ما إجراء العناية الواجبة الذي ينطبق؟",
+   "options": {
+    "A": "الحصول على تصنيفه الائتماني",
+    "B": "الحصول على موافقة جهة عمله",
+    "C": "التحقق من شجرة عائلته",
+    "D": "أخذ اسم ذلك الشخص"
+   },
+   "explanation": "إذا كان المستفيد مسمى باسمه، تأخذ المؤسسة اسم ذلك الشخص بمجرد تحديد المستفيد."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-07-141",
+  "exam": "CME-1B",
+  "chapter": 7,
+  "topic": "7.2 Due diligence",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 7.2.2",
+  "answer": "D",
+  "en": {
+   "stem": "The beneficiaries of an insurance-linked investment are described by class, for example 'all grandchildren'. What must the firm obtain?",
+   "options": {
+    "A": "Nothing until a claim is made",
+    "B": "The Authority's approval of the class",
+    "C": "A court order naming each beneficiary",
+    "D": "Enough information to be able to identify the beneficiary before payout"
+   },
+   "explanation": "Where the beneficiary is designated by class or other characteristics, the firm must obtain sufficient information about the beneficiary to ensure it will be able to identify them before payout."
+  },
+  "ar": {
+   "stem": "وُصف المستفيدون من استثمار مرتبط بالتأمين بالفئة، مثل \"جميع الأحفاد\". ما الذي يجب على المؤسسة الحصول عليه؟",
+   "options": {
+    "A": "لا شيء حتى تقديم المطالبة",
+    "B": "موافقة الهيئة على الفئة",
+    "C": "أمر قضائي يسمي كل مستفيد",
+    "D": "معلومات كافية تمكنها من التعرف على المستفيد قبل صرف المبلغ"
+   },
+   "explanation": "إذا حُدد المستفيد بالفئة أو بصفات أخرى، يجب على المؤسسة الحصول على معلومات كافية عنه تضمن قدرتها على التعرف عليه قبل صرف المبلغ."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-07-142",
+  "exam": "CME-1B",
+  "chapter": 7,
+  "topic": "7.2 Due diligence",
+  "difficulty": 3,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 7.2.2",
+  "answer": "D",
+  "en": {
+   "stem": "The beneficiary of an investment-related insurance policy is assessed as higher risk. What extra step must the firm take?",
+   "options": {
+    "A": "Nothing more than for any other beneficiary",
+    "B": "Cancel the policy immediately",
+    "C": "Report the beneficiary to the Exchange",
+    "D": "Identify and verify the beneficiary's own beneficial owner at the time of payout"
+   },
+   "explanation": "When the beneficiary is considered higher risk, the firm must identify and verify the identity of the beneficial owner of the beneficiary at the time of payout."
+  },
+  "ar": {
+   "stem": "قُيّم المستفيد من وثيقة تأمين مرتبطة بالاستثمار بأنه عالي المخاطر. ما الإجراء الإضافي الذي يجب على المؤسسة اتخاذه؟",
+   "options": {
+    "A": "لا شيء أكثر مما يُطبق على أي مستفيد آخر",
+    "B": "إلغاء الوثيقة فورًا",
+    "C": "إبلاغ السوق عن المستفيد",
+    "D": "التعرف على هوية المستفيد الحقيقي للمستفيد والتحقق منها عند الصرف"
+   },
+   "explanation": "إذا عُدّ المستفيد عالي المخاطر، يجب على المؤسسة التعرف على هوية المستفيد الحقيقي للمستفيد والتحقق منها عند الصرف."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-07-143",
+  "exam": "CME-1B",
+  "chapter": 7,
+  "topic": "7.2 Record keeping",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 7.2.2",
+  "answer": "C",
+  "en": {
+   "stem": "How long must records obtained through due diligence, including copies of identification documents, be kept?",
+   "options": {
+    "A": "Only until the account is closed",
+    "B": "At least five years from account opening",
+    "C": "At least ten years from the end of the business relationship",
+    "D": "At least three years from the last KYC update"
+   },
+   "explanation": "Due diligence records, account files, business correspondence and copies of identification documents must be kept for at least ten years from the end of the business relationship, or from the transaction for a customer with no established relationship."
+  },
+  "ar": {
+   "stem": "ما المدة التي يجب فيها الاحتفاظ بالسجلات التي تم الحصول عليها من خلال العناية الواجبة، بما فيها نسخ وثائق الهوية؟",
+   "options": {
+    "A": "حتى إغلاق الحساب فقط",
+    "B": "خمس سنوات على الأقل من فتح الحساب",
+    "C": "عشر سنوات على الأقل من انتهاء علاقة العمل",
+    "D": "ثلاث سنوات على الأقل من آخر تحديث لمعلومات اعرف عميلك"
+   },
+   "explanation": "يجب الاحتفاظ بسجلات العناية الواجبة وملفات الحسابات والمراسلات التجارية ونسخ وثائق الهوية مدة لا تقل عن عشر سنوات من انتهاء علاقة العمل، أو من تاريخ العملية للعميل الذي ليست له علاقة قائمة."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-07-144",
+  "exam": "CME-1B",
+  "chapter": 7,
+  "topic": "7.2 Record keeping",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 7.2.2",
+  "answer": "A",
+  "en": {
+   "stem": "Which of these must be kept along with due diligence records, account files and identification copies?",
+   "options": {
+    "A": "The results of any analysis undertaken",
+    "B": "Only emails sent to the Authority",
+    "C": "Only the account opening form",
+    "D": "Only signed contracts"
+   },
+   "explanation": "The record-keeping rule covers due diligence records, account files, business correspondence and copies of personal identification documents, including the results of any analysis undertaken."
+  },
+  "ar": {
+   "stem": "أيٌّ مما يلي يجب الاحتفاظ به مع سجلات العناية الواجبة وملفات الحسابات ونسخ وثائق الهوية؟",
+   "options": {
+    "A": "نتائج أي تحليل تم إجراؤه",
+    "B": "رسائل البريد المرسلة إلى الهيئة فقط",
+    "C": "نموذج فتح الحساب فقط",
+    "D": "العقود الموقعة فقط"
+   },
+   "explanation": "تشمل قاعدة حفظ السجلات سجلات العناية الواجبة وملفات الحسابات والمراسلات التجارية ونسخ وثائق الهوية الشخصية، بما في ذلك نتائج أي تحليل تم إجراؤه."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-07-145",
+  "exam": "CME-1B",
+  "chapter": 7,
+  "topic": "7.2 Record keeping",
+  "difficulty": 3,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 7.2.2",
+  "answer": "A",
+  "en": {
+   "stem": "A firm carries out a one-off transaction on 15 February 2026 for a customer with no established business relationship. Until at least when must the due diligence records be kept?",
+   "options": {
+    "A": "15 February 2036",
+    "B": "15 February 2033",
+    "C": "15 February 2031",
+    "D": "15 February 2029"
+   },
+   "explanation": "For a customer who is not in an established business relationship, records must be kept for at least ten years from the date the transaction was carried out: 15 February 2026 plus ten years is 15 February 2036."
+  },
+  "ar": {
+   "stem": "نفذت مؤسسة في 15 فبراير 2026 عملية لمرة واحدة لعميل ليست له علاقة عمل قائمة. حتى متى على الأقل يجب الاحتفاظ بسجلات العناية الواجبة؟",
+   "options": {
+    "A": "15 فبراير 2036",
+    "B": "15 فبراير 2033",
+    "C": "15 فبراير 2031",
+    "D": "15 فبراير 2029"
+   },
+   "explanation": "للعميل الذي ليست له علاقة عمل قائمة، يجب الاحتفاظ بالسجلات مدة لا تقل عن عشر سنوات من تاريخ تنفيذ العملية، أي من 15 فبراير 2026 حتى 15 فبراير 2036."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-07-146",
+  "exam": "CME-1B",
+  "chapter": 7,
+  "topic": "7.2 Terms of business",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 7.2.3",
+  "answer": "A",
+  "en": {
+   "stem": "What must happen to a firm's terms of business once they are given to a new client?",
+   "options": {
+    "A": "The client signs them and the firm keeps a copy",
+    "B": "The Authority signs them on the client's behalf",
+    "C": "The Exchange stamps and files them",
+    "D": "Nothing, as no signature is needed"
+   },
+   "explanation": "The client needs to sign the terms of business, and the Capital Market Institution must retain a copy."
+  },
+  "ar": {
+   "stem": "ما الذي يجب أن يحدث لشروط التعامل بعد تقديمها لعميل جديد؟",
+   "options": {
+    "A": "يوقعها العميل وتحتفظ المؤسسة بنسخة منها",
+    "B": "توقعها الهيئة نيابة عن العميل",
+    "C": "تختمها السوق وتحفظها",
+    "D": "لا شيء، فلا حاجة إلى توقيع"
+   },
+   "explanation": "يجب أن يوقع العميل على شروط التعامل، وأن تحتفظ مؤسسة السوق المالية بنسخة منها."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-07-147",
+  "exam": "CME-1B",
+  "chapter": 7,
+  "topic": "7.2 Terms of business",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 7.2.3",
+  "answer": "B",
+  "en": {
+   "stem": "What is the main purpose of a firm's terms of business?",
+   "options": {
+    "A": "To report the firm's capital to the Authority",
+    "B": "To set out the way the firm engages with the client",
+    "C": "To record daily share prices",
+    "D": "To advertise the firm's products to the public"
+   },
+   "explanation": "The terms of business set out the way in which the Capital Market Institution engages with the client, and must be provided before any business is undertaken."
+  },
+  "ar": {
+   "stem": "ما الغرض الرئيسي من شروط التعامل لدى المؤسسة؟",
+   "options": {
+    "A": "إبلاغ الهيئة برأس مال المؤسسة",
+    "B": "بيان الطريقة التي تتعامل بها المؤسسة مع العميل",
+    "C": "تسجيل أسعار الأسهم اليومية",
+    "D": "الإعلان عن منتجات المؤسسة للجمهور"
+   },
+   "explanation": "تبين شروط التعامل الطريقة التي تتعامل بها مؤسسة السوق المالية مع العميل، ويجب تقديمها قبل ممارسة أي عمل."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-07-148",
+  "exam": "CME-1B",
+  "chapter": 7,
+  "topic": "7.2 Terms of business",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 7.2.3",
+  "answer": "C",
+  "en": {
+   "stem": "Which of these must be included in the terms of business?",
+   "options": {
+    "A": "The firm's projected profits",
+    "B": "The salaries of the firm's staff",
+    "C": "The investment objectives of retail customers and any restrictions",
+    "D": "The names of the firm's other clients"
+   },
+   "explanation": "The terms of business must include, among other things, the investment objectives of retail customers and any restrictions on them."
+  },
+  "ar": {
+   "stem": "أيٌّ مما يلي يجب تضمينه في شروط التعامل؟",
+   "options": {
+    "A": "الأرباح المتوقعة للمؤسسة",
+    "B": "رواتب موظفي المؤسسة",
+    "C": "الأهداف الاستثمارية لعملاء التجزئة وأي قيود",
+    "D": "أسماء عملاء المؤسسة الآخرين"
+   },
+   "explanation": "يجب أن تتضمن شروط التعامل، من بين أمور أخرى، الأهداف الاستثمارية لعملاء التجزئة وأي قيود عليها."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-07-149",
+  "exam": "CME-1B",
+  "chapter": 7,
+  "topic": "7.2 Terms of business",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 7.2.3",
+  "answer": "C",
+  "en": {
+   "stem": "Which item must appear in a firm's terms of business?",
+   "options": {
+    "A": "The CEO's biography",
+    "B": "The firm's office opening hours",
+    "C": "Cancellation rights",
+    "D": "The firm's marketing budget"
+   },
+   "explanation": "The terms of business must include the firm's details, retail investment objectives and restrictions, the services, fees, cancellation rights, risk warnings, termination methods and complaints procedures, among other items."
+  },
+  "ar": {
+   "stem": "أي البنود التالية يجب أن يرد في شروط التعامل لدى المؤسسة؟",
+   "options": {
+    "A": "السيرة الذاتية للرئيس التنفيذي",
+    "B": "ساعات عمل مكتب المؤسسة",
+    "C": "حقوق الإلغاء",
+    "D": "ميزانية التسويق في المؤسسة"
+   },
+   "explanation": "يجب أن تتضمن شروط التعامل بيانات المؤسسة، والأهداف الاستثمارية لعملاء التجزئة وقيودها، والخدمات، والرسوم، وحقوق الإلغاء، وتحذيرات المخاطر، وطرق الإنهاء، وإجراءات الشكاوى، وغيرها."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-07-150",
+  "exam": "CME-1B",
+  "chapter": 7,
+  "topic": "7.2 Terms of business",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 7.2.3",
+  "answer": "A",
+  "en": {
+   "stem": "If a firm has a right to realise a client's assets when the client defaults, where must this be stated?",
+   "options": {
+    "A": "In the terms of business",
+    "B": "Only in an internal policy manual",
+    "C": "Only in the firm's annual report",
+    "D": "Nowhere, as it applies automatically"
+   },
+   "explanation": "The terms of business must set out any right of the Capital Market Institution to realise the customer's assets in case of default."
+  },
+  "ar": {
+   "stem": "إذا كان للمؤسسة حق تسييل أصول العميل عند تعثره، فأين يجب النص على ذلك؟",
+   "options": {
+    "A": "في شروط التعامل",
+    "B": "في دليل السياسات الداخلية فقط",
+    "C": "في التقرير السنوي للمؤسسة فقط",
+    "D": "لا حاجة لذلك، فهو ينطبق تلقائيًا"
+   },
+   "explanation": "يجب أن تتضمن شروط التعامل أي حق لمؤسسة السوق المالية في تسييل أصول العميل في حال تعثره."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-07-151",
+  "exam": "CME-1B",
+  "chapter": 7,
+  "topic": "7.2 Terms of business",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 7.2.3",
+  "answer": "A",
+  "en": {
+   "stem": "Which group of items must the terms of business include?",
+   "options": {
+    "A": "Risk warnings, termination methods and complaints procedures",
+    "B": "Share price forecasts, dividend promises and bonus targets",
+    "C": "Competitors' fees, market rumours and press releases",
+    "D": "Staff rotas, office floor plans and IT passwords"
+   },
+   "explanation": "The terms of business must specify risk warnings, termination methods and complaints procedures, together with details on custody, commissions, client money and other items."
+  },
+  "ar": {
+   "stem": "أي مجموعة من البنود التالية يجب أن تتضمنها شروط التعامل؟",
+   "options": {
+    "A": "تحذيرات المخاطر وطرق الإنهاء وإجراءات الشكاوى",
+    "B": "توقعات أسعار الأسهم ووعود توزيع الأرباح وأهداف المكافآت",
+    "C": "رسوم المنافسين وشائعات السوق والبيانات الصحفية",
+    "D": "جداول مناوبات الموظفين ومخططات المكتب وكلمات مرور الأنظمة"
+   },
+   "explanation": "يجب أن تحدد شروط التعامل تحذيرات المخاطر وطرق الإنهاء وإجراءات الشكاوى، إلى جانب تفاصيل الحفظ والعمولات وأموال العملاء وغيرها."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-07-152",
+  "exam": "CME-1B",
+  "chapter": 7,
+  "topic": "7.2 Know your customer",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 7.2.4",
+  "answer": "A",
+  "en": {
+   "stem": "Eight months after the last KYC update, a client tells their firm that their financial situation has changed significantly. What should the firm do?",
+   "options": {
+    "A": "Update the KYC information now, as a change triggers an update",
+    "B": "Update it only for retail clients",
+    "C": "Wait until three years have passed",
+    "D": "Update it only if the client signs a new contract"
+   },
+   "explanation": "KYC information must be updated whenever there is a change, and in any case at least every three years. A significant change should be reflected straight away."
+  },
+  "ar": {
+   "stem": "بعد ثمانية أشهر من آخر تحديث لمعلومات اعرف عميلك، أبلغ عميل المؤسسة بأن وضعه المالي تغير بشكل كبير. ما الذي يجب على المؤسسة فعله؟",
+   "options": {
+    "A": "تحديث معلومات اعرف عميلك الآن، لأن أي تغيير يستوجب التحديث",
+    "B": "التحديث لعملاء التجزئة فقط",
+    "C": "الانتظار حتى مرور ثلاث سنوات",
+    "D": "التحديث فقط إذا وقع العميل عقدًا جديدًا"
+   },
+   "explanation": "يجب تحديث معلومات اعرف عميلك عند حدوث أي تغيير، وفي جميع الأحوال مرة كل ثلاث سنوات على الأقل، لذا يجب عكس التغيير الجوهري فورًا."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-07-153",
+  "exam": "CME-1B",
+  "chapter": 7,
+  "topic": "7.2 Confidentiality",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 7.2.5",
+  "answer": "C",
+  "en": {
+   "stem": "A request from which body, made under the Anti-Money Laundering and Combating Terrorism Financing laws, allows a firm to disclose client information?",
+   "options": {
+    "A": "A credit card company",
+    "B": "A local newspaper",
+    "C": "The General Administration of Financial Investigations",
+    "D": "A competing brokerage firm"
+   },
+   "explanation": "Client information may be disclosed at the request of the General Administration of Financial Investigations in line with the AML and CTF laws and their implementing regulations."
+  },
+  "ar": {
+   "stem": "طلب أي جهة، بموجب نظامي مكافحة غسل الأموال ومكافحة جرائم الإرهاب وتمويله، يسمح للمؤسسة بالإفصاح عن معلومات العميل؟",
+   "options": {
+    "A": "شركة بطاقات ائتمانية",
+    "B": "صحيفة محلية",
+    "C": "الإدارة العامة للتحريات المالية",
+    "D": "شركة وساطة منافسة"
+   },
+   "explanation": "يجوز الإفصاح عن معلومات العميل بناءً على طلب الإدارة العامة للتحريات المالية وفقًا لنظامي مكافحة غسل الأموال ومكافحة جرائم الإرهاب وتمويله ولوائحهما التنفيذية."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-07-154",
+  "exam": "CME-1B",
+  "chapter": 7,
+  "topic": "7.2 Confidentiality",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 7.2.5",
+  "answer": "B",
+  "en": {
+   "stem": "Information about a client's large shareholding has already become public. What does this mean for the firm's duty of confidentiality?",
+   "options": {
+    "A": "The firm still may never mention it",
+    "B": "It no longer applies to that information, as it is no longer confidential",
+    "C": "The firm needs the Authority's approval to mention it",
+    "D": "The firm must wait ten years before mentioning it"
+   },
+   "explanation": "One of the exceptions to client confidentiality is where the information is no longer confidential."
+  },
+  "ar": {
+   "stem": "أصبحت معلومات عن ملكية عميل لحصة كبيرة من الأسهم علنية بالفعل. ماذا يعني ذلك لالتزام المؤسسة بالسرية؟",
+   "options": {
+    "A": "لا يجوز للمؤسسة ذكرها أبدًا مع ذلك",
+    "B": "لم يعد ينطبق على تلك المعلومات لأنها لم تعد سرية",
+    "C": "تحتاج المؤسسة إلى موافقة الهيئة لذكرها",
+    "D": "يجب على المؤسسة الانتظار عشر سنوات قبل ذكرها"
+   },
+   "explanation": "من الاستثناءات على سرية معلومات العميل أن تكون المعلومات قد فقدت صفة السرية."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-07-155",
+  "exam": "CME-1B",
+  "chapter": 7,
+  "topic": "7.2 Confidentiality",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 7.2.5",
+  "answer": "B",
+  "en": {
+   "stem": "A client's relative phones the firm asking for the client's account balance. The client has not consented. What should the firm do?",
+   "options": {
+    "A": "Disclose it if the caller knows the account number",
+    "B": "Refuse, as no confidentiality exception applies",
+    "C": "Disclose it if the caller says it is urgent",
+    "D": "Disclose it if the relative is a close family member"
+   },
+   "explanation": "Client information must be kept confidential unless an exception applies: an official request, client consent, necessity for a service to the client, or the information no longer being confidential. A relative's request is none of these."
+  },
+  "ar": {
+   "stem": "اتصل أحد أقارب العميل بالمؤسسة يطلب رصيد حساب العميل، ولم يوافق العميل على ذلك. ما الذي يجب على المؤسسة فعله؟",
+   "options": {
+    "A": "الإفصاح إذا كان المتصل يعرف رقم الحساب",
+    "B": "الرفض، لعدم انطباق أي استثناء على السرية",
+    "C": "الإفصاح إذا قال المتصل إن الأمر عاجل",
+    "D": "الإفصاح إذا كان القريب من أفراد الأسرة المقربين"
+   },
+   "explanation": "يجب الحفاظ على سرية معلومات العميل ما لم ينطبق استثناء: طلب نظامي، أو موافقة العميل، أو ضرورة ذلك لتقديم خدمة له، أو فقدان المعلومات صفة السرية، وطلب القريب ليس من بينها."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-07-156",
+  "exam": "CME-1B",
+  "chapter": 7,
+  "topic": "7.3 Inducements",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 7.3.1",
+  "answer": "C",
+  "en": {
+   "stem": "Which of these is an example of an inducement?",
+   "options": {
+    "A": "A standard contract note sent after a trade",
+    "B": "A quarterly portfolio statement",
+    "C": "An all-expenses-paid trip offered in return for doing business",
+    "D": "A risk warning in the terms of business"
+   },
+   "explanation": "An inducement is something that persuades a person to do something, such as excessive gifts like all-expenses-paid trips or expensive jewellery given in return for doing business."
+  },
+  "ar": {
+   "stem": "أيٌّ مما يلي مثال على الحوافز (الإغراءات)؟",
+   "options": {
+    "A": "إشعار تنفيذ معتاد يُرسل بعد الصفقة",
+    "B": "كشف حساب ربع سنوي للمحفظة",
+    "C": "رحلة مدفوعة التكاليف بالكامل تُقدَّم مقابل التعامل التجاري",
+    "D": "تحذير من المخاطر في شروط التعامل"
+   },
+   "explanation": "الحافز (الإغراء) هو ما يدفع الشخص إلى القيام بأمر ما، ومن أمثلته الهدايا المفرطة كالرحلات مدفوعة التكاليف بالكامل أو المجوهرات الثمينة مقابل التعامل التجاري."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-07-157",
+  "exam": "CME-1B",
+  "chapter": 7,
+  "topic": "7.3 Inducements",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 7.3.1",
+  "answer": "B",
+  "en": {
+   "stem": "Where must special commission arrangements be disclosed to clients?",
+   "options": {
+    "A": "Only verbally at the first meeting",
+    "B": "In the terms of business",
+    "C": "Only in the firm's internal records",
+    "D": "In the Exchange's daily bulletin"
+   },
+   "explanation": "One of the conditions for a special commission arrangement is that the special commissions are disclosed in the terms of business."
+  },
+  "ar": {
+   "stem": "أين يجب الإفصاح للعملاء عن ترتيبات العمولة الخاصة؟",
+   "options": {
+    "A": "شفهيًا في الاجتماع الأول فقط",
+    "B": "في شروط التعامل",
+    "C": "في السجلات الداخلية للمؤسسة فقط",
+    "D": "في النشرة اليومية للسوق"
+   },
+   "explanation": "من شروط ترتيبات العمولة الخاصة الإفصاح عن العمولات الخاصة في شروط التعامل."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-07-158",
+  "exam": "CME-1B",
+  "chapter": 7,
+  "topic": "7.3 Inducements",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 7.3.1",
+  "answer": "C",
+  "en": {
+   "stem": "Under a special commission arrangement, who must the goods or services received benefit?",
+   "options": {
+    "A": "The firm's directors personally",
+    "B": "The executing broker's staff",
+    "C": "The Capital Market Institution's clients, justifiably",
+    "D": "The firm's shareholders only"
+   },
+   "explanation": "The goods or services received under a special commission arrangement must be justifiably for the benefit of the Capital Market Institution's clients."
+  },
+  "ar": {
+   "stem": "في ترتيبات العمولة الخاصة، من يجب أن يستفيد من السلع أو الخدمات المستلمة؟",
+   "options": {
+    "A": "مديرو المؤسسة شخصيًا",
+    "B": "موظفو الوسيط المنفذ",
+    "C": "عملاء مؤسسة السوق المالية، بشكل مبرر",
+    "D": "مساهمو المؤسسة فقط"
+   },
+   "explanation": "يجب أن تكون السلع أو الخدمات المستلمة بموجب ترتيبات العمولة الخاصة لمصلحة عملاء مؤسسة السوق المالية بشكل مبرر."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-07-159",
+  "exam": "CME-1B",
+  "chapter": 7,
+  "topic": "7.3 Inducements",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 7.3.1",
+  "answer": "B",
+  "en": {
+   "stem": "Under a special commission arrangement, what condition applies to the fees or commission paid?",
+   "options": {
+    "A": "It must be paid in cash only",
+    "B": "The amount must be reasonable",
+    "C": "It must be at least double the normal rate",
+    "D": "It must be approved by the Exchange each month"
+   },
+   "explanation": "A special commission arrangement is permitted only if the amount of any fees or commission paid is reasonable, along with best execution, client benefit and disclosure in the terms of business."
+  },
+  "ar": {
+   "stem": "في ترتيبات العمولة الخاصة، ما الشرط الذي ينطبق على الرسوم أو العمولة المدفوعة؟",
+   "options": {
+    "A": "أن تُدفع نقدًا فقط",
+    "B": "أن يكون المبلغ معقولًا",
+    "C": "أن تكون ضعف المعدل المعتاد على الأقل",
+    "D": "أن توافق عليها السوق كل شهر"
+   },
+   "explanation": "لا يُسمح بترتيبات العمولة الخاصة إلا إذا كان مبلغ الرسوم أو العمولة المدفوعة معقولًا، إلى جانب أفضل تنفيذ، ومصلحة العملاء، والإفصاح في شروط التعامل."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-07-160",
+  "exam": "CME-1B",
+  "chapter": 7,
+  "topic": "7.3 Inducements",
+  "difficulty": 3,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 7.3.1",
+  "answer": "C",
+  "en": {
+   "stem": "A broker gives a fund manager luxury cars for its directors in return for directing client trades to it. Execution is best execution and the arrangement is disclosed. Is it permitted?",
+   "options": {
+    "A": "Yes, because execution is best execution",
+    "B": "Yes, if the cars are declared to the Authority",
+    "C": "No, the benefits are not for the clients",
+    "D": "Yes, because the arrangement is disclosed"
+   },
+   "explanation": "All four conditions must be met. Cars for directors are not justifiably for the benefit of the firm's clients, so the arrangement fails even though execution is best execution and it is disclosed."
+  },
+  "ar": {
+   "stem": "يقدم وسيط لمدير صناديق سيارات فاخرة لمديريه مقابل توجيه صفقات العملاء إليه، والتنفيذ يحقق أفضل تنفيذ والترتيب مفصح عنه. هل هذا مسموح؟",
+   "options": {
+    "A": "نعم، لأن التنفيذ يحقق أفضل تنفيذ",
+    "B": "نعم، إذا أُبلغت الهيئة بالسيارات",
+    "C": "لا، لأن المنافع ليست لمصلحة العملاء",
+    "D": "نعم، لأن الترتيب مفصح عنه"
+   },
+   "explanation": "يجب استيفاء الشروط الأربعة جميعها، والسيارات المقدمة للمديرين ليست لمصلحة العملاء بشكل مبرر، لذا يسقط الترتيب حتى لو كان التنفيذ أفضل تنفيذ وكان مفصحًا عنه."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-07-161",
+  "exam": "CME-1B",
+  "chapter": 7,
+  "topic": "7.3 Inducements",
+  "difficulty": 3,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 7.3.1",
+  "answer": "A",
+  "en": {
+   "stem": "A broker supplies useful research to a firm in return for its order flow. The arrangement is disclosed and the fees are reasonable, but the broker's execution prices are regularly worse than those available elsewhere. Is the arrangement acceptable?",
+   "options": {
+    "A": "No, because transaction execution must be best execution",
+    "B": "Yes, because it is disclosed in the terms of business",
+    "C": "Yes, because the fees are reasonable",
+    "D": "Yes, because the research benefits clients"
+   },
+   "explanation": "A special commission arrangement is allowed only if every condition is met, including best execution. Consistently worse prices mean the best execution condition fails."
+  },
+  "ar": {
+   "stem": "يقدم وسيط أبحاثًا مفيدة لمؤسسة مقابل توجيه أوامرها إليه، والترتيب مفصح عنه والرسوم معقولة، لكن أسعار التنفيذ لدى الوسيط أسوأ باستمرار من المتاح لدى غيره. هل الترتيب مقبول؟",
+   "options": {
+    "A": "لا، لأن تنفيذ الصفقات يجب أن يكون أفضل تنفيذ",
+    "B": "نعم، لأنه مفصح عنه في شروط التعامل",
+    "C": "نعم، لأن الرسوم معقولة",
+    "D": "نعم، لأن الأبحاث تفيد العملاء"
+   },
+   "explanation": "لا يُسمح بترتيبات العمولة الخاصة إلا باستيفاء جميع الشروط، ومنها أفضل تنفيذ، والأسعار الأسوأ باستمرار تعني عدم تحقق هذا الشرط."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-07-162",
+  "exam": "CME-1B",
+  "chapter": 7,
+  "topic": "7.4 Suitability",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 7.4.1",
+  "answer": "D",
+  "en": {
+   "stem": "What must a Capital Market Institution always ensure about the transactions it executes and the advice it gives?",
+   "options": {
+    "A": "That they involve only listed shares",
+    "B": "That they are approved by the Exchange",
+    "C": "That they earn the highest commission",
+    "D": "That they are suitable for the customer"
+   },
+   "explanation": "A Capital Market Institution must always make sure that the transactions it executes and the advice it gives are suitable for the customer."
+  },
+  "ar": {
+   "stem": "ما الذي يجب على مؤسسة السوق المالية التأكد منه دائمًا بشأن الصفقات التي تنفذها والمشورة التي تقدمها؟",
+   "options": {
+    "A": "أنها تقتصر على الأسهم المدرجة",
+    "B": "أن توافق عليها السوق",
+    "C": "أنها تحقق أعلى عمولة",
+    "D": "أنها ملائمة للعميل"
+   },
+   "explanation": "يجب على مؤسسة السوق المالية التأكد دائمًا من أن الصفقات التي تنفذها والمشورة التي تقدمها ملائمة للعميل."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-07-163",
+  "exam": "CME-1B",
+  "chapter": 7,
+  "topic": "7.4 Suitability",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 7.4.1",
+  "answer": "A",
+  "en": {
+   "stem": "Which of the following is a factor in a firm's suitability assessment?",
+   "options": {
+    "A": "How long the client has been operating in the relevant markets",
+    "B": "The firm's own trading position in the product",
+    "C": "How popular the product is with other clients",
+    "D": "The commission the firm earns on the product"
+   },
+   "explanation": "Suitability takes into account all available information, including the client's knowledge, financial standing, length of time operating in the relevant markets, the size and nature of the transaction, and investment objectives."
+  },
+  "ar": {
+   "stem": "أيٌّ مما يلي من العوامل التي تدخل في تقييم المؤسسة للملاءمة؟",
+   "options": {
+    "A": "المدة التي مارس فيها العميل نشاطه في الأسواق ذات العلاقة",
+    "B": "مركز المؤسسة التداولي الخاص في المنتج",
+    "C": "مدى شعبية المنتج لدى العملاء الآخرين",
+    "D": "العمولة التي تحققها المؤسسة من المنتج"
+   },
+   "explanation": "يراعي تقييم الملاءمة جميع المعلومات المتاحة، ومنها معرفة العميل، ووضعه المالي، والمدة التي مارس فيها نشاطه في الأسواق ذات العلاقة، وحجم الصفقة وطبيعتها، وأهدافه الاستثمارية."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-07-164",
+  "exam": "CME-1B",
+  "chapter": 7,
+  "topic": "7.4 Suitability",
+  "difficulty": 3,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 7.4.1",
+  "answer": "B",
+  "en": {
+   "stem": "A client insists on a trade that the firm has assessed as unsuitable. Which of these is NOT required before the firm executes it?",
+   "options": {
+    "A": "Retaining the client's acknowledgement",
+    "B": "Prior approval from the Authority",
+    "C": "Recording the acknowledgement in the suitability report",
+    "D": "An acknowledgement from the client"
+   },
+   "explanation": "The firm may execute an unsuitable trade after obtaining the client's acknowledgement, provided the suitability report records this and the acknowledgement is retained. No approval from the Authority is needed."
+  },
+  "ar": {
+   "stem": "أصر عميل على صفقة قيّمتها المؤسسة بأنها غير ملائمة له. أيٌّ مما يلي ليس مطلوبًا قبل أن تنفذها المؤسسة؟",
+   "options": {
+    "A": "الاحتفاظ بإقرار العميل",
+    "B": "موافقة مسبقة من الهيئة",
+    "C": "تسجيل الإقرار في تقرير الملاءمة",
+    "D": "إقرار من العميل"
+   },
+   "explanation": "يجوز للمؤسسة تنفيذ الصفقة غير الملائمة بعد الحصول على إقرار العميل، بشرط أن يسجل تقرير الملاءمة ذلك وأن يُحتفظ بالإقرار، ولا يلزم الحصول على موافقة الهيئة."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-07-165",
+  "exam": "CME-1B",
+  "chapter": 7,
+  "topic": "7.4 Client borrowing and margin",
+  "difficulty": 3,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 7.4.2",
+  "answer": "D",
+  "en": {
+   "stem": "A client phones and asks for credit to buy shares. The firm agrees on the call and extends the credit the same day, with no written consent and no assessment. Which statement is correct?",
+   "options": {
+    "A": "It is fine because a phone call counts as written consent",
+    "B": "It is fine as long as the credit is repaid within five days",
+    "C": "It is fine because the client asked for the credit",
+    "D": "It breaches the rules: written consent and a recorded assessment are both needed"
+   },
+   "explanation": "Credit may be extended only if it is specifically agreed, the client has given specific written consent, and the firm has made and recorded an assessment of financial standing and is satisfied the arrangement is suitable. A verbal agreement with no assessment fails these tests."
+  },
+  "ar": {
+   "stem": "اتصل عميل يطلب ائتمانًا لشراء أسهم، فوافقت المؤسسة خلال المكالمة ومنحته الائتمان في اليوم نفسه دون موافقة كتابية ودون تقييم. أي العبارات التالية صحيحة؟",
+   "options": {
+    "A": "لا بأس لأن المكالمة الهاتفية تُعد موافقة كتابية",
+    "B": "لا بأس ما دام الائتمان يُسدد خلال خمسة أيام",
+    "C": "لا بأس لأن العميل هو من طلب الائتمان",
+    "D": "هذا مخالف: يلزم وجود موافقة كتابية وتقييم مسجل معًا"
+   },
+   "explanation": "لا يجوز منح الائتمان إلا إذا اتُّفق عليه صراحة، وأعطى العميل موافقة كتابية محددة، وأجرت المؤسسة تقييمًا مسجلًا لوضعه المالي واقتنعت بملاءمة الترتيب، والاتفاق الشفهي دون تقييم لا يستوفي ذلك."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-07-166",
+  "exam": "CME-1B",
+  "chapter": 7,
+  "topic": "7.4 Client borrowing and margin",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 7.4.2",
+  "answer": "A",
+  "en": {
+   "stem": "What must the terms of business specifically state about margin?",
+   "options": {
+    "A": "When margin may be required, the form it can take, and the firm's recourse if it is not paid",
+    "B": "The firm's own profit from margin lending",
+    "C": "The names of other clients trading on margin",
+    "D": "The client's tax status and nationality"
+   },
+   "explanation": "The terms of business must state when the client may be required to provide margin, the form in which it can be provided, and any recourse for the firm if the customer does not pay."
+  },
+  "ar": {
+   "stem": "ما الذي يجب أن تنص عليه شروط التعامل تحديدًا بشأن الهامش؟",
+   "options": {
+    "A": "متى قد يُطلب الهامش، والشكل الذي يمكن تقديمه به، وحق المؤسسة في الرجوع إذا لم يُدفع",
+    "B": "ربح المؤسسة من الإقراض بالهامش",
+    "C": "أسماء العملاء الآخرين الذين يتداولون بالهامش",
+    "D": "الوضع الضريبي للعميل وجنسيته"
+   },
+   "explanation": "يجب أن تنص شروط التعامل على متى قد يُطلب من العميل تقديم الهامش، والشكل الذي يمكن تقديمه به، وأي حق للمؤسسة في الرجوع إذا لم يدفع العميل."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-07-167",
+  "exam": "CME-1B",
+  "chapter": 7,
+  "topic": "7.4 Client borrowing and margin",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 7.4.2",
+  "answer": "B",
+  "en": {
+   "stem": "How often must a firm monitor the margin provided by a client on margin trades in listed shares?",
+   "options": {
+    "A": "Weekly",
+    "B": "Daily",
+    "C": "Monthly",
+    "D": "Quarterly"
+   },
+   "explanation": "For margin transactions in shares of listed companies, the firm must monitor the client's margin daily and keep it at no less than 25% of the current value of each position."
+  },
+  "ar": {
+   "stem": "كم مرة يجب على المؤسسة مراقبة الهامش المقدم من العميل في صفقات الهامش على الأسهم المدرجة؟",
+   "options": {
+    "A": "أسبوعيًا",
+    "B": "يوميًا",
+    "C": "شهريًا",
+    "D": "ربع سنويًا"
+   },
+   "explanation": "في صفقات الهامش على أسهم الشركات المدرجة، يجب على المؤسسة مراقبة هامش العميل يوميًا والتأكد من ألا يقل عن 25% من القيمة الحالية لكل مركز."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-07-168",
+  "exam": "CME-1B",
+  "chapter": 7,
+  "topic": "7.4 Client borrowing and margin",
+  "difficulty": 3,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 7.4.2",
+  "answer": "C",
+  "en": {
+   "stem": "A client's margin position in listed shares was worth SAR 800,000 and is now worth SAR 640,000. The client holds SAR 150,000 of margin. By how much is the margin below the required minimum?",
+   "options": {
+    "A": "SAR 40,000",
+    "B": "SAR 50,000",
+    "C": "SAR 10,000",
+    "D": "SAR 0"
+   },
+   "explanation": "The minimum is 25% of the current value: 25% x 640,000 = SAR 160,000. The client holds SAR 150,000, so the shortfall is SAR 10,000. Using the old value of SAR 800,000 would be wrong because the test uses current value."
+  },
+  "ar": {
+   "stem": "كانت قيمة مركز هامش لعميل في أسهم مدرجة 800,000 ريال وأصبحت الآن 640,000 ريال، ويحتفظ العميل بهامش قدره 150,000 ريال. بكم يقل الهامش عن الحد الأدنى المطلوب؟",
+   "options": {
+    "A": "40,000 ريال",
+    "B": "50,000 ريال",
+    "C": "10,000 ريال",
+    "D": "0 ريال"
+   },
+   "explanation": "الحد الأدنى 25% من القيمة الحالية: 25% × 640,000 = 160,000 ريال، ويحتفظ العميل بـ 150,000 ريال، فالعجز 10,000 ريال. واستخدام القيمة السابقة البالغة 800,000 ريال خطأ لأن الاختبار يعتمد على القيمة الحالية."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-07-169",
+  "exam": "CME-1B",
+  "chapter": 7,
+  "topic": "7.4 Client borrowing and margin",
+  "difficulty": 3,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 7.4.2",
+  "answer": "B",
+  "en": {
+   "stem": "A client has two margin positions in listed shares: Position A is worth SAR 200,000 with SAR 60,000 of margin; Position B is worth SAR 400,000 with SAR 80,000 of margin. Which statement is correct?",
+   "options": {
+    "A": "Both positions are below the minimum",
+    "B": "Position B is SAR 20,000 below its minimum",
+    "C": "Position A is SAR 10,000 below its minimum",
+    "D": "Both positions meet the minimum"
+   },
+   "explanation": "The 25% minimum applies to each position. A needs SAR 50,000 and has SAR 60,000, so it complies. B needs SAR 100,000 and has SAR 80,000, so it is SAR 20,000 short."
+  },
+  "ar": {
+   "stem": "لدى عميل مركزا هامش في أسهم مدرجة: المركز (أ) قيمته 200,000 ريال وهامشه 60,000 ريال، والمركز (ب) قيمته 400,000 ريال وهامشه 80,000 ريال. أي العبارات التالية صحيحة؟",
+   "options": {
+    "A": "المركزان كلاهما أقل من الحد الأدنى",
+    "B": "المركز (ب) أقل من حده الأدنى بمقدار 20,000 ريال",
+    "C": "المركز (أ) أقل من حده الأدنى بمقدار 10,000 ريال",
+    "D": "المركزان كلاهما يستوفيان الحد الأدنى"
+   },
+   "explanation": "ينطبق الحد الأدنى البالغ 25% على كل مركز على حدة؛ فالمركز (أ) يحتاج 50,000 ريال ولديه 60,000 ريال فهو مستوفٍ، والمركز (ب) يحتاج 100,000 ريال ولديه 80,000 ريال فينقصه 20,000 ريال."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-07-170",
+  "exam": "CME-1B",
+  "chapter": 7,
+  "topic": "7.4 Client borrowing and margin",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 7.4.2",
+  "answer": "B",
+  "en": {
+   "stem": "A client has SAR 90,000 available as margin. Applying the 25% minimum, what is the largest current value of a listed-share margin position this can support?",
+   "options": {
+    "A": "SAR 225,000",
+    "B": "SAR 360,000",
+    "C": "SAR 450,000",
+    "D": "SAR 112,500"
+   },
+   "explanation": "Margin must be at least 25% of the position's current value, so the maximum position is 90,000 / 0.25 = SAR 360,000."
+  },
+  "ar": {
+   "stem": "لدى عميل 90,000 ريال متاحة هامشًا. بتطبيق الحد الأدنى البالغ 25%، ما أكبر قيمة حالية لمركز هامش في أسهم مدرجة يمكن أن يغطيها هذا المبلغ؟",
+   "options": {
+    "A": "225,000 ريال",
+    "B": "360,000 ريال",
+    "C": "450,000 ريال",
+    "D": "112,500 ريال"
+   },
+   "explanation": "يجب ألا يقل الهامش عن 25% من القيمة الحالية للمركز، لذا فإن أكبر مركز ممكن هو 90,000 ÷ 0.25 = 360,000 ريال."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-07-171",
+  "exam": "CME-1B",
+  "chapter": 7,
+  "topic": "7.2 Due diligence",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 7.2.2",
+  "answer": "A",
+  "en": {
+   "stem": "A person with no established relationship asks a firm to send a wire transfer. When must due diligence be done?",
+   "options": {
+    "A": "Before carrying out the wire transfer",
+    "B": "Within 30 days after the transfer",
+    "C": "Only if the amount exceeds SAR 100,000",
+    "D": "Never, for one-off transfers"
+   },
+   "explanation": "Due diligence is required before carrying out a wire transfer for a customer with whom there is no established business relationship."
+  },
+  "ar": {
+   "stem": "طلب شخص ليست له علاقة قائمة مع مؤسسة إرسال حوالة برقية. متى يجب إجراء العناية الواجبة؟",
+   "options": {
+    "A": "قبل تنفيذ الحوالة البرقية",
+    "B": "خلال 30 يومًا بعد الحوالة",
+    "C": "فقط إذا تجاوز المبلغ 100,000 ريال",
+    "D": "لا تجب أبدًا في الحوالات لمرة واحدة"
+   },
+   "explanation": "تجب العناية الواجبة قبل تنفيذ حوالة برقية لعميل ليست له علاقة عمل قائمة مع المؤسسة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-07-172",
+  "exam": "CME-1B",
+  "chapter": 7,
+  "topic": "7.2 Know your customer",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 7.2.4",
+  "answer": "B",
+  "en": {
+   "stem": "What must a firm do with the know-your-customer information it collects?",
+   "options": {
+    "A": "Send it to the Exchange",
+    "B": "Record it",
+    "C": "Publish it on its website",
+    "D": "Destroy it once the account is opened"
+   },
+   "explanation": "Information on the client's financial situation, investment experience and investment objectives must be recorded and kept up to date."
+  },
+  "ar": {
+   "stem": "ما الذي يجب على المؤسسة فعله بمعلومات اعرف عميلك التي تجمعها؟",
+   "options": {
+    "A": "إرسالها إلى السوق",
+    "B": "تسجيلها",
+    "C": "نشرها على موقعها الإلكتروني",
+    "D": "إتلافها بعد فتح الحساب"
+   },
+   "explanation": "يجب تسجيل المعلومات المتعلقة بالوضع المالي للعميل وخبرته الاستثمارية وأهدافه الاستثمارية، والمحافظة على تحديثها."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-07-173",
+  "exam": "CME-1B",
+  "chapter": 7,
+  "topic": "7.2 Terms of business",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 7.2.3",
+  "answer": "C",
+  "en": {
+   "stem": "Which of these must be set out in the terms of business?",
+   "options": {
+    "A": "The firm's profit margin on each client",
+    "B": "The firm's annual budget",
+    "C": "The fees for the services provided",
+    "D": "The firm's staff bonus scheme"
+   },
+   "explanation": "The terms of business must list the services to be provided under the agreement and any fees for those services."
+  },
+  "ar": {
+   "stem": "أيٌّ مما يلي يجب بيانه في شروط التعامل؟",
+   "options": {
+    "A": "هامش ربح المؤسسة من كل عميل",
+    "B": "الميزانية السنوية للمؤسسة",
+    "C": "الرسوم مقابل الخدمات المقدمة",
+    "D": "نظام مكافآت موظفي المؤسسة"
+   },
+   "explanation": "يجب أن تبين شروط التعامل الخدمات التي ستقدم بموجب الاتفاقية وأي رسوم مقابلها."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-07-174",
+  "exam": "CME-1B",
+  "chapter": 7,
+  "topic": "7.2 Terms of business",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 7.2.3",
+  "answer": "B",
+  "en": {
+   "stem": "Which of these must the terms of business contain?",
+   "options": {
+    "A": "Copies of the client's tax returns",
+    "B": "The details of the Capital Market Institution",
+    "C": "A list of the firm's suppliers",
+    "D": "The firm's staff holiday calendar"
+   },
+   "explanation": "The terms of business start with the details of the Capital Market Institution itself, followed by items such as investment objectives, services, fees, cancellation rights, risk warnings and complaints procedures."
+  },
+  "ar": {
+   "stem": "أيٌّ مما يلي يجب أن تحتويه شروط التعامل؟",
+   "options": {
+    "A": "نسخ من الإقرارات الضريبية للعميل",
+    "B": "بيانات مؤسسة السوق المالية",
+    "C": "قائمة بموردي المؤسسة",
+    "D": "جدول إجازات موظفي المؤسسة"
+   },
+   "explanation": "تتضمن شروط التعامل أولًا بيانات مؤسسة السوق المالية نفسها، ثم بنودًا مثل الأهداف الاستثمارية والخدمات والرسوم وحقوق الإلغاء وتحذيرات المخاطر وإجراءات الشكاوى."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-07-175",
+  "exam": "CME-1B",
+  "chapter": 7,
+  "topic": "7.1 Registrable functions",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 7.1.1",
+  "answer": "C",
+  "en": {
+   "stem": "Which client-facing role is a registrable function?",
+   "options": {
+    "A": "Branch security guard",
+    "B": "Mailroom clerk",
+    "C": "Corporate finance professional",
+    "D": "Building maintenance worker"
+   },
+   "explanation": "Employees who provide securities business to clients, such as corporate finance and brokerage professionals, perform registrable functions. Security, mail and maintenance staff do not."
+  },
+  "ar": {
+   "stem": "أي من الأدوار التي تتعامل مع العملاء التالية يُعد وظيفة واجبة التسجيل؟",
+   "options": {
+    "A": "حارس أمن الفرع",
+    "B": "موظف غرفة البريد",
+    "C": "مختص تمويل الشركات",
+    "D": "عامل صيانة المبنى"
+   },
+   "explanation": "الموظفون الذين يقدمون أعمال الأوراق المالية للعملاء، مثل مختصي تمويل الشركات والوساطة، يؤدون وظائف واجبة التسجيل، بخلاف موظفي الأمن والبريد والصيانة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-07-176",
+  "exam": "CME-1B",
+  "chapter": 7,
+  "topic": "7.2 Confidentiality",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 7.2.5",
+  "answer": "C",
+  "en": {
+   "stem": "What is the general rule about information a firm holds on its clients?",
+   "options": {
+    "A": "It may be shared freely within the industry",
+    "B": "It must be published once a year",
+    "C": "It must be kept confidential, subject to limited exceptions",
+    "D": "It may be sold to market research firms"
+   },
+   "explanation": "In general, all customer information must be kept confidential. Disclosure is allowed only in a few cases, such as an official request, client consent, necessity for a service to the client, or where the information is no longer confidential."
+  },
+  "ar": {
+   "stem": "ما القاعدة العامة بشأن المعلومات التي تحتفظ بها المؤسسة عن عملائها؟",
+   "options": {
+    "A": "يجوز تبادلها بحرية داخل القطاع",
+    "B": "يجب نشرها مرة كل سنة",
+    "C": "يجب الحفاظ على سريتها، مع استثناءات محدودة",
+    "D": "يجوز بيعها لشركات أبحاث السوق"
+   },
+   "explanation": "القاعدة العامة أن جميع معلومات العملاء يجب أن تبقى سرية، ولا يجوز الإفصاح عنها إلا في حالات محدودة، كالطلب النظامي، أو موافقة العميل، أو ضرورتها لتقديم خدمة له، أو فقدانها صفة السرية."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-07-177",
+  "exam": "CME-1B",
+  "chapter": 7,
+  "topic": "7.2 Due diligence",
+  "difficulty": 3,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 7.2.2",
+  "answer": "D",
+  "en": {
+   "stem": "A firm opens an account for a company. It records the company's name, legal form and address, but takes no steps to find out who ultimately owns or controls it. What has the firm failed to do?",
+   "options": {
+    "A": "Obtain the company's audited accounts for ten years",
+    "B": "Classify the company as an institutional client",
+    "C": "Notify the Exchange of the new account",
+    "D": "Identify the beneficial owner and take reasonable steps to verify them"
+   },
+   "explanation": "For legal persons, CDD requires the firm to identify the beneficial owner and take reasonable measures to verify their identity, and to understand the ownership and control structure. Basic entity details alone are not enough."
+  },
+  "ar": {
+   "stem": "فتحت مؤسسة حسابًا لشركة، وسجلت اسمها وشكلها القانوني وعنوانها، لكنها لم تتخذ أي خطوات لمعرفة من يملكها أو يسيطر عليها في النهاية. ما الذي أخفقت فيه المؤسسة؟",
+   "options": {
+    "A": "الحصول على القوائم المالية المراجعة للشركة لعشر سنوات",
+    "B": "تصنيف الشركة عميلًا مؤسسيًا",
+    "C": "إبلاغ السوق بالحساب الجديد",
+    "D": "التعرف على المستفيد الحقيقي واتخاذ تدابير معقولة للتحقق من هويته"
+   },
+   "explanation": "تشترط العناية الواجبة للأشخاص الاعتباريين التعرف على المستفيد الحقيقي واتخاذ تدابير معقولة للتحقق من هويته، وفهم هيكل الملكية والسيطرة، ولا تكفي البيانات الأساسية للكيان وحدها."
+  },
+  "status": "draft",
+  "origin": "new"
+ }
+]

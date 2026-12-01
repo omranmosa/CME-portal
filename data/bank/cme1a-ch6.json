@@ -1,0 +1,2754 @@
+[
+ {
+  "id": "1A-06-001",
+  "exam": "CME-1A",
+  "chapter": 6,
+  "topic": "6.1 Uses of derivatives",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 6.1.1",
+  "answer": "A",
+  "en": {
+   "stem": "What is a derivative?",
+   "options": {
+    "A": "A financial instrument whose price is based on the price of another asset",
+    "B": "A share in a derivatives exchange",
+    "C": "A fund that invests only in commodities",
+    "D": "A bond whose coupon is set by a central bank"
+   },
+   "explanation": "A derivative's price is based on the price of another asset, called the underlying. The underlying can be a financial asset, a commodity, a currency, an index or even the weather."
+  },
+  "ar": {
+   "stem": "ما المشتق المالي؟",
+   "options": {
+    "A": "أداة مالية يعتمد سعرها على سعر أصل آخر",
+    "B": "سهم في بورصة مشتقات",
+    "C": "صندوق يستثمر في السلع فقط",
+    "D": "سند يحدد البنك المركزي كوبونه"
+   },
+   "explanation": "يعتمد سعر المشتق على سعر أصل آخر يسمى الأصل الأساسي، وقد يكون أصلًا ماليًا أو سلعة أو عملة أو مؤشرًا أو حتى الطقس."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-06-002",
+  "exam": "CME-1A",
+  "chapter": 6,
+  "topic": "6.1 Uses of derivatives",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 6.1.1",
+  "answer": "D",
+  "en": {
+   "stem": "In derivatives, what is the 'underlying'?",
+   "options": {
+    "A": "The premium paid for an option",
+    "B": "The margin posted with the clearing house",
+    "C": "The exchange where the derivative trades",
+    "D": "The asset on whose price the derivative is based"
+   },
+   "explanation": "The underlying is the asset or reference whose price drives the derivative, such as shares, bonds, oil, gold, wheat, a currency or an index."
+  },
+  "ar": {
+   "stem": "في المشتقات، ما 'الأصل الأساسي'؟",
+   "options": {
+    "A": "العلاوة المدفوعة مقابل الخيار",
+    "B": "الهامش المودع لدى غرفة المقاصة",
+    "C": "البورصة التي يُتداول فيها المشتق",
+    "D": "الأصل الذي يعتمد عليه سعر المشتق"
+   },
+   "explanation": "الأصل الأساسي هو الأصل أو المرجع الذي يحرك سعر المشتق، مثل الأسهم أو السندات أو النفط أو الذهب أو القمح أو عملة أو مؤشر."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-06-003",
+  "exam": "CME-1A",
+  "chapter": 6,
+  "topic": "6.1 Uses of derivatives",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 6.1.1",
+  "answer": "C",
+  "en": {
+   "stem": "Where did derivatives originate?",
+   "options": {
+    "A": "In government bond markets after the Second World War",
+    "B": "In stock markets after the 2008 crisis",
+    "C": "In agricultural markets, where farmers and merchants fixed prices before harvest",
+    "D": "In the foreign exchange market in the 1970s"
+   },
+   "explanation": "Farmers wanted protection against gluts and merchants against shortages, so they agreed forward contracts fixing the price of produce before harvest."
+  },
+  "ar": {
+   "stem": "أين نشأت المشتقات؟",
+   "options": {
+    "A": "في أسواق السندات الحكومية بعد الحرب العالمية الثانية",
+    "B": "في أسواق الأسهم بعد أزمة 2008",
+    "C": "في الأسواق الزراعية حيث كان المزارعون والتجار يثبتون الأسعار قبل الحصاد",
+    "D": "في سوق الصرف في السبعينيات"
+   },
+   "explanation": "أراد المزارعون الحماية من وفرة المحاصيل والتجار من نقصها، فأبرموا عقودًا آجلة تثبت سعر المحصول قبل الحصاد."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-06-004",
+  "exam": "CME-1A",
+  "chapter": 6,
+  "topic": "6.1 Uses of derivatives",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 6.1.1",
+  "answer": "C",
+  "en": {
+   "stem": "What was the world's first derivatives exchange, opened in 1848?",
+   "options": {
+    "A": "London Metal Exchange (LME)",
+    "B": "Eurex",
+    "C": "Chicago Board of Trade (CBOT)",
+    "D": "Chicago Board Options Exchange (CBOE)"
+   },
+   "explanation": "The Chicago Board of Trade opened in 1848 as the world's first derivatives exchange, growing out of the popularity of agricultural forward contracts."
+  },
+  "ar": {
+   "stem": "ما أول بورصة مشتقات في العالم، افتُتحت عام 1848؟",
+   "options": {
+    "A": "بورصة لندن للمعادن (LME)",
+    "B": "يوركس",
+    "C": "مجلس شيكاغو للتجارة (CBOT)",
+    "D": "بورصة شيكاغو للخيارات (CBOE)"
+   },
+   "explanation": "افتُتح مجلس شيكاغو للتجارة عام 1848 كأول بورصة مشتقات في العالم، نتيجة لانتشار العقود الآجلة الزراعية."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-06-005",
+  "exam": "CME-1A",
+  "chapter": 6,
+  "topic": "6.1 Uses of derivatives",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 6.1.1",
+  "answer": "C",
+  "en": {
+   "stem": "What are the four main forms of derivative?",
+   "options": {
+    "A": "Shares, bonds, cash and property",
+    "B": "Warrants, ETFs, REITs and swaps",
+    "C": "Forwards, futures, options and swaps",
+    "D": "Calls, puts, CDs and CP"
+   },
+   "explanation": "Most derivatives take one of four forms: forwards, futures, options or swaps."
+  },
+  "ar": {
+   "stem": "ما الأشكال الأربعة الرئيسية للمشتقات؟",
+   "options": {
+    "A": "الأسهم والسندات والنقد والعقار",
+    "B": "الضمانات والصناديق المتداولة وصناديق العقار والمبادلات",
+    "C": "العقود الآجلة والمستقبلية والخيارات والمبادلات",
+    "D": "خيارات الشراء والبيع وشهادات الإيداع والأوراق التجارية"
+   },
+   "explanation": "تتخذ معظم المشتقات أحد أربعة أشكال: العقود الآجلة أو العقود المستقبلية أو الخيارات أو المبادلات."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-06-006",
+  "exam": "CME-1A",
+  "chapter": 6,
+  "topic": "6.1 Uses of derivatives",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 6.1.1",
+  "answer": "D",
+  "en": {
+   "stem": "What is the main purpose for which derivatives are designed?",
+   "options": {
+    "A": "Avoiding tax",
+    "B": "Raising long-term equity capital",
+    "C": "Replacing bank deposits",
+    "D": "Reducing risk, known as hedging"
+   },
+   "explanation": "Although they can be complex, derivatives are chiefly designed to reduce the risk faced by organisations and individuals, a process known as hedging."
+  },
+  "ar": {
+   "stem": "ما الغرض الرئيسي الذي صُممت المشتقات من أجله؟",
+   "options": {
+    "A": "تجنب الضريبة",
+    "B": "جمع رأس مال ملكية طويل الأجل",
+    "C": "استبدال الودائع المصرفية",
+    "D": "تقليل المخاطر، وهو ما يسمى التحوط"
+   },
+   "explanation": "رغم أنها قد تكون معقدة، صُممت المشتقات أساسًا لتقليل المخاطر التي تواجهها المؤسسات والأفراد، وهو ما يسمى التحوط."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-06-007",
+  "exam": "CME-1A",
+  "chapter": 6,
+  "topic": "6.1 Uses of derivatives",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 6.1.1",
+  "answer": "C",
+  "en": {
+   "stem": "When derivatives are traded directly between two counterparties rather than on an exchange, what is this called?",
+   "options": {
+    "A": "Open outcry",
+    "B": "Central clearing",
+    "C": "Over-the-counter (OTC) trading",
+    "D": "Exchange trading"
+   },
+   "explanation": "Trading directly between counterparties is over-the-counter (OTC) trading. Derivatives traded on an exchange such as the CME are called exchange-traded."
+  },
+  "ar": {
+   "stem": "عندما تُتداول المشتقات مباشرة بين طرفين لا عبر بورصة، ماذا يسمى ذلك؟",
+   "options": {
+    "A": "المزايدة العلنية",
+    "B": "المقاصة المركزية",
+    "C": "التداول خارج المقصورة (OTC)",
+    "D": "التداول في البورصة"
+   },
+   "explanation": "التداول المباشر بين الأطراف يسمى التداول خارج المقصورة، أما المشتقات المتداولة في بورصة مثل CME فتسمى مشتقات متداولة في البورصة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-06-008",
+  "exam": "CME-1A",
+  "chapter": 6,
+  "topic": "6.1 Uses of derivatives",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 6.1.1",
+  "answer": "C",
+  "en": {
+   "stem": "A portfolio manager expects a large cash inflow next month to invest in equities and fears prices will rise first. How can futures help?",
+   "options": {
+    "A": "By converting the cash into bonds",
+    "B": "By guaranteeing dividends on the shares",
+    "C": "By fixing now the price at which the assets will be bought",
+    "D": "By lending the cash to the market in advance"
+   },
+   "explanation": "Anticipating future cash flows: futures can fix the price at which the asset will be bought, offsetting the risk that prices rise before the cash arrives."
+  },
+  "ar": {
+   "stem": "يتوقع مدير محفظة تدفقًا نقديًا كبيرًا الشهر القادم لاستثماره في الأسهم ويخشى ارتفاع الأسعار قبل ذلك. كيف تساعده العقود المستقبلية؟",
+   "options": {
+    "A": "بتحويل النقد إلى سندات",
+    "B": "بضمان توزيعات الأسهم",
+    "C": "بتثبيت سعر شراء الأصول الآن",
+    "D": "بإقراض النقد للسوق مقدمًا"
+   },
+   "explanation": "توقع التدفقات النقدية المستقبلية: يمكن للعقود المستقبلية تثبيت سعر شراء الأصل، فتعوض خطر ارتفاع الأسعار قبل وصول النقد."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-06-009",
+  "exam": "CME-1A",
+  "chapter": 6,
+  "topic": "6.1 Uses of derivatives",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 6.1.1",
+  "answer": "C",
+  "en": {
+   "stem": "Why might a fund use futures to change its asset allocation instead of trading the underlying securities?",
+   "options": {
+    "A": "Futures are exempt from regulation",
+    "B": "Futures carry no risk",
+    "C": "It can be done more swiftly and less expensively",
+    "D": "Futures pay dividends"
+   },
+   "explanation": "Changes to asset allocation, whether tactical or strategic, can be made more swiftly and less expensively with derivatives such as futures than by buying and selling the securities in the portfolio."
+  },
+  "ar": {
+   "stem": "لماذا قد يستخدم صندوق العقود المستقبلية لتغيير توزيع أصوله بدلًا من تداول الأوراق الأساسية؟",
+   "options": {
+    "A": "لأن العقود المستقبلية معفاة من التنظيم",
+    "B": "لأن العقود المستقبلية بلا مخاطر",
+    "C": "لأن ذلك أسرع وأقل تكلفة",
+    "D": "لأن العقود المستقبلية توزع أرباحًا"
+   },
+   "explanation": "يمكن إجراء تغييرات توزيع الأصول، تكتيكية كانت أو استراتيجية، بسرعة أكبر وتكلفة أقل باستخدام مشتقات مثل العقود المستقبلية بدلًا من بيع وشراء أوراق المحفظة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-06-010",
+  "exam": "CME-1A",
+  "chapter": 6,
+  "topic": "6.1 Uses of derivatives",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 6.1.1",
+  "answer": "C",
+  "en": {
+   "stem": "What is arbitrage?",
+   "options": {
+    "A": "Taking extra risk to increase profits",
+    "B": "Fixing the price of a future purchase",
+    "C": "Making a risk-free profit by buying and selling the same asset in two markets at different prices",
+    "D": "Reducing portfolio risk with futures"
+   },
+   "explanation": "Arbitrage is deriving a risk-free profit by simultaneously buying and selling the same asset in two markets where a price difference exists, such as a mismatch between a derivative and its underlying."
+  },
+  "ar": {
+   "stem": "ما المراجحة؟",
+   "options": {
+    "A": "تحمل مخاطر إضافية لزيادة الأرباح",
+    "B": "تثبيت سعر شراء مستقبلي",
+    "C": "تحقيق ربح بلا مخاطر بشراء وبيع الأصل نفسه في سوقين بسعرين مختلفين",
+    "D": "تقليل مخاطر المحفظة بالعقود المستقبلية"
+   },
+   "explanation": "المراجحة هي تحقيق ربح بلا مخاطر بالشراء والبيع المتزامن للأصل نفسه في سوقين بينهما فرق سعري، مثل عدم التطابق بين سعر المشتق وأصله الأساسي."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-06-011",
+  "exam": "CME-1A",
+  "chapter": 6,
+  "topic": "6.1 Uses of derivatives",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 6.1.1",
+  "answer": "D",
+  "en": {
+   "stem": "Using derivatives to take on extra risk in the hope of making bigger profits is called:",
+   "options": {
+    "A": "Asset allocation",
+    "B": "Hedging",
+    "C": "Arbitrage",
+    "D": "Speculation"
+   },
+   "explanation": "Speculation involves assuming additional risk, in effect betting, in an effort to make or increase profits."
+  },
+  "ar": {
+   "stem": "استخدام المشتقات لتحمل مخاطر إضافية أملًا في أرباح أكبر يسمى:",
+   "options": {
+    "A": "توزيع الأصول",
+    "B": "التحوط",
+    "C": "المراجحة",
+    "D": "المضاربة"
+   },
+   "explanation": "المضاربة هي تحمل مخاطر إضافية، أي المراهنة فعليًا، سعيًا لتحقيق أرباح أو زيادتها."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-06-012",
+  "exam": "CME-1A",
+  "chapter": 6,
+  "topic": "6.1 Uses of derivatives",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 6.1.1",
+  "answer": "B",
+  "en": {
+   "stem": "Which of these is a way a portfolio manager could hedge against falling prices?",
+   "options": {
+    "A": "Writing put options",
+    "B": "Buying put options",
+    "C": "Buying call options",
+    "D": "Buying futures contracts"
+   },
+   "explanation": "A put gives the right to sell at the exercise price, so buying puts protects a portfolio if prices fall. Selling futures or selling calls can also be used to hedge."
+  },
+  "ar": {
+   "stem": "أي مما يلي وسيلة يستطيع بها مدير المحفظة التحوط من انخفاض الأسعار؟",
+   "options": {
+    "A": "كتابة خيارات بيع",
+    "B": "شراء خيارات بيع",
+    "C": "شراء خيارات شراء",
+    "D": "شراء عقود مستقبلية"
+   },
+   "explanation": "يمنح خيار البيع الحق في البيع بسعر التنفيذ، لذا فإن شراءه يحمي المحفظة عند انخفاض الأسعار، ويمكن أيضًا التحوط ببيع العقود المستقبلية أو بيع خيارات الشراء."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-06-013",
+  "exam": "CME-1A",
+  "chapter": 6,
+  "topic": "6.2 Futures",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 6.2.1",
+  "answer": "C",
+  "en": {
+   "stem": "What is a future?",
+   "options": {
+    "A": "An agreement to exchange interest payments",
+    "B": "Insurance against a company defaulting",
+    "C": "A legally binding agreement to buy or sell a set quantity of an asset at a set price on a set future date",
+    "D": "The right but not the obligation to buy an asset"
+   },
+   "explanation": "A future is a legally binding agreement: the buyer agrees to pay a pre-specified amount for a pre-specified quantity of an asset on a pre-specified date, and the seller agrees to deliver it."
+  },
+  "ar": {
+   "stem": "ما العقد المستقبلي؟",
+   "options": {
+    "A": "اتفاق على تبادل مدفوعات الفائدة",
+    "B": "تأمين ضد تعثر شركة",
+    "C": "اتفاق ملزم قانونًا لشراء أو بيع كمية محددة من أصل بسعر محدد في تاريخ مستقبلي محدد",
+    "D": "حق دون التزام بشراء أصل"
+   },
+   "explanation": "العقد المستقبلي اتفاق ملزم قانونًا: يتعهد المشتري بدفع مبلغ محدد مسبقًا مقابل كمية محددة من أصل في تاريخ محدد، ويتعهد البائع بتسليمه."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-06-014",
+  "exam": "CME-1A",
+  "chapter": 6,
+  "topic": "6.2 Futures",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 6.2.1",
+  "answer": "A",
+  "en": {
+   "stem": "What are the two distinct features of a futures contract?",
+   "options": {
+    "A": "It is exchange-traded and dealt on standardised terms",
+    "B": "It is privately negotiated and bespoke",
+    "C": "It gives a right but no obligation, and is OTC",
+    "D": "It pays a premium and has no expiry"
+   },
+   "explanation": "A futures contract is exchange-traded, for example on ICE Europe or the CME, and dealt on standardised terms set by the exchange."
+  },
+  "ar": {
+   "stem": "ما السمتان المميزتان للعقد المستقبلي؟",
+   "options": {
+    "A": "يُتداول في البورصة ويتم بشروط موحدة",
+    "B": "يُتفاوض عليه بشكل خاص ومفصل حسب الطلب",
+    "C": "يمنح حقًا دون التزام ويُتداول خارج المقصورة",
+    "D": "يدفع علاوة وليس له تاريخ انتهاء"
+   },
+   "explanation": "يُتداول العقد المستقبلي في البورصة، مثل ICE أوروبا أو CME، ويتم بشروط موحدة تحددها البورصة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-06-015",
+  "exam": "CME-1A",
+  "chapter": 6,
+  "topic": "6.2 Futures",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 6.2.1",
+  "answer": "A",
+  "en": {
+   "stem": "In a futures contract, which term is open to negotiation?",
+   "options": {
+    "A": "Only the price",
+    "B": "The delivery date",
+    "C": "The quality of the underlying",
+    "D": "The quantity"
+   },
+   "explanation": "The exchange specifies the quality, the quantity per contract, the future date and the delivery location. Only the price is negotiated."
+  },
+  "ar": {
+   "stem": "في العقد المستقبلي، أي شرط يخضع للتفاوض؟",
+   "options": {
+    "A": "السعر فقط",
+    "B": "تاريخ التسليم",
+    "C": "جودة الأصل الأساسي",
+    "D": "الكمية"
+   },
+   "explanation": "تحدد البورصة الجودة والكمية لكل عقد والتاريخ المستقبلي ومكان التسليم، والسعر فقط هو ما يُتفاوض عليه."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-06-016",
+  "exam": "CME-1A",
+  "chapter": 6,
+  "topic": "6.2 Futures",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 6.2.1",
+  "answer": "B",
+  "en": {
+   "stem": "How did the first futures contracts differ from the forward contracts that preceded them?",
+   "options": {
+    "A": "The futures contract was not legally binding",
+    "B": "The futures contract could itself be traded",
+    "C": "The futures contract was only for financial assets",
+    "D": "The futures contract had no fixed price"
+   },
+   "explanation": "CBOT's futures contract standardised grain qualities and quantities for a fixed price on a stated date, and unlike a forward, the contract itself could be traded."
+  },
+  "ar": {
+   "stem": "كيف اختلفت أولى العقود المستقبلية عن العقود الآجلة التي سبقتها؟",
+   "options": {
+    "A": "لم يكن العقد المستقبلي ملزمًا قانونًا",
+    "B": "كان يمكن تداول العقد المستقبلي نفسه",
+    "C": "كان العقد المستقبلي للأصول المالية فقط",
+    "D": "لم يكن للعقد المستقبلي سعر ثابت"
+   },
+   "explanation": "وحّد العقد المستقبلي في CBOT جودة الحبوب وكمياتها بسعر ثابت في تاريخ محدد، وبخلاف العقد الآجل كان يمكن تداول العقد نفسه."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-06-017",
+  "exam": "CME-1A",
+  "chapter": 6,
+  "topic": "6.2 Futures",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 6.2.1",
+  "answer": "A",
+  "en": {
+   "stem": "When did CBOT introduce the world's first financial futures contract?",
+   "options": {
+    "A": "1975",
+    "B": "1848",
+    "C": "1973",
+    "D": "2006"
+   },
+   "explanation": "CBOT introduced the first financial futures contract in 1975, which set the scene for rapid growth in product innovation and trading volumes."
+  },
+  "ar": {
+   "stem": "متى طرح CBOT أول عقد مستقبلي مالي في العالم؟",
+   "options": {
+    "A": "1975",
+    "B": "1848",
+    "C": "1973",
+    "D": "2006"
+   },
+   "explanation": "طرح CBOT أول عقد مستقبلي مالي عام 1975، مما مهد لنمو سريع في ابتكار المنتجات وحجم التداول."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-06-018",
+  "exam": "CME-1A",
+  "chapter": 6,
+  "topic": "6.2 Futures",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 6.2.1",
+  "answer": "D",
+  "en": {
+   "stem": "An electricity company agrees to pay a fixed price for crude oil to be delivered in three months. Why might it do this?",
+   "options": {
+    "A": "To speculate on falling oil prices",
+    "B": "To earn a premium from the oil company",
+    "C": "To avoid paying for the oil",
+    "D": "To fix the cost of the oil it will need for its power stations"
+   },
+   "explanation": "The buyer uses the future to fix the price it will pay for oil for its oil-fired power stations, while the oil company as seller fixes the sale price of its future production."
+  },
+  "ar": {
+   "stem": "اتفقت شركة كهرباء على دفع سعر ثابت لنفط خام يُسلَّم بعد ثلاثة أشهر. لماذا قد تفعل ذلك؟",
+   "options": {
+    "A": "للمضاربة على انخفاض أسعار النفط",
+    "B": "للحصول على علاوة من شركة النفط",
+    "C": "لتجنب دفع ثمن النفط",
+    "D": "لتثبيت تكلفة النفط الذي ستحتاجه لمحطاتها"
+   },
+   "explanation": "يستخدم المشتري العقد المستقبلي لتثبيت سعر النفط لمحطاته، بينما تثبت شركة النفط بصفتها البائع سعر بيع إنتاجها المستقبلي."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-06-019",
+  "exam": "CME-1A",
+  "chapter": 6,
+  "topic": "6.2 Futures",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 6.2.1",
+  "answer": "C",
+  "en": {
+   "stem": "With a derivative, how much of the transaction's full value is exchanged at the outset?",
+   "options": {
+    "A": "Double the full value as security",
+    "B": "The full value, paid in advance",
+    "C": "Not the full value: the asset is traded at a price agreed today without settling the whole amount now",
+    "D": "The full value, held in escrow by the seller"
+   },
+   "explanation": "Derivatives let assets be traded in the future at a price agreed today, without the full value of the transaction being exchanged or settled at the outset."
+  },
+  "ar": {
+   "stem": "في المشتقات، كم من القيمة الكاملة للصفقة يُدفع في البداية؟",
+   "options": {
+    "A": "ضعف القيمة الكاملة كضمان",
+    "B": "القيمة الكاملة تُدفع مقدمًا",
+    "C": "ليس القيمة الكاملة: يُتداول الأصل بسعر متفق عليه اليوم دون تسوية كامل المبلغ الآن",
+    "D": "القيمة الكاملة يحتفظ بها البائع كأمانة"
+   },
+   "explanation": "تتيح المشتقات تداول الأصول مستقبلًا بسعر متفق عليه اليوم دون دفع أو تسوية القيمة الكاملة للصفقة في البداية."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-06-020",
+  "exam": "CME-1A",
+  "chapter": 6,
+  "topic": "6.4 Futures terminology",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 6.4.1",
+  "answer": "C",
+  "en": {
+   "stem": "The buyer of a futures contract is said to be:",
+   "options": {
+    "A": "Naked",
+    "B": "Covered",
+    "C": "Long",
+    "D": "Short"
+   },
+   "explanation": "The buyer goes long and is committed to buying the underlying at the agreed price on the future date."
+  },
+  "ar": {
+   "stem": "يُقال عن مشتري العقد المستقبلي إنه في مركز:",
+   "options": {
+    "A": "مكشوف",
+    "B": "مغطى",
+    "C": "طويل (شراء)",
+    "D": "قصير (بيع)"
+   },
+   "explanation": "المشتري يأخذ مركزًا طويلًا ويلتزم بشراء الأصل الأساسي بالسعر المتفق عليه في التاريخ المستقبلي."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-06-021",
+  "exam": "CME-1A",
+  "chapter": 6,
+  "topic": "6.4 Futures terminology",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 6.4.1",
+  "answer": "C",
+  "en": {
+   "stem": "The seller of a futures contract is said to be:",
+   "options": {
+    "A": "Long",
+    "B": "Holder",
+    "C": "Short",
+    "D": "Open"
+   },
+   "explanation": "The seller goes short and is committed to delivering the underlying in exchange for the agreed price on the future date."
+  },
+  "ar": {
+   "stem": "يُقال عن بائع العقد المستقبلي إنه في مركز:",
+   "options": {
+    "A": "طويل (شراء)",
+    "B": "حامل",
+    "C": "قصير (بيع)",
+    "D": "مفتوح"
+   },
+   "explanation": "البائع يأخذ مركزًا قصيرًا ويلتزم بتسليم الأصل الأساسي مقابل السعر المتفق عليه في التاريخ المستقبلي."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-06-022",
+  "exam": "CME-1A",
+  "chapter": 6,
+  "topic": "6.4 Futures terminology",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 6.4.1",
+  "answer": "A",
+  "en": {
+   "stem": "A trader enters into a futures contract for the first time by selling it. What has the trader done?",
+   "options": {
+    "A": "Opened a short position",
+    "B": "Written a call option",
+    "C": "Opened a long position",
+    "D": "Closed a long position"
+   },
+   "explanation": "Opening is the initial trade. Buying first opens a long position, and selling first opens a short position."
+  },
+  "ar": {
+   "stem": "دخل متداول عقدًا مستقبليًا لأول مرة ببيعه. ماذا فعل المتداول؟",
+   "options": {
+    "A": "فتح مركزًا قصيرًا",
+    "B": "كتب خيار شراء",
+    "C": "فتح مركزًا طويلًا",
+    "D": "أغلق مركزًا طويلًا"
+   },
+   "explanation": "الفتح هو الصفقة الأولى، فالشراء أولًا يفتح مركزًا طويلًا، والبيع أولًا يفتح مركزًا قصيرًا."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-06-023",
+  "exam": "CME-1A",
+  "chapter": 6,
+  "topic": "6.4 Futures terminology",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 6.4.1",
+  "answer": "C",
+  "en": {
+   "stem": "How do most futures positions end?",
+   "options": {
+    "A": "They expire worthless",
+    "B": "With physical delivery of the asset",
+    "C": "They are closed out before delivery",
+    "D": "They are converted into options"
+   },
+   "explanation": "The underlying assets of most futures are not delivered. An opening buyer almost always avoids delivery by making a closing sale before the delivery date."
+  },
+  "ar": {
+   "stem": "كيف تنتهي معظم مراكز العقود المستقبلية؟",
+   "options": {
+    "A": "تنتهي بلا قيمة",
+    "B": "بالتسليم الفعلي للأصل",
+    "C": "تُغلق قبل التسليم",
+    "D": "تتحول إلى خيارات"
+   },
+   "explanation": "لا يُسلَّم الأصل الأساسي في معظم العقود المستقبلية، فالمشتري الافتتاحي يتجنب التسليم دائمًا تقريبًا بصفقة بيع إغلاقية قبل تاريخ التسليم."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-06-024",
+  "exam": "CME-1A",
+  "chapter": 6,
+  "topic": "6.4 Futures terminology",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 6.4.1",
+  "answer": "B",
+  "en": {
+   "stem": "A bank bought oil futures purely to speculate on the price. What happens if it does not close out before delivery?",
+   "options": {
+    "A": "It receives the premium back",
+    "B": "It must pay the agreed sum and take delivery of the oil",
+    "C": "The contract lapses with no cost",
+    "D": "The exchange closes it automatically at no cost"
+   },
+   "explanation": "A future is binding. A buyer who does not close out must pay the agreed sum and receive the underlying, which a speculator is usually keen to avoid."
+  },
+  "ar": {
+   "stem": "اشترى بنك عقود نفط مستقبلية للمضاربة على السعر فقط. ماذا يحدث إذا لم يغلق مركزه قبل التسليم؟",
+   "options": {
+    "A": "يسترد العلاوة",
+    "B": "يجب أن يدفع المبلغ المتفق عليه ويستلم النفط",
+    "C": "يسقط العقد دون تكلفة",
+    "D": "تغلقه البورصة تلقائيًا دون تكلفة"
+   },
+   "explanation": "العقد المستقبلي ملزم، فالمشتري الذي لا يغلق مركزه يجب أن يدفع المبلغ المتفق عليه ويستلم الأصل، وهو ما يحرص المضارب عادة على تجنبه."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-06-025",
+  "exam": "CME-1A",
+  "chapter": 6,
+  "topic": "6.4 Futures terminology",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 6.4.1",
+  "answer": "D",
+  "en": {
+   "stem": "The seller of a future holds the underlying asset needed for delivery. Their position is:",
+   "options": {
+    "A": "Naked",
+    "B": "Long",
+    "C": "Open-ended",
+    "D": "Covered"
+   },
+   "explanation": "A seller is covered when they hold the underlying asset that would be needed if physical delivery takes place."
+  },
+  "ar": {
+   "stem": "بائع العقد المستقبلي يملك الأصل اللازم للتسليم. مركزه:",
+   "options": {
+    "A": "مكشوف",
+    "B": "طويل",
+    "C": "مفتوح المدة",
+    "D": "مغطى"
+   },
+   "explanation": "يكون البائع مغطى عندما يملك الأصل الأساسي اللازم إذا تم التسليم الفعلي."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-06-026",
+  "exam": "CME-1A",
+  "chapter": 6,
+  "topic": "6.4 Futures terminology",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 6.4.1",
+  "answer": "D",
+  "en": {
+   "stem": "Why is a naked short futures position especially risky?",
+   "options": {
+    "A": "The exchange refuses to clear it",
+    "B": "The seller has already paid a large premium",
+    "C": "The position cannot be closed out",
+    "D": "The seller lacks the asset and may have to buy it at any price, so the risk could be unlimited"
+   },
+   "explanation": "A naked seller does not hold the asset needed for delivery. If prices rise they must buy it in the market, so the potential loss could be unlimited."
+  },
+  "ar": {
+   "stem": "لماذا يُعد المركز القصير المكشوف في العقود المستقبلية خطرًا بشكل خاص؟",
+   "options": {
+    "A": "لأن البورصة ترفض مقاصته",
+    "B": "لأن البائع دفع علاوة كبيرة",
+    "C": "لأنه لا يمكن إغلاق المركز",
+    "D": "لأن البائع لا يملك الأصل وقد يضطر لشرائه بأي سعر، فالمخاطر قد تكون غير محدودة"
+   },
+   "explanation": "البائع المكشوف لا يملك الأصل اللازم للتسليم، فإذا ارتفعت الأسعار عليه شراؤه من السوق، لذا قد تكون الخسارة المحتملة غير محدودة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-06-027",
+  "exam": "CME-1A",
+  "chapter": 6,
+  "topic": "6.3 Options",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 6.3.1",
+  "answer": "B",
+  "en": {
+   "stem": "What does an option give its buyer?",
+   "options": {
+    "A": "An obligation to sell an asset at market price",
+    "B": "The right, but not the obligation, to buy or sell an asset at a set price",
+    "C": "An obligation to buy an asset at a set price",
+    "D": "A share of the writer's profits"
+   },
+   "explanation": "An option gives the buyer the right, but not the obligation, to buy or sell a set quantity of an asset at a pre-agreed exercise price, on or before a set date or between two dates."
+  },
+  "ar": {
+   "stem": "ماذا يمنح الخيار مشتريه؟",
+   "options": {
+    "A": "الالتزام ببيع أصل بسعر السوق",
+    "B": "الحق دون الالتزام في شراء أو بيع أصل بسعر محدد",
+    "C": "الالتزام بشراء أصل بسعر محدد",
+    "D": "حصة من أرباح محرر الخيار"
+   },
+   "explanation": "يمنح الخيار المشتري الحق دون الالتزام في شراء أو بيع كمية محددة من أصل بسعر تنفيذ متفق عليه، في تاريخ محدد أو قبله أو بين تاريخين."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-06-028",
+  "exam": "CME-1A",
+  "chapter": 6,
+  "topic": "6.3 Options",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 6.3.1",
+  "answer": "A",
+  "en": {
+   "stem": "What is the key difference between a future and an option?",
+   "options": {
+    "A": "A future is a binding obligation, an option gives the buyer a right",
+    "B": "Only options are exchange-traded",
+    "C": "Only futures have an underlying asset",
+    "D": "A future gives a right, an option is an obligation"
+   },
+   "explanation": "A future is a legally binding obligation on both counterparties. An option gives its buyer the right to buy or sell without any obligation to do so."
+  },
+  "ar": {
+   "stem": "ما الفرق الرئيسي بين العقد المستقبلي والخيار؟",
+   "options": {
+    "A": "العقد المستقبلي التزام ملزم، والخيار يمنح المشتري حقًا",
+    "B": "الخيارات فقط تُتداول في البورصة",
+    "C": "العقود المستقبلية فقط لها أصل أساسي",
+    "D": "العقد المستقبلي يمنح حقًا، والخيار التزام"
+   },
+   "explanation": "العقد المستقبلي التزام ملزم قانونًا للطرفين، أما الخيار فيمنح مشتريه الحق في الشراء أو البيع دون أي التزام."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-06-029",
+  "exam": "CME-1A",
+  "chapter": 6,
+  "topic": "6.3 Options",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 6.3.1",
+  "answer": "C",
+  "en": {
+   "stem": "What development allowed options to flourish from 1973?",
+   "options": {
+    "A": "The launch of financial futures",
+    "B": "The merger of CBOT and CME",
+    "C": "An option pricing model by Fischer Black and Myron Scholes",
+    "D": "The end of the Bretton Woods Agreement"
+   },
+   "explanation": "Black and Scholes produced an option pricing model in 1973 that allowed options to be readily priced. The Chicago Board Options Exchange opened in the same year."
+  },
+  "ar": {
+   "stem": "ما التطور الذي سمح بازدهار الخيارات منذ 1973؟",
+   "options": {
+    "A": "إطلاق العقود المستقبلية المالية",
+    "B": "اندماج CBOT وCME",
+    "C": "نموذج تسعير الخيارات الذي وضعه فيشر بلاك ومايرون شولز",
+    "D": "انتهاء اتفاقية بريتون وودز"
+   },
+   "explanation": "وضع بلاك وشولز عام 1973 نموذجًا لتسعير الخيارات جعل تسعيرها سهلًا، وافتُتحت بورصة شيكاغو للخيارات في العام نفسه."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-06-030",
+  "exam": "CME-1A",
+  "chapter": 6,
+  "topic": "6.3 Options",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 6.3.1",
+  "answer": "B",
+  "en": {
+   "stem": "An investor wants an option with terms outside the exchange's standard contracts. Where would it be traded?",
+   "options": {
+    "A": "Only through a central bank",
+    "B": "Over the counter, with a bespoke contract",
+    "C": "On the exchange with standard terms",
+    "D": "It cannot be traded"
+   },
+   "explanation": "Exchange-traded options have standard sizes and terms. An option with bespoke terms set by the parties is traded OTC."
+  },
+  "ar": {
+   "stem": "يريد مستثمر خيارًا بشروط خارج العقود الموحدة للبورصة. أين يُتداول؟",
+   "options": {
+    "A": "عبر البنك المركزي فقط",
+    "B": "خارج المقصورة بعقد مفصل حسب الطلب",
+    "C": "في البورصة بشروط موحدة",
+    "D": "لا يمكن تداوله"
+   },
+   "explanation": "للخيارات المتداولة في البورصة أحجام وشروط موحدة، أما الخيار بشروط مفصلة يحددها الطرفان فيُتداول خارج المقصورة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-06-031",
+  "exam": "CME-1A",
+  "chapter": 6,
+  "topic": "6.3 Options",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 6.3.2",
+  "answer": "A",
+  "en": {
+   "stem": "Which option gives the holder the right to buy the underlying at the exercise price?",
+   "options": {
+    "A": "A call option",
+    "B": "A short future",
+    "C": "A swap",
+    "D": "A put option"
+   },
+   "explanation": "A call gives the buyer the right to buy at the exercise price. The seller must deliver if the buyer exercises."
+  },
+  "ar": {
+   "stem": "أي خيار يمنح حامله الحق في شراء الأصل الأساسي بسعر التنفيذ؟",
+   "options": {
+    "A": "خيار الشراء",
+    "B": "عقد مستقبلي قصير",
+    "C": "مبادلة",
+    "D": "خيار البيع"
+   },
+   "explanation": "يمنح خيار الشراء المشتري الحق في الشراء بسعر التنفيذ، ويلتزم البائع بالتسليم إذا مارس المشتري الخيار."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-06-032",
+  "exam": "CME-1A",
+  "chapter": 6,
+  "topic": "6.3 Options",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 6.3.2",
+  "answer": "C",
+  "en": {
+   "stem": "Which option gives the holder the right to sell the underlying at the exercise price?",
+   "options": {
+    "A": "A long future",
+    "B": "A call option",
+    "C": "A put option",
+    "D": "A credit default swap"
+   },
+   "explanation": "A put gives the buyer the right to sell at the exercise price. The writer must take delivery and pay the exercise price if the buyer exercises."
+  },
+  "ar": {
+   "stem": "أي خيار يمنح حامله الحق في بيع الأصل الأساسي بسعر التنفيذ؟",
+   "options": {
+    "A": "عقد مستقبلي طويل",
+    "B": "خيار الشراء",
+    "C": "خيار البيع",
+    "D": "مبادلة مخاطر الائتمان"
+   },
+   "explanation": "يمنح خيار البيع المشتري الحق في البيع بسعر التنفيذ، ويلتزم المحرر باستلام الأصل ودفع سعر التنفيذ إذا مارس المشتري الخيار."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-06-033",
+  "exam": "CME-1A",
+  "chapter": 6,
+  "topic": "6.3 Options",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 6.3.2",
+  "answer": "B",
+  "en": {
+   "stem": "What is the obligation of the writer of a put option if it is exercised?",
+   "options": {
+    "A": "To sell the underlying at the exercise price",
+    "B": "To buy the underlying and pay the exercise price",
+    "C": "To deliver cash equal to the premium",
+    "D": "To refund the premium"
+   },
+   "explanation": "The put writer receives a premium and is obliged to buy the underlying at the exercise price if the holder exercises."
+  },
+  "ar": {
+   "stem": "ما التزام محرر خيار البيع إذا مورس الخيار؟",
+   "options": {
+    "A": "بيع الأصل الأساسي بسعر التنفيذ",
+    "B": "شراء الأصل الأساسي ودفع سعر التنفيذ",
+    "C": "تسليم نقد يساوي العلاوة",
+    "D": "رد العلاوة"
+   },
+   "explanation": "يحصل محرر خيار البيع على العلاوة ويلتزم بشراء الأصل الأساسي بسعر التنفيذ إذا مارس الحامل الخيار."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-06-034",
+  "exam": "CME-1A",
+  "chapter": 6,
+  "topic": "6.4 Options terminology",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 6.4.1",
+  "answer": "D",
+  "en": {
+   "stem": "What is the buyer of an option called?",
+   "options": {
+    "A": "The taker",
+    "B": "The counterparty clearer",
+    "C": "The writer",
+    "D": "The holder"
+   },
+   "explanation": "Buyers of options own them and are also called holders. Sellers are called writers."
+  },
+  "ar": {
+   "stem": "ماذا يسمى مشتري الخيار؟",
+   "options": {
+    "A": "المتلقي",
+    "B": "طرف المقاصة",
+    "C": "المحرر",
+    "D": "الحامل"
+   },
+   "explanation": "مشترو الخيارات هم مالكوها ويسمون أيضًا الحملة، أما البائعون فيسمون المحررين."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-06-035",
+  "exam": "CME-1A",
+  "chapter": 6,
+  "topic": "6.4 Options terminology",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 6.4.1",
+  "answer": "B",
+  "en": {
+   "stem": "What is the seller of an option called?",
+   "options": {
+    "A": "The exercise agent",
+    "B": "The writer",
+    "C": "The long party",
+    "D": "The holder"
+   },
+   "explanation": "The seller of an option is its writer. The writer receives the premium and takes on the obligation if the holder exercises."
+  },
+  "ar": {
+   "stem": "ماذا يسمى بائع الخيار؟",
+   "options": {
+    "A": "وكيل التنفيذ",
+    "B": "المحرر",
+    "C": "الطرف الطويل",
+    "D": "الحامل"
+   },
+   "explanation": "بائع الخيار هو محرره، يحصل على العلاوة ويتحمل الالتزام إذا مارس الحامل الخيار."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-06-036",
+  "exam": "CME-1A",
+  "chapter": 6,
+  "topic": "6.4 Options terminology",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 6.4.1",
+  "answer": "B",
+  "en": {
+   "stem": "What is the option premium?",
+   "options": {
+    "A": "The exercise price",
+    "B": "The non-refundable amount the buyer pays the writer at the start",
+    "C": "The profit made on exercise",
+    "D": "The margin paid to the exchange"
+   },
+   "explanation": "The premium is the money paid by the buyer to the writer at the beginning of the option contract, and it is not refundable."
+  },
+  "ar": {
+   "stem": "ما علاوة الخيار؟",
+   "options": {
+    "A": "سعر التنفيذ",
+    "B": "المبلغ غير المسترد الذي يدفعه المشتري للمحرر في البداية",
+    "C": "الربح المحقق عند التنفيذ",
+    "D": "الهامش المدفوع للبورصة"
+   },
+   "explanation": "العلاوة هي المبلغ الذي يدفعه المشتري للمحرر في بداية عقد الخيار، وهي غير قابلة للاسترداد."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-06-037",
+  "exam": "CME-1A",
+  "chapter": 6,
+  "topic": "6.4 Options terminology",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 6.4.1",
+  "answer": "B",
+  "en": {
+   "stem": "For an exchange-traded option, with whom do the buyer and seller settle the contract?",
+   "options": {
+    "A": "The central bank",
+    "B": "A clearing house that is part of the exchange",
+    "C": "Directly with each other",
+    "D": "The company whose shares are the underlying"
+   },
+   "explanation": "For exchange-traded contracts both buyers and sellers settle with the exchange's clearing house rather than with each other. The exchange matches exercising holders with writers."
+  },
+  "ar": {
+   "stem": "في الخيار المتداول في البورصة، مع من يسوي المشتري والبائع العقد؟",
+   "options": {
+    "A": "البنك المركزي",
+    "B": "غرفة مقاصة تابعة للبورصة",
+    "C": "مع بعضهما مباشرة",
+    "D": "الشركة التي تمثل أسهمها الأصل الأساسي"
+   },
+   "explanation": "في العقود المتداولة في البورصة يسوي المشترون والبائعون مع غرفة مقاصة البورصة لا مع بعضهم، وتطابق البورصة الحملة الممارسين مع المحررين."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-06-038",
+  "exam": "CME-1A",
+  "chapter": 6,
+  "topic": "6.4 Options terminology",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 6.4.1",
+  "answer": "C",
+  "en": {
+   "stem": "What is the maximum loss for the holder of a call option?",
+   "options": {
+    "A": "The exercise price",
+    "B": "The exercise price plus the premium",
+    "C": "The premium paid",
+    "D": "Unlimited"
+   },
+   "explanation": "If the option is not worth exercising, the holder lets it expire and loses only the premium paid."
+  },
+  "ar": {
+   "stem": "ما أقصى خسارة لحامل خيار الشراء؟",
+   "options": {
+    "A": "سعر التنفيذ",
+    "B": "سعر التنفيذ مضافًا إليه العلاوة",
+    "C": "العلاوة المدفوعة",
+    "D": "غير محدودة"
+   },
+   "explanation": "إذا لم يكن الخيار مجديًا للتنفيذ، يتركه الحامل ينتهي ويخسر العلاوة المدفوعة فقط."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-06-039",
+  "exam": "CME-1A",
+  "chapter": 6,
+  "topic": "6.4 Options terminology",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 6.4.1",
+  "answer": "D",
+  "en": {
+   "stem": "What is the potential loss for the writer of a call option who does not hold the underlying shares?",
+   "options": {
+    "A": "Limited to the exercise price",
+    "B": "Zero, because the premium covers it",
+    "C": "Limited to the premium",
+    "D": "Theoretically unlimited"
+   },
+   "explanation": "The writer's gain is capped at the premium. If the share price rises without limit, a writer without the shares must buy them at the market price, so the loss is theoretically unlimited."
+  },
+  "ar": {
+   "stem": "ما الخسارة المحتملة لمحرر خيار شراء لا يملك الأسهم الأساسية؟",
+   "options": {
+    "A": "محدودة بسعر التنفيذ",
+    "B": "صفر لأن العلاوة تغطيها",
+    "C": "محدودة بالعلاوة",
+    "D": "غير محدودة نظريًا"
+   },
+   "explanation": "مكسب المحرر محدود بالعلاوة، وإذا ارتفع سعر السهم دون حد فعلى المحرر الذي لا يملك الأسهم شراؤها بسعر السوق، فتكون الخسارة غير محدودة نظريًا."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-06-040",
+  "exam": "CME-1A",
+  "chapter": 6,
+  "topic": "6.4 Options terminology",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 6.4.1",
+  "answer": "B",
+  "en": {
+   "stem": "An option writer holds the shares they may need to deliver. Their position is described as:",
+   "options": {
+    "A": "Long",
+    "B": "Covered",
+    "C": "Short and unlimited",
+    "D": "Naked"
+   },
+   "explanation": "A writer who holds the underlying is covered. A writer who would have to buy it in the market is naked."
+  },
+  "ar": {
+   "stem": "محرر خيار يملك الأسهم التي قد يحتاج لتسليمها. يوصف مركزه بأنه:",
+   "options": {
+    "A": "طويل",
+    "B": "مغطى",
+    "C": "قصير وغير محدود",
+    "D": "مكشوف"
+   },
+   "explanation": "المحرر الذي يملك الأصل الأساسي مركزه مغطى، أما الذي سيضطر لشرائه من السوق فمركزه مكشوف."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-06-041",
+  "exam": "CME-1A",
+  "chapter": 6,
+  "topic": "6.4 Options terminology",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 6.4.1",
+  "answer": "C",
+  "en": {
+   "stem": "A call holder's option is slightly in the money at expiry but not by enough to cover the premium. What should they do?",
+   "options": {
+    "A": "Let it lapse, because there is no profit",
+    "B": "Ask the writer to refund the premium",
+    "C": "Exercise it, to reduce the loss below the full premium",
+    "D": "Convert it into a put"
+   },
+   "explanation": "The premium is already spent. Exercising when the share price is above the exercise price recovers part of it, so the loss is smaller than letting the option lapse."
+  },
+  "ar": {
+   "stem": "خيار شراء لدى حامله داخل النقد قليلًا عند الانتهاء لكن ليس بما يكفي لتغطية العلاوة. ماذا يفعل؟",
+   "options": {
+    "A": "يتركه ينتهي لعدم وجود ربح",
+    "B": "يطلب من المحرر رد العلاوة",
+    "C": "ينفذه لتقليل الخسارة إلى أقل من كامل العلاوة",
+    "D": "يحوله إلى خيار بيع"
+   },
+   "explanation": "العلاوة دُفعت بالفعل، والتنفيذ عندما يكون سعر السهم فوق سعر التنفيذ يسترد جزءًا منها، فتكون الخسارة أقل من ترك الخيار ينتهي."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-06-042",
+  "exam": "CME-1A",
+  "chapter": 6,
+  "topic": "6.6 Interest rate swaps",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 6.6.1",
+  "answer": "D",
+  "en": {
+   "stem": "What is a swap?",
+   "options": {
+    "A": "The right to sell an asset at a set price",
+    "B": "An agreement to buy an asset at a future date",
+    "C": "A short-term government security",
+    "D": "An agreement to exchange one set of cash flows for another"
+   },
+   "explanation": "A swap is an agreement to exchange one set of cash flows for another. Swaps are OTC derivatives negotiated to meet each party's needs, so each tends to be unique."
+  },
+  "ar": {
+   "stem": "ما المبادلة؟",
+   "options": {
+    "A": "الحق في بيع أصل بسعر محدد",
+    "B": "اتفاق على شراء أصل في تاريخ مستقبلي",
+    "C": "ورقة حكومية قصيرة الأجل",
+    "D": "اتفاق على تبادل مجموعة من التدفقات النقدية بأخرى"
+   },
+   "explanation": "المبادلة اتفاق على تبادل مجموعة من التدفقات النقدية بأخرى، وهي مشتقات خارج المقصورة يُتفاوض عليها لتلبية احتياجات كل طرف، لذا تكون كل منها فريدة غالبًا."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-06-043",
+  "exam": "CME-1A",
+  "chapter": 6,
+  "topic": "6.6 Interest rate swaps",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 6.6.1",
+  "answer": "A",
+  "en": {
+   "stem": "How is a typical interest rate swap constructed?",
+   "options": {
+    "A": "One leg pays a fixed rate and the other pays a floating rate",
+    "B": "Both legs pay fixed rates in different currencies",
+    "C": "One party pays a premium for the right to borrow",
+    "D": "Principal is exchanged at the start and at maturity"
+   },
+   "explanation": "Interest rate swaps, the most common swaps, usually have one leg paying a fixed rate and the other paying a floating rate, calculated on a notional principal."
+  },
+  "ar": {
+   "stem": "كيف تُبنى عادة مبادلة أسعار الفائدة؟",
+   "options": {
+    "A": "أحد الطرفين يدفع سعرًا ثابتًا والآخر سعرًا متغيرًا",
+    "B": "الطرفان يدفعان أسعارًا ثابتة بعملات مختلفة",
+    "C": "يدفع أحد الطرفين علاوة مقابل حق الاقتراض",
+    "D": "يُتبادل أصل المبلغ في البداية وعند الاستحقاق"
+   },
+   "explanation": "مبادلات أسعار الفائدة، وهي الأكثر شيوعًا، يكون لها عادة طرف يدفع سعرًا ثابتًا وآخر يدفع سعرًا متغيرًا، ويُحسبان على مبلغ أصلي افتراضي."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-06-044",
+  "exam": "CME-1A",
+  "chapter": 6,
+  "topic": "6.6 Interest rate swaps",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 6.6.1",
+  "answer": "C",
+  "en": {
+   "stem": "Is any principal exchanged at the start of an interest rate swap?",
+   "options": {
+    "A": "Only the fixed-rate payer pays the principal",
+    "B": "Yes, half the notional is exchanged",
+    "C": "No, rates are applied to a notional amount and no cash flows are exchanged at inception",
+    "D": "Yes, the full notional is exchanged"
+   },
+   "explanation": "The rates are applied to a notional principal based on the amount being hedged, so there is no exchange of cash flows at inception."
+  },
+  "ar": {
+   "stem": "هل يُتبادل أي أصل مبلغ في بداية مبادلة أسعار الفائدة؟",
+   "options": {
+    "A": "يدفع دافع السعر الثابت أصل المبلغ فقط",
+    "B": "نعم، يُتبادل نصف المبلغ الافتراضي",
+    "C": "لا، تُطبق الأسعار على مبلغ افتراضي ولا تُتبادل تدفقات عند البداية",
+    "D": "نعم، يُتبادل كامل المبلغ الافتراضي"
+   },
+   "explanation": "تُطبق الأسعار على مبلغ أصلي افتراضي يعادل المبلغ المراد التحوط له، فلا يحدث تبادل للتدفقات عند البداية."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-06-045",
+  "exam": "CME-1A",
+  "chapter": 6,
+  "topic": "6.6 Interest rate swaps",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 6.6.1",
+  "answer": "D",
+  "en": {
+   "stem": "A company has borrowed at a variable rate and fears rates will rise. What swap would hedge this?",
+   "options": {
+    "A": "Pay floating and receive floating",
+    "B": "Buy a credit default swap",
+    "C": "Pay floating and receive fixed",
+    "D": "Pay fixed and receive floating"
+   },
+   "explanation": "By paying a fixed rate and receiving a floating rate, the company uses the floating receipts to pay its variable-rate loan, leaving it with a fixed cost even if rates rise."
+  },
+  "ar": {
+   "stem": "اقترضت شركة بسعر متغير وتخشى ارتفاع الأسعار. أي مبادلة تحميها؟",
+   "options": {
+    "A": "تدفع متغيرًا وتستلم متغيرًا",
+    "B": "تشتري مبادلة مخاطر الائتمان",
+    "C": "تدفع سعرًا متغيرًا وتستلم سعرًا ثابتًا",
+    "D": "تدفع سعرًا ثابتًا وتستلم سعرًا متغيرًا"
+   },
+   "explanation": "بدفع سعر ثابت واستلام سعر متغير، تستخدم الشركة المبالغ المتغيرة المستلمة لسداد قرضها المتغير، فتبقى تكلفتها ثابتة حتى لو ارتفعت الأسعار."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-06-046",
+  "exam": "CME-1A",
+  "chapter": 6,
+  "topic": "6.6 Interest rate swaps",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 6.6.1",
+  "answer": "D",
+  "en": {
+   "stem": "In an interest rate swap, what are the 'legs'?",
+   "options": {
+    "A": "The premium and the exercise price",
+    "B": "The two dates on which principal is paid",
+    "C": "The two exchanges where the swap is listed",
+    "D": "The two exchanges of cash flow"
+   },
+   "explanation": "The two exchanges of cash flow are called the legs of the swap, calculated by reference to the notional amount."
+  },
+  "ar": {
+   "stem": "في مبادلة أسعار الفائدة، ما 'الأرجل'؟",
+   "options": {
+    "A": "العلاوة وسعر التنفيذ",
+    "B": "تاريخا دفع أصل المبلغ",
+    "C": "البورصتان المدرجة فيهما المبادلة",
+    "D": "تبادلا التدفقات النقدية"
+   },
+   "explanation": "يسمى تبادلا التدفقات النقدية أرجل المبادلة، ويُحسبان بالرجوع إلى المبلغ الافتراضي."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-06-047",
+  "exam": "CME-1A",
+  "chapter": 6,
+  "topic": "6.6 Interest rate swaps",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 6.6.1",
+  "answer": "D",
+  "en": {
+   "stem": "What benchmark is the floating leg of a swap often based on?",
+   "options": {
+    "A": "The central bank's inflation target",
+    "B": "The issuer's dividend yield",
+    "C": "The fixed rate set at inception",
+    "D": "A benchmark such as SOFR plus a margin, reset quarterly"
+   },
+   "explanation": "The floating rate is usually a benchmark such as SOFR (Secured Overnight Financing Rate), published daily, plus a margin such as 0.5%, reset quarterly."
+  },
+  "ar": {
+   "stem": "على أي مؤشر يعتمد غالبًا الطرف المتغير في المبادلة؟",
+   "options": {
+    "A": "مستهدف التضخم للبنك المركزي",
+    "B": "عائد توزيعات المصدر",
+    "C": "السعر الثابت المحدد عند البداية",
+    "D": "مؤشر مثل SOFR مضافًا إليه هامش، يُعاد ضبطه ربع سنويًا"
+   },
+   "explanation": "يكون السعر المتغير عادة مؤشرًا مثل SOFR الذي يُنشر يوميًا مضافًا إليه هامش مثل 0.5%، ويُعاد ضبطه ربع سنويًا."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-06-048",
+  "exam": "CME-1A",
+  "chapter": 6,
+  "topic": "6.7 Credit default swaps",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 6.7.1",
+  "answer": "D",
+  "en": {
+   "stem": "What do credit derivatives depend on?",
+   "options": {
+    "A": "The level of a stock market index",
+    "B": "The price of commodities",
+    "C": "Movements in exchange rates",
+    "D": "Agreed credit events relating to a third party, such as default or a rating change"
+   },
+   "explanation": "Credit derivatives depend on agreed credit events relating to a third party, such as a rating change, a rise in its funding costs, default, bankruptcy or debt restructuring."
+  },
+  "ar": {
+   "stem": "على ماذا تعتمد مشتقات الائتمان؟",
+   "options": {
+    "A": "مستوى مؤشر سوق الأسهم",
+    "B": "أسعار السلع",
+    "C": "تحركات أسعار الصرف",
+    "D": "أحداث ائتمانية متفق عليها تتعلق بطرف ثالث، مثل التعثر أو تغير التصنيف"
+   },
+   "explanation": "تعتمد مشتقات الائتمان على أحداث ائتمانية متفق عليها تتعلق بطرف ثالث، مثل تغير التصنيف أو ارتفاع تكلفة تمويله أو التعثر أو الإفلاس أو إعادة هيكلة الدين."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-06-049",
+  "exam": "CME-1A",
+  "chapter": 6,
+  "topic": "6.7 Credit default swaps",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 6.7.1",
+  "answer": "C",
+  "en": {
+   "stem": "How does a credit default swap (CDS) work?",
+   "options": {
+    "A": "Two parties exchange currencies and reverse later",
+    "B": "The buyer gets the right to buy a bond at a set price",
+    "C": "The buyer pays the seller periodically, and the seller pays compensation if a credit event occurs",
+    "D": "Two parties exchange fixed and floating interest"
+   },
+   "explanation": "The protection buyer makes periodic payments or an up-front fee to the seller. If a credit event occurs on the reference entity, the seller makes a predetermined payment and the CDS ends."
+  },
+  "ar": {
+   "stem": "كيف تعمل مبادلة مخاطر الائتمان؟",
+   "options": {
+    "A": "يتبادل طرفان العملات ثم يعكسان التبادل",
+    "B": "يحصل المشتري على حق شراء سند بسعر محدد",
+    "C": "يدفع المشتري للبائع دوريًا، ويدفع البائع تعويضًا إذا وقع حدث ائتماني",
+    "D": "يتبادل طرفان فائدة ثابتة ومتغيرة"
+   },
+   "explanation": "يدفع مشتري الحماية دفعات دورية أو رسمًا مقدمًا للبائع، وإذا وقع حدث ائتماني للجهة المرجعية يدفع البائع مبلغًا محددًا مسبقًا وتنتهي المبادلة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-06-050",
+  "exam": "CME-1A",
+  "chapter": 6,
+  "topic": "6.7 Credit default swaps",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 6.7.1",
+  "answer": "B",
+  "en": {
+   "stem": "Despite its name, a credit default swap is most like which of these?",
+   "options": {
+    "A": "A futures contract",
+    "B": "Insurance",
+    "C": "An interest rate swap",
+    "D": "A certificate of deposit"
+   },
+   "explanation": "A CDS is not based on exchanging cash flows like other swaps. It is more like an option or insurance: one party pays for protection and is compensated if a credit event happens."
+  },
+  "ar": {
+   "stem": "رغم اسمها، تشبه مبادلة مخاطر الائتمان أكثر أيًا مما يلي؟",
+   "options": {
+    "A": "العقد المستقبلي",
+    "B": "التأمين",
+    "C": "مبادلة أسعار الفائدة",
+    "D": "شهادة الإيداع"
+   },
+   "explanation": "لا تقوم مبادلة مخاطر الائتمان على تبادل التدفقات كغيرها، بل تشبه الخيار أو التأمين: يدفع طرف مقابل الحماية ويُعوَّض إذا وقع حدث ائتماني."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-06-051",
+  "exam": "CME-1A",
+  "chapter": 6,
+  "topic": "6.7 Credit default swaps",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 6.7.1",
+  "answer": "C",
+  "en": {
+   "stem": "Which is a purpose of credit derivatives?",
+   "options": {
+    "A": "Changing asset allocation cheaply",
+    "B": "Fixing the price of a commodity",
+    "C": "Passing unwanted credit exposure on to someone else",
+    "D": "Converting floating debt into fixed"
+   },
+   "explanation": "Credit derivatives let an organisation protect itself against unwanted credit exposure by passing it on to someone else. They can also be used to take on credit exposure in return for income."
+  },
+  "ar": {
+   "stem": "ما أحد أغراض مشتقات الائتمان؟",
+   "options": {
+    "A": "تغيير توزيع الأصول بتكلفة منخفضة",
+    "B": "تثبيت سعر سلعة",
+    "C": "نقل التعرض الائتماني غير المرغوب إلى طرف آخر",
+    "D": "تحويل الدين المتغير إلى ثابت"
+   },
+   "explanation": "تتيح مشتقات الائتمان للمؤسسة حماية نفسها من التعرض الائتماني غير المرغوب بنقله إلى طرف آخر، ويمكن استخدامها أيضًا لزيادة التعرض الائتماني مقابل دخل."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-06-052",
+  "exam": "CME-1A",
+  "chapter": 6,
+  "topic": "6.5 Derivatives and commodity markets",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 6.5.1",
+  "answer": "A",
+  "en": {
+   "stem": "What is a standardised commodity contract?",
+   "options": {
+    "A": "One where amount, timing, quality and form of the underlying follow the exchange's norm",
+    "B": "One whose price is fixed by the exchange",
+    "C": "One negotiated privately between two parties",
+    "D": "One with no delivery date"
+   },
+   "explanation": "In a standardised contract the amount and timing, and also the quality and form of the underlying, such as the dryness of wheat or the purity of metals, conform to the exchange's norm."
+  },
+  "ar": {
+   "stem": "ما عقد السلع الموحد؟",
+   "options": {
+    "A": "عقد تتبع فيه الكمية والتوقيت والجودة والشكل معايير البورصة",
+    "B": "عقد تحدد البورصة سعره",
+    "C": "عقد يُتفاوض عليه بشكل خاص بين طرفين",
+    "D": "عقد بلا تاريخ تسليم"
+   },
+   "explanation": "في العقد الموحد تتبع الكمية والتوقيت وكذلك جودة الأصل الأساسي وشكله، مثل جفاف القمح أو نقاء المعادن، معايير البورصة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-06-053",
+  "exam": "CME-1A",
+  "chapter": 6,
+  "topic": "6.5 Derivatives and commodity markets",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 6.5.1",
+  "answer": "D",
+  "en": {
+   "stem": "Which derivatives market is larger by value of contracts traded daily?",
+   "options": {
+    "A": "The commodity spot market",
+    "B": "The exchange-traded market",
+    "C": "They are equal",
+    "D": "The OTC market"
+   },
+   "explanation": "The OTC market is the larger of the two by value of contracts traded daily, with trading mostly in Europe and particularly the UK."
+  },
+  "ar": {
+   "stem": "أي سوق مشتقات أكبر من حيث قيمة العقود المتداولة يوميًا؟",
+   "options": {
+    "A": "سوق السلع الفوري",
+    "B": "سوق البورصة",
+    "C": "متساويان",
+    "D": "السوق خارج المقصورة"
+   },
+   "explanation": "السوق خارج المقصورة هو الأكبر من حيث قيمة العقود المتداولة يوميًا، ويتركز التداول في أوروبا وخاصة المملكة المتحدة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-06-054",
+  "exam": "CME-1A",
+  "chapter": 6,
+  "topic": "6.5 Derivatives and commodity markets",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 6.5.1",
+  "answer": "B",
+  "en": {
+   "stem": "How does a derivatives exchange guarantee that trades will be settled?",
+   "options": {
+    "A": "By requiring government guarantees",
+    "B": "Through a central counterparty between the parties and by requiring margin",
+    "C": "By holding the underlying asset in its vaults",
+    "D": "By insuring each trade with a CDS"
+   },
+   "explanation": "The exchange places a central counterparty (CCP) between the parties to each trade and requires participants to post margin, a proportion of the trade's value."
+  },
+  "ar": {
+   "stem": "كيف تضمن بورصة المشتقات تسوية الصفقات؟",
+   "options": {
+    "A": "باشتراط ضمانات حكومية",
+    "B": "عبر طرف مقابل مركزي بين الأطراف واشتراط إيداع هامش",
+    "C": "بحفظ الأصل الأساسي في خزائنها",
+    "D": "بالتأمين على كل صفقة بمبادلة مخاطر ائتمان"
+   },
+   "explanation": "تضع البورصة طرفًا مقابلًا مركزيًا بين أطراف كل صفقة وتشترط على المشاركين إيداع هامش يمثل نسبة من قيمة الصفقة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-06-055",
+  "exam": "CME-1A",
+  "chapter": 6,
+  "topic": "6.5 Derivatives and commodity markets",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 6.5.1",
+  "answer": "D",
+  "en": {
+   "stem": "Which is the world's largest and most diverse derivatives exchange?",
+   "options": {
+    "A": "London Metal Exchange",
+    "B": "ICE Futures Singapore",
+    "C": "Eurex",
+    "D": "CME Group"
+   },
+   "explanation": "CME Group, formed from the 2006 merger of CBOT and CME, is the world's largest and most diverse derivatives exchange. It runs CME, CBOT, NYMEX and COMEX."
+  },
+  "ar": {
+   "stem": "ما أكبر بورصة مشتقات في العالم وأكثرها تنوعًا؟",
+   "options": {
+    "A": "بورصة لندن للمعادن",
+    "B": "ICE سنغافورة",
+    "C": "يوركس",
+    "D": "مجموعة CME"
+   },
+   "explanation": "مجموعة CME، التي تشكلت من اندماج CBOT وCME عام 2006، هي أكبر بورصة مشتقات وأكثرها تنوعًا، وتدير CME وCBOT وNYMEX وCOMEX."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-06-056",
+  "exam": "CME-1A",
+  "chapter": 6,
+  "topic": "6.5 Derivatives and commodity markets",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 6.5.1",
+  "answer": "D",
+  "en": {
+   "stem": "What does the London Metal Exchange mainly trade?",
+   "options": {
+    "A": "Oil and gas futures",
+    "B": "German government bond futures",
+    "C": "Gold and silver bullion",
+    "D": "Derivatives on non-precious, non-ferrous metals such as copper, aluminium and zinc"
+   },
+   "explanation": "The LME trades derivatives on non-precious, non-ferrous metals such as copper, aluminium and zinc, mainly by open outcry. Over 95% of its business comes from overseas."
+  },
+  "ar": {
+   "stem": "ماذا تتداول بورصة لندن للمعادن أساسًا؟",
+   "options": {
+    "A": "عقود النفط والغاز المستقبلية",
+    "B": "عقود السندات الحكومية الألمانية المستقبلية",
+    "C": "سبائك الذهب والفضة",
+    "D": "مشتقات المعادن غير الثمينة وغير الحديدية مثل النحاس والألمنيوم والزنك"
+   },
+   "explanation": "تتداول بورصة لندن للمعادن مشتقات المعادن غير الثمينة وغير الحديدية مثل النحاس والألمنيوم والزنك، أساسًا بالمزايدة العلنية، وأكثر من 95% من أعمالها من الخارج."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-06-057",
+  "exam": "CME-1A",
+  "chapter": 6,
+  "topic": "6.5 Derivatives and commodity markets",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 6.5.1",
+  "answer": "B",
+  "en": {
+   "stem": "What are Eurex's principal products?",
+   "options": {
+    "A": "Base metals",
+    "B": "German bond futures and options, especially on the Bund",
+    "C": "US agricultural futures",
+    "D": "Freight and shipping contracts"
+   },
+   "explanation": "Eurex, based in Frankfurt, mainly trades German bond futures and options, best known for contracts on the Bund, plus index products for European markets."
+  },
+  "ar": {
+   "stem": "ما المنتجات الرئيسية ليوركس؟",
+   "options": {
+    "A": "المعادن الأساسية",
+    "B": "العقود المستقبلية والخيارات على السندات الألمانية، خاصة البوند",
+    "C": "العقود الزراعية الأمريكية",
+    "D": "عقود الشحن البحري"
+   },
+   "explanation": "يوركس، ومقرها فرانكفورت، تتداول أساسًا العقود المستقبلية والخيارات على السندات الألمانية وأشهرها عقود البوند، إضافة إلى منتجات مؤشرات للأسواق الأوروبية."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-06-058",
+  "exam": "CME-1A",
+  "chapter": 6,
+  "topic": "6.5 Derivatives and commodity markets",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 6.5.1",
+  "answer": "D",
+  "en": {
+   "stem": "How is crude oil defined, by its three primary factors?",
+   "options": {
+    "A": "Price, volume and delivery port",
+    "B": "Producer, buyer and exchange",
+    "C": "Colour, viscosity and age",
+    "D": "Field of origin, density and sulphur content"
+   },
+   "explanation": "Crude oil is defined by field of origin (such as Brent, West Texas Intermediate or Dubai), density (light or heavy) and sulphur content (sweet for low, sour for high)."
+  },
+  "ar": {
+   "stem": "كيف يُعرّف النفط الخام بعوامله الثلاثة الأساسية؟",
+   "options": {
+    "A": "السعر والحجم وميناء التسليم",
+    "B": "المنتج والمشتري والبورصة",
+    "C": "اللون واللزوجة والعمر",
+    "D": "حقل المنشأ والكثافة ومحتوى الكبريت"
+   },
+   "explanation": "يُعرّف النفط الخام بحقل المنشأ (مثل برنت أو غرب تكساس أو دبي)، والكثافة (خفيف أو ثقيل)، ومحتوى الكبريت (حلو إذا كان منخفضًا وحامض إذا كان مرتفعًا)."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-06-059",
+  "exam": "CME-1A",
+  "chapter": 6,
+  "topic": "6.5 Derivatives and commodity markets",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 6.5.1",
+  "answer": "C",
+  "en": {
+   "stem": "Crude oil with a low sulphur content is described as:",
+   "options": {
+    "A": "Light",
+    "B": "Sour",
+    "C": "Sweet",
+    "D": "Heavy"
+   },
+   "explanation": "Low-sulphur crude is called sweet, and high-sulphur crude is called sour. Light and heavy refer to density."
+  },
+  "ar": {
+   "stem": "يوصف النفط الخام منخفض الكبريت بأنه:",
+   "options": {
+    "A": "خفيف",
+    "B": "حامض",
+    "C": "حلو",
+    "D": "ثقيل"
+   },
+   "explanation": "يسمى النفط منخفض الكبريت حلوًا ومرتفع الكبريت حامضًا، أما الخفيف والثقيل فيشيران إلى الكثافة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-06-060",
+  "exam": "CME-1A",
+  "chapter": 6,
+  "topic": "6.5 Derivatives and commodity markets",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 6.5.1",
+  "answer": "B",
+  "en": {
+   "stem": "Why does the price of gold traditionally rise in times of crisis?",
+   "options": {
+    "A": "Gold is used mainly in industry",
+    "B": "Gold is often seen as a safe haven",
+    "C": "Gold supply rises in crises",
+    "D": "Central banks fix the gold price"
+   },
+   "explanation": "Precious metals such as gold are often seen as a safe haven, so their price traditionally rises in times of crisis."
+  },
+  "ar": {
+   "stem": "لماذا يرتفع سعر الذهب تقليديًا في أوقات الأزمات؟",
+   "options": {
+    "A": "لأن الذهب يُستخدم أساسًا في الصناعة",
+    "B": "لأن الذهب يُنظر إليه غالبًا كملاذ آمن",
+    "C": "لأن عرض الذهب يرتفع في الأزمات",
+    "D": "لأن البنوك المركزية تثبت سعر الذهب"
+   },
+   "explanation": "يُنظر إلى المعادن الثمينة مثل الذهب غالبًا كملاذ آمن، لذا يرتفع سعرها تقليديًا في أوقات الأزمات."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-06-061",
+  "exam": "CME-1A",
+  "chapter": 6,
+  "topic": "6.5 Derivatives and commodity markets",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 6.5.1",
+  "answer": "A",
+  "en": {
+   "stem": "What role do derivatives markets play alongside physical commodity markets?",
+   "options": {
+    "A": "They provide a price-fixing mechanism so participants can hedge price risk",
+    "B": "They handle the shipping of commodities",
+    "C": "They replace the need for physical delivery entirely",
+    "D": "They set government production quotas"
+   },
+   "explanation": "Derivatives markets run in parallel with physical markets and provide a price-fixing mechanism that lets everyone in the physical market hedge price risk."
+  },
+  "ar": {
+   "stem": "ما دور أسواق المشتقات إلى جانب أسواق السلع الفعلية؟",
+   "options": {
+    "A": "توفر آلية لتثبيت الأسعار ليتحوط المشاركون من مخاطر الأسعار",
+    "B": "تتولى شحن السلع",
+    "C": "تلغي الحاجة إلى التسليم الفعلي تمامًا",
+    "D": "تحدد حصص الإنتاج الحكومية"
+   },
+   "explanation": "تعمل أسواق المشتقات بالتوازي مع الأسواق الفعلية وتوفر آلية لتثبيت الأسعار تتيح لكل المشاركين في السوق الفعلي التحوط من مخاطر الأسعار."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-06-062",
+  "exam": "CME-1A",
+  "chapter": 6,
+  "topic": "6.5 Derivatives and commodity markets",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 6.5.1",
+  "answer": "D",
+  "en": {
+   "stem": "How have OPEC member countries traditionally influenced oil prices?",
+   "options": {
+    "A": "By increasing supply to lower prices permanently",
+    "B": "By fixing the price through CLS Bank",
+    "C": "By buying oil futures on Eurex",
+    "D": "By restricting supply to keep prices high or push them up"
+   },
+   "explanation": "Oil supply is finite, and OPEC members would regularly restrict supply to keep prices high or drive them up."
+  },
+  "ar": {
+   "stem": "كيف أثرت الدول الأعضاء في أوبك تقليديًا على أسعار النفط؟",
+   "options": {
+    "A": "بزيادة العرض لخفض الأسعار بشكل دائم",
+    "B": "بتثبيت السعر عبر بنك CLS",
+    "C": "بشراء عقود نفط مستقبلية في يوركس",
+    "D": "بتقييد العرض لإبقاء الأسعار مرتفعة أو رفعها"
+   },
+   "explanation": "عرض النفط محدود، وكانت الدول الأعضاء في أوبك تقيد العرض بانتظام لإبقاء الأسعار مرتفعة أو رفعها."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-06-063",
+  "exam": "CME-1A",
+  "chapter": 6,
+  "topic": "6.5 Advantages and risks",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 6.5.2",
+  "answer": "D",
+  "en": {
+   "stem": "Which is an advantage of derivatives for producers and consumers of commodities?",
+   "options": {
+    "A": "They guarantee higher profits",
+    "B": "They avoid all counterparty risk",
+    "C": "They remove the need to store goods ever",
+    "D": "They can agree today the price for future delivery, removing price and supply uncertainty"
+   },
+   "explanation": "Agreeing the price today for future delivery removes the producer's uncertainty about the price achieved and the consumer's risk of lack of supply."
+  },
+  "ar": {
+   "stem": "ما ميزة المشتقات لمنتجي السلع ومستهلكيها؟",
+   "options": {
+    "A": "تضمن أرباحًا أعلى",
+    "B": "تتجنب كل مخاطر الطرف المقابل",
+    "C": "تلغي الحاجة لتخزين البضائع نهائيًا",
+    "D": "يمكنهم الاتفاق اليوم على سعر التسليم المستقبلي، مما يزيل عدم اليقين في السعر والإمداد"
+   },
+   "explanation": "الاتفاق على السعر اليوم للتسليم المستقبلي يزيل عدم يقين المنتج بشأن السعر الذي سيحصل عليه، وخطر نقص الإمداد على المستهلك."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-06-064",
+  "exam": "CME-1A",
+  "chapter": 6,
+  "topic": "6.5 Advantages and risks",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 6.5.2",
+  "answer": "D",
+  "en": {
+   "stem": "Which is a drawback of investing in derivatives?",
+   "options": {
+    "A": "Derivatives always lose value over time",
+    "B": "Derivatives cannot be traded on exchanges",
+    "C": "Derivatives cannot be used for hedging",
+    "D": "Some positions can lose more than the initial outlay, even without limit"
+   },
+   "explanation": "Some types of derivatives investing can lose more than the initial outlay, in some cases without limit. Markets thrive on volatility, so professional skill and experience are needed."
+  },
+  "ar": {
+   "stem": "ما أحد عيوب الاستثمار في المشتقات؟",
+   "options": {
+    "A": "تفقد المشتقات قيمتها دائمًا مع الوقت",
+    "B": "لا يمكن تداول المشتقات في البورصات",
+    "C": "لا يمكن استخدام المشتقات للتحوط",
+    "D": "بعض المراكز قد تخسر أكثر من المبلغ الأولي، بل دون حد"
+   },
+   "explanation": "قد يخسر بعض أنواع الاستثمار في المشتقات أكثر من المبلغ الأولي، بل دون حد أحيانًا، كما أن هذه الأسواق تزدهر بالتقلب فتحتاج إلى مهارة وخبرة احترافية."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-06-065",
+  "exam": "CME-1A",
+  "chapter": 6,
+  "topic": "6.5 Advantages and risks",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 6.5.2",
+  "answer": "C",
+  "en": {
+   "stem": "What extra risk arises in OTC derivatives compared with exchange-traded ones?",
+   "options": {
+    "A": "Prices are set by the central bank",
+    "B": "They have no underlying asset",
+    "C": "The counterparty may default, so assessment, documentation and collateral matter",
+    "D": "They cannot be used for hedging"
+   },
+   "explanation": "Without an exchange's central counterparty, an OTC counterparty may default, so careful counterparty risk assessment, documentation and collateral are needed."
+  },
+  "ar": {
+   "stem": "ما الخطر الإضافي في المشتقات خارج المقصورة مقارنة بالمتداولة في البورصة؟",
+   "options": {
+    "A": "يحدد البنك المركزي أسعارها",
+    "B": "ليس لها أصل أساسي",
+    "C": "قد يتعثر الطرف المقابل، لذا يهم التقييم والتوثيق والضمانات",
+    "D": "لا يمكن استخدامها للتحوط"
+   },
+   "explanation": "بدون الطرف المقابل المركزي للبورصة قد يتعثر الطرف المقابل في السوق خارج المقصورة، لذا يلزم تقييم دقيق لمخاطره والتوثيق وأخذ الضمانات."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-06-066",
+  "exam": "CME-1A",
+  "chapter": 6,
+  "topic": "6.5 Advantages and risks",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 6.5.2",
+  "answer": "D",
+  "en": {
+   "stem": "Why do derivatives allow speculators to make large bets on price movements?",
+   "options": {
+    "A": "They are guaranteed by the exchange",
+    "B": "They pay fixed interest",
+    "C": "They have no expiry date",
+    "D": "They are geared, so a small outlay gives a large exposure"
+   },
+   "explanation": "Derivatives are geared: the full value is not paid at the outset, so a small outlay controls a large exposure, which magnifies both gains and losses."
+  },
+  "ar": {
+   "stem": "لماذا تتيح المشتقات للمضاربين مراهنات كبيرة على تحركات الأسعار؟",
+   "options": {
+    "A": "لأن البورصة تضمنها",
+    "B": "لأنها تدفع فائدة ثابتة",
+    "C": "لأنه ليس لها تاريخ انتهاء",
+    "D": "لأنها ذات رافعة مالية، فمبلغ صغير يمنح تعرضًا كبيرًا"
+   },
+   "explanation": "المشتقات ذات رافعة مالية: لا تُدفع القيمة الكاملة في البداية، فيتحكم مبلغ صغير في تعرض كبير، مما يضخم الأرباح والخسائر معًا."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-06-067",
+  "exam": "CME-1A",
+  "chapter": 6,
+  "topic": "6.4 Options terminology",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 6.4.1",
+  "answer": "D",
+  "en": {
+   "stem": "An investor buys a call option with an exercise price of US$3.50 for a premium of US$0.42 per share. Above what share price at expiry does the investor make a profit?",
+   "options": {
+    "A": "US$4.34",
+    "B": "US$3.08",
+    "C": "US$3.50",
+    "D": "US$3.92"
+   },
+   "explanation": "The call holder needs the share price to cover both the exercise price and the premium: US$3.50 + US$0.42 = US$3.92."
+  },
+  "ar": {
+   "stem": "اشترى مستثمر خيار شراء بسعر تنفيذ 3.50 دولار وعلاوة 0.42 دولار للسهم. فوق أي سعر للسهم عند الانتهاء يحقق المستثمر ربحًا؟",
+   "options": {
+    "A": "4.34 دولار",
+    "B": "3.08 دولار",
+    "C": "3.50 دولار",
+    "D": "3.92 دولار"
+   },
+   "explanation": "يحتاج حامل خيار الشراء أن يغطي سعر السهم سعر التنفيذ والعلاوة معًا: 3.50 + 0.42 = 3.92 دولار."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-06-068",
+  "exam": "CME-1A",
+  "chapter": 6,
+  "topic": "6.4 Options terminology",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 6.4.1",
+  "answer": "A",
+  "en": {
+   "stem": "An investor buys a call option with an exercise price of US$10.00 for a premium of US$0.75 per share. Above what share price at expiry does the investor make a profit?",
+   "options": {
+    "A": "US$10.75",
+    "B": "US$11.50",
+    "C": "US$10.00",
+    "D": "US$9.25"
+   },
+   "explanation": "The call holder needs the share price to cover both the exercise price and the premium: US$10.00 + US$0.75 = US$10.75."
+  },
+  "ar": {
+   "stem": "اشترى مستثمر خيار شراء بسعر تنفيذ 10.00 دولار وعلاوة 0.75 دولار للسهم. فوق أي سعر للسهم عند الانتهاء يحقق المستثمر ربحًا؟",
+   "options": {
+    "A": "10.75 دولار",
+    "B": "11.50 دولار",
+    "C": "10.00 دولار",
+    "D": "9.25 دولار"
+   },
+   "explanation": "يحتاج حامل خيار الشراء أن يغطي سعر السهم سعر التنفيذ والعلاوة معًا: 10.00 + 0.75 = 10.75 دولار."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-06-069",
+  "exam": "CME-1A",
+  "chapter": 6,
+  "topic": "6.4 Options terminology",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 6.4.1",
+  "answer": "D",
+  "en": {
+   "stem": "An investor buys a call option with an exercise price of US$25.00 for a premium of US$1.60 per share. Above what share price at expiry does the investor make a profit?",
+   "options": {
+    "A": "US$25.00",
+    "B": "US$23.40",
+    "C": "US$28.20",
+    "D": "US$26.60"
+   },
+   "explanation": "The call holder needs the share price to cover both the exercise price and the premium: US$25.00 + US$1.60 = US$26.60."
+  },
+  "ar": {
+   "stem": "اشترى مستثمر خيار شراء بسعر تنفيذ 25.00 دولار وعلاوة 1.60 دولار للسهم. فوق أي سعر للسهم عند الانتهاء يحقق المستثمر ربحًا؟",
+   "options": {
+    "A": "25.00 دولار",
+    "B": "23.40 دولار",
+    "C": "28.20 دولار",
+    "D": "26.60 دولار"
+   },
+   "explanation": "يحتاج حامل خيار الشراء أن يغطي سعر السهم سعر التنفيذ والعلاوة معًا: 25.00 + 1.60 = 26.60 دولار."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-06-070",
+  "exam": "CME-1A",
+  "chapter": 6,
+  "topic": "6.4 Options terminology",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 6.4.1",
+  "answer": "C",
+  "en": {
+   "stem": "An investor buys a call option with an exercise price of US$8.20 for a premium of US$0.55 per share. Above what share price at expiry does the investor make a profit?",
+   "options": {
+    "A": "US$7.65",
+    "B": "US$9.30",
+    "C": "US$8.75",
+    "D": "US$8.20"
+   },
+   "explanation": "The call holder needs the share price to cover both the exercise price and the premium: US$8.20 + US$0.55 = US$8.75."
+  },
+  "ar": {
+   "stem": "اشترى مستثمر خيار شراء بسعر تنفيذ 8.20 دولار وعلاوة 0.55 دولار للسهم. فوق أي سعر للسهم عند الانتهاء يحقق المستثمر ربحًا؟",
+   "options": {
+    "A": "7.65 دولار",
+    "B": "9.30 دولار",
+    "C": "8.75 دولار",
+    "D": "8.20 دولار"
+   },
+   "explanation": "يحتاج حامل خيار الشراء أن يغطي سعر السهم سعر التنفيذ والعلاوة معًا: 8.20 + 0.55 = 8.75 دولار."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-06-071",
+  "exam": "CME-1A",
+  "chapter": 6,
+  "topic": "6.4 Options terminology",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 6.4.1",
+  "answer": "C",
+  "en": {
+   "stem": "An investor buys a put option with an exercise price of US$20.00 for a premium of US$1.50 per share. Below what share price at expiry does the investor make a profit?",
+   "options": {
+    "A": "US$21.50",
+    "B": "US$20.00",
+    "C": "US$18.50",
+    "D": "US$17.00"
+   },
+   "explanation": "A put holder gains when the share price falls below the exercise price by more than the premium paid: US$20.00 − US$1.50 = US$18.50."
+  },
+  "ar": {
+   "stem": "اشترى مستثمر خيار بيع بسعر تنفيذ 20.00 دولار وعلاوة 1.50 دولار للسهم. تحت أي سعر للسهم عند الانتهاء يحقق المستثمر ربحًا؟",
+   "options": {
+    "A": "21.50 دولار",
+    "B": "20.00 دولار",
+    "C": "18.50 دولار",
+    "D": "17.00 دولار"
+   },
+   "explanation": "يربح حامل خيار البيع عندما ينخفض سعر السهم عن سعر التنفيذ بأكثر من العلاوة المدفوعة: 20.00 − 1.50 = 18.50 دولار."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-06-072",
+  "exam": "CME-1A",
+  "chapter": 6,
+  "topic": "6.4 Options terminology",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 6.4.1",
+  "answer": "A",
+  "en": {
+   "stem": "An investor buys a put option with an exercise price of US$5.00 for a premium of US$0.40 per share. Below what share price at expiry does the investor make a profit?",
+   "options": {
+    "A": "US$4.60",
+    "B": "US$4.20",
+    "C": "US$5.00",
+    "D": "US$5.40"
+   },
+   "explanation": "A put holder gains when the share price falls below the exercise price by more than the premium paid: US$5.00 − US$0.40 = US$4.60."
+  },
+  "ar": {
+   "stem": "اشترى مستثمر خيار بيع بسعر تنفيذ 5.00 دولار وعلاوة 0.40 دولار للسهم. تحت أي سعر للسهم عند الانتهاء يحقق المستثمر ربحًا؟",
+   "options": {
+    "A": "4.60 دولار",
+    "B": "4.20 دولار",
+    "C": "5.00 دولار",
+    "D": "5.40 دولار"
+   },
+   "explanation": "يربح حامل خيار البيع عندما ينخفض سعر السهم عن سعر التنفيذ بأكثر من العلاوة المدفوعة: 5.00 − 0.40 = 4.60 دولار."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-06-073",
+  "exam": "CME-1A",
+  "chapter": 6,
+  "topic": "6.4 Options terminology",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 6.4.1",
+  "answer": "C",
+  "en": {
+   "stem": "An investor buys a put option with an exercise price of US$40.00 for a premium of US$2.25 per share. Below what share price at expiry does the investor make a profit?",
+   "options": {
+    "A": "US$35.50",
+    "B": "US$42.25",
+    "C": "US$37.75",
+    "D": "US$40.00"
+   },
+   "explanation": "A put holder gains when the share price falls below the exercise price by more than the premium paid: US$40.00 − US$2.25 = US$37.75."
+  },
+  "ar": {
+   "stem": "اشترى مستثمر خيار بيع بسعر تنفيذ 40.00 دولار وعلاوة 2.25 دولار للسهم. تحت أي سعر للسهم عند الانتهاء يحقق المستثمر ربحًا؟",
+   "options": {
+    "A": "35.50 دولار",
+    "B": "42.25 دولار",
+    "C": "37.75 دولار",
+    "D": "40.00 دولار"
+   },
+   "explanation": "يربح حامل خيار البيع عندما ينخفض سعر السهم عن سعر التنفيذ بأكثر من العلاوة المدفوعة: 40.00 − 2.25 = 37.75 دولار."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-06-074",
+  "exam": "CME-1A",
+  "chapter": 6,
+  "topic": "6.4 Options terminology",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 6.4.1",
+  "answer": "C",
+  "en": {
+   "stem": "An investor buys call options over 1,000 shares with an exercise price of US$3.50, paying a premium of US$0.42 per share. At expiry the share price is US$6.00. What is the overall result?",
+   "options": {
+    "A": "Profit of US$5,580.00",
+    "B": "Loss of US$420.00",
+    "C": "Profit of US$2,080.00",
+    "D": "Profit of US$2,500.00"
+   },
+   "explanation": "The call is worth US$6.00 − US$3.50 = US$2.50 per share. Net of the US$0.42 premium, the result is (US$2.50 − US$0.42) × 1,000 = a profit of US$2,080.00."
+  },
+  "ar": {
+   "stem": "اشترى مستثمر خيارات شراء على 1,000 سهم بسعر تنفيذ 3.50 دولار وعلاوة 0.42 دولار للسهم. عند الانتهاء سعر السهم 6.00 دولار. ما النتيجة الإجمالية؟",
+   "options": {
+    "A": "ربح 5,580.00 دولار",
+    "B": "خسارة 420.00 دولار",
+    "C": "ربح 2,080.00 دولار",
+    "D": "ربح 2,500.00 دولار"
+   },
+   "explanation": "قيمة الخيار 6.00 − 3.50 = 2.50 دولار للسهم، وبعد خصم العلاوة 0.42 تكون النتيجة (2.50 − 0.42) × 1,000 = ربح 2,080.00 دولار."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-06-075",
+  "exam": "CME-1A",
+  "chapter": 6,
+  "topic": "6.4 Options terminology",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 6.4.1",
+  "answer": "D",
+  "en": {
+   "stem": "An investor buys call options over 500 shares with an exercise price of US$10.00, paying a premium of US$0.75 per share. At expiry the share price is US$12.00. What is the overall result?",
+   "options": {
+    "A": "Profit of US$5,625.00",
+    "B": "Profit of US$1,000.00",
+    "C": "Loss of US$375.00",
+    "D": "Profit of US$625.00"
+   },
+   "explanation": "The call is worth US$12.00 − US$10.00 = US$2.00 per share. Net of the US$0.75 premium, the result is (US$2.00 − US$0.75) × 500 = a profit of US$625.00."
+  },
+  "ar": {
+   "stem": "اشترى مستثمر خيارات شراء على 500 سهم بسعر تنفيذ 10.00 دولار وعلاوة 0.75 دولار للسهم. عند الانتهاء سعر السهم 12.00 دولار. ما النتيجة الإجمالية؟",
+   "options": {
+    "A": "ربح 5,625.00 دولار",
+    "B": "ربح 1,000.00 دولار",
+    "C": "خسارة 375.00 دولار",
+    "D": "ربح 625.00 دولار"
+   },
+   "explanation": "قيمة الخيار 12.00 − 10.00 = 2.00 دولار للسهم، وبعد خصم العلاوة 0.75 تكون النتيجة (2.00 − 0.75) × 500 = ربح 625.00 دولار."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-06-076",
+  "exam": "CME-1A",
+  "chapter": 6,
+  "topic": "6.4 Options terminology",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 6.4.1",
+  "answer": "D",
+  "en": {
+   "stem": "An investor buys call options over 200 shares with an exercise price of US$25.00, paying a premium of US$1.60 per share. At expiry the share price is US$24.00. What is the overall result?",
+   "options": {
+    "A": "Profit of US$320.00",
+    "B": "Profit of US$200.00",
+    "C": "Profit of US$4,480.00",
+    "D": "Loss of US$320.00"
+   },
+   "explanation": "The share price of US$24.00 is below the exercise price of US$25.00, so the call expires worthless and the holder loses only the premium: US$1.60 × 200 = US$320.00."
+  },
+  "ar": {
+   "stem": "اشترى مستثمر خيارات شراء على 200 سهم بسعر تنفيذ 25.00 دولار وعلاوة 1.60 دولار للسهم. عند الانتهاء سعر السهم 24.00 دولار. ما النتيجة الإجمالية؟",
+   "options": {
+    "A": "ربح 320.00 دولار",
+    "B": "ربح 200.00 دولار",
+    "C": "ربح 4,480.00 دولار",
+    "D": "خسارة 320.00 دولار"
+   },
+   "explanation": "سعر السهم 24.00 أقل من سعر التنفيذ 25.00، فينتهي الخيار بلا قيمة ويخسر الحامل العلاوة فقط: 1.60 × 200 = 320.00 دولار."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-06-101",
+  "exam": "CME-1A",
+  "chapter": 6,
+  "topic": "6.7 Credit default swaps",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 6.7.1",
+  "answer": "D",
+  "en": {
+   "stem": "Which of these is typically defined as a credit event for a credit derivative?",
+   "options": {
+    "A": "A change of the reference company's auditor",
+    "B": "A dividend paid by the reference company",
+    "C": "A rise in the reference company's share price",
+    "D": "A debt restructuring of the reference asset"
+   },
+   "explanation": "Credit events typically include a material default, bankruptcy, a significant fall in an asset's value, or debt restructuring for a specified reference asset."
+  },
+  "ar": {
+   "stem": "أي مما يلي يُعرَّف عادةً بأنه حدث ائتماني في المشتقات الائتمانية؟",
+   "options": {
+    "A": "تغيير مراجع حسابات الشركة المرجعية",
+    "B": "توزيع الشركة المرجعية أرباحًا",
+    "C": "ارتفاع سعر سهم الشركة المرجعية",
+    "D": "إعادة هيكلة ديون الأصل المرجعي"
+   },
+   "explanation": "تشمل الأحداث الائتمانية عادةً التعثر الجوهري، أو الإفلاس، أو الانخفاض الكبير في قيمة الأصل، أو إعادة هيكلة ديون أصل مرجعي محدد."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1A-06-102",
+  "exam": "CME-1A",
+  "chapter": 6,
+  "topic": "6.5 Derivatives and commodity markets",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 6.5.1",
+  "answer": "B",
+  "en": {
+   "stem": "Where does trading in OTC derivatives predominantly take place?",
+   "options": {
+    "A": "In the Middle East, particularly Dubai",
+    "B": "In Europe, particularly the UK",
+    "C": "In the US, particularly Chicago",
+    "D": "In Asia, particularly Japan"
+   },
+   "explanation": "The OTC market is larger than the exchange-traded market by daily value, and its trading takes place predominantly in Europe, particularly the UK."
+  },
+  "ar": {
+   "stem": "أين يتركز تداول المشتقات خارج المنصات (OTC) بشكل رئيسي؟",
+   "options": {
+    "A": "في الشرق الأوسط، وبخاصة دبي",
+    "B": "في أوروبا، وبخاصة المملكة المتحدة",
+    "C": "في الولايات المتحدة، وبخاصة شيكاغو",
+    "D": "في آسيا، وبخاصة اليابان"
+   },
+   "explanation": "سوق المشتقات خارج المنصات أكبر من سوق المشتقات المتداولة في البورصات من حيث القيمة اليومية، ويتركز تداوله في أوروبا، وبخاصة المملكة المتحدة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-06-103",
+  "exam": "CME-1A",
+  "chapter": 6,
+  "topic": "6.1 Uses of derivatives",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 6.1.1",
+  "answer": "B",
+  "en": {
+   "stem": "Which of these can serve as the underlying of a derivative?",
+   "options": {
+    "A": "A clearing house margin call",
+    "B": "The weather",
+    "C": "A broker's commission",
+    "D": "The option premium"
+   },
+   "explanation": "The underlying can be a financial asset, a commodity, a currency, an index or other reference assets such as the weather. Premiums, margin and commissions are costs of trading, not underlyings."
+  },
+  "ar": {
+   "stem": "أي مما يلي يمكن أن يكون أصلًا أساسيًا لعقد مشتق؟",
+   "options": {
+    "A": "طلب تغطية الهامش من غرفة المقاصة",
+    "B": "الطقس",
+    "C": "عمولة الوسيط",
+    "D": "علاوة الخيار"
+   },
+   "explanation": "يمكن أن يكون الأصل الأساسي أصلًا ماليًا أو سلعة أو عملة أو مؤشرًا أو أصولًا مرجعية أخرى كالطقس، أما العلاوة والهامش والعمولة فهي من تكاليف التداول وليست أصولًا أساسية."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1A-06-104",
+  "exam": "CME-1A",
+  "chapter": 6,
+  "topic": "6.4 Options terminology",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 6.4.1",
+  "answer": "C",
+  "en": {
+   "stem": "The writer of an option receives a premium for selling a call option. What is this sale also called?",
+   "options": {
+    "A": "Going long of the call",
+    "B": "Exercising the call",
+    "C": "Taking for the call",
+    "D": "Closing out the call"
+   },
+   "explanation": "Option sellers are called writers. Their sale is also described as taking for the call or taking for the put, depending on which type of option they receive a premium for."
+  },
+  "ar": {
+   "stem": "يحصل محرر الخيار على علاوة مقابل بيع خيار شراء. ماذا يُسمى هذا البيع أيضًا؟",
+   "options": {
+    "A": "اتخاذ مركز طويل في خيار الشراء",
+    "B": "ممارسة خيار الشراء",
+    "C": "الأخذ مقابل خيار الشراء (taking for the call)",
+    "D": "إقفال مركز خيار الشراء"
+   },
+   "explanation": "يُسمى بائعو الخيارات المحررين، ويوصف بيعهم أيضًا بالأخذ مقابل خيار الشراء أو الأخذ مقابل خيار البيع بحسب نوع الخيار الذي يحصلون على علاوته."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-06-105",
+  "exam": "CME-1A",
+  "chapter": 6,
+  "topic": "6.5 Derivatives and commodity markets",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 6.5.1",
+  "answer": "B",
+  "en": {
+   "stem": "Which of these is listed as a type of commodity market?",
+   "options": {
+    "A": "Foreign exchange markets",
+    "B": "Emissions markets",
+    "C": "Money markets",
+    "D": "Equity markets"
+   },
+   "explanation": "Commodity markets include agricultural, base and precious metals, energy, power, plastics, emissions, and freight and shipping markets."
+  },
+  "ar": {
+   "stem": "أي مما يلي مذكور بوصفه نوعًا من أسواق السلع؟",
+   "options": {
+    "A": "أسواق الصرف الأجنبي",
+    "B": "أسواق الانبعاثات",
+    "C": "أسواق النقد",
+    "D": "أسواق الأسهم"
+   },
+   "explanation": "تشمل أسواق السلع الأسواق الزراعية، وأسواق المعادن الأساسية والنفيسة، والطاقة، والكهرباء، والبلاستيك، والانبعاثات، والشحن والنقل البحري."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-06-106",
+  "exam": "CME-1A",
+  "chapter": 6,
+  "topic": "6.5 Derivatives and commodity markets",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 6.5.1",
+  "answer": "D",
+  "en": {
+   "stem": "Which factors influence the supply of metals?",
+   "options": {
+    "A": "Purchases by hedge funds and industrialising economies",
+    "B": "Interest rates set by central banks",
+    "C": "Production limits agreed by OPEC members",
+    "D": "Availability of raw materials and costs of extraction and production"
+   },
+   "explanation": "Metal supply is influenced by the availability of raw materials and the costs of extraction and production. Industrial users and investors such as hedge funds are sources of demand."
+  },
+  "ar": {
+   "stem": "ما العوامل التي تؤثر في المعروض من المعادن؟",
+   "options": {
+    "A": "مشتريات صناديق التحوط والاقتصادات الآخذة في التصنيع",
+    "B": "أسعار الفائدة التي تحددها البنوك المركزية",
+    "C": "حدود الإنتاج التي يتفق عليها أعضاء أوبك",
+    "D": "توافر المواد الخام وتكاليف الاستخراج والإنتاج"
+   },
+   "explanation": "يتأثر المعروض من المعادن بتوافر المواد الخام وتكاليف الاستخراج والإنتاج، أما المستخدمون الصناعيون والمستثمرون كصناديق التحوط فهم مصادر للطلب."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-06-107",
+  "exam": "CME-1A",
+  "chapter": 6,
+  "topic": "6.6 Interest rate swaps",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 6.6.1",
+  "answer": "C",
+  "en": {
+   "stem": "A company borrows US$20 million at a variable rate and uses an interest rate swap to hedge the whole loan. What is the swap's notional amount?",
+   "options": {
+    "A": "Zero, as no cash is exchanged at the start",
+    "B": "The total interest payable over the loan's life",
+    "C": "US$20 million, the amount borrowed",
+    "D": "The fixed rate multiplied by the loan amount"
+   },
+   "explanation": "Swap payments are calculated by reference to a notional amount based on the amount being hedged, here the US$20 million borrowed. The notional principal itself is not exchanged."
+  },
+  "ar": {
+   "stem": "اقترضت شركة 20 مليون دولار بسعر متغير واستخدمت مقايضة أسعار فائدة للتحوط عن كامل القرض. ما المبلغ الاسمي للمقايضة؟",
+   "options": {
+    "A": "صفر، لعدم تبادل أي نقد في البداية",
+    "B": "إجمالي الفائدة المستحقة طوال مدة القرض",
+    "C": "20 مليون دولار، وهو المبلغ المقترض",
+    "D": "السعر الثابت مضروبًا في مبلغ القرض"
+   },
+   "explanation": "تُحسب مدفوعات المقايضة بالرجوع إلى مبلغ اسمي يعادل المبلغ المراد التحوط عنه، وهو هنا 20 مليون دولار المقترضة، ولا يُتبادل المبلغ الاسمي نفسه."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-06-108",
+  "exam": "CME-1A",
+  "chapter": 6,
+  "topic": "6.5 Derivatives and commodity markets",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 6.5.1",
+  "answer": "D",
+  "en": {
+   "stem": "Wheat is out of stock, so a buyer signs a contract with the supplier today to take delivery in one month at today's quoted price. What has the buyer done?",
+   "options": {
+    "A": "Bought an option, since they can walk away if prices fall",
+    "B": "Made a spot purchase, as the price was agreed today",
+    "C": "Entered an exchange-traded futures contract",
+    "D": "Entered a derivative by agreeing a price now for later delivery"
+   },
+   "explanation": "Agreeing today's price for delivery at a later date means the buyer has purchased into a derivative. It is a binding private agreement with the supplier, not an option and not an exchange-traded future."
+  },
+  "ar": {
+   "stem": "نفد مخزون القمح، فوقّع مشترٍ عقدًا مع المورد اليوم لاستلام القمح بعد شهر بالسعر المعلن اليوم. ماذا فعل المشتري؟",
+   "options": {
+    "A": "اشترى خيارًا لأنه يستطيع الانسحاب إذا انخفضت الأسعار",
+    "B": "أجرى شراءً فوريًا لأن السعر اتُّفق عليه اليوم",
+    "C": "دخل في عقد مستقبلي متداول في البورصة",
+    "D": "دخل في عقد مشتق باتفاقه على سعر الآن مقابل تسليم لاحق"
+   },
+   "explanation": "الاتفاق على سعر اليوم مقابل التسليم في تاريخ لاحق يعني أن المشتري دخل في عقد مشتق، وهو اتفاق خاص ملزم مع المورد، وليس خيارًا ولا عقدًا مستقبليًا متداولًا في البورصة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-06-109",
+  "exam": "CME-1A",
+  "chapter": 6,
+  "topic": "6.5 Derivatives and commodity markets",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 6.5.1",
+  "answer": "C",
+  "en": {
+   "stem": "Which of these is a 'fraction' produced by refining crude oil?",
+   "options": {
+    "A": "Copper",
+    "B": "Bauxite",
+    "C": "Kerosene",
+    "D": "Coal"
+   },
+   "explanation": "Refining crude oil produces fractions such as naphtha, butanes, kerosene, petrol and heating/gas oil."
+  },
+  "ar": {
+   "stem": "أي مما يلي من \"المشتقات\" الناتجة عن تكرير النفط الخام؟",
+   "options": {
+    "A": "النحاس",
+    "B": "البوكسيت",
+    "C": "الكيروسين",
+    "D": "الفحم"
+   },
+   "explanation": "ينتج عن تكرير النفط الخام مشتقات مثل النافثا والبيوتان والكيروسين والبنزين وزيت التدفئة/زيت الغاز."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-06-110",
+  "exam": "CME-1A",
+  "chapter": 6,
+  "topic": "6.5 Derivatives and commodity markets",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 6.5.1",
+  "answer": "D",
+  "en": {
+   "stem": "What advantage do derivatives markets offer compared with dealing only in the physical commodity?",
+   "options": {
+    "A": "No need to agree any price in advance",
+    "B": "Guaranteed profits for every participant",
+    "C": "Complete freedom from regulation",
+    "D": "Dealing at scale without storing or transporting the underlying"
+   },
+   "explanation": "Derivatives markets allow easier dealing in contracts, at scale and with frequency, without the disadvantages of physically storing and transporting the underlying assets."
+  },
+  "ar": {
+   "stem": "ما الميزة التي توفرها أسواق المشتقات مقارنة بالتعامل في السلعة المادية وحدها؟",
+   "options": {
+    "A": "عدم الحاجة إلى الاتفاق على أي سعر مسبقًا",
+    "B": "أرباح مضمونة لكل المشاركين",
+    "C": "التحرر الكامل من التنظيم",
+    "D": "التعامل بأحجام كبيرة دون تخزين الأصل الأساسي أو نقله"
+   },
+   "explanation": "تتيح أسواق المشتقات التعامل في العقود بسهولة وبأحجام كبيرة وبشكل متكرر، دون عناء تخزين الأصول الأساسية ونقلها فعليًا."
+  },
+  "status": "draft",
+  "origin": "new"
+ }
+]

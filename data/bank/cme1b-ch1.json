@@ -1,0 +1,3906 @@
+[
+ {
+  "id": "1B-01-001",
+  "exam": "CME-1B",
+  "chapter": 1,
+  "topic": "capital-market-law",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "Workbook ch.1, Introduction",
+  "answer": "C",
+  "en": {
+   "stem": "In which year was the Capital Market Law issued by Royal Decree M/30?",
+   "options": {
+    "A": "2011",
+    "B": "2007",
+    "C": "2003",
+    "D": "1999"
+   },
+   "explanation": "The Capital Market Law was issued by Royal Decree M/30 dated 2/6/1424H, which is 31 July 2003. The Saudi market had operated informally since 1950, but this Law created its formal legal framework."
+  },
+  "ar": {
+   "stem": "في أي عام صدر نظام السوق المالية بالمرسوم الملكي رقم م/30؟",
+   "options": {
+    "A": "2011م",
+    "B": "2007م",
+    "C": "2003م",
+    "D": "1999م"
+   },
+   "explanation": "صدر نظام السوق المالية بالمرسوم الملكي رقم م/30 بتاريخ 2/6/1424هـ الموافق 31 يوليو 2003م. وقد عملت السوق السعودية بشكل غير رسمي منذ عام 1950م، لكن هذا النظام هو الذي أرسى إطارها النظامي الرسمي."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-01-002",
+  "exam": "CME-1B",
+  "chapter": 1,
+  "topic": "cma-status",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "Workbook ch.1, Introduction",
+  "answer": "A",
+  "en": {
+   "stem": "The Capital Market Authority is a fully independent government organisation. To whom does it report directly?",
+   "options": {
+    "A": "The Prime Minister",
+    "B": "The Minister of Commerce",
+    "C": "The Minister of Finance",
+    "D": "The Governor of the Saudi Central Bank"
+   },
+   "explanation": "The Capital Market Law set up the Authority as a fully independent government organisation reporting directly to the Prime Minister. It does not sit under the Ministry of Finance or the Saudi Central Bank."
+  },
+  "ar": {
+   "stem": "هيئة السوق المالية جهة حكومية مستقلة تمامًا. إلى من ترتبط الهيئة مباشرة؟",
+   "options": {
+    "A": "رئيس مجلس الوزراء",
+    "B": "وزير التجارة",
+    "C": "وزير المالية",
+    "D": "محافظ البنك المركزي السعودي"
+   },
+   "explanation": "أنشأ نظام السوق المالية الهيئةَ جهةً حكومية مستقلة تمامًا ترتبط مباشرة برئيس مجلس الوزراء، فهي لا تتبع وزارة المالية ولا البنك المركزي السعودي."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-01-003",
+  "exam": "CME-1B",
+  "chapter": 1,
+  "topic": "cma-objectives",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "Workbook ch.1, Introduction",
+  "answer": "C",
+  "en": {
+   "stem": "Which of the following is NOT one of the Authority's basic objectives under the Capital Market Law?",
+   "options": {
+    "A": "Creating an appropriate investment environment",
+    "B": "Protecting investors and dealers from illegal acts",
+    "C": "Setting interest rates for the banking sector",
+    "D": "Reinforcing transparency and disclosure standards"
+   },
+   "explanation": "The Authority's four basic objectives are to create an appropriate investment environment, boost confidence, reinforce transparency and disclosure, and protect investors and dealers from illegal acts. Interest rates and monetary policy belong to the Saudi Central Bank, not the Authority."
+  },
+  "ar": {
+   "stem": "أيٌّ مما يلي ليس من الأهداف الأساسية للهيئة وفق نظام السوق المالية؟",
+   "options": {
+    "A": "تهيئة المناخ الملائم للاستثمار",
+    "B": "حماية المستثمرين والمتعاملين من الممارسات غير النظامية",
+    "C": "تحديد أسعار الفائدة للقطاع المصرفي",
+    "D": "تعزيز معايير الشفافية والإفصاح"
+   },
+   "explanation": "الأهداف الأساسية الأربعة للهيئة هي تهيئة المناخ الملائم للاستثمار، وتعزيز الثقة، وتعزيز معايير الشفافية والإفصاح، وحماية المستثمرين والمتعاملين من الممارسات غير النظامية. أما أسعار الفائدة والسياسة النقدية فمن اختصاص البنك المركزي السعودي لا الهيئة."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-01-004",
+  "exam": "CME-1B",
+  "chapter": 1,
+  "topic": "securities-definition",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "Workbook ch.1, s.1",
+  "answer": "B",
+  "en": {
+   "stem": "Which of the following is a security under the Capital Market Law?",
+   "options": {
+    "A": "A documentary credit",
+    "B": "A tradeable bond issued by a public institution",
+    "C": "An insurance policy",
+    "D": "A money transfer"
+   },
+   "explanation": "Tradeable debt instruments issued by companies, the government, public institutions or public organisations are securities. Documentary credits, insurance policies and money transfers are all expressly excluded from the definition."
+  },
+  "ar": {
+   "stem": "أيٌّ مما يلي يُعدّ ورقة مالية وفق نظام السوق المالية؟",
+   "options": {
+    "A": "اعتماد مستندي",
+    "B": "سند قابل للتداول تصدره مؤسسة عامة",
+    "C": "وثيقة تأمين",
+    "D": "حوالة نقدية"
+   },
+   "explanation": "أدوات الدين القابلة للتداول التي تصدرها الشركات أو الحكومة أو المؤسسات العامة أو الهيئات العامة تُعدّ أوراقًا مالية، أما الاعتمادات المستندية ووثائق التأمين والحوالات النقدية فمستثناة صراحةً من التعريف."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-01-005",
+  "exam": "CME-1B",
+  "chapter": 1,
+  "topic": "securities-definition",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "Workbook ch.1, s.1",
+  "answer": "B",
+  "en": {
+   "stem": "An instrument gives its holder a right to share in the distribution of a company's assets. Under the Capital Market Law, this instrument is:",
+   "options": {
+    "A": "Not a security, because only shares and bonds are covered",
+    "B": "A security, because instruments representing rights in the distribution of assets are covered",
+    "C": "A security only if it is listed on the Exchange",
+    "D": "Not a security unless the Saudi Central Bank approves it"
+   },
+   "explanation": "The definition has four parts: tradeable shares, tradeable debt instruments, investment fund units, and instruments representing profit participation rights or rights in the distribution of assets. Listing is not a condition of being a security."
+  },
+  "ar": {
+   "stem": "أداة تمنح حاملها حقًا في المشاركة في توزيع أصول شركة. وفق نظام السوق المالية، تُعدّ هذه الأداة:",
+   "options": {
+    "A": "ليست ورقة مالية، لأن التعريف يقتصر على الأسهم والسندات",
+    "B": "ورقة مالية، لأن الأدوات التي تمثل حقوقًا في توزيع الأصول مشمولة بالتعريف",
+    "C": "ورقة مالية فقط إذا كانت مدرجة في السوق",
+    "D": "ليست ورقة مالية ما لم يوافق عليها البنك المركزي السعودي"
+   },
+   "explanation": "يتكون التعريف من أربعة أجزاء: الأسهم القابلة للتداول، وأدوات الدين القابلة للتداول، ووحدات صناديق الاستثمار، والأدوات التي تمثل حقوق المشاركة في الأرباح أو حقوقًا في توزيع الأصول. والإدراج في السوق ليس شرطًا لاعتبار الأداة ورقة مالية."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-01-006",
+  "exam": "CME-1B",
+  "chapter": 1,
+  "topic": "securities-exclusions",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "Workbook ch.1, s.1",
+  "answer": "A",
+  "en": {
+   "stem": "Which of the following is expressly excluded from the definition of a security?",
+   "options": {
+    "A": "Order notes",
+    "B": "Units in a real estate investment fund",
+    "C": "Convertible shares",
+    "D": "Government sukuk traded on the Exchange"
+   },
+   "explanation": "The Law excludes commercial bills such as cheques, bills of exchange, order notes, documentary credits, money transfers, instruments traded only between banks, and insurance policies. Fund units, convertible shares and tradeable government debt are all securities."
+  },
+  "ar": {
+   "stem": "أيٌّ مما يلي مستثنى صراحةً من تعريف الورقة المالية؟",
+   "options": {
+    "A": "السندات لأمر",
+    "B": "وحدات صندوق استثمار عقاري",
+    "C": "الأسهم القابلة للتحويل",
+    "D": "الصكوك الحكومية المتداولة في السوق"
+   },
+   "explanation": "يستثني النظام الأوراق التجارية كالشيكات، والكمبيالات، والسندات لأمر، والاعتمادات المستندية، والحوالات النقدية، والأدوات المتداولة بين البنوك حصرًا، ووثائق التأمين. أما وحدات الصناديق والأسهم القابلة للتحويل وأدوات الدين الحكومية القابلة للتداول فكلها أوراق مالية."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-01-007",
+  "exam": "CME-1B",
+  "chapter": 1,
+  "topic": "securities-exclusions",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "Workbook ch.1, s.1",
+  "answer": "B",
+  "en": {
+   "stem": "A bank holds an instrument that can only be traded with other banks. How is it treated under the Capital Market Law?",
+   "options": {
+    "A": "As a security, because it is tradeable",
+    "B": "Not as a security, because instruments traded exclusively among banks are excluded",
+    "C": "As a security, but exempt from disclosure",
+    "D": "As a security only if it is issued by the government"
+   },
+   "explanation": "Instruments traded exclusively among banks are on the list of exclusions, so they fall outside the Capital Market Law even though they can be traded. Being tradeable alone does not make an instrument a security."
+  },
+  "ar": {
+   "stem": "يحتفظ بنك بأداة لا يمكن تداولها إلا مع بنوك أخرى. كيف تُعامل هذه الأداة وفق نظام السوق المالية؟",
+   "options": {
+    "A": "ورقة مالية لأنها قابلة للتداول",
+    "B": "ليست ورقة مالية، لأن الأدوات المتداولة بين البنوك حصرًا مستثناة",
+    "C": "ورقة مالية لكنها معفاة من الإفصاح",
+    "D": "ورقة مالية فقط إذا أصدرتها الحكومة"
+   },
+   "explanation": "الأدوات المتداولة بين البنوك حصرًا ضمن قائمة الاستثناءات، فهي خارج نطاق نظام السوق المالية رغم قابليتها للتداول. ومجرد قابلية الأداة للتداول لا يجعلها ورقة مالية."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-01-008",
+  "exam": "CME-1B",
+  "chapter": 1,
+  "topic": "new-instruments",
+  "difficulty": 3,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "Workbook ch.1, s.1",
+  "answer": "D",
+  "en": {
+   "stem": "A new type of instrument comes to market. Who assesses whether it falls within the definition of a security, and what is the main consideration?",
+   "options": {
+    "A": "The Saudi Central Bank, based on monetary stability",
+    "B": "The Securities Depository Center, based on whether it can be registered",
+    "C": "The Exchange, based on expected trading volume",
+    "D": "The Board of the Authority, based on market safety and investor protection"
+   },
+   "explanation": "The Board of the Authority decides whether a new instrument fits an existing category or needs a new one. The main consideration is the safety of the market and the protection of investors. The Board can also exempt an instrument if doing so does not affect either of these."
+  },
+  "ar": {
+   "stem": "طُرحت في السوق أداة مالية من نوع جديد. من يقيّم ما إذا كانت تدخل في تعريف الورقة المالية، وما الاعتبار الرئيس في ذلك؟",
+   "options": {
+    "A": "البنك المركزي السعودي، بناءً على الاستقرار النقدي",
+    "B": "مركز إيداع الأوراق المالية، بناءً على إمكانية تسجيلها",
+    "C": "السوق المالية، بناءً على حجم التداول المتوقع",
+    "D": "مجلس الهيئة، بناءً على سلامة السوق وحماية المستثمرين"
+   },
+   "explanation": "يقرر مجلس الهيئة ما إذا كانت الأداة الجديدة تندرج ضمن فئة قائمة أو تحتاج إلى فئة جديدة، والاعتبار الرئيس هو سلامة السوق وحماية المستثمرين. ويجوز للمجلس أيضًا استثناء أداة إذا لم يؤثر ذلك في أيٍّ منهما."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-01-009",
+  "exam": "CME-1B",
+  "chapter": 1,
+  "topic": "foreign-markets",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "Workbook ch.1, s.1 and s.3",
+  "answer": "A",
+  "en": {
+   "stem": "An investor in Riyadh places an order by phone to buy shares listed on a regulated exchange in London. Do the Saudi capital market regulations apply to those shares?",
+   "options": {
+    "A": "No, unless the Authority and the foreign authority have agreed otherwise",
+    "B": "Yes, but only for Saudi nationals",
+    "C": "No, and Saudi residents are not allowed to buy them",
+    "D": "Yes, because the order was placed from the Kingdom"
+   },
+   "explanation": "Securities listed or traded on a regulated market outside the Kingdom are not subject to the Saudi Law, even if the order is placed from inside the Kingdom. The exception is where the Authority and the foreign authority agree otherwise."
+  },
+  "ar": {
+   "stem": "أصدر مستثمر في الرياض أمرًا هاتفيًا لشراء أسهم مدرجة في سوق منظمة في لندن. هل تنطبق أنظمة السوق المالية السعودية على تلك الأسهم؟",
+   "options": {
+    "A": "لا، ما لم يُتفق على خلاف ذلك بين الهيئة والجهة الأجنبية",
+    "B": "نعم، ولكن للمواطنين السعوديين فقط",
+    "C": "لا، ولا يجوز للمقيمين في المملكة شراؤها",
+    "D": "نعم، لأن الأمر صدر من داخل المملكة"
+   },
+   "explanation": "الأوراق المالية المدرجة أو المتداولة في سوق منظمة خارج المملكة لا تخضع للنظام السعودي حتى لو صدر الأمر من داخل المملكة، إلا إذا اتفقت الهيئة والجهة الأجنبية على خلاف ذلك."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-01-010",
+  "exam": "CME-1B",
+  "chapter": 1,
+  "topic": "cma-responsibilities",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "Workbook ch.1, s.2",
+  "answer": "D",
+  "en": {
+   "stem": "Which of the following is a responsibility of the Authority under the Capital Market Law?",
+   "options": {
+    "A": "Licensing insurance companies",
+    "B": "Approving consumer loans by commercial banks",
+    "C": "Issuing the Saudi riyal currency",
+    "D": "Setting regulations for pledging securities as collateral"
+   },
+   "explanation": "The Authority's responsibilities include regulating the issuance of securities, regulating market participants, protecting investors, keeping the market fair, setting disclosure requirements, and regulating the pledging of securities as collateral. Banking, currency and insurance supervision belong to the Saudi Central Bank."
+  },
+  "ar": {
+   "stem": "أيٌّ مما يلي من مسؤوليات الهيئة وفق نظام السوق المالية؟",
+   "options": {
+    "A": "ترخيص شركات التأمين",
+    "B": "الموافقة على القروض الاستهلاكية في البنوك التجارية",
+    "C": "إصدار العملة السعودية",
+    "D": "وضع التنظيمات الخاصة برهن الأوراق المالية"
+   },
+   "explanation": "تشمل مسؤوليات الهيئة تنظيم إصدار الأوراق المالية، وتنظيم المشاركين في السوق، وحماية المستثمرين، وضمان عدالة السوق، ووضع متطلبات الإفصاح، وتنظيم رهن الأوراق المالية. أما الرقابة على البنوك والعملة والتأمين فمن اختصاص البنك المركزي السعودي."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-01-011",
+  "exam": "CME-1B",
+  "chapter": 1,
+  "topic": "cma-disclosure",
+  "difficulty": 3,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "Workbook ch.1, s.2",
+  "answer": "B",
+  "en": {
+   "stem": "The Authority sets disclosure standards for information relating to which of the following?",
+   "options": {
+    "A": "Securities and their issuers only",
+    "B": "Securities, their issuers, and the dealings of major shareholders and anyone who has or may have inside information",
+    "C": "Issuers only",
+    "D": "The personal bank accounts of all investors"
+   },
+   "explanation": "Disclosure standards cover three areas: the securities, the issuers, and the dealings of major shareholders, majority investors and anyone who has, or may have, inside or sensitive information. Covering insiders' dealings is what lets the Authority spot misuse of inside information."
+  },
+  "ar": {
+   "stem": "تضع الهيئة معايير الإفصاح عن المعلومات المتعلقة بأيٍّ مما يلي؟",
+   "options": {
+    "A": "الأوراق المالية ومُصدريها فقط",
+    "B": "الأوراق المالية ومُصدريها وتعاملات كبار المساهمين وكل من لديه أو قد تكون لديه معلومات داخلية",
+    "C": "المُصدرين فقط",
+    "D": "الحسابات المصرفية الشخصية لجميع المستثمرين"
+   },
+   "explanation": "تغطي معايير الإفصاح ثلاثة جوانب: الأوراق المالية، ومُصدريها، وتعاملات كبار المساهمين والمستثمرين الرئيسيين وكل من لديه أو قد تكون لديه معلومات داخلية أو حساسة. وشمول تعاملات المطلعين هو ما يمكّن الهيئة من رصد إساءة استخدام المعلومات الداخلية."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-01-012",
+  "exam": "CME-1B",
+  "chapter": 1,
+  "topic": "investigation-powers",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "Workbook ch.1, s.2",
+  "answer": "B",
+  "en": {
+   "stem": "During an investigation into a suspected breach, what are the Authority's designated members and employees empowered to do?",
+   "options": {
+    "A": "Freeze any bank account without a court order",
+    "B": "Subpoena witnesses, take evidence and require the production of relevant documents",
+    "C": "Close a listed company permanently",
+    "D": "Impose prison sentences directly"
+   },
+   "explanation": "The investigative powers are to subpoena witnesses, take evidence, and require the production of any books, papers or documents relevant to the investigation. Information must be provided promptly, whoever holds it."
+  },
+  "ar": {
+   "stem": "أثناء التحقيق في مخالفة مشتبه بها، ما الصلاحيات الممنوحة لأعضاء الهيئة وموظفيها المكلفين؟",
+   "options": {
+    "A": "تجميد أي حساب مصرفي دون أمر قضائي",
+    "B": "استدعاء الشهود، وأخذ الأدلة، وطلب تقديم المستندات ذات الصلة",
+    "C": "إغلاق شركة مدرجة بشكل نهائي",
+    "D": "إصدار أحكام بالسجن مباشرة"
+   },
+   "explanation": "تتمثل صلاحيات التحقيق في استدعاء الشهود، وأخذ الأدلة، وطلب تقديم أي دفاتر أو أوراق أو مستندات ذات صلة بالتحقيق، ويجب تقديم المعلومات دون تأخير أيًّا كان حائزها."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-01-013",
+  "exam": "CME-1B",
+  "chapter": 1,
+  "topic": "investigation-powers",
+  "difficulty": 3,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "Workbook ch.1, s.2",
+  "answer": "A",
+  "en": {
+   "stem": "The Authority asks a law firm that is not licensed by it for documents relevant to an investigation into a listed company. What is the position?",
+   "options": {
+    "A": "The firm must provide the documents promptly, because the Authority can request documentation whoever holds it",
+    "B": "The firm can delay until the investigation ends",
+    "C": "The firm only has to comply if a court orders it",
+    "D": "The firm can refuse, because the Authority only has power over licensed entities"
+   },
+   "explanation": "The Authority can request relevant documentation regardless of who holds it. Any information it needs to decide whether the Law or Regulations are being breached must be provided promptly and without delay."
+  },
+  "ar": {
+   "stem": "طلبت الهيئة من مكتب محاماة غير مرخّص من الهيئة مستندات ذات صلة بتحقيق يخص شركة مدرجة. ما الحكم؟",
+   "options": {
+    "A": "يجب على المكتب تقديم المستندات دون تأخير، لأن للهيئة طلب المستندات أيًّا كان حائزها",
+    "B": "يجوز للمكتب التأخير حتى انتهاء التحقيق",
+    "C": "لا يلزم المكتب الامتثال إلا بأمر قضائي",
+    "D": "يجوز للمكتب الرفض، لأن صلاحيات الهيئة تقتصر على الجهات المرخّصة"
+   },
+   "explanation": "للهيئة طلب المستندات ذات الصلة بصرف النظر عن حائزها، ويجب تقديم أي معلومات تحتاجها لتحديد وقوع مخالفة للنظام أو اللوائح فورًا ودون تأخير."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-01-014",
+  "exam": "CME-1B",
+  "chapter": 1,
+  "topic": "trading-suspension",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "Workbook ch.1, s.2",
+  "answer": "D",
+  "en": {
+   "stem": "What is the longest period for which the Authority can suspend trading on the Exchange on its own authority?",
+   "options": {
+    "A": "One month",
+    "B": "One week",
+    "C": "Three business days",
+    "D": "One business day"
+   },
+   "explanation": "The Authority can suspend trading for up to one business day. A longer suspension needs the approval of the Minister of Finance."
+  },
+  "ar": {
+   "stem": "ما أطول مدة يحق للهيئة فيها تعليق التداول في السوق بقرار منها وحدها؟",
+   "options": {
+    "A": "شهر واحد",
+    "B": "أسبوع واحد",
+    "C": "ثلاثة أيام عمل",
+    "D": "يوم عمل واحد"
+   },
+   "explanation": "يحق للهيئة تعليق التداول لمدة لا تتجاوز يوم عمل واحدًا، وأي تعليق أطول من ذلك يتطلب موافقة وزير المالية."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-01-015",
+  "exam": "CME-1B",
+  "chapter": 1,
+  "topic": "trading-suspension",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "Workbook ch.1, s.2",
+  "answer": "D",
+  "en": {
+   "stem": "The Authority wants to suspend trading in a listed share for three business days. Whose approval does it need?",
+   "options": {
+    "A": "The board of the Exchange",
+    "B": "The Governor of the Saudi Central Bank",
+    "C": "No approval is needed",
+    "D": "The Minister of Finance"
+   },
+   "explanation": "The Authority's own power to suspend trading is limited to one business day. Any suspension of more than one day must be approved by the Minister of Finance."
+  },
+  "ar": {
+   "stem": "ترغب الهيئة في تعليق تداول سهم مدرج لمدة ثلاثة أيام عمل. من الجهة التي تلزم موافقتها؟",
+   "options": {
+    "A": "مجلس إدارة السوق",
+    "B": "محافظ البنك المركزي السعودي",
+    "C": "لا يلزم الحصول على أي موافقة",
+    "D": "وزير المالية"
+   },
+   "explanation": "تقتصر صلاحية الهيئة المنفردة في تعليق التداول على يوم عمل واحد، وأي تعليق يزيد على يوم واحد يجب أن يوافق عليه وزير المالية."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-01-016",
+  "exam": "CME-1B",
+  "chapter": 1,
+  "topic": "cma-powers",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "Workbook ch.1, s.2",
+  "answer": "C",
+  "en": {
+   "stem": "Which of the following is within the Authority's powers?",
+   "options": {
+    "A": "Setting the Saudi Central Bank's repo rate",
+    "B": "Setting VAT rates on financial services",
+    "C": "Setting maximum or minimum brokerage commissions",
+    "D": "Approving bank mergers"
+   },
+   "explanation": "The Authority's powers include setting maximum or minimum brokerage commissions, approving the fees of the Exchange, the Depository Center and the Clearing Center, and setting minimum capital for brokerage firms. Monetary policy, bank mergers and tax are outside its remit."
+  },
+  "ar": {
+   "stem": "أيٌّ مما يلي يدخل ضمن صلاحيات الهيئة؟",
+   "options": {
+    "A": "تحديد سعر إعادة الشراء لدى البنك المركزي السعودي",
+    "B": "تحديد نسب ضريبة القيمة المضافة على الخدمات المالية",
+    "C": "تحديد الحد الأعلى أو الأدنى لعمولات الوساطة",
+    "D": "الموافقة على اندماج البنوك"
+   },
+   "explanation": "تشمل صلاحيات الهيئة تحديد الحد الأعلى أو الأدنى لعمولات الوساطة، واعتماد رسوم السوق ومركز الإيداع ومركز المقاصة، وتحديد الحد الأدنى لرأس مال شركات الوساطة. أما السياسة النقدية واندماج البنوك والضرائب فخارج اختصاصها."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-01-017",
+  "exam": "CME-1B",
+  "chapter": 1,
+  "topic": "cma-powers",
+  "difficulty": 3,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "Workbook ch.1, s.2",
+  "answer": "A",
+  "en": {
+   "stem": "Under the Capital Market Law, which of the following is a power of the Authority?",
+   "options": {
+    "A": "Approving or cancelling the listing of a Saudi issuer's security on a stock exchange outside the Kingdom",
+    "B": "Enforcing final decisions of the Appeal Committee",
+    "C": "Hearing appeals against its own decisions as the final authority",
+    "D": "Appointing members of the Committee for the Resolution of Securities Disputes"
+   },
+   "explanation": "The Authority can approve, cancel or suspend the listing of any Saudi security issued by a Saudi issuer, on the Exchange or on any stock exchange outside the Kingdom. Committee members are appointed by Royal Decree, and final decisions are enforced by the government agency that enforces judicial judgments."
+  },
+  "ar": {
+   "stem": "وفق نظام السوق المالية، أيٌّ مما يلي من صلاحيات الهيئة؟",
+   "options": {
+    "A": "الموافقة على إدراج ورقة مالية لمُصدر سعودي في سوق خارج المملكة أو إلغاء إدراجها",
+    "B": "تنفيذ القرارات النهائية للجنة الاستئناف",
+    "C": "النظر نهائيًا في التظلمات من قراراتها",
+    "D": "تعيين أعضاء لجنة الفصل في منازعات الأوراق المالية"
+   },
+   "explanation": "للهيئة الموافقة على إدراج أي ورقة مالية سعودية لمُصدر سعودي أو إلغاء إدراجها أو تعليقه، سواء في السوق المالية السعودية أو في أي سوق خارج المملكة. أما أعضاء لجنة الفصل فيُعيَّنون بأمر ملكي، والقرارات النهائية تنفذها الجهة الحكومية المختصة بتنفيذ الأحكام القضائية."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-01-018",
+  "exam": "CME-1B",
+  "chapter": 1,
+  "topic": "whistleblowing",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "Workbook ch.1, s.2",
+  "answer": "A",
+  "en": {
+   "stem": "Which of the following is the Authority empowered to do in relation to people who report breaches of capital market regulations?",
+   "options": {
+    "A": "Set up a reporting mechanism and decide the rewards and protection granted to whistleblowers",
+    "B": "Nothing, because whistleblowing is regulated only by the Ministry of Interior",
+    "C": "Disclose whistleblowers' names to the company concerned",
+    "D": "Require whistleblowers to pay a filing fee"
+   },
+   "explanation": "One of the Authority's powers is to establish a clear mechanism for reporting breaches of capital market regulations and to decide the rewards and protection for whistleblowers. This encourages people to report wrongdoing."
+  },
+  "ar": {
+   "stem": "ما الذي تملك الهيئة صلاحيته فيما يتعلق بالأشخاص الذين يبلّغون عن مخالفات أنظمة السوق المالية؟",
+   "options": {
+    "A": "وضع آلية للإبلاغ وتحديد المكافآت والحماية الممنوحة للمبلّغين",
+    "B": "لا شيء، لأن الإبلاغ تنظّمه وزارة الداخلية فقط",
+    "C": "الإفصاح عن أسماء المبلّغين للشركة المعنية",
+    "D": "إلزام المبلّغين بدفع رسوم"
+   },
+   "explanation": "من صلاحيات الهيئة وضع آلية واضحة للإبلاغ عن مخالفات أنظمة السوق المالية وتحديد المكافآت والحماية الممنوحة للمبلّغين، وذلك لتشجيع الإبلاغ عن المخالفات."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-01-019",
+  "exam": "CME-1B",
+  "chapter": 1,
+  "topic": "cma-and-central-bank",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "Workbook ch.1, s.2",
+  "answer": "D",
+  "en": {
+   "stem": "The Authority must work closely with the Saudi Central Bank on procedures that may affect what?",
+   "options": {
+    "A": "The Exchange's listing rules",
+    "B": "Corporate governance codes",
+    "C": "Brokerage commission levels",
+    "D": "The monetary situation"
+   },
+   "explanation": "The Authority works closely with the Saudi Central Bank on procedures it plans to take that may have an impact on the monetary situation. Monetary policy is the Central Bank's responsibility, so coordination avoids conflicting actions."
+  },
+  "ar": {
+   "stem": "يجب على الهيئة التنسيق الوثيق مع البنك المركزي السعودي في الإجراءات التي قد تؤثر في ماذا؟",
+   "options": {
+    "A": "قواعد الإدراج في السوق",
+    "B": "لوائح حوكمة الشركات",
+    "C": "مستويات عمولات الوساطة",
+    "D": "الوضع النقدي"
+   },
+   "explanation": "تنسق الهيئة تنسيقًا وثيقًا مع البنك المركزي السعودي في الإجراءات التي تعتزم اتخاذها وقد تؤثر في الوضع النقدي، لأن السياسة النقدية من اختصاص البنك المركزي، وهذا التنسيق يمنع تعارض الإجراءات."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-01-020",
+  "exam": "CME-1B",
+  "chapter": 1,
+  "topic": "regulation-process",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "Workbook ch.1, s.2",
+  "answer": "C",
+  "en": {
+   "stem": "When the Authority issues new or amended regulations, how does it usually proceed?",
+   "options": {
+    "A": "It sends them only to licensed firms by private letter",
+    "B": "It applies them immediately without notice",
+    "C": "It publishes them first in draft, and the final version states its effective date",
+    "D": "It waits for approval from the Exchange"
+   },
+   "explanation": "New or amended regulations are usually published first in draft so the market can comment. The final regulations clearly state the date they take effect."
+  },
+  "ar": {
+   "stem": "عندما تصدر الهيئة لوائح جديدة أو معدّلة، ما الإجراء المعتاد؟",
+   "options": {
+    "A": "ترسلها للجهات المرخّصة فقط بخطاب خاص",
+    "B": "تطبّقها فورًا دون إشعار",
+    "C": "تنشرها أولًا في صيغة مسودة، وتنص الصيغة النهائية على تاريخ سريانها",
+    "D": "تنتظر موافقة السوق المالية"
+   },
+   "explanation": "تُنشر اللوائح الجديدة أو المعدّلة عادةً في صيغة مسودة أولًا لإتاحة إبداء المرئيات، وتنص اللوائح النهائية بوضوح على تاريخ سريانها."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-01-021",
+  "exam": "CME-1B",
+  "chapter": 1,
+  "topic": "exchange-objectives",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "Workbook ch.1, s.3",
+  "answer": "D",
+  "en": {
+   "stem": "What is one of the main objectives of the Exchange?",
+   "options": {
+    "A": "Hearing securities disputes",
+    "B": "Licensing Capital Market Institutions",
+    "C": "Setting the Kingdom's monetary policy",
+    "D": "Ensuring a fair, efficient and transparent market in securities trading"
+   },
+   "explanation": "A main objective of the Exchange is a fair, efficient and transparent market, which applies to its listing requirements, trading rules, technical methods and information. Licensing is done by the Authority, and disputes go to the Committee for the Resolution of Securities Disputes."
+  },
+  "ar": {
+   "stem": "ما أحد الأهداف الرئيسة للسوق المالية (تداول)؟",
+   "options": {
+    "A": "الفصل في منازعات الأوراق المالية",
+    "B": "ترخيص مؤسسات السوق المالية",
+    "C": "رسم السياسة النقدية للمملكة",
+    "D": "ضمان عدالة تداول الأوراق المالية وكفاءته وشفافيته"
+   },
+   "explanation": "من الأهداف الرئيسة للسوق ضمان سوق عادلة وكفؤة وشفافة، وينطبق ذلك على متطلبات الإدراج وقواعد التداول والأساليب الفنية والمعلومات. أما الترخيص فتتولاه الهيئة، والمنازعات تنظرها لجنة الفصل في منازعات الأوراق المالية."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-01-022",
+  "exam": "CME-1B",
+  "chapter": 1,
+  "topic": "exchange-governance",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "Workbook ch.1, s.3",
+  "answer": "C",
+  "en": {
+   "stem": "The Exchange wants to distribute a cash dividend to its shareholders. What is required?",
+   "options": {
+    "A": "A non-objection from the Saudi Central Bank",
+    "B": "Approval of a general assembly of all listed companies",
+    "C": "Approval of the Board of the Authority",
+    "D": "Nothing beyond its own board resolution"
+   },
+   "explanation": "The Exchange may not distribute cash or dividends in kind unless the Board of the Authority approves it. This keeps the market operator under the regulator's oversight."
+  },
+  "ar": {
+   "stem": "ترغب السوق المالية في توزيع أرباح نقدية على مساهميها. ما المطلوب؟",
+   "options": {
+    "A": "عدم ممانعة البنك المركزي السعودي",
+    "B": "موافقة جمعية عامة لجميع الشركات المدرجة",
+    "C": "موافقة مجلس الهيئة",
+    "D": "لا شيء سوى قرار مجلس إدارتها"
+   },
+   "explanation": "لا يجوز للسوق توزيع أرباح نقدية أو عينية إلا بموافقة مجلس الهيئة، وذلك لإبقاء الجهة المشغلة للسوق تحت إشراف الجهة التنظيمية."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-01-023",
+  "exam": "CME-1B",
+  "chapter": 1,
+  "topic": "exchange-governance",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "Workbook ch.1, s.3",
+  "answer": "B",
+  "en": {
+   "stem": "Candidates for the board of the Exchange must be approved by whom before they are elected?",
+   "options": {
+    "A": "The Securities Depository Center",
+    "B": "The Capital Market Authority",
+    "C": "The Ministry of Commerce",
+    "D": "The Saudi Central Bank"
+   },
+   "explanation": "Members of the Exchange's board must be approved by the Authority before their election. This gives the regulator control over who runs the market operator."
+  },
+  "ar": {
+   "stem": "يجب أن يحصل المرشحون لعضوية مجلس إدارة السوق على موافقة أي جهة قبل انتخابهم؟",
+   "options": {
+    "A": "مركز إيداع الأوراق المالية",
+    "B": "هيئة السوق المالية",
+    "C": "وزارة التجارة",
+    "D": "البنك المركزي السعودي"
+   },
+   "explanation": "يجب أن توافق الهيئة على أعضاء مجلس إدارة السوق قبل انتخابهم، مما يمنح الجهة التنظيمية رقابة على من يدير الجهة المشغلة للسوق."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-01-024",
+  "exam": "CME-1B",
+  "chapter": 1,
+  "topic": "crsd-composition",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "Workbook ch.1, s.3.1",
+  "answer": "B",
+  "en": {
+   "stem": "How is each circuit of the Committee for the Resolution of Securities Disputes made up?",
+   "options": {
+    "A": "Two regular members and one substitute",
+    "B": "Three regular members and one substitute",
+    "C": "Five regular members and two substitutes",
+    "D": "Three regular members and no substitute"
+   },
+   "explanation": "Each circuit has three regular members and one substitute member, and one of them acts as Head. The Appeal Committee's circuits are made up the same way."
+  },
+  "ar": {
+   "stem": "كيف تتشكل كل دائرة من دوائر لجنة الفصل في منازعات الأوراق المالية؟",
+   "options": {
+    "A": "عضوان أصليان وعضو احتياطي",
+    "B": "ثلاثة أعضاء أصليين وعضو احتياطي",
+    "C": "خمسة أعضاء أصليين وعضوان احتياطيان",
+    "D": "ثلاثة أعضاء أصليين دون عضو احتياطي"
+   },
+   "explanation": "تتكون كل دائرة من ثلاثة أعضاء أصليين وعضو احتياطي، ويتولى أحدهم الرئاسة. وتتشكل دوائر لجنة الاستئناف بالطريقة نفسها."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-01-025",
+  "exam": "CME-1B",
+  "chapter": 1,
+  "topic": "crsd-members",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "Workbook ch.1, s.3.1.1",
+  "answer": "C",
+  "en": {
+   "stem": "How are members of the Committee for the Resolution of Securities Disputes appointed, and for what term?",
+   "options": {
+    "A": "By the Board of the Authority, for a non-renewable two-year term",
+    "B": "By the Minister of Finance, for a renewable five-year term",
+    "C": "By Royal Decree, for a renewable three-year term",
+    "D": "By Royal Decree, for life"
+   },
+   "explanation": "Committee members are appointed by Royal Decree for a renewable term of three years. They must have expertise in commercial and financial affairs and securities."
+  },
+  "ar": {
+   "stem": "كيف يُعيَّن أعضاء لجنة الفصل في منازعات الأوراق المالية، وما مدة عضويتهم؟",
+   "options": {
+    "A": "بقرار من مجلس الهيئة لمدة سنتين غير قابلة للتجديد",
+    "B": "بقرار من وزير المالية لمدة خمس سنوات قابلة للتجديد",
+    "C": "بأمر ملكي لمدة ثلاث سنوات قابلة للتجديد",
+    "D": "بأمر ملكي مدى الحياة"
+   },
+   "explanation": "يُعيَّن أعضاء اللجنة بأمر ملكي لمدة ثلاث سنوات قابلة للتجديد، ويجب أن تتوافر لديهم خبرة في الشؤون التجارية والمالية والأوراق المالية."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-01-026",
+  "exam": "CME-1B",
+  "chapter": 1,
+  "topic": "crsd-independence",
+  "difficulty": 3,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "Workbook ch.1, s.3.1.1",
+  "answer": "C",
+  "en": {
+   "stem": "A member of the Committee for the Resolution of Securities Disputes has a first cousin (a fourth-degree relative) who owns a business that trades with the claimant. What is the position?",
+   "options": {
+    "A": "There is no issue, because the interest is indirect",
+    "B": "This is a problem only if the relative is a shareholder in a listed company",
+    "C": "This is a problem, because members and their relatives up to the fourth degree must have no direct or indirect financial or commercial interest with the parties",
+    "D": "There is no issue, because only relatives up to the second degree count"
+   },
+   "explanation": "To ensure independence, Committee members and their families up to the fourth degree must not have any direct or indirect financial or commercial interest with the parties to the complaint. An indirect commercial link through a fourth-degree relative is enough to cause a conflict."
+  },
+  "ar": {
+   "stem": "عضو في لجنة الفصل في منازعات الأوراق المالية لديه قريب من الدرجة الرابعة يملك نشاطًا تجاريًا يتعامل مع المدعي. ما الحكم؟",
+   "options": {
+    "A": "لا إشكال، لأن المصلحة غير مباشرة",
+    "B": "هذا إشكال فقط إذا كان القريب مساهمًا في شركة مدرجة",
+    "C": "هذا إشكال، لأنه يجب ألا يكون للأعضاء وأقاربهم حتى الدرجة الرابعة أي مصلحة مالية أو تجارية مباشرة أو غير مباشرة مع الأطراف",
+    "D": "لا إشكال، لأن الاعتبار للأقارب حتى الدرجة الثانية فقط"
+   },
+   "explanation": "لضمان الاستقلالية، يجب ألا يكون لأعضاء اللجنة وأقاربهم حتى الدرجة الرابعة أي مصلحة مالية أو تجارية مباشرة أو غير مباشرة مع أطراف الشكوى، وتكفي العلاقة التجارية غير المباشرة عبر قريب من الدرجة الرابعة لنشوء التعارض."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-01-027",
+  "exam": "CME-1B",
+  "chapter": 1,
+  "topic": "crsd-timeline",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "Workbook ch.1, s.3.1.2",
+  "answer": "A",
+  "en": {
+   "stem": "An investor files a complaint with the Authority on 1 March. Unless the Authority permits otherwise, when is the earliest they can take it to the Committee for the Resolution of Securities Disputes?",
+   "options": {
+    "A": "After 90 days have passed",
+    "B": "After 60 days have passed",
+    "C": "After 30 days have passed",
+    "D": "After 14 days have passed"
+   },
+   "explanation": "Complaints must first be filed with the Authority, and can only go to the Committee once 90 days have passed, unless the Authority permits earlier filing. This gives the Authority time to try to resolve the complaint first."
+  },
+  "ar": {
+   "stem": "قدّم مستثمر شكوى إلى الهيئة في 1 مارس. ما لم تأذن الهيئة بخلاف ذلك، متى يمكنه في أقرب وقت رفعها إلى لجنة الفصل في منازعات الأوراق المالية؟",
+   "options": {
+    "A": "بعد مرور 90 يومًا",
+    "B": "بعد مرور 60 يومًا",
+    "C": "بعد مرور 30 يومًا",
+    "D": "بعد مرور 14 يومًا"
+   },
+   "explanation": "يجب تقديم الشكوى إلى الهيئة أولًا، ولا يجوز رفعها إلى اللجنة إلا بعد مرور 90 يومًا ما لم تأذن الهيئة بخلاف ذلك، وذلك لإتاحة الوقت للهيئة لمحاولة معالجة الشكوى أولًا."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-01-028",
+  "exam": "CME-1B",
+  "chapter": 1,
+  "topic": "crsd-timeline",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "Workbook ch.1, s.3.1.2",
+  "answer": "B",
+  "en": {
+   "stem": "Once a claim has been filed with the Committee for the Resolution of Securities Disputes, within how many days must the Committee start considering it?",
+   "options": {
+    "A": "7 days",
+    "B": "14 days",
+    "C": "30 days",
+    "D": "90 days"
+   },
+   "explanation": "The Committee must start considering a claim within 14 days of the date it was filed. Do not confuse this with the 90-day waiting period before a complaint can be filed with the Committee."
+  },
+  "ar": {
+   "stem": "بعد رفع الدعوى إلى لجنة الفصل في منازعات الأوراق المالية، خلال كم يومًا يجب أن تبدأ اللجنة في النظر فيها؟",
+   "options": {
+    "A": "7 أيام",
+    "B": "14 يومًا",
+    "C": "30 يومًا",
+    "D": "90 يومًا"
+   },
+   "explanation": "يجب أن تبدأ اللجنة في النظر في الدعوى خلال 14 يومًا من تاريخ رفعها. ولا تخلط بين ذلك وبين مدة الانتظار البالغة 90 يومًا قبل جواز رفع الشكوى إلى اللجنة."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-01-029",
+  "exam": "CME-1B",
+  "chapter": 1,
+  "topic": "crsd-appeals",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "Workbook ch.1, s.3.1.3",
+  "answer": "C",
+  "en": {
+   "stem": "A party is notified of a decision by the Committee for the Resolution of Securities Disputes on 10 May. By when must they lodge an appeal?",
+   "options": {
+    "A": "Within 90 days of notification",
+    "B": "Within 60 days of notification",
+    "C": "Within 30 days of notification",
+    "D": "Within 14 days of notification"
+   },
+   "explanation": "Appeals must be raised within thirty days from the date the decision was notified. The appeal is heard by the Appeal Committee for Securities Disputes, whose decisions are final."
+  },
+  "ar": {
+   "stem": "أُبلغ أحد الأطراف بقرار لجنة الفصل في منازعات الأوراق المالية في 10 مايو. ما آخر موعد لتقديم الاستئناف؟",
+   "options": {
+    "A": "خلال 90 يومًا من الإبلاغ",
+    "B": "خلال 60 يومًا من الإبلاغ",
+    "C": "خلال 30 يومًا من الإبلاغ",
+    "D": "خلال 14 يومًا من الإبلاغ"
+   },
+   "explanation": "يجب تقديم الاستئناف خلال ثلاثين يومًا من تاريخ الإبلاغ بالقرار، وتنظره لجنة الاستئناف في منازعات الأوراق المالية، وقراراتها نهائية."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-01-030",
+  "exam": "CME-1B",
+  "chapter": 1,
+  "topic": "crsd-enforcement",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "Workbook ch.1, s.3.1.4",
+  "answer": "A",
+  "en": {
+   "stem": "How are final decisions in securities disputes enforced?",
+   "options": {
+    "A": "Through the government agency responsible for enforcing judicial judgments",
+    "B": "By the Exchange, by suspending the losing party's trading account",
+    "C": "By the Saudi Central Bank",
+    "D": "By the Capital Market Authority's compliance department"
+   },
+   "explanation": "Final decisions are enforced through the government agency responsible for enforcing judicial judgments. Appeal Panel decisions are final, so enforcement follows once they are issued."
+  },
+  "ar": {
+   "stem": "كيف تُنفَّذ القرارات النهائية في منازعات الأوراق المالية؟",
+   "options": {
+    "A": "عبر الجهة الحكومية المختصة بتنفيذ الأحكام القضائية",
+    "B": "عبر السوق المالية بتعليق حساب تداول الطرف الخاسر",
+    "C": "عبر البنك المركزي السعودي",
+    "D": "عبر إدارة الالتزام في هيئة السوق المالية"
+   },
+   "explanation": "تُنفَّذ القرارات النهائية عبر الجهة الحكومية المختصة بتنفيذ الأحكام القضائية، وقرارات لجنة الاستئناف نهائية فيبدأ التنفيذ بعد صدورها."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-01-031",
+  "exam": "CME-1B",
+  "chapter": 1,
+  "topic": "crsd-evidence",
+  "difficulty": 3,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "Workbook ch.1, s.3.1.5",
+  "answer": "A",
+  "en": {
+   "stem": "In a securities dispute, a claimant wants to rely on a recorded phone call and a series of emails. Are these admissible?",
+   "options": {
+    "A": "Yes, evidence is admissible in all forms, including telephone recordings and email",
+    "B": "Only the emails, because phone recordings are not admissible",
+    "C": "No, only signed paper documents are admissible",
+    "D": "Only if the Authority certifies them first"
+   },
+   "explanation": "Evidence in securities cases is admissible in all forms, including electronic or computer data, telephone recordings, fax messages and email. Much market activity happens electronically, so the rules accept electronic evidence."
+  },
+  "ar": {
+   "stem": "في منازعة أوراق مالية، يرغب المدعي في الاستناد إلى تسجيل مكالمة هاتفية وسلسلة رسائل بريد إلكتروني. هل تُقبل هذه الأدلة؟",
+   "options": {
+    "A": "نعم، تُقبل الأدلة بجميع أشكالها بما فيها التسجيلات الهاتفية والبريد الإلكتروني",
+    "B": "تُقبل رسائل البريد الإلكتروني فقط، لأن التسجيلات الهاتفية غير مقبولة",
+    "C": "لا، تُقبل المستندات الورقية الموقعة فقط",
+    "D": "فقط إذا صادقت عليها الهيئة أولًا"
+   },
+   "explanation": "تُقبل الأدلة في قضايا الأوراق المالية بجميع أشكالها، بما فيها البيانات الإلكترونية أو الحاسوبية والتسجيلات الهاتفية ورسائل الفاكس والبريد الإلكتروني، لأن معظم أنشطة السوق تتم إلكترونيًا."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-01-032",
+  "exam": "CME-1B",
+  "chapter": 1,
+  "topic": "crsd-jurisdiction",
+  "difficulty": 3,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "Workbook ch.1, s.3.1",
+  "answer": "B",
+  "en": {
+   "stem": "Which of the following can the Committee for the Resolution of Securities Disputes do when it decides a claim?",
+   "options": {
+    "A": "Amend the Capital Market Law",
+    "B": "Award damages and order a return to the original position",
+    "C": "Revoke the licence of a Capital Market Institution",
+    "D": "Set brokerage commissions"
+   },
+   "explanation": "The Committee can award damages, order a return to the original status, or issue any other decision that protects the claimant's rights. Its jurisdiction covers the Authority, the Exchange, the Depository Center and the Clearing Center. Licensing and setting commissions are powers of the Authority."
+  },
+  "ar": {
+   "stem": "أيٌّ مما يلي يحق للجنة الفصل في منازعات الأوراق المالية عند الفصل في دعوى؟",
+   "options": {
+    "A": "تعديل نظام السوق المالية",
+    "B": "الحكم بالتعويض والأمر بإعادة الحال إلى ما كانت عليه",
+    "C": "إلغاء ترخيص مؤسسة سوق مالية",
+    "D": "تحديد عمولات الوساطة"
+   },
+   "explanation": "للجنة الحكم بالتعويض، أو الأمر بإعادة الحال إلى ما كانت عليه، أو إصدار أي قرار آخر يحفظ حقوق المدعي، ويشمل اختصاصها الهيئة والسوق ومركز الإيداع ومركز المقاصة. أما الترخيص وتحديد العمولات فمن صلاحيات الهيئة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-01-033",
+  "exam": "CME-1B",
+  "chapter": 1,
+  "topic": "depository-center",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "Workbook ch.1, s.4",
+  "answer": "D",
+  "en": {
+   "stem": "Which entity is the only one that registers ownership of securities traded on the Exchange?",
+   "options": {
+    "A": "The Exchange",
+    "B": "The investor's broker",
+    "C": "The issuing company",
+    "D": "The Securities Depository Center"
+   },
+   "explanation": "The Securities Depository Center is the only entity that registers ownership of securities traded on the Exchange and their related rights. Its record is conclusive proof of ownership."
+  },
+  "ar": {
+   "stem": "ما الجهة الوحيدة المختصة بتسجيل ملكية الأوراق المالية المتداولة في السوق؟",
+   "options": {
+    "A": "السوق المالية",
+    "B": "الوسيط الذي يتعامل معه المستثمر",
+    "C": "الشركة المُصدرة",
+    "D": "مركز إيداع الأوراق المالية"
+   },
+   "explanation": "مركز إيداع الأوراق المالية هو الجهة الوحيدة المختصة بتسجيل ملكية الأوراق المالية المتداولة في السوق والحقوق المرتبطة بها، وسجلّه دليل قاطع على الملكية."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-01-034",
+  "exam": "CME-1B",
+  "chapter": 1,
+  "topic": "depository-center",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "Workbook ch.1, s.4",
+  "answer": "A",
+  "en": {
+   "stem": "When does registration of ownership of a security traded on the Exchange become effective?",
+   "options": {
+    "A": "Once the Depository Center has verified the authenticity of the ownership documents",
+    "B": "At the end of the trading week",
+    "C": "When the broker sends the trade confirmation",
+    "D": "When the order is matched on the trading screen"
+   },
+   "explanation": "Ownership registration takes effect once the Depository Center has verified that the ownership documents are authentic. Changes in ownership are then registered promptly and without delay."
+  },
+  "ar": {
+   "stem": "متى يصبح تسجيل ملكية ورقة مالية متداولة في السوق ساريًا؟",
+   "options": {
+    "A": "بعد تحقق مركز الإيداع من صحة مستندات الملكية",
+    "B": "في نهاية أسبوع التداول",
+    "C": "عند إرسال الوسيط تأكيد الصفقة",
+    "D": "عند مطابقة الأمر على شاشة التداول"
+   },
+   "explanation": "يسري تسجيل الملكية بعد تحقق مركز الإيداع من صحة مستندات الملكية، ثم تُسجَّل التغييرات في الملكية فورًا ودون تأخير."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-01-035",
+  "exam": "CME-1B",
+  "chapter": 1,
+  "topic": "depository-center",
+  "difficulty": 3,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "Workbook ch.1, s.4",
+  "answer": "B",
+  "en": {
+   "stem": "The Depository Center is told that registering a transfer of shares will cause damage to a third party. What can it do?",
+   "options": {
+    "A": "It must refer the matter to the Exchange",
+    "B": "It can register ownership on a preliminary basis and then start deciding on the final registration",
+    "C": "It must refuse registration permanently",
+    "D": "It must register the transfer in full and ignore the notice"
+   },
+   "explanation": "Where there is doubt over ownership, or the Center is told that registration will harm third parties, it can register ownership on a preliminary basis. Straight after the preliminary registration, it starts the process of deciding the final registration."
+  },
+  "ar": {
+   "stem": "أُبلغ مركز الإيداع بأن تسجيل نقل ملكية أسهم سيلحق ضررًا بطرف ثالث. ما الإجراء المتاح له؟",
+   "options": {
+    "A": "يجب عليه إحالة الأمر إلى السوق",
+    "B": "يجوز له تسجيل الملكية بصفة مبدئية ثم البدء في تحديد التسجيل النهائي",
+    "C": "يجب عليه رفض التسجيل نهائيًا",
+    "D": "يجب عليه تسجيل النقل كاملًا وتجاهل الإشعار"
+   },
+   "explanation": "عند وجود شك في الملكية أو إبلاغ المركز بأن التسجيل سيضر بأطراف أخرى، يجوز له تسجيل الملكية بصفة مبدئية، ثم يبدأ فورًا في إجراءات تحديد التسجيل النهائي."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-01-036",
+  "exam": "CME-1B",
+  "chapter": 1,
+  "topic": "depository-corrections",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "Workbook ch.1, s.4",
+  "answer": "B",
+  "en": {
+   "stem": "An investor finds an error in their details in the Depository Center's register. How must they request a correction?",
+   "options": {
+    "A": "By posting a notice on the Exchange's website",
+    "B": "In writing, addressed to the manager of the Depository Center or the person appointed to handle such requests",
+    "C": "By phoning their broker",
+    "D": "Through a complaint to the Committee for the Resolution of Securities Disputes"
+   },
+   "explanation": "Correction requests must be in writing and addressed to the manager of the Depository Center or the person specifically appointed to deal with them. Once the request is confirmed as valid, the registered owner is notified of the proposed change for review and comment."
+  },
+  "ar": {
+   "stem": "اكتشف مستثمر خطأً في بياناته في سجل مركز الإيداع. كيف يجب أن يطلب التصحيح؟",
+   "options": {
+    "A": "بنشر إعلان على موقع السوق",
+    "B": "كتابيًا، موجّهًا إلى مدير مركز الإيداع أو الشخص المعيّن للنظر في هذه الطلبات",
+    "C": "بالاتصال هاتفيًا بالوسيط",
+    "D": "بتقديم شكوى إلى لجنة الفصل في منازعات الأوراق المالية"
+   },
+   "explanation": "يجب أن يكون طلب التصحيح كتابيًا وموجّهًا إلى مدير مركز الإيداع أو الشخص المعيّن تحديدًا لهذه الطلبات، وبعد التحقق من صحة الطلب يُبلَّغ المالك المسجّل بالتعديل المقترح لمراجعته وإبداء ملاحظاته."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-01-037",
+  "exam": "CME-1B",
+  "chapter": 1,
+  "topic": "depository-liability",
+  "difficulty": 3,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "Workbook ch.1, s.4",
+  "answer": "C",
+  "en": {
+   "stem": "An employee of the Depository Center negligently records a wrong owner, and an investor loses money. The investor had supplied incorrect documents that contributed to the error. What is the Center's liability?",
+   "options": {
+    "A": "Only the employee is personally liable",
+    "B": "The Center is fully liable, whatever the investor did",
+    "C": "The Center is liable, but compensation may be reduced or eliminated because the investor contributed to the error",
+    "D": "The Center is not liable, because errors in registration are never compensated"
+   },
+   "explanation": "The Center is liable for monetary damage caused by an error resulting from the proven negligence or misconduct of its employees. Compensation may be reduced or eliminated if the claimant helped cause the error, or if the error could have been avoided."
+  },
+  "ar": {
+   "stem": "سجّل موظف في مركز الإيداع مالكًا خاطئًا بإهمال منه، فتكبّد مستثمر خسارة مالية. وكان المستثمر قد قدّم مستندات غير صحيحة أسهمت في الخطأ. ما مسؤولية المركز؟",
+   "options": {
+    "A": "يتحمل الموظف وحده المسؤولية شخصيًا",
+    "B": "يتحمل المركز المسؤولية كاملة بصرف النظر عما فعله المستثمر",
+    "C": "يتحمل المركز المسؤولية، لكن يجوز تخفيض التعويض أو إلغاؤه لأن المستثمر أسهم في الخطأ",
+    "D": "لا يتحمل المركز أي مسؤولية، لأن أخطاء التسجيل لا يُعوَّض عنها"
+   },
+   "explanation": "يتحمل المركز مسؤولية الضرر المالي الناتج عن خطأ سببه إهمال أو سوء سلوك ثابت من موظفيه، ويجوز تخفيض التعويض أو إلغاؤه إذا أسهم المدعي في وقوع الخطأ أو كان بالإمكان تجنبه."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-01-038",
+  "exam": "CME-1B",
+  "chapter": 1,
+  "topic": "depository-center",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "Workbook ch.1, s.4",
+  "answer": "B",
+  "en": {
+   "stem": "For securities traded on the Exchange, which of the following does the Depository Center NOT keep records of?",
+   "options": {
+    "A": "Settlement and clearing",
+    "B": "Investors' salaries and employment history",
+    "C": "Ownership",
+    "D": "Pledges and other claims"
+   },
+   "explanation": "The Depository Center keeps records of ownership, settlement, clearing, and pledges or other claims for all securities traded on the Exchange. Investors' personal employment details are not part of its role."
+  },
+  "ar": {
+   "stem": "بالنسبة للأوراق المالية المتداولة في السوق، أيٌّ مما يلي لا يحتفظ مركز الإيداع بسجلات له؟",
+   "options": {
+    "A": "التسوية والمقاصة",
+    "B": "رواتب المستثمرين وسجلهم الوظيفي",
+    "C": "الملكية",
+    "D": "الرهون والحقوق الأخرى"
+   },
+   "explanation": "يحتفظ مركز الإيداع بسجلات الملكية والتسوية والمقاصة والرهون أو الحقوق الأخرى لجميع الأوراق المالية المتداولة في السوق، ولا تدخل البيانات الوظيفية الشخصية للمستثمرين ضمن دوره."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-01-101",
+  "exam": "CME-1B",
+  "chapter": 1,
+  "topic": "1 Introduction",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 1",
+  "answer": "A",
+  "en": {
+   "stem": "Under which Royal Decree was the Capital Market Law introduced?",
+   "options": {
+    "A": "Royal Decree M/30",
+    "B": "Royal Decree M/12",
+    "C": "Royal Decree M/15",
+    "D": "Royal Decree M/45"
+   },
+   "explanation": "The Capital Market Law was introduced pursuant to Royal Decree M/30 dated 2/6/1424H (31 July 2003)."
+  },
+  "ar": {
+   "stem": "بموجب أي مرسوم ملكي صدر نظام السوق المالية؟",
+   "options": {
+    "A": "المرسوم الملكي رقم م/30",
+    "B": "المرسوم الملكي رقم م/12",
+    "C": "المرسوم الملكي رقم م/15",
+    "D": "المرسوم الملكي رقم م/45"
+   },
+   "explanation": "صدر نظام السوق المالية بموجب المرسوم الملكي رقم م/30 وتاريخ 2/6/1424هـ (31 يوليو 2003م)."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-01-102",
+  "exam": "CME-1B",
+  "chapter": 1,
+  "topic": "1 Introduction",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 1",
+  "answer": "B",
+  "en": {
+   "stem": "From which year have the Saudi capital markets operated informally, before the Capital Market Law was introduced?",
+   "options": {
+    "A": "1935",
+    "B": "1950",
+    "C": "1975",
+    "D": "1990"
+   },
+   "explanation": "The Saudi capital markets operated informally from 1950. The Capital Market Law, issued in 2003, gave them a formal legal framework."
+  },
+  "ar": {
+   "stem": "منذ أي عام عملت السوق المالية السعودية بصورة غير رسمية قبل صدور نظام السوق المالية؟",
+   "options": {
+    "A": "1935م",
+    "B": "1950م",
+    "C": "1975م",
+    "D": "1990م"
+   },
+   "explanation": "عملت السوق المالية السعودية بصورة غير رسمية منذ عام 1950م، ثم جاء نظام السوق المالية الصادر عام 2003م ليمنحها إطارًا نظاميًا رسميًا."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-01-103",
+  "exam": "CME-1B",
+  "chapter": 1,
+  "topic": "1 Introduction",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 1",
+  "answer": "B",
+  "en": {
+   "stem": "What is the stated aim of the Capital Market Law?",
+   "options": {
+    "A": "To guarantee a minimum return to every investor",
+    "B": "To create a transparent, fair and regulated market",
+    "C": "To limit share ownership to Saudi nationals",
+    "D": "To replace the banking sector as the main source of finance"
+   },
+   "explanation": "The aim of the Law is to create a transparent, fair and regulated market. Its implementing regulations are reviewed continuously and updated where needed."
+  },
+  "ar": {
+   "stem": "ما الهدف المعلن لنظام السوق المالية؟",
+   "options": {
+    "A": "ضمان حد أدنى من العائد لكل مستثمر",
+    "B": "إيجاد سوق شفافة وعادلة ومنظمة",
+    "C": "قصر تملك الأسهم على المواطنين السعوديين",
+    "D": "إحلال السوق محل القطاع المصرفي كمصدر رئيس للتمويل"
+   },
+   "explanation": "يهدف النظام إلى إيجاد سوق شفافة وعادلة ومنظمة، وتُراجَع لوائحه التنفيذية باستمرار وتُحدَّث عند الحاجة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-01-104",
+  "exam": "CME-1B",
+  "chapter": 1,
+  "topic": "1 Introduction",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 1",
+  "answer": "A",
+  "en": {
+   "stem": "Which of the following matters is covered by the Capital Market Law?",
+   "options": {
+    "A": "Supervision of Capital Market Institutions licensed by the Authority",
+    "B": "Licensing of commercial banks to take deposits",
+    "C": "Approving premiums charged by insurance companies",
+    "D": "Setting customs tariffs on imported goods"
+   },
+   "explanation": "The Law covers the regulation and development of the capital market, regulation of the issuance of securities, supervision of securities transactions, supervision of Capital Market Institutions licensed by the Authority, and protection of investors and citizens from illegal practices."
+  },
+  "ar": {
+   "stem": "أيٌّ من المسائل التالية يشملها نظام السوق المالية؟",
+   "options": {
+    "A": "الإشراف على مؤسسات السوق المالية المرخص لها من الهيئة",
+    "B": "ترخيص البنوك التجارية لقبول الودائع",
+    "C": "اعتماد الأقساط التي تفرضها شركات التأمين",
+    "D": "تحديد الرسوم الجمركية على السلع المستوردة"
+   },
+   "explanation": "يشمل النظام تنظيم السوق المالية وتطويرها، وتنظيم إصدار الأوراق المالية، والإشراف على تعاملاتها، والإشراف على مؤسسات السوق المالية المرخص لها من الهيئة، وحماية المستثمرين والمواطنين من الممارسات غير النظامية."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-01-105",
+  "exam": "CME-1B",
+  "chapter": 1,
+  "topic": "1 Introduction",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 1",
+  "answer": "C",
+  "en": {
+   "stem": "Which of the following is NOT one of the areas that the Capital Market Law covers?",
+   "options": {
+    "A": "Supervision of securities transactions",
+    "B": "Regulation of the issuance of securities",
+    "C": "Supervision of bank lending to individuals",
+    "D": "Protection of investors and citizens from illegal practices"
+   },
+   "explanation": "The Law covers the capital market: issuance of securities, securities transactions, Capital Market Institutions and the protection of investors and citizens. Bank lending is not among the matters it covers."
+  },
+  "ar": {
+   "stem": "أيٌّ مما يلي ليس من المجالات التي يشملها نظام السوق المالية؟",
+   "options": {
+    "A": "الإشراف على تعاملات الأوراق المالية",
+    "B": "تنظيم إصدار الأوراق المالية",
+    "C": "الإشراف على إقراض البنوك للأفراد",
+    "D": "حماية المستثمرين والمواطنين من الممارسات غير النظامية"
+   },
+   "explanation": "يتناول النظام شؤون السوق المالية: إصدار الأوراق المالية وتعاملاتها ومؤسسات السوق المالية وحماية المستثمرين والمواطنين، وليس إقراض البنوك من المسائل التي يشملها."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-01-106",
+  "exam": "CME-1B",
+  "chapter": 1,
+  "topic": "1 Introduction",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 1",
+  "answer": "B",
+  "en": {
+   "stem": "How does the Authority carry out its function of regulating and developing the Saudi capital market?",
+   "options": {
+    "A": "By lending to listed companies on favourable terms",
+    "B": "By issuing rules and regulations that implement the provisions of the Law",
+    "C": "By acting as the broker for all retail investors",
+    "D": "By buying and selling shares to stabilise prices"
+   },
+   "explanation": "The Authority regulates and develops the market by issuing rules, regulations and instructions that implement the provisions of the Capital Market Law."
+  },
+  "ar": {
+   "stem": "كيف تؤدي الهيئة وظيفتها في تنظيم السوق المالية السعودية وتطويرها؟",
+   "options": {
+    "A": "بإقراض الشركات المدرجة بشروط ميسرة",
+    "B": "بإصدار القواعد واللوائح المنفذة لأحكام النظام",
+    "C": "بالعمل وسيطًا لجميع المستثمرين الأفراد",
+    "D": "بشراء الأسهم وبيعها لتحقيق استقرار الأسعار"
+   },
+   "explanation": "تنظم الهيئة السوق وتطورها عن طريق إصدار القواعد واللوائح والتعليمات المنفذة لأحكام نظام السوق المالية."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-01-107",
+  "exam": "CME-1B",
+  "chapter": 1,
+  "topic": "1 Introduction",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 1",
+  "answer": "C",
+  "en": {
+   "stem": "Which of the following is one of the Authority's basic objectives?",
+   "options": {
+    "A": "Financing government budget deficits",
+    "B": "Maximising the profits of listed companies",
+    "C": "Boosting confidence in the market",
+    "D": "Fixing the prices of listed shares"
+   },
+   "explanation": "The Authority's basic objectives are to create an appropriate investment environment, boost confidence, reinforce transparency and disclosure standards, and protect investors and dealers from illegal acts."
+  },
+  "ar": {
+   "stem": "أيٌّ مما يلي من الأهداف الأساسية للهيئة؟",
+   "options": {
+    "A": "تمويل عجز الميزانية العامة",
+    "B": "تعظيم أرباح الشركات المدرجة",
+    "C": "تعزيز الثقة في السوق",
+    "D": "تثبيت أسعار الأسهم المدرجة"
+   },
+   "explanation": "الأهداف الأساسية للهيئة هي: تهيئة المناخ الاستثماري الملائم، وتعزيز الثقة، ورفع مستوى الشفافية ومعايير الإفصاح، وحماية المستثمرين والمتعاملين من الممارسات غير النظامية."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-01-108",
+  "exam": "CME-1B",
+  "chapter": 1,
+  "topic": "1 Introduction",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 1",
+  "answer": "D",
+  "en": {
+   "stem": "Which of the following correctly lists two of the Authority's basic objectives?",
+   "options": {
+    "A": "Managing government reserves and issuing the national currency",
+    "B": "Setting bank interest rates and controlling inflation",
+    "C": "Guaranteeing investor returns and reducing the number of listed companies",
+    "D": "Creating an appropriate investment environment and reinforcing transparency and disclosure standards"
+   },
+   "explanation": "Creating an appropriate investment environment and reinforcing transparency and disclosure standards are both basic objectives of the Authority, along with boosting confidence and protecting investors and dealers from illegal acts."
+  },
+  "ar": {
+   "stem": "أيٌّ مما يلي يذكر بشكل صحيح هدفين من الأهداف الأساسية للهيئة؟",
+   "options": {
+    "A": "إدارة الاحتياطيات الحكومية وإصدار العملة الوطنية",
+    "B": "تحديد أسعار الفائدة المصرفية والسيطرة على التضخم",
+    "C": "ضمان عوائد المستثمرين وتقليص عدد الشركات المدرجة",
+    "D": "تهيئة المناخ الاستثماري الملائم ورفع مستوى الشفافية ومعايير الإفصاح"
+   },
+   "explanation": "تهيئة المناخ الاستثماري الملائم ورفع مستوى الشفافية ومعايير الإفصاح هدفان أساسيان للهيئة، إلى جانب تعزيز الثقة وحماية المستثمرين والمتعاملين من الممارسات غير النظامية."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-01-109",
+  "exam": "CME-1B",
+  "chapter": 1,
+  "topic": "1 Introduction",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 1",
+  "answer": "A",
+  "en": {
+   "stem": "One of the Authority's duties is to protect investors and the public from unfair and unsound practices. Which practices does this duty specifically name?",
+   "options": {
+    "A": "Fraud, deceit, cheating, manipulation and inside information trading",
+    "B": "Short selling, margin lending and currency speculation",
+    "C": "Excessive advertising and aggressive pricing by retailers",
+    "D": "Late filing of tax returns and customs violations"
+   },
+   "explanation": "The Authority must protect investors and the public from unfair and unsound practices involving fraud, deceit, cheating, manipulation and inside information trading."
+  },
+  "ar": {
+   "stem": "من مهام الهيئة حماية المستثمرين والجمهور من الممارسات غير العادلة أو غير السليمة. ما الممارسات التي تنص عليها هذه المهمة تحديدًا؟",
+   "options": {
+    "A": "الاحتيال والغش والتدليس والتلاعب والتداول بناءً على معلومات داخلية",
+    "B": "البيع على المكشوف والتمويل بالهامش والمضاربة على العملات",
+    "C": "الإعلان المفرط والتسعير المغالى فيه من تجار التجزئة",
+    "D": "التأخر في تقديم الإقرارات الضريبية والمخالفات الجمركية"
+   },
+   "explanation": "تتولى الهيئة حماية المستثمرين والجمهور من الممارسات غير العادلة أو غير السليمة التي تنطوي على احتيال أو غش أو تدليس أو تلاعب أو تداول بناءً على معلومات داخلية."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-01-110",
+  "exam": "CME-1B",
+  "chapter": 1,
+  "topic": "1 Introduction",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 1",
+  "answer": "D",
+  "en": {
+   "stem": "Which of the following is one of the duties entrusted to the Authority?",
+   "options": {
+    "A": "Guaranteeing settlement of every trade from its own funds",
+    "B": "Setting the official exchange rate of the riyal",
+    "C": "Running the national payment system",
+    "D": "Developing measures to reduce the risks of securities transactions"
+   },
+   "explanation": "Among its duties, the Authority must develop appropriate measures to reduce risks pertaining to transactions in securities."
+  },
+  "ar": {
+   "stem": "أيٌّ مما يلي من المهام المنوطة بالهيئة؟",
+   "options": {
+    "A": "ضمان تسوية كل صفقة من أموالها الخاصة",
+    "B": "تحديد سعر الصرف الرسمي للريال",
+    "C": "تشغيل نظام المدفوعات الوطني",
+    "D": "وضع الإجراءات الكفيلة بالحد من المخاطر المرتبطة بتعاملات الأوراق المالية"
+   },
+   "explanation": "من مهام الهيئة وضع الإجراءات المناسبة للحد من المخاطر المرتبطة بتعاملات الأوراق المالية."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-01-111",
+  "exam": "CME-1B",
+  "chapter": 1,
+  "topic": "1 Introduction",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 1",
+  "answer": "B",
+  "en": {
+   "stem": "Which duty of the Authority relates most directly to what issuers tell the market?",
+   "options": {
+    "A": "Appointing members of the Committee for the Resolution of Securities Disputes",
+    "B": "Regulating and monitoring full disclosure of information related to securities and issuers",
+    "C": "Setting maximum and minimum brokerage commissions",
+    "D": "Approving the fees charged by the Depository Center"
+   },
+   "explanation": "One of the Authority's duties is to regulate and monitor full disclosure of information related to securities and their issuers. The other options are not about issuer disclosure, and Committee members are appointed by Royal Decree, not by the Authority."
+  },
+  "ar": {
+   "stem": "أيُّ مهام الهيئة يتصل بشكل مباشر بما تُفصح عنه الجهات المُصدِرة للسوق؟",
+   "options": {
+    "A": "تعيين أعضاء لجنة الفصل في منازعات الأوراق المالية",
+    "B": "تنظيم ومراقبة الإفصاح الكامل عن المعلومات المتعلقة بالأوراق المالية والجهات المُصدِرة لها",
+    "C": "تحديد الحد الأعلى والأدنى لعمولات الوساطة",
+    "D": "اعتماد الرسوم التي يتقاضاها مركز الإيداع"
+   },
+   "explanation": "من مهام الهيئة تنظيم ومراقبة الإفصاح الكامل عن المعلومات المتعلقة بالأوراق المالية والجهات المُصدِرة لها. أما الخيارات الأخرى فلا تتعلق بإفصاح المُصدِرين، كما أن أعضاء لجنة الفصل يُعيَّنون بأمر ملكي لا بقرار من الهيئة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-01-112",
+  "exam": "CME-1B",
+  "chapter": 1,
+  "topic": "1 Introduction",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 1",
+  "answer": "C",
+  "en": {
+   "stem": "Which entities does the Authority have a duty to regulate and monitor?",
+   "options": {
+    "A": "Foreign stock exchanges where Saudi residents trade",
+    "B": "Commercial banks in their deposit-taking business",
+    "C": "Entities working under the Authority",
+    "D": "All companies registered with the Ministry of Commerce"
+   },
+   "explanation": "The Authority regulates and monitors the activities of entities working under it. Securities traded on foreign regulated markets are not subject to the Law unless agreed otherwise with the foreign authority."
+  },
+  "ar": {
+   "stem": "ما الجهات التي تتولى الهيئة تنظيم أنشطتها ومراقبتها؟",
+   "options": {
+    "A": "البورصات الأجنبية التي يتداول فيها المقيمون في المملكة",
+    "B": "البنوك التجارية في نشاط قبول الودائع",
+    "C": "الجهات الخاضعة لإشراف الهيئة",
+    "D": "جميع الشركات المسجلة لدى وزارة التجارة"
+   },
+   "explanation": "تنظم الهيئة أنشطة الجهات الخاضعة لإشرافها وتراقبها. أما الأوراق المالية المتداولة في أسواق منظمة خارج المملكة فلا تخضع للنظام ما لم يُتفق على خلاف ذلك مع الجهة الأجنبية."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-01-113",
+  "exam": "CME-1B",
+  "chapter": 1,
+  "topic": "1 Introduction",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 1",
+  "answer": "A",
+  "en": {
+   "stem": "In the CME-1B workbook, what does the term \"Capital Market Institutions\" refer to?",
+   "options": {
+    "A": "Institutions authorised to operate in the capital markets of the Kingdom",
+    "B": "Foreign exchanges linked to the Saudi market",
+    "C": "Companies whose shares are listed on the Exchange",
+    "D": "Government bodies that supervise the banking sector"
+   },
+   "explanation": "Institutions that have obtained authorisation to operate in the Kingdom's capital markets are called Capital Market Institutions."
+  },
+  "ar": {
+   "stem": "في كتاب CME-1B، إلامَ يشير مصطلح \"مؤسسات السوق المالية\"؟",
+   "options": {
+    "A": "المؤسسات الحاصلة على ترخيص لممارسة العمل في السوق المالية في المملكة",
+    "B": "البورصات الأجنبية المرتبطة بالسوق السعودية",
+    "C": "الشركات المدرجة أسهمها في السوق",
+    "D": "الجهات الحكومية المشرفة على القطاع المصرفي"
+   },
+   "explanation": "يُطلق على المؤسسات التي حصلت على ترخيص لممارسة العمل في السوق المالية في المملكة اسم مؤسسات السوق المالية."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-01-114",
+  "exam": "CME-1B",
+  "chapter": 1,
+  "topic": "1 Introduction",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 1",
+  "answer": "D",
+  "en": {
+   "stem": "What formally established the Capital Market Authority?",
+   "options": {
+    "A": "The Companies Law",
+    "B": "A decision of the Exchange's board",
+    "C": "A resolution of the Saudi Central Bank",
+    "D": "The Capital Market Law"
+   },
+   "explanation": "The Capital Market Law formally established the Authority as a fully independent government organisation reporting directly to the Prime Minister."
+  },
+  "ar": {
+   "stem": "ما الذي أنشأ هيئة السوق المالية رسميًا؟",
+   "options": {
+    "A": "نظام الشركات",
+    "B": "قرار من مجلس إدارة السوق",
+    "C": "قرار من البنك المركزي السعودي",
+    "D": "نظام السوق المالية"
+   },
+   "explanation": "أنشأ نظام السوق المالية الهيئة رسميًا بوصفها جهة حكومية مستقلة استقلالًا تامًا ترتبط مباشرة برئيس مجلس الوزراء."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-01-115",
+  "exam": "CME-1B",
+  "chapter": 1,
+  "topic": "1 Introduction",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 1",
+  "answer": "A",
+  "en": {
+   "stem": "How are the implementing regulations of the Capital Market Law kept up to date?",
+   "options": {
+    "A": "They are reviewed continuously and updated to reflect developments in financial markets",
+    "B": "They are reviewed once every ten years",
+    "C": "They are fixed and can only be changed by a new Royal Decree",
+    "D": "They are updated only when the Exchange requests it"
+   },
+   "explanation": "The implementing regulations are continuously reviewed and, where applicable, updated to reflect developments in financial markets."
+  },
+  "ar": {
+   "stem": "كيف تُحدَّث اللوائح التنفيذية لنظام السوق المالية؟",
+   "options": {
+    "A": "تُراجَع باستمرار وتُحدَّث لمواكبة التطورات في الأسواق المالية",
+    "B": "تُراجَع مرة كل عشر سنوات",
+    "C": "هي ثابتة ولا تُعدَّل إلا بمرسوم ملكي جديد",
+    "D": "لا تُحدَّث إلا بطلب من السوق"
+   },
+   "explanation": "تُراجَع اللوائح التنفيذية باستمرار، وتُحدَّث عند الاقتضاء لمواكبة التطورات في الأسواق المالية."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-01-116",
+  "exam": "CME-1B",
+  "chapter": 1,
+  "topic": "1.1 Securities",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 1.1",
+  "answer": "D",
+  "en": {
+   "stem": "An investor's portfolio holds the following. Which item falls within the Capital Market Law's definition of a security?",
+   "options": {
+    "A": "A documentary credit",
+    "B": "A cheque",
+    "C": "An insurance policy",
+    "D": "Units of an investment fund"
+   },
+   "explanation": "Units of investment funds are one of the four categories of security defined in the Law. Documentary credits, insurance policies and commercial bills such as cheques are all excluded."
+  },
+  "ar": {
+   "stem": "تضم محفظة مستثمر ما يلي. أيُّ بند منها يدخل في تعريف الورقة المالية في نظام السوق المالية؟",
+   "options": {
+    "A": "اعتماد مستندي",
+    "B": "شيك",
+    "C": "وثيقة تأمين",
+    "D": "وحدات صندوق استثمار"
+   },
+   "explanation": "وحدات صناديق الاستثمار إحدى الفئات الأربع للأوراق المالية المحددة في النظام، أما الاعتمادات المستندية ووثائق التأمين والأوراق التجارية كالشيكات فكلها مستثناة."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-01-117",
+  "exam": "CME-1B",
+  "chapter": 1,
+  "topic": "1.1 Securities",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 1.1",
+  "answer": "D",
+  "en": {
+   "stem": "Which of these four instruments falls outside the Capital Market Law's definition of a security?",
+   "options": {
+    "A": "A unit in an investment fund",
+    "B": "A tradeable debt instrument issued by a company",
+    "C": "A convertible and tradeable company share",
+    "D": "A bill of exchange"
+   },
+   "explanation": "Bills of exchange are listed among the instruments that are not securities under the Law. Company shares, tradeable debt instruments and fund units all fall within the definition."
+  },
+  "ar": {
+   "stem": "أيُّ هذه الأدوات الأربع يقع خارج تعريف الورقة المالية في نظام السوق المالية؟",
+   "options": {
+    "A": "وحدة في صندوق استثمار",
+    "B": "أداة دين قابلة للتداول تصدرها شركة",
+    "C": "سهم شركة قابل للتحويل والتداول",
+    "D": "الكمبيالة"
+   },
+   "explanation": "الكمبيالات من الأدوات التي لا تُعد أوراقًا مالية وفق النظام، بينما تدخل الأسهم وأدوات الدين القابلة للتداول ووحدات الصناديق ضمن التعريف."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-01-118",
+  "exam": "CME-1B",
+  "chapter": 1,
+  "topic": "1.1 Securities",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 1.1",
+  "answer": "B",
+  "en": {
+   "stem": "How is a cheque treated under the Capital Market Law?",
+   "options": {
+    "A": "As a tradeable debt instrument, which is a security",
+    "B": "As a commercial bill, which is not a security",
+    "C": "As a security if it is drawn on a Saudi bank",
+    "D": "As a security only if it is above a set amount"
+   },
+   "explanation": "Commercial bills, such as cheques, are expressly excluded from the definition of a security."
+  },
+  "ar": {
+   "stem": "كيف يُعامَل الشيك وفق نظام السوق المالية؟",
+   "options": {
+    "A": "بوصفه أداة دين قابلة للتداول تُعد ورقة مالية",
+    "B": "بوصفه ورقة تجارية لا تُعد ورقة مالية",
+    "C": "بوصفه ورقة مالية إذا كان مسحوبًا على بنك سعودي",
+    "D": "بوصفه ورقة مالية إذا تجاوز مبلغًا محددًا"
+   },
+   "explanation": "الأوراق التجارية كالشيكات مستثناة صراحة من تعريف الورقة المالية."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-01-119",
+  "exam": "CME-1B",
+  "chapter": 1,
+  "topic": "1.1 Securities",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 1.1",
+  "answer": "B",
+  "en": {
+   "stem": "A person holds a money transfer receipt and a life insurance policy. Under the Capital Market Law, how many securities do they hold?",
+   "options": {
+    "A": "One",
+    "B": "None",
+    "C": "Two",
+    "D": "It depends on the amounts involved"
+   },
+   "explanation": "Money transfers and insurance policies are both on the list of instruments that are not securities, so neither counts."
+  },
+  "ar": {
+   "stem": "يحتفظ شخص بإيصال حوالة مالية ووثيقة تأمين على الحياة. كم ورقة مالية يملك وفق نظام السوق المالية؟",
+   "options": {
+    "A": "واحدة",
+    "B": "لا شيء",
+    "C": "اثنتان",
+    "D": "يتوقف ذلك على المبالغ"
+   },
+   "explanation": "الحوالات المالية ووثائق التأمين كلتاهما ضمن قائمة الأدوات التي لا تُعد أوراقًا مالية، فلا تُحتسب أيٌّ منهما."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-01-120",
+  "exam": "CME-1B",
+  "chapter": 1,
+  "topic": "1.1 Securities",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 1.1",
+  "answer": "B",
+  "en": {
+   "stem": "Which description of shares matches the definition of a security in the Capital Market Law?",
+   "options": {
+    "A": "Only shares of banks and insurance companies",
+    "B": "Convertible and tradeable shares of companies",
+    "C": "Only shares owned by Saudi nationals",
+    "D": "Only shares listed on the Exchange's main market"
+   },
+   "explanation": "The Law defines securities to include convertible and tradeable shares of companies, without limiting this to a particular market, owner or sector."
+  },
+  "ar": {
+   "stem": "أيُّ وصف للأسهم يتوافق مع تعريف الورقة المالية في نظام السوق المالية؟",
+   "options": {
+    "A": "أسهم البنوك وشركات التأمين فقط",
+    "B": "أسهم الشركات القابلة للتحويل والتداول",
+    "C": "الأسهم المملوكة لمواطنين سعوديين فقط",
+    "D": "الأسهم المدرجة في السوق الرئيسية فقط"
+   },
+   "explanation": "يعرّف النظام الأوراق المالية بأنها تشمل أسهم الشركات القابلة للتحويل والتداول، دون قصرها على سوق أو مالك أو قطاع معين."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-01-121",
+  "exam": "CME-1B",
+  "chapter": 1,
+  "topic": "1.1 Securities",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 1.1",
+  "answer": "D",
+  "en": {
+   "stem": "Tradeable debt instruments are securities under the Capital Market Law when they are issued by whom?",
+   "options": {
+    "A": "Companies only",
+    "B": "The government only",
+    "C": "Banks and finance companies only",
+    "D": "Companies, the government, public institutions or public organisations"
+   },
+   "explanation": "The definition covers tradeable debt instruments issued by companies, the government, public institutions or public organisations."
+  },
+  "ar": {
+   "stem": "تُعد أدوات الدين القابلة للتداول أوراقًا مالية وفق نظام السوق المالية إذا أصدرتها أي جهة؟",
+   "options": {
+    "A": "الشركات فقط",
+    "B": "الحكومة فقط",
+    "C": "البنوك وشركات التمويل فقط",
+    "D": "الشركات أو الحكومة أو المؤسسات العامة أو الهيئات العامة"
+   },
+   "explanation": "يشمل التعريف أدوات الدين القابلة للتداول التي تصدرها الشركات أو الحكومة أو المؤسسات العامة أو الهيئات العامة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-01-122",
+  "exam": "CME-1B",
+  "chapter": 1,
+  "topic": "1.1 Securities",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 1.1",
+  "answer": "B",
+  "en": {
+   "stem": "An instrument gives its holder a right to participate in the profits of a venture but no ownership of shares. Under the Capital Market Law it is:",
+   "options": {
+    "A": "A security only if it is listed on the Exchange",
+    "B": "A security, because instruments representing profit participation rights are covered",
+    "C": "Not a security, because only shares and debt instruments are covered",
+    "D": "Not a security unless the Saudi Central Bank approves it"
+   },
+   "explanation": "Any instrument representing profit participation rights and/or rights in the distribution of assets falls within the Law's definition of a security."
+  },
+  "ar": {
+   "stem": "أداة تمنح حاملها حقًا في المشاركة في أرباح مشروع دون تملك أسهم فيه. وفق نظام السوق المالية فإنها:",
+   "options": {
+    "A": "ورقة مالية فقط إذا كانت مدرجة في السوق",
+    "B": "ورقة مالية، لأن الأدوات التي تمثل حقوق المشاركة في الأرباح مشمولة",
+    "C": "ليست ورقة مالية، لأن التعريف يقتصر على الأسهم وأدوات الدين",
+    "D": "ليست ورقة مالية ما لم يوافق عليها البنك المركزي السعودي"
+   },
+   "explanation": "تدخل في تعريف الورقة المالية أي أداة تمثل حقوق مشاركة في الأرباح أو حقوقًا في توزيع الأصول أو كليهما."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-01-123",
+  "exam": "CME-1B",
+  "chapter": 1,
+  "topic": "1.1 Securities",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 1.1",
+  "answer": "C",
+  "en": {
+   "stem": "When may the Board of the Authority exempt a specific instrument from the definition of a security?",
+   "options": {
+    "A": "Only when the instrument is traded outside the Kingdom",
+    "B": "Only with the approval of the Minister of Finance",
+    "C": "When it believes the exemption does not affect market safety or investor protection",
+    "D": "Whenever the issuer requests an exemption"
+   },
+   "explanation": "The Board may exempt an instrument or right from the definition if it believes doing so does not affect the safety of the market or the protection of investors."
+  },
+  "ar": {
+   "stem": "متى يجوز لمجلس الهيئة استثناء أداة معينة من تعريف الورقة المالية؟",
+   "options": {
+    "A": "فقط إذا كانت الأداة متداولة خارج المملكة",
+    "B": "فقط بموافقة وزير المالية",
+    "C": "إذا رأى أن الاستثناء لا يؤثر في سلامة السوق أو حماية المستثمرين",
+    "D": "متى طلب المُصدِر ذلك"
+   },
+   "explanation": "يجوز للمجلس استثناء أداة أو حق من التعريف إذا رأى أن ذلك لا يمس سلامة السوق أو حماية المستثمرين."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-01-124",
+  "exam": "CME-1B",
+  "chapter": 1,
+  "topic": "1.1 Securities",
+  "difficulty": 3,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 1.1",
+  "answer": "C",
+  "en": {
+   "stem": "A new type of instrument is launched that does not fit any existing category of security, but the Board of the Authority considers that it raises investor protection concerns. What may the Board do?",
+   "options": {
+    "A": "Refer the instrument to the Saudi Central Bank for a decision",
+    "B": "Nothing, because the list of securities in the Law cannot change",
+    "C": "Consider adding a new category so that the instrument is covered",
+    "D": "Ask the Exchange to decide whether it is a security"
+   },
+   "explanation": "As new instruments come to market, the Board assesses whether they fall under an existing category or whether an additional category may need to be added. Its main consideration is market safety and investor protection."
+  },
+  "ar": {
+   "stem": "طُرح نوع جديد من الأدوات لا يندرج تحت أي فئة قائمة من الأوراق المالية، لكن مجلس الهيئة يرى أنه يثير مخاوف تتعلق بحماية المستثمرين. ما الذي يجوز للمجلس فعله؟",
+   "options": {
+    "A": "إحالة الأداة إلى البنك المركزي السعودي ليبت فيها",
+    "B": "لا شيء، لأن قائمة الأوراق المالية في النظام لا تتغير",
+    "C": "النظر في إضافة فئة جديدة بحيث تشمل الأداة",
+    "D": "الطلب من السوق أن تقرر ما إذا كانت ورقة مالية"
+   },
+   "explanation": "عند ظهور أدوات جديدة يقيّم المجلس ما إذا كانت تندرج تحت إحدى الفئات القائمة أو يلزم إضافة فئة جديدة، ويراعي في ذلك أساسًا سلامة السوق وحماية المستثمرين."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-01-125",
+  "exam": "CME-1B",
+  "chapter": 1,
+  "topic": "1.1 Securities",
+  "difficulty": 3,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 1.1",
+  "answer": "D",
+  "en": {
+   "stem": "An investor in Jeddah buys bonds listed on a regulated exchange abroad through an online platform. The Authority and the foreign regulator have agreed that such securities will be subject to Saudi rules. What is the position?",
+   "options": {
+    "A": "The bonds are never subject to the Law, whatever is agreed",
+    "B": "The bonds are subject to the Law only because the order came from the Kingdom",
+    "C": "The bonds become subject to the Saudi Central Bank instead",
+    "D": "The agreement can bring the bonds within the Saudi rules"
+   },
+   "explanation": "Securities listed or traded on a regulated market outside the Kingdom are not subject to the Law even if the order is placed from the Kingdom, unless the Authority and the foreign authority agree otherwise. Here such an agreement exists."
+  },
+  "ar": {
+   "stem": "اشترى مستثمر في جدة سندات مدرجة في سوق منظمة خارج المملكة عبر منصة إلكترونية، وقد اتفقت الهيئة مع الجهة الرقابية الأجنبية على إخضاع هذه الأوراق للأنظمة السعودية. ما الحكم؟",
+   "options": {
+    "A": "لا تخضع السندات للنظام أبدًا مهما كان الاتفاق",
+    "B": "تخضع السندات للنظام لمجرد أن الأمر صدر من المملكة",
+    "C": "تخضع السندات للبنك المركزي السعودي بدلًا من ذلك",
+    "D": "يمكن أن يُخضِع الاتفاق السندات للأنظمة السعودية"
+   },
+   "explanation": "لا تخضع الأوراق المالية المدرجة أو المتداولة في سوق منظمة خارج المملكة للنظام حتى لو صدر الأمر من داخل المملكة، ما لم تتفق الهيئة والجهة الأجنبية على خلاف ذلك، وهذا الاتفاق قائم هنا."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-01-126",
+  "exam": "CME-1B",
+  "chapter": 1,
+  "topic": "1.1 Securities",
+  "difficulty": 3,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 1.1",
+  "answer": "A",
+  "en": {
+   "stem": "Which pair consists ONLY of instruments that are NOT securities under the Capital Market Law?",
+   "options": {
+    "A": "Order notes and documentary credits",
+    "B": "Cheques and tradeable government debt instruments",
+    "C": "Money transfers and convertible company shares",
+    "D": "Insurance policies and investment fund units"
+   },
+   "explanation": "Order notes and documentary credits are both excluded. Each of the other pairs contains one excluded instrument and one security: fund units, tradeable government debt and convertible company shares are all securities."
+  },
+  "ar": {
+   "stem": "أيُّ زوج مما يلي يتكون فقط من أدوات لا تُعد أوراقًا مالية وفق نظام السوق المالية؟",
+   "options": {
+    "A": "السندات لأمر والاعتمادات المستندية",
+    "B": "الشيكات وأدوات الدين الحكومية القابلة للتداول",
+    "C": "الحوالات المالية وأسهم الشركات القابلة للتحويل",
+    "D": "وثائق التأمين ووحدات صناديق الاستثمار"
+   },
+   "explanation": "السندات لأمر والاعتمادات المستندية كلتاهما مستثناة. أما الأزواج الأخرى فيضم كل منها أداة مستثناة وورقة مالية؛ إذ إن وحدات الصناديق وأدوات الدين الحكومية القابلة للتداول وأسهم الشركات القابلة للتحويل كلها أوراق مالية."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-01-127",
+  "exam": "CME-1B",
+  "chapter": 1,
+  "topic": "1.1 Securities",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 1.1",
+  "answer": "C",
+  "en": {
+   "stem": "Which of the following correctly lists the four categories of security defined in the Capital Market Law?",
+   "options": {
+    "A": "Investment fund units; documentary credits; money transfers; company shares",
+    "B": "Company shares; bank deposits; insurance policies; investment fund units",
+    "C": "Company shares; tradeable debt instruments; investment fund units; instruments representing profit or asset-distribution rights",
+    "D": "Tradeable debt instruments; cheques; bills of exchange; company shares"
+   },
+   "explanation": "The four categories are convertible and tradeable company shares, tradeable debt instruments, investment fund units, and instruments representing profit participation or asset-distribution rights. Insurance policies, cheques, bills of exchange, documentary credits and money transfers are excluded."
+  },
+  "ar": {
+   "stem": "أيٌّ مما يلي يذكر بشكل صحيح الفئات الأربع للأوراق المالية المحددة في نظام السوق المالية؟",
+   "options": {
+    "A": "وحدات صناديق الاستثمار؛ الاعتمادات المستندية؛ الحوالات المالية؛ أسهم الشركات",
+    "B": "أسهم الشركات؛ الودائع المصرفية؛ وثائق التأمين؛ وحدات صناديق الاستثمار",
+    "C": "أسهم الشركات؛ أدوات الدين القابلة للتداول؛ وحدات صناديق الاستثمار؛ الأدوات التي تمثل حقوقًا في الأرباح أو في توزيع الأصول",
+    "D": "أدوات الدين القابلة للتداول؛ الشيكات؛ الكمبيالات؛ أسهم الشركات"
+   },
+   "explanation": "الفئات الأربع هي: أسهم الشركات القابلة للتحويل والتداول، وأدوات الدين القابلة للتداول، ووحدات صناديق الاستثمار، والأدوات التي تمثل حقوق مشاركة في الأرباح أو في توزيع الأصول. أما وثائق التأمين والشيكات والكمبيالات والاعتمادات المستندية والحوالات المالية فمستثناة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-01-128",
+  "exam": "CME-1B",
+  "chapter": 1,
+  "topic": "1.2 Capital Market Authority",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 1.2",
+  "answer": "A",
+  "en": {
+   "stem": "Whose responsibility is it to issue the rules, regulations and instructions that implement the Capital Market Law?",
+   "options": {
+    "A": "The Capital Market Authority",
+    "B": "The Securities Depository Center",
+    "C": "The Saudi Central Bank",
+    "D": "The Exchange"
+   },
+   "explanation": "Issuing rules, regulations and instructions to implement the Law is the responsibility of the Authority."
+  },
+  "ar": {
+   "stem": "على من تقع مسؤولية إصدار القواعد واللوائح والتعليمات المنفذة لنظام السوق المالية؟",
+   "options": {
+    "A": "هيئة السوق المالية",
+    "B": "مركز إيداع الأوراق المالية",
+    "C": "البنك المركزي السعودي",
+    "D": "السوق المالية السعودية"
+   },
+   "explanation": "إصدار القواعد واللوائح والتعليمات المنفذة للنظام من مسؤولية الهيئة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-01-129",
+  "exam": "CME-1B",
+  "chapter": 1,
+  "topic": "1.2 Capital Market Authority",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 1.2",
+  "answer": "B",
+  "en": {
+   "stem": "To whom do the Authority's combined rules, regulations and instructions apply?",
+   "options": {
+    "A": "Listed companies only",
+    "B": "All market participants in the Kingdom",
+    "C": "Foreign investors only",
+    "D": "Brokerage firms only"
+   },
+   "explanation": "The rules, regulations and instructions apply to all market participants in the Kingdom and cover, among other things, listing and trading, licensing and supervision, and the operations of the Exchange."
+  },
+  "ar": {
+   "stem": "على من تنطبق القواعد واللوائح والتعليمات الصادرة عن الهيئة مجتمعة؟",
+   "options": {
+    "A": "الشركات المدرجة فقط",
+    "B": "جميع المشاركين في السوق في المملكة",
+    "C": "المستثمرين الأجانب فقط",
+    "D": "شركات الوساطة فقط"
+   },
+   "explanation": "تنطبق القواعد واللوائح والتعليمات على جميع المشاركين في السوق في المملكة، وتشمل من بين أمور أخرى الإدراج والتداول والترخيص والإشراف وعمليات السوق."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-01-130",
+  "exam": "CME-1B",
+  "chapter": 1,
+  "topic": "1.2 Capital Market Authority",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 1.2",
+  "answer": "D",
+  "en": {
+   "stem": "The Authority is responsible for developing and regulating the Exchange and the entities trading on it. What are the main objectives of this role?",
+   "options": {
+    "A": "Higher Exchange profits and dividends",
+    "B": "More listings and lower brokerage fees",
+    "C": "Higher share prices and larger trading volumes",
+    "D": "Orderly trading and efficient and fair markets"
+   },
+   "explanation": "The main objectives of the Authority's role over the Exchange are to achieve orderly trading and efficient and fair markets."
+  },
+  "ar": {
+   "stem": "تتولى الهيئة تطوير السوق وتنظيمها وتنظيم الجهات المتداولة فيها. ما الأهداف الرئيسة لهذا الدور؟",
+   "options": {
+    "A": "زيادة أرباح السوق وتوزيعاتها",
+    "B": "زيادة الإدراجات وخفض رسوم الوساطة",
+    "C": "ارتفاع أسعار الأسهم وزيادة أحجام التداول",
+    "D": "تداول منظم وأسواق كفؤة وعادلة"
+   },
+   "explanation": "الأهداف الرئيسة لدور الهيئة تجاه السوق هي تحقيق تداول منظم وأسواق كفؤة وعادلة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-01-131",
+  "exam": "CME-1B",
+  "chapter": 1,
+  "topic": "1.2 Capital Market Authority",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 1.2",
+  "answer": "C",
+  "en": {
+   "stem": "Which of the following is one of the securities trading risks that the Authority's procedures for market participants are designed to reduce?",
+   "options": {
+    "A": "Staff turnover at listed companies",
+    "B": "Changes in weather",
+    "C": "Failed settlements",
+    "D": "Rising rents for office space"
+   },
+   "explanation": "Risks associated with securities trading include failed trades, failed settlements, insider trading and market manipulation. The Authority has developed procedures for all market participants to reduce them."
+  },
+  "ar": {
+   "stem": "أيٌّ مما يلي من مخاطر تداول الأوراق المالية التي صُممت إجراءات الهيئة للمشاركين في السوق للحد منها؟",
+   "options": {
+    "A": "دوران الموظفين في الشركات المدرجة",
+    "B": "تقلبات الطقس",
+    "C": "إخفاق التسويات",
+    "D": "ارتفاع إيجارات المكاتب"
+   },
+   "explanation": "من المخاطر المرتبطة بتداول الأوراق المالية: إخفاق الصفقات وإخفاق التسويات والتداول بناءً على معلومات داخلية والتلاعب بالسوق، وقد وضعت الهيئة إجراءات لجميع المشاركين في السوق للحد منها."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-01-132",
+  "exam": "CME-1B",
+  "chapter": 1,
+  "topic": "1.2 Capital Market Authority",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 1.2",
+  "answer": "B",
+  "en": {
+   "stem": "How long does the Authority's monitoring of a security continue after it has been issued?",
+   "options": {
+    "A": "For one year after issuance",
+    "B": "For as long as the security is listed on the Exchange",
+    "C": "Until the first annual report is published",
+    "D": "Only until the offering period closes"
+   },
+   "explanation": "Regulating the issuance of securities includes monitoring them at the time of issue and on an ongoing basis for as long as they are listed on the Exchange."
+  },
+  "ar": {
+   "stem": "إلى متى تستمر مراقبة الهيئة للورقة المالية بعد إصدارها؟",
+   "options": {
+    "A": "لمدة سنة واحدة بعد الإصدار",
+    "B": "ما دامت الورقة المالية مدرجة في السوق",
+    "C": "حتى نشر أول تقرير سنوي",
+    "D": "حتى انتهاء فترة الطرح فقط"
+   },
+   "explanation": "يشمل تنظيم إصدار الأوراق المالية مراقبتها عند الإصدار ثم مراقبتها بصفة مستمرة ما دامت مدرجة في السوق."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-01-133",
+  "exam": "CME-1B",
+  "chapter": 1,
+  "topic": "1.2 Capital Market Authority",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 1.2",
+  "answer": "B",
+  "en": {
+   "stem": "Who regulates, supervises and monitors brokers and the Exchange itself?",
+   "options": {
+    "A": "The Saudi Central Bank",
+    "B": "The Capital Market Authority",
+    "C": "The Committee for the Resolution of Securities Disputes",
+    "D": "The Ministry of Commerce"
+   },
+   "explanation": "All market participants in the Kingdom's capital markets, including brokers and the Exchange, are regulated, supervised and monitored by the Authority."
+  },
+  "ar": {
+   "stem": "من يتولى تنظيم الوسطاء والسوق نفسها والإشراف عليهم ومراقبتهم؟",
+   "options": {
+    "A": "البنك المركزي السعودي",
+    "B": "هيئة السوق المالية",
+    "C": "لجنة الفصل في منازعات الأوراق المالية",
+    "D": "وزارة التجارة"
+   },
+   "explanation": "تخضع جميع الجهات المشاركة في السوق المالية في المملكة، ومنها الوسطاء والسوق نفسها، لتنظيم الهيئة وإشرافها ومراقبتها."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-01-134",
+  "exam": "CME-1B",
+  "chapter": 1,
+  "topic": "1.2 Capital Market Authority",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 1.2",
+  "answer": "C",
+  "en": {
+   "stem": "Besides trading and initial public offerings, for which type of entity has the Authority developed extensive requirements covering their use, registration and issuance of securities?",
+   "options": {
+    "A": "Insurance companies",
+    "B": "Foreign embassies",
+    "C": "Special purpose entities",
+    "D": "Charitable foundations"
+   },
+   "explanation": "The Authority has developed extensive requirements for special purpose entities (SPEs), including their use, registration, issuance of securities, funds transfers, legal standing and regulation."
+  },
+  "ar": {
+   "stem": "إلى جانب التداول والطرح العام الأولي، لأي نوع من الجهات وضعت الهيئة متطلبات مفصلة تغطي استخدامها وتسجيلها وإصدارها للأوراق المالية؟",
+   "options": {
+    "A": "شركات التأمين",
+    "B": "السفارات الأجنبية",
+    "C": "المنشآت ذات الأغراض الخاصة",
+    "D": "المؤسسات الخيرية"
+   },
+   "explanation": "وضعت الهيئة متطلبات مفصلة للمنشآت ذات الأغراض الخاصة تشمل استخدامها وتسجيلها وإصدارها للأوراق المالية وتحويلات الأموال ووضعها النظامي وتنظيمها."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-01-135",
+  "exam": "CME-1B",
+  "chapter": 1,
+  "topic": "1.2 Capital Market Authority",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 1.2",
+  "answer": "D",
+  "en": {
+   "stem": "Which of the following is among the aspects of special purpose entities covered by the Authority's requirements?",
+   "options": {
+    "A": "Office locations",
+    "B": "Marketing budgets",
+    "C": "Employee salaries",
+    "D": "Funds transfers"
+   },
+   "explanation": "The Authority's requirements for SPEs cover their use, registration, issuance of securities, funds transfers, legal standing and regulation."
+  },
+  "ar": {
+   "stem": "أيٌّ مما يلي من الجوانب التي تغطيها متطلبات الهيئة الخاصة بالمنشآت ذات الأغراض الخاصة؟",
+   "options": {
+    "A": "مواقع المكاتب",
+    "B": "ميزانيات التسويق",
+    "C": "رواتب الموظفين",
+    "D": "تحويلات الأموال"
+   },
+   "explanation": "تغطي متطلبات الهيئة للمنشآت ذات الأغراض الخاصة استخدامها وتسجيلها وإصدارها للأوراق المالية وتحويلات الأموال ووضعها النظامي وتنظيمها."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-01-136",
+  "exam": "CME-1B",
+  "chapter": 1,
+  "topic": "1.2 Capital Market Authority",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 1.2",
+  "answer": "A",
+  "en": {
+   "stem": "Who is empowered to subpoena witnesses and take evidence when the Authority investigates a suspected breach?",
+   "options": {
+    "A": "Members of the Authority and employees designated by the Board",
+    "B": "The compliance officer of the firm under investigation",
+    "C": "Any employee of the Exchange",
+    "D": "Officers of the Saudi Central Bank"
+   },
+   "explanation": "The members of the Authority and the employees designated by the Board are empowered to subpoena witnesses, take evidence and require the production of relevant documents."
+  },
+  "ar": {
+   "stem": "من المخوَّل باستدعاء الشهود وأخذ الأدلة عندما تحقق الهيئة في مخالفة مشتبه بها؟",
+   "options": {
+    "A": "أعضاء الهيئة والموظفون الذين يحددهم المجلس",
+    "B": "مسؤول المطابقة والالتزام في الشركة محل التحقيق",
+    "C": "أي موظف في السوق",
+    "D": "منسوبو البنك المركزي السعودي"
+   },
+   "explanation": "يملك أعضاء الهيئة والموظفون الذين يحددهم المجلس صلاحية استدعاء الشهود وأخذ الأدلة وطلب تقديم المستندات ذات الصلة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-01-137",
+  "exam": "CME-1B",
+  "chapter": 1,
+  "topic": "1.2 Capital Market Authority",
+  "difficulty": 3,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 1.2",
+  "answer": "B",
+  "en": {
+   "stem": "The Authority believes a firm is preparing a transaction that would breach the regulations, although nothing has happened yet. Can it require the firm to provide information now?",
+   "options": {
+    "A": "Only if the firm agrees to provide the information voluntarily",
+    "B": "Yes, it may request information to determine whether a provision is or will be breached",
+    "C": "No, it may only act after a breach has taken place",
+    "D": "Only after the Committee for the Resolution of Securities Disputes authorises it"
+   },
+   "explanation": "The Authority can request any information it needs to determine whether a provision of the Law and Regulations is, or will be, breached, and the information must be provided promptly and without delay."
+  },
+  "ar": {
+   "stem": "تعتقد الهيئة أن شركة تُعدّ لصفقة من شأنها مخالفة اللوائح، مع أن شيئًا لم يحدث بعد. هل يحق لها مطالبة الشركة بتقديم المعلومات الآن؟",
+   "options": {
+    "A": "فقط إذا وافقت الشركة طوعًا على تقديم المعلومات",
+    "B": "نعم، يحق لها طلب المعلومات لتحديد ما إذا كان حكم ما قد خولف أو سيُخالف",
+    "C": "لا، لا يحق لها التصرف إلا بعد وقوع المخالفة",
+    "D": "فقط بعد أن تأذن لها لجنة الفصل في منازعات الأوراق المالية"
+   },
+   "explanation": "يحق للهيئة طلب أي معلومات تحتاجها لتحديد ما إذا كان حكم من أحكام النظام ولوائحه قد خولف أو سيُخالف، ويجب تقديمها فورًا ودون تأخير."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-01-138",
+  "exam": "CME-1B",
+  "chapter": 1,
+  "topic": "1.2 Capital Market Authority",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 1.2",
+  "answer": "D",
+  "en": {
+   "stem": "Which of the following is a power of the Authority?",
+   "options": {
+    "A": "Licensing insurance agents",
+    "B": "Setting the repo rate",
+    "C": "Issuing commercial registrations",
+    "D": "Approving securities offerings"
+   },
+   "explanation": "The Authority's powers include creating policies and plans, issuing and amending regulations, and approving securities offerings."
+  },
+  "ar": {
+   "stem": "أيٌّ مما يلي من صلاحيات الهيئة؟",
+   "options": {
+    "A": "ترخيص وكلاء التأمين",
+    "B": "تحديد سعر إعادة الشراء",
+    "C": "إصدار السجلات التجارية",
+    "D": "الموافقة على طرح الأوراق المالية"
+   },
+   "explanation": "من صلاحيات الهيئة وضع السياسات والخطط، وإصدار اللوائح وتعديلها، والموافقة على طرح الأوراق المالية."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-01-139",
+  "exam": "CME-1B",
+  "chapter": 1,
+  "topic": "1.2 Capital Market Authority",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 1.2",
+  "answer": "C",
+  "en": {
+   "stem": "In addition to regulating the market, what role does the Authority play towards government entities responsible for market development and the protection of securities investments?",
+   "options": {
+    "A": "It appoints their senior management",
+    "B": "It audits their financial statements",
+    "C": "It provides them with advice and recommendations on capital market issues",
+    "D": "It funds their annual budgets"
+   },
+   "explanation": "The Authority's powers include providing advice and recommendations on capital market issues to the government entities responsible for market development and the protection of securities investments."
+  },
+  "ar": {
+   "stem": "إضافة إلى تنظيم السوق، ما الدور الذي تؤديه الهيئة تجاه الجهات الحكومية المسؤولة عن تطوير السوق وحماية الاستثمارات في الأوراق المالية؟",
+   "options": {
+    "A": "تعيّن قياداتها العليا",
+    "B": "تراجع قوائمها المالية",
+    "C": "تقدم لها المشورة والتوصيات في المسائل المتعلقة بالسوق المالية",
+    "D": "تمول ميزانياتها السنوية"
+   },
+   "explanation": "من صلاحيات الهيئة تقديم المشورة والتوصيات في المسائل المتعلقة بالسوق المالية للجهات الحكومية المسؤولة عن تطوير السوق وحماية الاستثمارات في الأوراق المالية."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-01-140",
+  "exam": "CME-1B",
+  "chapter": 1,
+  "topic": "1.2 Capital Market Authority",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 1.2",
+  "answer": "B",
+  "en": {
+   "stem": "Whose fees and commissions must be approved by the Authority?",
+   "options": {
+    "A": "Law firms and accountancy firms",
+    "B": "The Exchange, the Depository Center and the Clearing Center",
+    "C": "Commercial banks and insurance companies",
+    "D": "Listed companies and their auditors"
+   },
+   "explanation": "One of the Authority's powers is to approve fees and other commissions charged by the Exchange, the Depository Center and the Clearing Center."
+  },
+  "ar": {
+   "stem": "رسوم وعمولات أي جهات يجب أن تعتمدها الهيئة؟",
+   "options": {
+    "A": "مكاتب المحاماة ومكاتب المحاسبة",
+    "B": "السوق ومركز الإيداع ومركز المقاصة",
+    "C": "البنوك التجارية وشركات التأمين",
+    "D": "الشركات المدرجة ومراجعو حساباتها"
+   },
+   "explanation": "من صلاحيات الهيئة اعتماد الرسوم والعمولات الأخرى التي تتقاضاها السوق ومركز الإيداع ومركز المقاصة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-01-141",
+  "exam": "CME-1B",
+  "chapter": 1,
+  "topic": "1.2 Capital Market Authority",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 1.2",
+  "answer": "D",
+  "en": {
+   "stem": "Which of the following does the Authority have the power to define?",
+   "options": {
+    "A": "The tax rates applied to company profits",
+    "B": "The audit fees charged by accountancy firms",
+    "C": "The accounting curriculum taught at Saudi universities",
+    "D": "Standards for auditors and the content of annual and periodic statements and reports"
+   },
+   "explanation": "The Authority may define standards for auditors as well as the content of annual and periodic statements, reports and other documents."
+  },
+  "ar": {
+   "stem": "أيٌّ مما يلي تملك الهيئة صلاحية تحديده؟",
+   "options": {
+    "A": "نسب الضريبة على أرباح الشركات",
+    "B": "أتعاب المراجعة التي تتقاضاها مكاتب المحاسبة",
+    "C": "مناهج المحاسبة التي تُدرَّس في الجامعات السعودية",
+    "D": "معايير مراجعي الحسابات ومحتوى القوائم والتقارير السنوية والدورية"
+   },
+   "explanation": "للهيئة تحديد معايير مراجعي الحسابات ومحتوى القوائم والتقارير السنوية والدورية والمستندات الأخرى."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-01-142",
+  "exam": "CME-1B",
+  "chapter": 1,
+  "topic": "1.2 Capital Market Authority",
+  "difficulty": 3,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 1.2",
+  "answer": "C",
+  "en": {
+   "stem": "The Depository Center wants to adopt a new internal policy on how it records pledges. Under the Capital Market Law, which body must approve the policy?",
+   "options": {
+    "A": "The Saudi Central Bank",
+    "B": "The board of the Exchange",
+    "C": "The Capital Market Authority",
+    "D": "The Committee for the Resolution of Securities Disputes"
+   },
+   "explanation": "The Authority has the power to approve the regulations and policies of the Exchange, the Depository Center and the Clearing Center."
+  },
+  "ar": {
+   "stem": "يرغب مركز الإيداع في اعتماد سياسة داخلية جديدة لطريقة قيد الرهون. وفق نظام السوق المالية، أي جهة يجب أن تعتمد هذه السياسة؟",
+   "options": {
+    "A": "البنك المركزي السعودي",
+    "B": "مجلس إدارة السوق",
+    "C": "هيئة السوق المالية",
+    "D": "لجنة الفصل في منازعات الأوراق المالية"
+   },
+   "explanation": "تملك الهيئة صلاحية اعتماد لوائح وسياسات السوق ومركز الإيداع ومركز المقاصة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-01-143",
+  "exam": "CME-1B",
+  "chapter": 1,
+  "topic": "1.2 Capital Market Authority",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 1.2",
+  "answer": "B",
+  "en": {
+   "stem": "Who defines the professional standards for brokerage firms and their agents?",
+   "options": {
+    "A": "The Saudi Central Bank",
+    "B": "The Capital Market Authority",
+    "C": "The Exchange's members",
+    "D": "Each brokerage firm for itself"
+   },
+   "explanation": "Defining the professional standards for brokerage firms and their agents is one of the Authority's powers."
+  },
+  "ar": {
+   "stem": "من يحدد المعايير المهنية لشركات الوساطة ووكلائها؟",
+   "options": {
+    "A": "البنك المركزي السعودي",
+    "B": "هيئة السوق المالية",
+    "C": "أعضاء السوق",
+    "D": "كل شركة وساطة لنفسها"
+   },
+   "explanation": "تحديد المعايير المهنية لشركات الوساطة ووكلائها من صلاحيات الهيئة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-01-144",
+  "exam": "CME-1B",
+  "chapter": 1,
+  "topic": "1.2 Capital Market Authority",
+  "difficulty": 3,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 1.2",
+  "answer": "A",
+  "en": {
+   "stem": "During a routine inspection, the Authority finds that a brokerage firm's financial position has weakened. Which of the Authority's powers is most directly relevant?",
+   "options": {
+    "A": "Setting minimum capital and financial collateral for brokerage firms and monitoring their financial status",
+    "B": "Approving fees charged by the Clearing Center",
+    "C": "Setting maximum or minimum brokerage commissions",
+    "D": "Defining standards for auditors"
+   },
+   "explanation": "The Authority determines minimum capital and financial collateral for brokerage firms and monitors their financial status, ability and resilience through regular inspections and reviews."
+  },
+  "ar": {
+   "stem": "اكتشفت الهيئة خلال تفتيش دوري أن المركز المالي لشركة وساطة قد ضعف. أيُّ صلاحيات الهيئة هو الأوثق صلة بذلك؟",
+   "options": {
+    "A": "تحديد الحد الأدنى لرأس المال والضمانات المالية لشركات الوساطة ومراقبة أوضاعها المالية",
+    "B": "اعتماد الرسوم التي يتقاضاها مركز المقاصة",
+    "C": "تحديد الحد الأعلى أو الأدنى لعمولات الوساطة",
+    "D": "تحديد معايير مراجعي الحسابات"
+   },
+   "explanation": "تحدد الهيئة الحد الأدنى لرأس المال والضمانات المالية لشركات الوساطة، وتراقب أوضاعها المالية وقدرتها ومتانتها من خلال التفتيش والمراجعة الدورية."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-01-145",
+  "exam": "CME-1B",
+  "chapter": 1,
+  "topic": "1.2 Capital Market Authority",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 1.2",
+  "answer": "C",
+  "en": {
+   "stem": "Which of the following is the Authority empowered to set out in relation to brokerage firms?",
+   "options": {
+    "A": "The salaries paid to their employees",
+    "B": "The locations of their branches",
+    "C": "Arrangements to protect cash and securities deposited with them",
+    "D": "The interest rate on their bank loans"
+   },
+   "explanation": "Among its powers, the Authority sets out appropriate arrangements for the protection of cash and securities deposited at brokerage firms."
+  },
+  "ar": {
+   "stem": "أيٌّ مما يلي تملك الهيئة صلاحية وضعه فيما يتعلق بشركات الوساطة؟",
+   "options": {
+    "A": "رواتب موظفيها",
+    "B": "مواقع فروعها",
+    "C": "ترتيبات حماية النقد والأوراق المالية المودعة لديها",
+    "D": "سعر الفائدة على قروضها المصرفية"
+   },
+   "explanation": "من صلاحيات الهيئة وضع الترتيبات المناسبة لحماية النقد والأوراق المالية المودعة لدى شركات الوساطة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-01-146",
+  "exam": "CME-1B",
+  "chapter": 1,
+  "topic": "1.2 Capital Market Authority",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 1.2",
+  "answer": "B",
+  "en": {
+   "stem": "A company's securities are about to be listed, but the Authority has serious concerns about them. What power does the Authority have?",
+   "options": {
+    "A": "It must wait until trading starts before acting",
+    "B": "It may prohibit the security from being listed",
+    "C": "It can only issue a public warning",
+    "D": "It must refer the matter to the Exchange to decide"
+   },
+   "explanation": "The Authority may prohibit any security from listing, or suspend the issuance or trading of a security on the Exchange."
+  },
+  "ar": {
+   "stem": "أوشكت أوراق مالية لشركة على الإدراج، لكن لدى الهيئة مخاوف جدية بشأنها. ما الصلاحية التي تملكها الهيئة؟",
+   "options": {
+    "A": "يجب أن تنتظر بدء التداول قبل أن تتصرف",
+    "B": "يحق لها منع إدراج الورقة المالية",
+    "C": "لا تملك إلا إصدار تحذير علني",
+    "D": "يجب أن تحيل الأمر إلى السوق لتقرر"
+   },
+   "explanation": "يحق للهيئة منع إدراج أي ورقة مالية، أو تعليق إصدارها أو تداولها في السوق."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-01-147",
+  "exam": "CME-1B",
+  "chapter": 1,
+  "topic": "1.2 Capital Market Authority",
+  "difficulty": 3,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 1.2",
+  "answer": "B",
+  "en": {
+   "stem": "Which of the following is NOT one of the Authority's powers under the Capital Market Law?",
+   "options": {
+    "A": "Suspending trading on the Exchange for up to one business day",
+    "B": "Enforcing final decisions in securities disputes itself",
+    "C": "Determining rewards and protection for whistleblowers",
+    "D": "Approving the regulations and policies of the Clearing Center"
+   },
+   "explanation": "Final decisions in securities disputes are enforced through the government agency responsible for enforcing judicial judgments, not by the Authority. The other three are powers of the Authority."
+  },
+  "ar": {
+   "stem": "أيٌّ مما يلي ليس من صلاحيات الهيئة وفق نظام السوق المالية؟",
+   "options": {
+    "A": "تعليق التداول في السوق لمدة لا تزيد على يوم عمل واحد",
+    "B": "تنفيذ القرارات النهائية في منازعات الأوراق المالية بنفسها",
+    "C": "تحديد المكافآت والحماية الممنوحة للمبلغين عن المخالفات",
+    "D": "اعتماد لوائح وسياسات مركز المقاصة"
+   },
+   "explanation": "تُنفَّذ القرارات النهائية في منازعات الأوراق المالية عن طريق الجهة الحكومية المختصة بتنفيذ الأحكام القضائية، لا عن طريق الهيئة. أما الخيارات الثلاثة الأخرى فمن صلاحيات الهيئة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-01-148",
+  "exam": "CME-1B",
+  "chapter": 1,
+  "topic": "1.2 Capital Market Authority",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 1.2",
+  "answer": "A",
+  "en": {
+   "stem": "From where are all of the Authority's powers derived?",
+   "options": {
+    "A": "The Capital Market Law and its Regulations",
+    "B": "The Exchange's membership rules",
+    "C": "Agreements with listed companies",
+    "D": "International stock exchange conventions"
+   },
+   "explanation": "The Authority has far-ranging powers, all of which are derived from the Law and the Regulations."
+  },
+  "ar": {
+   "stem": "من أين تستمد الهيئة جميع صلاحياتها؟",
+   "options": {
+    "A": "نظام السوق المالية ولوائحه",
+    "B": "قواعد العضوية في السوق",
+    "C": "الاتفاقيات المبرمة مع الشركات المدرجة",
+    "D": "أعراف البورصات الدولية"
+   },
+   "explanation": "للهيئة صلاحيات واسعة، وجميعها مستمدة من النظام واللوائح."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-01-149",
+  "exam": "CME-1B",
+  "chapter": 1,
+  "topic": "1.2 Capital Market Authority",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 1.2",
+  "answer": "B",
+  "en": {
+   "stem": "The Authority's responsibility to protect investors covers which kinds of practices by market participants?",
+   "options": {
+    "A": "Only practices reported by the Exchange",
+    "B": "Unfair and high-risk practices, as well as fraud and cheating",
+    "C": "Only practices of foreign market participants",
+    "D": "Only practices that cause losses above a set amount"
+   },
+   "explanation": "The Authority is responsible for protecting investors against unfair and high-risk practices by market participants, and against fraud and cheating in any form, such as insider trading and market manipulation."
+  },
+  "ar": {
+   "stem": "تشمل مسؤولية الهيئة في حماية المستثمرين أي نوع من ممارسات المشاركين في السوق؟",
+   "options": {
+    "A": "الممارسات التي تبلغ عنها السوق فقط",
+    "B": "الممارسات غير العادلة والعالية المخاطر، إضافة إلى الاحتيال والغش",
+    "C": "ممارسات المشاركين الأجانب في السوق فقط",
+    "D": "الممارسات التي تسبب خسائر تتجاوز مبلغًا محددًا فقط"
+   },
+   "explanation": "تتولى الهيئة حماية المستثمرين من الممارسات غير العادلة والعالية المخاطر التي يرتكبها المشاركون في السوق، ومن الاحتيال والغش بأي صورة كانت، كالتداول بناءً على معلومات داخلية والتلاعب بالسوق."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-01-150",
+  "exam": "CME-1B",
+  "chapter": 1,
+  "topic": "1 Introduction",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 1",
+  "answer": "D",
+  "en": {
+   "stem": "Which of the following is among the duties entrusted to the Authority in relation to securities?",
+   "options": {
+    "A": "Underwriting new issues of securities that fail to attract investors",
+    "B": "Guaranteeing the price at which new securities are issued",
+    "C": "Owning a minimum stake in every listed company",
+    "D": "Developing, regulating and monitoring the issuance of securities and under-trading transactions"
+   },
+   "explanation": "One of the Authority's duties is to develop, regulate and monitor the issuance of securities and under-trading transactions. The Authority is a regulator; it does not underwrite, guarantee prices or hold stakes."
+  },
+  "ar": {
+   "stem": "أيٌّ مما يلي من المهام المنوطة بالهيئة فيما يتعلق بالأوراق المالية؟",
+   "options": {
+    "A": "تغطية الإصدارات الجديدة التي لا تجذب المستثمرين",
+    "B": "ضمان السعر الذي تُصدَر به الأوراق المالية الجديدة",
+    "C": "تملّك حصة دنيا في كل شركة مدرجة",
+    "D": "تطوير وتنظيم ومراقبة إصدار الأوراق المالية والتعامل بها"
+   },
+   "explanation": "من مهام الهيئة تطوير وتنظيم ومراقبة إصدار الأوراق المالية والتعامل بها. فالهيئة جهة تنظيمية، ولا تتولى التغطية أو ضمان الأسعار أو تملّك الحصص."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-01-151",
+  "exam": "CME-1B",
+  "chapter": 1,
+  "topic": "1.2 Capital Market Authority",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 1.2",
+  "answer": "B",
+  "en": {
+   "stem": "A Saudi issuer's shares are listed on the Exchange. Which action concerning that listing is within the Authority's powers?",
+   "options": {
+    "A": "Setting the company's dividend",
+    "B": "Approving, cancelling or suspending the listing",
+    "C": "Transferring the shares to a different owner",
+    "D": "Appointing the company's chief executive"
+   },
+   "explanation": "The Authority may approve, cancel or suspend the listing of any Saudi security issued by a Saudi issuer on the Exchange or on a stock exchange outside the Kingdom."
+  },
+  "ar": {
+   "stem": "أسهم مُصدِر سعودي مدرجة في السوق. أيُّ إجراء يخص هذا الإدراج يدخل ضمن صلاحيات الهيئة؟",
+   "options": {
+    "A": "تحديد توزيعات أرباح الشركة",
+    "B": "الموافقة على الإدراج أو إلغاؤه أو تعليقه",
+    "C": "نقل ملكية الأسهم إلى مالك آخر",
+    "D": "تعيين الرئيس التنفيذي للشركة"
+   },
+   "explanation": "يحق للهيئة الموافقة على إدراج أي ورقة مالية سعودية صادرة عن مُصدِر سعودي في السوق أو في سوق خارج المملكة، أو إلغاء هذا الإدراج أو تعليقه."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-01-152",
+  "exam": "CME-1B",
+  "chapter": 1,
+  "topic": "1.3 The Exchange",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 1.3",
+  "answer": "A",
+  "en": {
+   "stem": "What is the Exchange?",
+   "options": {
+    "A": "A stock exchange licensed to carry out trading in securities in the Kingdom",
+    "B": "A government department that issues securities",
+    "C": "A bank that holds investors' cash",
+    "D": "A court that settles securities disputes"
+   },
+   "explanation": "The Exchange is a stock exchange licensed to carry out trading related to securities in the Kingdom."
+  },
+  "ar": {
+   "stem": "ما المقصود بالسوق المالية السعودية (السوق)؟",
+   "options": {
+    "A": "سوق أوراق مالية مرخص لها بممارسة التداول في الأوراق المالية في المملكة",
+    "B": "إدارة حكومية تُصدر الأوراق المالية",
+    "C": "بنك يحتفظ بأموال المستثمرين النقدية",
+    "D": "محكمة تفصل في منازعات الأوراق المالية"
+   },
+   "explanation": "السوق هي سوق أوراق مالية مرخص لها بممارسة أعمال التداول في الأوراق المالية في المملكة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-01-153",
+  "exam": "CME-1B",
+  "chapter": 1,
+  "topic": "1.3 The Exchange",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 1.3",
+  "answer": "A",
+  "en": {
+   "stem": "A person wants to undertake securities activities in the Kingdom. From whom must they obtain a licence?",
+   "options": {
+    "A": "The Capital Market Authority",
+    "B": "The Exchange",
+    "C": "The Ministry of Commerce",
+    "D": "The Saudi Central Bank"
+   },
+   "explanation": "Any person who wants to undertake securities activities must obtain a licence from the Authority."
+  },
+  "ar": {
+   "stem": "يرغب شخص في ممارسة أعمال الأوراق المالية في المملكة. ممن يجب أن يحصل على الترخيص؟",
+   "options": {
+    "A": "هيئة السوق المالية",
+    "B": "السوق المالية السعودية",
+    "C": "وزارة التجارة",
+    "D": "البنك المركزي السعودي"
+   },
+   "explanation": "يجب على كل من يرغب في ممارسة أعمال الأوراق المالية الحصول على ترخيص من الهيئة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-01-154",
+  "exam": "CME-1B",
+  "chapter": 1,
+  "topic": "1.3 The Exchange",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 1.3",
+  "answer": "A",
+  "en": {
+   "stem": "The Exchange aims to ensure a fair, efficient and transparent market. To which aspects does this objective apply?",
+   "options": {
+    "A": "Listing requirements, trading rules, technical methods and information",
+    "B": "Only the Exchange's own financial statements",
+    "C": "Only the fees charged to members",
+    "D": "Only trading by foreign investors"
+   },
+   "explanation": "The objective of a fair, efficient and transparent market applies to the listing requirements, trading rules, technical methods and information."
+  },
+  "ar": {
+   "stem": "تهدف السوق إلى ضمان سوق عادلة وكفؤة وشفافة. على أي جوانب ينطبق هذا الهدف؟",
+   "options": {
+    "A": "متطلبات الإدراج وقواعد التداول والأساليب الفنية والمعلومات",
+    "B": "القوائم المالية للسوق نفسها فقط",
+    "C": "الرسوم المفروضة على الأعضاء فقط",
+    "D": "تداول المستثمرين الأجانب فقط"
+   },
+   "explanation": "ينطبق هدف إيجاد سوق عادلة وكفؤة وشفافة على متطلبات الإدراج وقواعد التداول والأساليب الفنية والمعلومات."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-01-155",
+  "exam": "CME-1B",
+  "chapter": 1,
+  "topic": "1.3 The Exchange",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 1.3",
+  "answer": "B",
+  "en": {
+   "stem": "The Exchange plans to distribute a dividend in kind rather than in cash. What is the position?",
+   "options": {
+    "A": "No approval is needed because the restriction applies to cash only",
+    "B": "It still needs the approval of the Board of the Authority",
+    "C": "It needs the approval of the Saudi Central Bank",
+    "D": "It needs only the approval of its own shareholders"
+   },
+   "explanation": "The Exchange may not distribute cash or dividends in kind unless the distribution is approved by the Board."
+  },
+  "ar": {
+   "stem": "تعتزم السوق توزيع أرباح عينية بدلًا من النقدية. ما الحكم؟",
+   "options": {
+    "A": "لا تحتاج إلى موافقة لأن القيد يقتصر على التوزيعات النقدية",
+    "B": "تظل بحاجة إلى موافقة مجلس الهيئة",
+    "C": "تحتاج إلى موافقة البنك المركزي السعودي",
+    "D": "تحتاج فقط إلى موافقة مساهميها"
+   },
+   "explanation": "لا يجوز للسوق توزيع أرباح نقدية أو عينية إلا بموافقة المجلس."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-01-156",
+  "exam": "CME-1B",
+  "chapter": 1,
+  "topic": "1.3 The Exchange",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 1.3",
+  "answer": "C",
+  "en": {
+   "stem": "Who specifies the conditions and requirements for membership of the Exchange?",
+   "options": {
+    "A": "The Depository Center",
+    "B": "The Ministry of Finance",
+    "C": "The Exchange",
+    "D": "The Saudi Central Bank"
+   },
+   "explanation": "The Exchange specifies the conditions and requirements for its membership. Its regulations, like those of the Depository Center and the Clearing Center, are approved by the Authority."
+  },
+  "ar": {
+   "stem": "من يحدد شروط العضوية في السوق ومتطلباتها؟",
+   "options": {
+    "A": "مركز الإيداع",
+    "B": "وزارة المالية",
+    "C": "السوق",
+    "D": "البنك المركزي السعودي"
+   },
+   "explanation": "تحدد السوق شروط العضوية فيها ومتطلباتها، وتعتمد الهيئة لوائحها كما تعتمد لوائح مركز الإيداع ومركز المقاصة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-01-157",
+  "exam": "CME-1B",
+  "chapter": 1,
+  "topic": "1.3 The Exchange",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 1.3",
+  "answer": "B",
+  "en": {
+   "stem": "Which of the following is included in the Exchange's regulations?",
+   "options": {
+    "A": "Tax assessments for listed companies",
+    "B": "Membership requirements, code of conduct, dispute handling and listing rules",
+    "C": "Interest rate policy and currency reserves",
+    "D": "Licensing conditions for insurance companies"
+   },
+   "explanation": "The Exchange's regulations include requirements of membership, a code of conduct, dispute handling, listing rules and other related issues."
+  },
+  "ar": {
+   "stem": "أيٌّ مما يلي تتضمنه لوائح السوق؟",
+   "options": {
+    "A": "الربط الضريبي على الشركات المدرجة",
+    "B": "متطلبات العضوية وقواعد السلوك ومعالجة المنازعات وقواعد الإدراج",
+    "C": "سياسة أسعار الفائدة واحتياطيات العملة",
+    "D": "شروط ترخيص شركات التأمين"
+   },
+   "explanation": "تتضمن لوائح السوق متطلبات العضوية وقواعد السلوك ومعالجة المنازعات وقواعد الإدراج وغيرها من المسائل ذات الصلة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-01-158",
+  "exam": "CME-1B",
+  "chapter": 1,
+  "topic": "1.3 Dispute Resolution",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 1.3",
+  "answer": "A",
+  "en": {
+   "stem": "Who establishes the Committee for the Resolution of Securities Disputes?",
+   "options": {
+    "A": "The Capital Market Authority",
+    "B": "The Saudi Central Bank",
+    "C": "The Ministry of Justice",
+    "D": "The Exchange"
+   },
+   "explanation": "The Committee is established by the Authority. Its members, however, are appointed by Royal Decree."
+  },
+  "ar": {
+   "stem": "من يُنشئ لجنة الفصل في منازعات الأوراق المالية؟",
+   "options": {
+    "A": "هيئة السوق المالية",
+    "B": "البنك المركزي السعودي",
+    "C": "وزارة العدل",
+    "D": "السوق المالية السعودية"
+   },
+   "explanation": "تُنشئ الهيئة اللجنة، أما أعضاؤها فيُعيَّنون بأمر ملكي."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-01-159",
+  "exam": "CME-1B",
+  "chapter": 1,
+  "topic": "1.3 Dispute Resolution",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 1.3",
+  "answer": "B",
+  "en": {
+   "stem": "Which disputes are governed by the Committee for the Resolution of Securities Disputes?",
+   "options": {
+    "A": "Disputes over residential tenancies",
+    "B": "Disputes related to public and private actions in the capital markets",
+    "C": "Employment disputes between banks and their staff",
+    "D": "Commercial disputes over the sale of goods"
+   },
+   "explanation": "Disputes related to public and private actions in the capital markets are governed by the Committee for the Resolution of Securities Disputes."
+  },
+  "ar": {
+   "stem": "ما المنازعات التي تختص بها لجنة الفصل في منازعات الأوراق المالية؟",
+   "options": {
+    "A": "منازعات الإيجارات السكنية",
+    "B": "المنازعات المتعلقة بالدعاوى العامة والخاصة في السوق المالية",
+    "C": "المنازعات العمالية بين البنوك وموظفيها",
+    "D": "المنازعات التجارية المتعلقة ببيع السلع"
+   },
+   "explanation": "تختص لجنة الفصل في منازعات الأوراق المالية بالمنازعات المتعلقة بالدعاوى العامة والخاصة في السوق المالية."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-01-160",
+  "exam": "CME-1B",
+  "chapter": 1,
+  "topic": "1.3 Dispute Resolution",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 1.3",
+  "answer": "D",
+  "en": {
+   "stem": "Which of the following powers does the Committee for the Resolution of Securities Disputes have?",
+   "options": {
+    "A": "Approving the listing of securities",
+    "B": "Licensing Capital Market Institutions",
+    "C": "Setting brokerage commissions",
+    "D": "Issuing subpoenas and imposing sanctions"
+   },
+   "explanation": "The Committee can investigate and settle claims, issue subpoenas, order the production of evidence and documents, issue decisions and impose sanctions. Listing approval, commissions and licensing are matters for the Authority."
+  },
+  "ar": {
+   "stem": "أيٌّ من الصلاحيات التالية تملكها لجنة الفصل في منازعات الأوراق المالية؟",
+   "options": {
+    "A": "الموافقة على إدراج الأوراق المالية",
+    "B": "ترخيص مؤسسات السوق المالية",
+    "C": "تحديد عمولات الوساطة",
+    "D": "إصدار أوامر الاستدعاء وفرض العقوبات"
+   },
+   "explanation": "تملك اللجنة التحقيق في الدعاوى والفصل فيها، وإصدار أوامر الاستدعاء، والأمر بتقديم الأدلة والمستندات، وإصدار القرارات، وفرض العقوبات. أما الموافقة على الإدراج والعمولات والترخيص فمن اختصاص الهيئة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-01-161",
+  "exam": "CME-1B",
+  "chapter": 1,
+  "topic": "1.3 Dispute Resolution",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 1.3",
+  "answer": "B",
+  "en": {
+   "stem": "Which bodies fall within the jurisdiction of the Committee for the Resolution of Securities Disputes?",
+   "options": {
+    "A": "The Exchange only",
+    "B": "The Authority, the Exchange, the Depository Center and the Clearing Center",
+    "C": "Commercial banks and insurance companies",
+    "D": "Listed companies only"
+   },
+   "explanation": "The Committee's jurisdiction covers the Authority, the Exchange, the Depository Center and the Clearing Center."
+  },
+  "ar": {
+   "stem": "ما الجهات التي تدخل ضمن اختصاص لجنة الفصل في منازعات الأوراق المالية؟",
+   "options": {
+    "A": "السوق فقط",
+    "B": "الهيئة والسوق ومركز الإيداع ومركز المقاصة",
+    "C": "البنوك التجارية وشركات التأمين",
+    "D": "الشركات المدرجة فقط"
+   },
+   "explanation": "يشمل اختصاص اللجنة الهيئة والسوق ومركز الإيداع ومركز المقاصة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-01-162",
+  "exam": "CME-1B",
+  "chapter": 1,
+  "topic": "1.3 Dispute Resolution",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 1.3",
+  "answer": "C",
+  "en": {
+   "stem": "In a circuit of the Committee for the Resolution of Securities Disputes, who acts as Head?",
+   "options": {
+    "A": "The Minister of Finance",
+    "B": "The chief executive of the Exchange",
+    "C": "One of the circuit's own members",
+    "D": "The Chairman of the Authority"
+   },
+   "explanation": "Each circuit consists of three regular members and one substitute member, one of whom acts as Head."
+  },
+  "ar": {
+   "stem": "في دائرة من دوائر لجنة الفصل في منازعات الأوراق المالية، من يتولى الرئاسة؟",
+   "options": {
+    "A": "وزير المالية",
+    "B": "الرئيس التنفيذي للسوق",
+    "C": "أحد أعضاء الدائرة نفسها",
+    "D": "رئيس مجلس الهيئة"
+   },
+   "explanation": "تتكون كل دائرة من ثلاثة أعضاء أصليين وعضو احتياطي، ويتولى أحدهم الرئاسة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-01-163",
+  "exam": "CME-1B",
+  "chapter": 1,
+  "topic": "1.3 Dispute Resolution",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 1.3",
+  "answer": "A",
+  "en": {
+   "stem": "How many circuits does the Committee for the Resolution of Securities Disputes consist of?",
+   "options": {
+    "A": "One or more circuits",
+    "B": "One circuit for each region of the Kingdom",
+    "C": "Exactly one circuit",
+    "D": "Exactly three circuits"
+   },
+   "explanation": "The Committee consists of one or more circuits, each made up of three regular members and one substitute member."
+  },
+  "ar": {
+   "stem": "مِمّ تتكون لجنة الفصل في منازعات الأوراق المالية من حيث عدد الدوائر؟",
+   "options": {
+    "A": "دائرة واحدة أو أكثر",
+    "B": "دائرة لكل منطقة من مناطق المملكة",
+    "C": "دائرة واحدة فقط",
+    "D": "ثلاث دوائر بالضبط"
+   },
+   "explanation": "تتكون اللجنة من دائرة واحدة أو أكثر، تضم كل منها ثلاثة أعضاء أصليين وعضوًا احتياطيًا."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-01-164",
+  "exam": "CME-1B",
+  "chapter": 1,
+  "topic": "1.3 Dispute Resolution",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 1.3",
+  "answer": "A",
+  "en": {
+   "stem": "What expertise must members of the Committee for the Resolution of Securities Disputes have?",
+   "options": {
+    "A": "Expertise and qualifications in commercial and financial affairs and securities",
+    "B": "Membership of the Exchange's board",
+    "C": "At least ten years as a listed company director",
+    "D": "Medical or engineering qualifications"
+   },
+   "explanation": "Committee members must have expertise and qualifications in commercial and financial affairs and in securities."
+  },
+  "ar": {
+   "stem": "ما الخبرة التي يجب أن يتمتع بها أعضاء لجنة الفصل في منازعات الأوراق المالية؟",
+   "options": {
+    "A": "الخبرة والمؤهلات في الشؤون التجارية والمالية والأوراق المالية",
+    "B": "عضوية مجلس إدارة السوق",
+    "C": "عشر سنوات على الأقل عضوًا في مجلس إدارة شركة مدرجة",
+    "D": "مؤهلات طبية أو هندسية"
+   },
+   "explanation": "يجب أن يتمتع أعضاء اللجنة بالخبرة والمؤهلات في الشؤون التجارية والمالية وفي الأوراق المالية."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-01-165",
+  "exam": "CME-1B",
+  "chapter": 1,
+  "topic": "1.3 Dispute Resolution",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 1.3",
+  "answer": "B",
+  "en": {
+   "stem": "An investor has a complaint against a Capital Market Institution. Where must the complaint first be filed?",
+   "options": {
+    "A": "With the Appeal Committee for Securities Disputes",
+    "B": "With the Capital Market Authority",
+    "C": "With the Committee for the Resolution of Securities Disputes",
+    "D": "With the general courts"
+   },
+   "explanation": "Complaints must first be filed with the Authority. Unless the Authority permits otherwise, they can only go to the Committee once 90 days have passed."
+  },
+  "ar": {
+   "stem": "لدى مستثمر شكوى ضد مؤسسة سوق مالية. أين يجب تقديم الشكوى أولًا؟",
+   "options": {
+    "A": "لدى لجنة الاستئناف في منازعات الأوراق المالية",
+    "B": "لدى هيئة السوق المالية",
+    "C": "لدى لجنة الفصل في منازعات الأوراق المالية",
+    "D": "لدى المحاكم العامة"
+   },
+   "explanation": "يجب تقديم الشكوى أولًا إلى الهيئة، ولا يجوز رفعها إلى اللجنة إلا بعد مضي 90 يومًا ما لم تأذن الهيئة بخلاف ذلك."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-01-166",
+  "exam": "CME-1B",
+  "chapter": 1,
+  "topic": "1.3 Dispute Resolution",
+  "difficulty": 3,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 1.3",
+  "answer": "B",
+  "en": {
+   "stem": "An investor filed a complaint with the Authority 40 days ago. The Authority has given them permission to take the matter to the Committee for the Resolution of Securities Disputes now. Can they file?",
+   "options": {
+    "A": "Yes, but only if the claim is under a set amount",
+    "B": "Yes, because the 90-day wait applies unless the Authority permits otherwise",
+    "C": "No, they must always wait the full 90 days",
+    "D": "No, they must first appeal to the Appeal Committee"
+   },
+   "explanation": "A complaint can be filed with the Committee only once 90 days have passed since it was filed with the Authority, unless the Authority permits otherwise. Here the Authority has given permission."
+  },
+  "ar": {
+   "stem": "قدّم مستثمر شكوى إلى الهيئة قبل 40 يومًا، وأذنت له الهيئة برفع الأمر إلى لجنة الفصل في منازعات الأوراق المالية الآن. هل يجوز له رفع الدعوى؟",
+   "options": {
+    "A": "نعم، ولكن فقط إذا كانت المطالبة أقل من مبلغ محدد",
+    "B": "نعم، لأن مدة الانتظار البالغة 90 يومًا تُطبق ما لم تأذن الهيئة بخلاف ذلك",
+    "C": "لا، يجب الانتظار 90 يومًا كاملة في جميع الأحوال",
+    "D": "لا، يجب أولًا التظلم أمام لجنة الاستئناف"
+   },
+   "explanation": "لا تُرفع الشكوى إلى اللجنة إلا بعد مضي 90 يومًا من تقديمها إلى الهيئة، ما لم تأذن الهيئة بخلاف ذلك، وقد أذنت الهيئة في هذه الحالة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-01-167",
+  "exam": "CME-1B",
+  "chapter": 1,
+  "topic": "1.3 Dispute Resolution",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 1.3",
+  "answer": "B",
+  "en": {
+   "stem": "What is the name of the body that hears appeals against decisions of the Committee for the Resolution of Securities Disputes?",
+   "options": {
+    "A": "The Saudi Central Bank's appeals unit",
+    "B": "The Appeal Committee for Securities Disputes",
+    "C": "The Depository Center's review panel",
+    "D": "The Board of the Exchange"
+   },
+   "explanation": "Appeals against the Committee's decisions are heard by the Appeal Committee for Securities Disputes, whose decisions are final."
+  },
+  "ar": {
+   "stem": "ما اسم الجهة التي تنظر في الاستئناف على قرارات لجنة الفصل في منازعات الأوراق المالية؟",
+   "options": {
+    "A": "وحدة التظلمات في البنك المركزي السعودي",
+    "B": "لجنة الاستئناف في منازعات الأوراق المالية",
+    "C": "لجنة المراجعة في مركز الإيداع",
+    "D": "مجلس إدارة السوق"
+   },
+   "explanation": "تنظر لجنة الاستئناف في منازعات الأوراق المالية في التظلم من قرارات لجنة الفصل، وقراراتها نهائية."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-01-168",
+  "exam": "CME-1B",
+  "chapter": 1,
+  "topic": "1.3 Dispute Resolution",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 1.3",
+  "answer": "A",
+  "en": {
+   "stem": "How is each circuit of the Appeal Committee for Securities Disputes made up?",
+   "options": {
+    "A": "Three regular members and one substitute member",
+    "B": "Five regular members and two substitute members",
+    "C": "Two regular members and one substitute member",
+    "D": "One judge and two Authority employees"
+   },
+   "explanation": "The Appeal Committee consists of one or more circuits, each with three regular members and one substitute member, the same make-up as the first-instance Committee."
+  },
+  "ar": {
+   "stem": "كيف تتشكل كل دائرة من دوائر لجنة الاستئناف في منازعات الأوراق المالية؟",
+   "options": {
+    "A": "ثلاثة أعضاء أصليين وعضو احتياطي واحد",
+    "B": "خمسة أعضاء أصليين وعضوان احتياطيان",
+    "C": "عضوان أصليان وعضو احتياطي واحد",
+    "D": "قاضٍ واحد وموظفان من الهيئة"
+   },
+   "explanation": "تتكون لجنة الاستئناف من دائرة أو أكثر، تضم كل منها ثلاثة أعضاء أصليين وعضوًا احتياطيًا، وهو التشكيل نفسه للجنة الفصل."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-01-169",
+  "exam": "CME-1B",
+  "chapter": 1,
+  "topic": "1.3 Dispute Resolution",
+  "difficulty": 3,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 1.3",
+  "answer": "A",
+  "en": {
+   "stem": "Which statement about members of the Appeal Committee for Securities Disputes is correct?",
+   "options": {
+    "A": "They are subject to the same appointment, expertise and independence requirements as members of the first-instance Committee",
+    "B": "They must be current employees of the Exchange",
+    "C": "They are appointed by the Board of the Authority for a single five-year term",
+    "D": "They are not subject to any independence requirement"
+   },
+   "explanation": "Appeal Committee members are subject to the same requirements as Committee members: appointment by Royal Decree for a renewable three-year term, expertise in commercial, financial and securities affairs, and no direct or indirect interest with the parties, including relatives to the fourth degree."
+  },
+  "ar": {
+   "stem": "أيُّ العبارات التالية صحيحة بشأن أعضاء لجنة الاستئناف في منازعات الأوراق المالية؟",
+   "options": {
+    "A": "يخضعون لمتطلبات التعيين والخبرة والاستقلالية نفسها المطبقة على أعضاء لجنة الفصل",
+    "B": "يجب أن يكونوا من موظفي السوق الحاليين",
+    "C": "يعيّنهم مجلس الهيئة لمدة واحدة قدرها خمس سنوات",
+    "D": "لا يخضعون لأي متطلب استقلالية"
+   },
+   "explanation": "يخضع أعضاء لجنة الاستئناف للمتطلبات نفسها المطبقة على أعضاء لجنة الفصل: التعيين بأمر ملكي لمدة ثلاث سنوات قابلة للتجديد، والخبرة في الشؤون التجارية والمالية والأوراق المالية، وألا تكون لهم أو لأقاربهم حتى الدرجة الرابعة مصلحة مباشرة أو غير مباشرة مع أطراف النزاع."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-01-170",
+  "exam": "CME-1B",
+  "chapter": 1,
+  "topic": "1.3 Dispute Resolution",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 1.3",
+  "answer": "B",
+  "en": {
+   "stem": "What is the status of decisions of the Appeal Panel in securities disputes?",
+   "options": {
+    "A": "They can be overturned by the Exchange",
+    "B": "They are final",
+    "C": "They can be appealed to the Authority",
+    "D": "They are advisory only"
+   },
+   "explanation": "The decisions of the Appeal Panel are final and are enforced through the government agency responsible for enforcing judicial judgments."
+  },
+  "ar": {
+   "stem": "ما صفة قرارات لجنة الاستئناف في منازعات الأوراق المالية؟",
+   "options": {
+    "A": "يجوز للسوق إلغاؤها",
+    "B": "نهائية",
+    "C": "قابلة للتظلم أمام الهيئة",
+    "D": "استشارية فقط"
+   },
+   "explanation": "قرارات لجنة الاستئناف نهائية، وتُنفَّذ عن طريق الجهة الحكومية المختصة بتنفيذ الأحكام القضائية."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-01-171",
+  "exam": "CME-1B",
+  "chapter": 1,
+  "topic": "1.3 Dispute Resolution",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 1.3",
+  "answer": "B",
+  "en": {
+   "stem": "Who may appeal a decision of the Committee for the Resolution of Securities Disputes?",
+   "options": {
+    "A": "Only parties that are Capital Market Institutions",
+    "B": "Any party to the dispute",
+    "C": "Only the Authority",
+    "D": "Only the claimant"
+   },
+   "explanation": "Any party may appeal the Committee's decision, within thirty days from the date the decision was notified."
+  },
+  "ar": {
+   "stem": "من يحق له التظلم من قرار لجنة الفصل في منازعات الأوراق المالية؟",
+   "options": {
+    "A": "الأطراف التي هي مؤسسات سوق مالية فقط",
+    "B": "أي طرف في النزاع",
+    "C": "الهيئة فقط",
+    "D": "المدعي فقط"
+   },
+   "explanation": "يحق لأي طرف التظلم من قرار اللجنة خلال ثلاثين يومًا من تاريخ الإبلاغ به."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-01-172",
+  "exam": "CME-1B",
+  "chapter": 1,
+  "topic": "1.3 Dispute Resolution",
+  "difficulty": 3,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 1.3",
+  "answer": "A",
+  "en": {
+   "stem": "An investor filed a complaint with the Authority and, with no special permission, filed the claim with the Committee for the Resolution of Securities Disputes on day 95. By which day, counted from the original complaint, must the Committee start considering the claim?",
+   "options": {
+    "A": "Day 109",
+    "B": "Day 125",
+    "C": "Day 185",
+    "D": "Day 104"
+   },
+   "explanation": "Filing on day 95 is allowed because more than 90 days have passed. The Committee must start considering a claim within 14 days of the date it was filed, so by day 95 + 14 = 109."
+  },
+  "ar": {
+   "stem": "قدّم مستثمر شكوى إلى الهيئة، ثم رفع الدعوى إلى لجنة الفصل في منازعات الأوراق المالية في اليوم 95 دون إذن خاص. بحلول أي يوم، محسوبًا من تاريخ الشكوى الأصلية، يجب أن تبدأ اللجنة النظر في الدعوى؟",
+   "options": {
+    "A": "اليوم 109",
+    "B": "اليوم 125",
+    "C": "اليوم 185",
+    "D": "اليوم 104"
+   },
+   "explanation": "يجوز رفع الدعوى في اليوم 95 لأن مدة 90 يومًا قد انقضت، ويجب أن تبدأ اللجنة النظر في الدعوى خلال 14 يومًا من تاريخ رفعها، أي بحلول اليوم 95 + 14 = 109."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-01-173",
+  "exam": "CME-1B",
+  "chapter": 1,
+  "topic": "1.3 Dispute Resolution",
+  "difficulty": 3,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 1.3",
+  "answer": "A",
+  "en": {
+   "stem": "A party was notified of a decision of the Committee for the Resolution of Securities Disputes on 1 June and lodged an appeal on 15 July. What is the position?",
+   "options": {
+    "A": "The appeal is late, because it must be lodged within thirty days of notification",
+    "B": "The appeal is in time, because the limit runs from the hearing date",
+    "C": "The appeal is late, because appeals must be lodged within seven days",
+    "D": "The appeal is in time, because the limit is ninety days"
+   },
+   "explanation": "Appeals must be raised within thirty days from the date the decision was notified. From 1 June to 15 July is 44 days, so the appeal is out of time."
+  },
+  "ar": {
+   "stem": "أُبلغ طرف بقرار لجنة الفصل في منازعات الأوراق المالية في 1 يونيو، وقدّم تظلمه في 15 يوليو. ما الحكم؟",
+   "options": {
+    "A": "التظلم متأخر، لأنه يجب تقديمه خلال ثلاثين يومًا من الإبلاغ",
+    "B": "التظلم في الموعد، لأن المهلة تُحسب من تاريخ الجلسة",
+    "C": "التظلم متأخر، لأن التظلم يجب أن يُقدَّم خلال سبعة أيام",
+    "D": "التظلم في الموعد، لأن المهلة تسعون يومًا"
+   },
+   "explanation": "يجب تقديم التظلم خلال ثلاثين يومًا من تاريخ الإبلاغ بالقرار، والمدة من 1 يونيو إلى 15 يوليو 44 يومًا، فيكون التظلم خارج المهلة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-01-174",
+  "exam": "CME-1B",
+  "chapter": 1,
+  "topic": "1.3 Dispute Resolution",
+  "difficulty": 3,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 1.3",
+  "answer": "D",
+  "en": {
+   "stem": "Which of the following correctly matches each step with its time period?",
+   "options": {
+    "A": "Wait after complaint to the Authority: 14 days; Committee starts considering claim: 90 days; appeal: 30 days",
+    "B": "Wait after complaint to the Authority: 30 days; Committee starts considering claim: 14 days; appeal: 90 days",
+    "C": "Wait after complaint to the Authority: 90 days; Committee starts considering claim: 30 days; appeal: 14 days",
+    "D": "Wait after complaint to the Authority: 90 days; Committee starts considering claim: 14 days; appeal: 30 days"
+   },
+   "explanation": "A complaint can go to the Committee 90 days after it was filed with the Authority (unless the Authority permits otherwise). The Committee must start considering a claim within 14 days of filing, and an appeal must be raised within 30 days of notification of the decision."
+  },
+  "ar": {
+   "stem": "أيٌّ مما يلي يطابق بشكل صحيح بين كل إجراء ومدته؟",
+   "options": {
+    "A": "الانتظار بعد الشكوى إلى الهيئة: 14 يومًا؛ بدء نظر اللجنة في الدعوى: 90 يومًا؛ التظلم: 30 يومًا",
+    "B": "الانتظار بعد الشكوى إلى الهيئة: 30 يومًا؛ بدء نظر اللجنة في الدعوى: 14 يومًا؛ التظلم: 90 يومًا",
+    "C": "الانتظار بعد الشكوى إلى الهيئة: 90 يومًا؛ بدء نظر اللجنة في الدعوى: 30 يومًا؛ التظلم: 14 يومًا",
+    "D": "الانتظار بعد الشكوى إلى الهيئة: 90 يومًا؛ بدء نظر اللجنة في الدعوى: 14 يومًا؛ التظلم: 30 يومًا"
+   },
+   "explanation": "يجوز رفع الشكوى إلى اللجنة بعد 90 يومًا من تقديمها إلى الهيئة (ما لم تأذن الهيئة بخلاف ذلك)، ويجب أن تبدأ اللجنة النظر في الدعوى خلال 14 يومًا من رفعها، ويُقدَّم التظلم خلال 30 يومًا من الإبلاغ بالقرار."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-01-175",
+  "exam": "CME-1B",
+  "chapter": 1,
+  "topic": "1.3 Dispute Resolution",
+  "difficulty": 3,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 1.3",
+  "answer": "C",
+  "en": {
+   "stem": "Which pairing of action and responsible body is correct?",
+   "options": {
+    "A": "Approving Exchange board candidates: the Minister of Finance; appointing Committee members: the Exchange",
+    "B": "Approving Exchange board candidates: the Saudi Central Bank; appointing Committee members: the Authority",
+    "C": "Approving Exchange board candidates: the Authority; appointing Committee members: Royal Decree",
+    "D": "Approving Exchange board candidates: the Exchange's members; appointing Committee members: the Minister of Finance"
+   },
+   "explanation": "Members of the Exchange's board must be approved by the Authority before their election, and members of the Committee for the Resolution of Securities Disputes are appointed by Royal Decree. The Authority establishes the Committee but does not appoint its members."
+  },
+  "ar": {
+   "stem": "أيُّ مطابقة بين الإجراء والجهة المسؤولة عنه صحيحة؟",
+   "options": {
+    "A": "اعتماد المرشحين لمجلس إدارة السوق: وزير المالية؛ تعيين أعضاء لجنة الفصل: السوق",
+    "B": "اعتماد المرشحين لمجلس إدارة السوق: البنك المركزي السعودي؛ تعيين أعضاء لجنة الفصل: الهيئة",
+    "C": "اعتماد المرشحين لمجلس إدارة السوق: الهيئة؛ تعيين أعضاء لجنة الفصل: أمر ملكي",
+    "D": "اعتماد المرشحين لمجلس إدارة السوق: أعضاء السوق؛ تعيين أعضاء لجنة الفصل: وزير المالية"
+   },
+   "explanation": "يجب أن تعتمد الهيئة أعضاء مجلس إدارة السوق قبل انتخابهم، ويُعيَّن أعضاء لجنة الفصل في منازعات الأوراق المالية بأمر ملكي. فالهيئة تُنشئ اللجنة لكنها لا تعيّن أعضاءها."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-01-176",
+  "exam": "CME-1B",
+  "chapter": 1,
+  "topic": "1.4 The Securities Depository Center",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 1.4",
+  "answer": "D",
+  "en": {
+   "stem": "A bank takes Exchange-listed shares as collateral for a loan. Which body keeps the record of this pledge?",
+   "options": {
+    "A": "The Ministry of Commerce",
+    "B": "The Saudi Central Bank",
+    "C": "The Exchange's board",
+    "D": "The Securities Depository Center"
+   },
+   "explanation": "For all securities traded on the Exchange, the Depository Center keeps records of ownership, settlement, clearing, and pledges or other claims."
+  },
+  "ar": {
+   "stem": "قبل بنك أسهمًا مدرجة في السوق ضمانًا لقرض. أي جهة تحتفظ بسجل هذا الرهن؟",
+   "options": {
+    "A": "وزارة التجارة",
+    "B": "البنك المركزي السعودي",
+    "C": "مجلس إدارة السوق",
+    "D": "مركز إيداع الأوراق المالية"
+   },
+   "explanation": "يحتفظ مركز الإيداع، لجميع الأوراق المالية المتداولة في السوق، بسجلات الملكية والتسوية والمقاصة والرهون أو الحقوق الأخرى."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-01-177",
+  "exam": "CME-1B",
+  "chapter": 1,
+  "topic": "1.4 The Securities Depository Center",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 1.4",
+  "answer": "B",
+  "en": {
+   "stem": "Which set of records does the Depository Center maintain for securities traded on the Exchange?",
+   "options": {
+    "A": "Brokerage commissions, bank deposits and insurance claims",
+    "B": "Ownership, settlement, clearing, and pledges or other claims",
+    "C": "Ownership, investor income, tax payments and employment",
+    "D": "Trading prices, company budgets and auditor fees"
+   },
+   "explanation": "The Depository Center maintains records of ownership, settlement, clearing, and pledges or other claims for all securities traded on the Exchange."
+  },
+  "ar": {
+   "stem": "ما مجموعة السجلات التي يحتفظ بها مركز الإيداع للأوراق المالية المتداولة في السوق؟",
+   "options": {
+    "A": "عمولات الوساطة والودائع المصرفية ومطالبات التأمين",
+    "B": "الملكية والتسوية والمقاصة والرهون أو الحقوق الأخرى",
+    "C": "الملكية ودخل المستثمرين ومدفوعات الضرائب والتوظيف",
+    "D": "أسعار التداول وميزانيات الشركات وأتعاب المراجعين"
+   },
+   "explanation": "يحتفظ مركز الإيداع بسجلات الملكية والتسوية والمقاصة والرهون أو الحقوق الأخرى لجميع الأوراق المالية المتداولة في السوق."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-01-178",
+  "exam": "CME-1B",
+  "chapter": 1,
+  "topic": "1.4 The Securities Depository Center",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 1.4",
+  "answer": "D",
+  "en": {
+   "stem": "What is the legal status of the Depository Center's record of ownership?",
+   "options": {
+    "A": "It is only a guide that brokers' records can override",
+    "B": "It is evidence only if confirmed by the Exchange",
+    "C": "It has no legal effect until a court confirms it",
+    "D": "It is conclusive evidence and proof of ownership"
+   },
+   "explanation": "The Depository Center's record of ownership of securities traded on the Exchange, and of their related rights, is conclusive evidence and proof of ownership."
+  },
+  "ar": {
+   "stem": "ما الحجية النظامية لسجل الملكية لدى مركز الإيداع؟",
+   "options": {
+    "A": "يُعد مرجعًا استرشاديًا فقط يجوز أن تتقدم عليه سجلات الوسطاء",
+    "B": "يُعد دليلًا فقط إذا أكدته السوق",
+    "C": "ليس له أثر نظامي حتى تؤكده محكمة",
+    "D": "يُعد دليلًا قاطعًا وإثباتًا للملكية"
+   },
+   "explanation": "سجل مركز الإيداع لملكية الأوراق المالية المتداولة في السوق والحقوق المرتبطة بها دليل قاطع وإثبات للملكية."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-01-179",
+  "exam": "CME-1B",
+  "chapter": 1,
+  "topic": "1.4 The Securities Depository Center",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 1.4",
+  "answer": "A",
+  "en": {
+   "stem": "How quickly must the Depository Center register changes in the ownership of securities?",
+   "options": {
+    "A": "Promptly and without delay",
+    "B": "Within 30 days",
+    "C": "At the end of each quarter",
+    "D": "Once a year, at the year end"
+   },
+   "explanation": "Any changes in ownership are registered by the Depository Center promptly and without delay."
+  },
+  "ar": {
+   "stem": "ما المدة التي يجب أن يقيد فيها مركز الإيداع التغييرات في ملكية الأوراق المالية؟",
+   "options": {
+    "A": "فورًا ودون تأخير",
+    "B": "خلال 30 يومًا",
+    "C": "في نهاية كل ربع سنة",
+    "D": "مرة واحدة سنويًا في نهاية السنة"
+   },
+   "explanation": "يقيد مركز الإيداع أي تغييرات في الملكية فورًا ودون تأخير."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-01-180",
+  "exam": "CME-1B",
+  "chapter": 1,
+  "topic": "1.4 The Securities Depository Center",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 1.4",
+  "answer": "C",
+  "en": {
+   "stem": "Besides ownership itself, what else does the Depository Center register for securities traded on the Exchange?",
+   "options": {
+    "A": "The holder's bank account balances",
+    "B": "The holder's tax residency",
+    "C": "The rights related to those securities",
+    "D": "The investment objectives of each holder"
+   },
+   "explanation": "The Depository Center is the only entity that registers the ownership of securities traded on the Exchange and their related rights."
+  },
+  "ar": {
+   "stem": "إضافة إلى الملكية نفسها، ماذا يسجل مركز الإيداع أيضًا للأوراق المالية المتداولة في السوق؟",
+   "options": {
+    "A": "أرصدة الحسابات المصرفية للمالك",
+    "B": "الإقامة الضريبية للمالك",
+    "C": "الحقوق المرتبطة بتلك الأوراق المالية",
+    "D": "الأهداف الاستثمارية لكل مالك"
+   },
+   "explanation": "مركز الإيداع هو الجهة الوحيدة التي تسجل ملكية الأوراق المالية المتداولة في السوق والحقوق المرتبطة بها."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-01-181",
+  "exam": "CME-1B",
+  "chapter": 1,
+  "topic": "1.4 The Securities Depository Center",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 1.4",
+  "answer": "B",
+  "en": {
+   "stem": "The Depository Center has doubts about who owns a block of shares that is being transferred. What option does it have?",
+   "options": {
+    "A": "Register the shares in the name of the selling broker",
+    "B": "Register the ownership on a preliminary basis",
+    "C": "Transfer the shares to the Authority until the doubt is resolved",
+    "D": "Cancel the shares"
+   },
+   "explanation": "Where there is doubt surrounding the ownership, or the Center is told that registration will cause damage to third parties, it may register ownership on a preliminary basis and then begin deciding the final registration."
+  },
+  "ar": {
+   "stem": "لدى مركز الإيداع شكوك بشأن ملكية مجموعة من الأسهم يجري نقلها. ما الخيار المتاح له؟",
+   "options": {
+    "A": "قيد الأسهم باسم الوسيط البائع",
+    "B": "قيد الملكية قيدًا مبدئيًا",
+    "C": "نقل الأسهم إلى الهيئة حتى يزول الشك",
+    "D": "إلغاء الأسهم"
+   },
+   "explanation": "إذا ثار شك حول الملكية، أو أُبلغ المركز بأن القيد سيُلحق ضررًا بالغير، جاز له قيد الملكية قيدًا مبدئيًا ثم البدء في البت في القيد النهائي."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-01-182",
+  "exam": "CME-1B",
+  "chapter": 1,
+  "topic": "1.4 The Securities Depository Center",
+  "difficulty": 3,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 1.4",
+  "answer": "A",
+  "en": {
+   "stem": "An investor submits a written request to the manager of the Depository Center to correct an error in the register, and the Center confirms that the request is valid. What happens next?",
+   "options": {
+    "A": "The person shown as owner in the register is notified of the proposed changes for review and comment",
+    "B": "The request is sent to the Committee for the Resolution of Securities Disputes for a ruling",
+    "C": "The register is changed at once with no notice to anyone",
+    "D": "The investor must publish a notice in a newspaper"
+   },
+   "explanation": "Correction requests must be in writing to the manager of the Depository Center or the person appointed to handle them. Once the request is confirmed as valid, the person shown as owner in the register is notified of the proposed changes for review and comment."
+  },
+  "ar": {
+   "stem": "قدّم مستثمر طلبًا كتابيًا إلى مدير مركز الإيداع لتصحيح خطأ في السجل، وتحقق المركز من صحة الطلب. ما الخطوة التالية؟",
+   "options": {
+    "A": "يُبلَّغ الشخص المقيد مالكًا في السجل بالتعديلات المقترحة لمراجعتها وإبداء ملاحظاته",
+    "B": "يُحال الطلب إلى لجنة الفصل في منازعات الأوراق المالية للبت فيه",
+    "C": "يُعدَّل السجل فورًا دون إبلاغ أحد",
+    "D": "يجب على المستثمر نشر إعلان في صحيفة"
+   },
+   "explanation": "يجب أن يكون طلب التصحيح كتابيًا موجهًا إلى مدير مركز الإيداع أو الشخص المعيّن لهذا الغرض، وبعد التحقق من صحته يُبلَّغ الشخص المقيد مالكًا في السجل بالتعديلات المقترحة لمراجعتها وإبداء ملاحظاته."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-01-183",
+  "exam": "CME-1B",
+  "chapter": 1,
+  "topic": "1.4 The Securities Depository Center",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 1.4",
+  "answer": "A",
+  "en": {
+   "stem": "In which case is the Depository Center liable for monetary damage suffered by an investor?",
+   "options": {
+    "A": "When the damage results from an error caused by proven negligence or misconduct of its employees",
+    "B": "Only when the error was caused by a broker",
+    "C": "Whenever the price of the investor's shares falls",
+    "D": "Whenever a listed company makes a loss"
+   },
+   "explanation": "The Depository Center is liable for monetary damage suffered by an investor as a result of an error caused by the proven negligence or misconduct of its employees."
+  },
+  "ar": {
+   "stem": "في أي حالة يكون مركز الإيداع مسؤولًا عن الضرر المالي الذي يلحق بمستثمر؟",
+   "options": {
+    "A": "إذا نتج الضرر عن خطأ سببه إهمال أو سوء سلوك ثابت من موظفيه",
+    "B": "فقط إذا كان الخطأ بسبب وسيط",
+    "C": "كلما انخفض سعر أسهم المستثمر",
+    "D": "كلما تكبدت شركة مدرجة خسارة"
+   },
+   "explanation": "يتحمل مركز الإيداع المسؤولية عن الضرر المالي الذي يلحق بالمستثمر نتيجة خطأ سببه إهمال أو سوء سلوك ثابت من موظفيه."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-01-184",
+  "exam": "CME-1B",
+  "chapter": 1,
+  "topic": "1.4 The Securities Depository Center",
+  "difficulty": 3,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 1.4",
+  "answer": "D",
+  "en": {
+   "stem": "An investor suffers a loss because of a registration error caused by the negligence of a Depository Center employee. The investor supplied correct documents but could easily have spotted and stopped the error. What is the effect on compensation?",
+   "options": {
+    "A": "Full compensation is always due, because the investor's documents were correct",
+    "B": "Compensation is doubled because an employee was negligent",
+    "C": "No compensation is ever due for registration errors",
+    "D": "Compensation may be reduced or even eliminated, because the error could have been avoided"
+   },
+   "explanation": "Compensation may be reduced or even eliminated if the claimant contributed to causing the error, or if the error could have been avoided. Either condition is enough."
+  },
+  "ar": {
+   "stem": "تكبّد مستثمر خسارة بسبب خطأ في القيد نتج عن إهمال موظف في مركز الإيداع. وكان المستثمر قد قدّم مستندات صحيحة لكنه كان بإمكانه بسهولة اكتشاف الخطأ ومنعه. ما أثر ذلك على التعويض؟",
+   "options": {
+    "A": "يستحق التعويض كاملًا دائمًا، لأن مستندات المستثمر كانت صحيحة",
+    "B": "يُضاعَف التعويض لأن أحد الموظفين أهمل",
+    "C": "لا يُستحق أي تعويض عن أخطاء القيد إطلاقًا",
+    "D": "يجوز تخفيض التعويض أو إلغاؤه، لأنه كان من الممكن تجنب الخطأ"
+   },
+   "explanation": "يجوز تخفيض التعويض أو إلغاؤه إذا أسهم المدعي في وقوع الخطأ في القيد، أو إذا كان من الممكن تجنب الخطأ، ويكفي تحقق أيٍّ من الشرطين."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ }
+]

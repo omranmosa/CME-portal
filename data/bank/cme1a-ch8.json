@@ -1,0 +1,3266 @@
+[
+ {
+  "id": "1A-08-001",
+  "exam": "CME-1A",
+  "chapter": 8,
+  "topic": "8.1 Need for regulation",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 8.1.1",
+  "answer": "D",
+  "en": {
+   "stem": "What is self-regulation in financial markets?",
+   "options": {
+    "A": "A government regulator sets rules laid down by law",
+    "B": "Each investor decides their own rules",
+    "C": "International bodies set binding laws for all countries",
+    "D": "Market participants, such as a stock exchange, set and police rules for their own members"
+   },
+   "explanation": "Under self-regulation, a body such as a stock exchange sets rules for its members and polices them, alongside its main function of running a market."
+  },
+  "ar": {
+   "stem": "ما التنظيم الذاتي في الأسواق المالية؟",
+   "options": {
+    "A": "أن تضع جهة حكومية قواعد ينص عليها القانون",
+    "B": "أن يضع كل مستثمر قواعده بنفسه",
+    "C": "أن تضع الهيئات الدولية قوانين ملزمة لكل الدول",
+    "D": "أن يضع المشاركون في السوق، كالبورصة، قواعد لأعضائهم ويراقبون تطبيقها"
+   },
+   "explanation": "في التنظيم الذاتي تضع جهة مثل البورصة قواعد لأعضائها وتراقب تطبيقها، إلى جانب وظيفتها الرئيسية في إدارة السوق."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-08-002",
+  "exam": "CME-1A",
+  "chapter": 8,
+  "topic": "8.1 Need for regulation",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 8.1.1",
+  "answer": "B",
+  "en": {
+   "stem": "Why did most countries move from self-regulation to a statutory approach?",
+   "options": {
+    "A": "Stock exchanges stopped trading",
+    "B": "Global markets needed improved common standards and international cooperation",
+    "C": "Self-regulation was banned by IOSCO",
+    "D": "Investors asked for less protection"
+   },
+   "explanation": "As markets globalised, better common standards and international cooperation were needed. Self-regulation became untenable and most countries adopted statutory rules enforced by independent regulators."
+  },
+  "ar": {
+   "stem": "لماذا انتقلت معظم الدول من التنظيم الذاتي إلى النهج القانوني؟",
+   "options": {
+    "A": "لأن البورصات توقفت عن التداول",
+    "B": "لأن الأسواق العالمية احتاجت معايير مشتركة أفضل وتعاونًا دوليًا",
+    "C": "لأن IOSCO حظرت التنظيم الذاتي",
+    "D": "لأن المستثمرين طلبوا حماية أقل"
+   },
+   "explanation": "مع عولمة الأسواق احتيج إلى معايير مشتركة أفضل وتعاون دولي، فأصبح التنظيم الذاتي غير كافٍ وتبنت معظم الدول قواعد قانونية تطبقها جهات رقابية مستقلة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-08-003",
+  "exam": "CME-1A",
+  "chapter": 8,
+  "topic": "8.1 Need for regulation",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 8.1.1",
+  "answer": "A",
+  "en": {
+   "stem": "Under a statutory approach to regulation, what is the status of breaking the rules?",
+   "options": {
+    "A": "It can be a criminal offence, as the rules are laid down by law",
+    "B": "It is only a breach of exchange membership",
+    "C": "It is dealt with only by the firm itself",
+    "D": "It has no consequences"
+   },
+   "explanation": "A statutory approach lays rules down in law, so breaking them can be a criminal offence."
+  },
+  "ar": {
+   "stem": "في النهج القانوني للتنظيم، ما وضع مخالفة القواعد؟",
+   "options": {
+    "A": "قد تكون جريمة جنائية لأن القواعد منصوص عليها في القانون",
+    "B": "مجرد مخالفة لعضوية البورصة",
+    "C": "تعالجها الشركة نفسها فقط",
+    "D": "لا عواقب لها"
+   },
+   "explanation": "يضع النهج القانوني القواعد في القانون، لذا قد تكون مخالفتها جريمة جنائية."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-08-004",
+  "exam": "CME-1A",
+  "chapter": 8,
+  "topic": "8.1 Need for regulation",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 8.1.1",
+  "answer": "B",
+  "en": {
+   "stem": "What does IOSCO do?",
+   "options": {
+    "A": "Sets interest rates for member countries",
+    "B": "Designs objectives and standards used by regulators as international benchmarks for securities markets",
+    "C": "Regulates all stock exchanges directly",
+    "D": "Issues the world's reserve currency"
+   },
+   "explanation": "IOSCO was created to support international cooperation between regulators. Its objectives and standards are used as international benchmarks for securities markets."
+  },
+  "ar": {
+   "stem": "ماذا تفعل المنظمة الدولية لهيئات الأوراق المالية (IOSCO)؟",
+   "options": {
+    "A": "تحدد أسعار الفائدة للدول الأعضاء",
+    "B": "تضع أهدافًا ومعايير تستخدمها الجهات الرقابية كمرجع دولي لأسواق الأوراق المالية",
+    "C": "تنظم كل البورصات مباشرة",
+    "D": "تصدر عملة الاحتياط العالمية"
+   },
+   "explanation": "أُنشئت IOSCO لدعم التعاون الدولي بين الجهات الرقابية، وتُستخدم أهدافها ومعاييرها مرجعًا دوليًا لأسواق الأوراق المالية."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-08-005",
+  "exam": "CME-1A",
+  "chapter": 8,
+  "topic": "8.1 Need for regulation",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 8.1.1",
+  "answer": "D",
+  "en": {
+   "stem": "Which area is probably the best example of regulators worldwide imposing common standards?",
+   "options": {
+    "A": "Fund fees",
+    "B": "Bond coupon rates",
+    "C": "Stock exchange opening hours",
+    "D": "Anti-money laundering"
+   },
+   "explanation": "There is now significant cooperation between regulators, and anti-money laundering rules are probably the best example of common standards being imposed."
+  },
+  "ar": {
+   "stem": "ما المجال الذي يُعد على الأرجح أفضل مثال على فرض الجهات الرقابية عالميًا معايير مشتركة؟",
+   "options": {
+    "A": "رسوم الصناديق",
+    "B": "معدلات كوبونات السندات",
+    "C": "ساعات عمل البورصات",
+    "D": "مكافحة غسل الأموال"
+   },
+   "explanation": "يوجد اليوم تعاون كبير بين الجهات الرقابية، وقواعد مكافحة غسل الأموال هي على الأرجح أفضل مثال على فرض معايير مشتركة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-08-006",
+  "exam": "CME-1A",
+  "chapter": 8,
+  "topic": "8.1 Need for regulation",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 8.1.1",
+  "answer": "C",
+  "en": {
+   "stem": "Why are confidence and trust vital in financial markets?",
+   "options": {
+    "A": "They guarantee profits for investors",
+    "B": "They remove the need for regulation",
+    "C": "Loss of confidence can cause firms to fail and harm the wider economy and employment",
+    "D": "They fix share prices"
+   },
+   "explanation": "Effective markets fuel growth and wealth creation. Loss of confidence can make financial firms fail, damage the economy and reduce employment."
+  },
+  "ar": {
+   "stem": "لماذا تعد الثقة أساسية في الأسواق المالية؟",
+   "options": {
+    "A": "لأنها تضمن أرباح المستثمرين",
+    "B": "لأنها تلغي الحاجة إلى التنظيم",
+    "C": "لأن فقدان الثقة قد يؤدي إلى انهيار الشركات والإضرار بالاقتصاد والتوظيف",
+    "D": "لأنها تثبت أسعار الأسهم"
+   },
+   "explanation": "تدعم الأسواق الفعالة النمو وتكوين الثروة، وفقدان الثقة قد يؤدي إلى انهيار المؤسسات المالية والإضرار بالاقتصاد وتقليل فرص العمل."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-08-007",
+  "exam": "CME-1A",
+  "chapter": 8,
+  "topic": "8.1 Need for regulation",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 8.1.1",
+  "answer": "B",
+  "en": {
+   "stem": "Which of these is a benefit of regulation?",
+   "options": {
+    "A": "Market prices become fixed",
+    "B": "Consumers are better protected and reassured to save and invest",
+    "C": "Firms no longer need capital",
+    "D": "Investors are guaranteed against losses"
+   },
+   "explanation": "Regulation increases confidence, supports economic development, reduces the risk of failures, protects consumers and makes the system a harder target for financial crime."
+  },
+  "ar": {
+   "stem": "أي مما يلي من فوائد التنظيم؟",
+   "options": {
+    "A": "تثبيت أسعار السوق",
+    "B": "حماية أفضل للمستهلكين وطمأنتهم للادخار والاستثمار",
+    "C": "لم تعد الشركات بحاجة إلى رأس مال",
+    "D": "ضمان عدم خسارة المستثمرين"
+   },
+   "explanation": "يزيد التنظيم الثقة ويدعم التنمية الاقتصادية ويقلل خطر الانهيارات ويحمي المستهلكين ويجعل النظام هدفًا أصعب للجرائم المالية."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-08-008",
+  "exam": "CME-1A",
+  "chapter": 8,
+  "topic": "8.1 Authorisation",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 8.1.1",
+  "answer": "D",
+  "en": {
+   "stem": "What is usually the legal position of a firm that provides financial services without authorisation?",
+   "options": {
+    "A": "It is allowed if it is profitable",
+    "B": "It is allowed if it has fewer than 50 clients",
+    "C": "It needs only a stock exchange membership",
+    "D": "It commits an offence"
+   },
+   "explanation": "Financial regulation usually makes it an offence for a firm to provide financial services without being authorised to do so."
+  },
+  "ar": {
+   "stem": "ما الوضع القانوني عادة لشركة تقدم خدمات مالية دون ترخيص؟",
+   "options": {
+    "A": "مسموح لها إذا كانت رابحة",
+    "B": "مسموح لها إذا كان عدد عملائها أقل من 50",
+    "C": "تحتاج عضوية البورصة فقط",
+    "D": "ترتكب مخالفة"
+   },
+   "explanation": "يجعل التنظيم المالي عادة تقديم الخدمات المالية دون ترخيص مخالفة يعاقب عليها."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-08-009",
+  "exam": "CME-1A",
+  "chapter": 8,
+  "topic": "8.1 Authorisation",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 8.1.1",
+  "answer": "D",
+  "en": {
+   "stem": "Before authorising a firm, what does a regulator assess?",
+   "options": {
+    "A": "Only the firm's expected profits",
+    "B": "Only the firm's office location",
+    "C": "Only the number of shareholders",
+    "D": "Whether the firm is fit and proper, including its management, financial strength and staff"
+   },
+   "explanation": "The regulator assesses whether the applicant is fit and proper and meets threshold conditions, looking at its management, financial strength, intended activities and the calibre of staff."
+  },
+  "ar": {
+   "stem": "ماذا تقيّم الجهة الرقابية قبل ترخيص شركة؟",
+   "options": {
+    "A": "أرباح الشركة المتوقعة فقط",
+    "B": "موقع مكتب الشركة فقط",
+    "C": "عدد المساهمين فقط",
+    "D": "هل الشركة لائقة ومناسبة، بما في ذلك إدارتها وقوتها المالية وموظفوها"
+   },
+   "explanation": "تقيّم الجهة الرقابية ما إذا كان المتقدم لائقًا ومناسبًا ويستوفي الشروط الأساسية، فتنظر في إدارته وقوته المالية وأنشطته المقترحة وكفاءة موظفيه."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-08-010",
+  "exam": "CME-1A",
+  "chapter": 8,
+  "topic": "8.1 Authorisation",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 8.1.1",
+  "answer": "A",
+  "en": {
+   "stem": "In some jurisdictions, key roles in a firm that the regulator assesses closely are called:",
+   "options": {
+    "A": "Senior management functions (SMFs)",
+    "B": "Approved custodians",
+    "C": "Authorised participants",
+    "D": "Designated market makers"
+   },
+   "explanation": "The calibre of staff in certain key roles matters especially. Some regulators class these as senior management functions (SMFs) or other key functions."
+  },
+  "ar": {
+   "stem": "في بعض الدول، تسمى الأدوار الرئيسية في الشركة التي تقيّمها الجهة الرقابية بعناية:",
+   "options": {
+    "A": "وظائف الإدارة العليا",
+    "B": "أمناء الحفظ المعتمدون",
+    "C": "المشاركون المعتمدون",
+    "D": "صناع السوق المعينون"
+   },
+   "explanation": "تهم كفاءة الموظفين في أدوار رئيسية معينة بشكل خاص، وتصنفها بعض الجهات الرقابية وظائف إدارة عليا أو وظائف رئيسية أخرى."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-08-011",
+  "exam": "CME-1A",
+  "chapter": 8,
+  "topic": "8.1 Authorisation",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 8.1.1",
+  "answer": "A",
+  "en": {
+   "stem": "By authorising only fit and proper firms, which objectives does a regulator begin to meet?",
+   "options": {
+    "A": "Financial stability, integrity of the financial system and consumer protection",
+    "B": "Higher share prices and lower taxes",
+    "C": "Guaranteed fund returns",
+    "D": "Fixed interest rates"
+   },
+   "explanation": "Letting only fit and proper firms operate supports financial stability, the integrity of the financial system and consumer protection."
+  },
+  "ar": {
+   "stem": "بترخيص الشركات اللائقة والمناسبة فقط، أي أهداف تبدأ الجهة الرقابية في تحقيقها؟",
+   "options": {
+    "A": "الاستقرار المالي ونزاهة النظام المالي وحماية المستهلك",
+    "B": "ارتفاع أسعار الأسهم وانخفاض الضرائب",
+    "C": "ضمان عوائد الصناديق",
+    "D": "تثبيت أسعار الفائدة"
+   },
+   "explanation": "السماح للشركات اللائقة والمناسبة فقط بالعمل يدعم الاستقرار المالي ونزاهة النظام المالي وحماية المستهلك."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-08-012",
+  "exam": "CME-1A",
+  "chapter": 8,
+  "topic": "8.1 Aims of regulators",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 8.1.2",
+  "answer": "B",
+  "en": {
+   "stem": "Through which body do European regulators coordinate and draft detailed pan-European rules?",
+   "options": {
+    "A": "The European Central Bank only",
+    "B": "The European Securities and Markets Authority (ESMA)",
+    "C": "IOSCO",
+    "D": "The FATF"
+   },
+   "explanation": "European regulators cooperate through ESMA to coordinate activities and draft the detailed rules for pan-European regulation."
+  },
+  "ar": {
+   "stem": "عبر أي جهة تنسق الجهات الرقابية الأوروبية وتصوغ القواعد الأوروبية التفصيلية؟",
+   "options": {
+    "A": "البنك المركزي الأوروبي فقط",
+    "B": "الهيئة الأوروبية للأوراق المالية والأسواق (ESMA)",
+    "C": "IOSCO",
+    "D": "مجموعة العمل المالي"
+   },
+   "explanation": "تتعاون الجهات الرقابية الأوروبية عبر ESMA لتنسيق أنشطتها وصياغة القواعد التفصيلية للتنظيم الأوروبي الموحد."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-08-013",
+  "exam": "CME-1A",
+  "chapter": 8,
+  "topic": "8.1 Aims of regulators",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 8.1.2",
+  "answer": "A",
+  "en": {
+   "stem": "How have Middle East regulators generally developed their rules?",
+   "options": {
+    "A": "By taking best practice from countries such as the UK and Australia and adapting it locally",
+    "B": "By adopting no international standards",
+    "C": "By relying only on self-regulation",
+    "D": "By copying US law unchanged"
+   },
+   "explanation": "Middle East regulators have looked to best regulatory practice from countries such as the UK and Australia and adapted it to their local markets."
+  },
+  "ar": {
+   "stem": "كيف طورت الجهات الرقابية في الشرق الأوسط قواعدها عمومًا؟",
+   "options": {
+    "A": "بأخذ أفضل الممارسات من دول مثل بريطانيا وأستراليا وتكييفها محليًا",
+    "B": "بعدم تبني أي معايير دولية",
+    "C": "بالاعتماد على التنظيم الذاتي فقط",
+    "D": "بنسخ القانون الأمريكي دون تغيير"
+   },
+   "explanation": "استفادت الجهات الرقابية في الشرق الأوسط من أفضل الممارسات التنظيمية في دول مثل بريطانيا وأستراليا وكيفتها مع أسواقها المحلية."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-08-014",
+  "exam": "CME-1A",
+  "chapter": 8,
+  "topic": "8.1 Aims of regulators",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 8.1.2",
+  "answer": "A",
+  "en": {
+   "stem": "Which of these is a common aim of financial regulators globally?",
+   "options": {
+    "A": "Reducing systemic risk",
+    "B": "Maximising bank profits",
+    "C": "Guaranteeing every investment",
+    "D": "Setting share prices"
+   },
+   "explanation": "Common aims include fair, efficient and transparent markets, public understanding, investor protection, minimising crime, reducing systemic risk and maintaining financial stability."
+  },
+  "ar": {
+   "stem": "أي مما يلي هدف مشترك للجهات الرقابية المالية عالميًا؟",
+   "options": {
+    "A": "تقليل المخاطر النظامية",
+    "B": "تعظيم أرباح البنوك",
+    "C": "ضمان كل استثمار",
+    "D": "تحديد أسعار الأسهم"
+   },
+   "explanation": "من الأهداف المشتركة أسواق عادلة وكفؤة وشفافة، وتعزيز فهم الجمهور، وحماية المستثمرين، والحد من الجرائم، وتقليل المخاطر النظامية، والحفاظ على الاستقرار المالي."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-08-015",
+  "exam": "CME-1A",
+  "chapter": 8,
+  "topic": "8.1 Aims of regulators",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 8.1.2",
+  "answer": "D",
+  "en": {
+   "stem": "Which newer challenge do regulators' aims now include?",
+   "options": {
+    "A": "Returning to the gold standard",
+    "B": "Abolishing stock exchanges",
+    "C": "Fixing exchange rates",
+    "D": "Addressing the rapid growth of technology, social media and digital finance"
+   },
+   "explanation": "Alongside traditional aims, regulators now also seek to address the rapid expansion of technology, social media networks and digital finance."
+  },
+  "ar": {
+   "stem": "ما التحدي الأحدث الذي أصبحت أهداف الجهات الرقابية تشمله؟",
+   "options": {
+    "A": "العودة إلى معيار الذهب",
+    "B": "إلغاء البورصات",
+    "C": "تثبيت أسعار الصرف",
+    "D": "التعامل مع النمو السريع للتقنية ووسائل التواصل والتمويل الرقمي"
+   },
+   "explanation": "إلى جانب الأهداف التقليدية، تسعى الجهات الرقابية الآن أيضًا للتعامل مع التوسع السريع في التقنية وشبكات التواصل والتمويل الرقمي."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-08-016",
+  "exam": "CME-1A",
+  "chapter": 8,
+  "topic": "8.1 Aims of regulators",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 8.1.2",
+  "answer": "A",
+  "en": {
+   "stem": "Which UK regulator focuses on the safety and soundness of firms and the harm they could cause to financial stability?",
+   "options": {
+    "A": "The Prudential Regulation Authority (PRA)",
+    "B": "The London Stock Exchange",
+    "C": "The Financial Conduct Authority (FCA)",
+    "D": "ESMA"
+   },
+   "explanation": "The PRA promotes the safety and soundness of firms, focusing on the harm they can cause to financial stability. The FCA focuses on consumer protection, market integrity and competition."
+  },
+  "ar": {
+   "stem": "أي جهة رقابية بريطانية تركز على سلامة الشركات ومتانتها والضرر الذي قد تسببه للاستقرار المالي؟",
+   "options": {
+    "A": "هيئة التنظيم الاحترازي (PRA)",
+    "B": "بورصة لندن",
+    "C": "هيئة السلوك المالي (FCA)",
+    "D": "ESMA"
+   },
+   "explanation": "تعزز هيئة التنظيم الاحترازي سلامة الشركات ومتانتها مع التركيز على الضرر الذي قد تسببه للاستقرار المالي، أما هيئة السلوك المالي فتركز على حماية المستهلك ونزاهة السوق والمنافسة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-08-017",
+  "exam": "CME-1A",
+  "chapter": 8,
+  "topic": "8.1 Aims of regulators",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 8.1.2",
+  "answer": "B",
+  "en": {
+   "stem": "Which is an objective of the US Securities and Exchange Commission?",
+   "options": {
+    "A": "Issuing Treasury bills",
+    "B": "Fostering and enforcing compliance with federal securities laws",
+    "C": "Insuring bank deposits",
+    "D": "Setting US interest rates"
+   },
+   "explanation": "SEC objectives include fostering and enforcing compliance with federal securities laws, establishing an effective regulatory environment and giving investors access to the information they need."
+  },
+  "ar": {
+   "stem": "ما أحد أهداف هيئة الأوراق المالية والبورصات الأمريكية؟",
+   "options": {
+    "A": "إصدار أذونات الخزانة",
+    "B": "تعزيز الالتزام بقوانين الأوراق المالية الفيدرالية وإنفاذه",
+    "C": "التأمين على الودائع المصرفية",
+    "D": "تحديد أسعار الفائدة الأمريكية"
+   },
+   "explanation": "تشمل أهداف الهيئة الأمريكية تعزيز الالتزام بقوانين الأوراق المالية الفيدرالية وإنفاذه، وإيجاد بيئة تنظيمية فعالة، وإتاحة المعلومات التي يحتاجها المستثمرون."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-08-018",
+  "exam": "CME-1A",
+  "chapter": 8,
+  "topic": "8.2 Money laundering",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 8.2.1",
+  "answer": "A",
+  "en": {
+   "stem": "What is money laundering?",
+   "options": {
+    "A": "Turning criminally derived 'dirty' money into money that appears legitimate",
+    "B": "Moving savings to a higher-rate account",
+    "C": "Paying tax on investment income",
+    "D": "Exchanging old banknotes for new ones"
+   },
+   "explanation": "Money laundering turns money, including cryptocurrency, derived from crime into money that appears legitimately acquired, so it can be more easily invested and spent."
+  },
+  "ar": {
+   "stem": "ما غسل الأموال؟",
+   "options": {
+    "A": "تحويل الأموال 'القذرة' المتحصلة من الجريمة إلى أموال تبدو مشروعة",
+    "B": "نقل المدخرات إلى حساب بعائد أعلى",
+    "C": "دفع الضريبة على دخل الاستثمار",
+    "D": "استبدال الأوراق النقدية القديمة بأخرى جديدة"
+   },
+   "explanation": "غسل الأموال هو تحويل الأموال، بما فيها العملات المشفرة، المتحصلة من الجريمة إلى أموال تبدو مكتسبة بشكل مشروع ليسهل استثمارها وإنفاقها."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-08-019",
+  "exam": "CME-1A",
+  "chapter": 8,
+  "topic": "8.2 Money laundering",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 8.2.1",
+  "answer": "A",
+  "en": {
+   "stem": "What proportion of global GDP does the UNODC estimate is laundered each year?",
+   "options": {
+    "A": "2–5%",
+    "B": "0.1–0.5%",
+    "C": "10–15%",
+    "D": "20–25%"
+   },
+   "explanation": "The United Nations Office on Drugs and Crime estimates that 2–5% of global GDP is laundered each year."
+  },
+  "ar": {
+   "stem": "ما النسبة من الناتج المحلي العالمي التي يقدر مكتب الأمم المتحدة أنها تُغسل سنويًا؟",
+   "options": {
+    "A": "2–5%",
+    "B": "0.1–0.5%",
+    "C": "10–15%",
+    "D": "20–25%"
+   },
+   "explanation": "يقدر مكتب الأمم المتحدة المعني بالمخدرات والجريمة أن 2–5% من الناتج المحلي العالمي يُغسل كل عام."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-08-020",
+  "exam": "CME-1A",
+  "chapter": 8,
+  "topic": "8.2 Money laundering",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 8.2.1",
+  "answer": "D",
+  "en": {
+   "stem": "Which of these is a form of money laundering?",
+   "options": {
+    "A": "Investing a salary in a fund",
+    "B": "Borrowing to buy a house",
+    "C": "Paying a broker's commission",
+    "D": "Handling the proceeds of tax evasion"
+   },
+   "explanation": "Money laundering includes handling the proceeds of crimes such as theft, fraud and tax evasion, handling stolen goods, and criminals investing their proceeds in financial products."
+  },
+  "ar": {
+   "stem": "أي مما يلي من صور غسل الأموال؟",
+   "options": {
+    "A": "استثمار الراتب في صندوق",
+    "B": "الاقتراض لشراء منزل",
+    "C": "دفع عمولة الوسيط",
+    "D": "التعامل في عائدات التهرب الضريبي"
+   },
+   "explanation": "يشمل غسل الأموال التعامل في عائدات جرائم مثل السرقة والاحتيال والتهرب الضريبي، والتعامل في البضائع المسروقة، واستثمار المجرمين عائداتهم في المنتجات المالية."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-08-021",
+  "exam": "CME-1A",
+  "chapter": 8,
+  "topic": "8.2 Money laundering",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 8.2.1",
+  "answer": "C",
+  "en": {
+   "stem": "What has the Financial Action Task Force (FATF) issued?",
+   "options": {
+    "A": "Binding tax rates for member countries",
+    "B": "A list of approved fund managers",
+    "C": "Recommendations setting minimum AML standards, plus special recommendations on terrorist financing",
+    "D": "Credit ratings for countries"
+   },
+   "explanation": "The FATF issues recommendations setting minimum standards so that AML efforts are consistent internationally, and special recommendations on terrorist financing."
+  },
+  "ar": {
+   "stem": "ماذا أصدرت مجموعة العمل المالي (FATF)؟",
+   "options": {
+    "A": "أسعار ضريبية ملزمة للدول الأعضاء",
+    "B": "قائمة بمديري الصناديق المعتمدين",
+    "C": "توصيات تضع حدًا أدنى لمعايير مكافحة غسل الأموال، وتوصيات خاصة بتمويل الإرهاب",
+    "D": "تصنيفات ائتمانية للدول"
+   },
+   "explanation": "تصدر مجموعة العمل المالي توصيات تضع حدًا أدنى للمعايير لتتسق جهود مكافحة غسل الأموال دوليًا، وتوصيات خاصة بتمويل الإرهاب."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-08-022",
+  "exam": "CME-1A",
+  "chapter": 8,
+  "topic": "8.2 Money laundering",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 8.2.1",
+  "answer": "A",
+  "en": {
+   "stem": "Which group of banks issues guidance on private banking and correspondent banking to fight money laundering?",
+   "options": {
+    "A": "The Wolfsberg Group",
+    "B": "The Basel Group",
+    "C": "IOSCO",
+    "D": "ESMA"
+   },
+   "explanation": "The private-sector Wolfsberg Group of banks issues guidance on private banking, correspondent banking and other activities."
+  },
+  "ar": {
+   "stem": "أي مجموعة بنوك تصدر إرشادات حول الخدمات المصرفية الخاصة والمراسلة لمكافحة غسل الأموال؟",
+   "options": {
+    "A": "مجموعة وولفسبيرغ",
+    "B": "مجموعة بازل",
+    "C": "IOSCO",
+    "D": "ESMA"
+   },
+   "explanation": "تصدر مجموعة وولفسبيرغ من بنوك القطاع الخاص إرشادات حول الخدمات المصرفية الخاصة والمراسلة وأنشطة أخرى."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-08-023",
+  "exam": "CME-1A",
+  "chapter": 8,
+  "topic": "8.2 Money laundering",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 8.2.1",
+  "answer": "B",
+  "en": {
+   "stem": "How do UN sanctions help fight money laundering?",
+   "options": {
+    "A": "By freezing all cross-border payments",
+    "B": "By denying certain individuals and organisations access to the financial sector",
+    "C": "By licensing banks worldwide",
+    "D": "By setting minimum deposit rates"
+   },
+   "explanation": "UN sanctions deny access to the financial services sector to individuals and organisations from certain countries."
+  },
+  "ar": {
+   "stem": "كيف تساعد عقوبات الأمم المتحدة في مكافحة غسل الأموال؟",
+   "options": {
+    "A": "بتجميد كل المدفوعات العابرة للحدود",
+    "B": "بحرمان أفراد ومنظمات معينة من الوصول إلى القطاع المالي",
+    "C": "بترخيص البنوك عالميًا",
+    "D": "بتحديد حد أدنى لأسعار الودائع"
+   },
+   "explanation": "تحرم عقوبات الأمم المتحدة أفرادًا ومنظمات من دول معينة من الوصول إلى قطاع الخدمات المالية."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-08-024",
+  "exam": "CME-1A",
+  "chapter": 8,
+  "topic": "8.2 Money laundering",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 8.2.1",
+  "answer": "B",
+  "en": {
+   "stem": "What is the first stage of money laundering?",
+   "options": {
+    "A": "Extraction",
+    "B": "Placement",
+    "C": "Integration",
+    "D": "Layering"
+   },
+   "explanation": "The three stages are placement, layering and integration. Placement usually involves putting criminal cash into a bank or other financial institution."
+  },
+  "ar": {
+   "stem": "ما المرحلة الأولى لغسل الأموال؟",
+   "options": {
+    "A": "الاستخراج",
+    "B": "الإيداع",
+    "C": "الدمج",
+    "D": "التمويه"
+   },
+   "explanation": "المراحل الثلاث هي الإيداع والتمويه والدمج، والإيداع يعني عادة إدخال النقد الإجرامي إلى بنك أو مؤسسة مالية أخرى."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-08-025",
+  "exam": "CME-1A",
+  "chapter": 8,
+  "topic": "8.2 Money laundering",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 8.2.1",
+  "answer": "B",
+  "en": {
+   "stem": "A criminal moves funds through several currency trades and share deals to hide their origin. Which stage is this?",
+   "options": {
+    "A": "Integration",
+    "B": "Layering",
+    "C": "Detection",
+    "D": "Placement"
+   },
+   "explanation": "Layering moves money around, for example through foreign currency, shares or bonds, to make it hard to link the placed funds to their ultimate beneficiary."
+  },
+  "ar": {
+   "stem": "ينقل مجرم أموالًا عبر عدة صفقات عملات وأسهم لإخفاء مصدرها. ما هذه المرحلة؟",
+   "options": {
+    "A": "الدمج",
+    "B": "التمويه",
+    "C": "الكشف",
+    "D": "الإيداع"
+   },
+   "explanation": "التمويه هو تحريك الأموال، مثلًا عبر العملات الأجنبية أو الأسهم أو السندات، ليصعب ربط الأموال المودعة بالمستفيد النهائي."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-08-026",
+  "exam": "CME-1A",
+  "chapter": 8,
+  "topic": "8.2 Money laundering",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 8.2.1",
+  "answer": "C",
+  "en": {
+   "stem": "At which stage of money laundering does the beneficiary appear to hold legitimate funds?",
+   "options": {
+    "A": "Layering",
+    "B": "Reporting",
+    "C": "Integration",
+    "D": "Placement"
+   },
+   "explanation": "Integration is the final stage: the layering has worked, and the money re-enters the financial system as if it were legitimate."
+  },
+  "ar": {
+   "stem": "في أي مرحلة من غسل الأموال يبدو المستفيد وكأنه يملك أموالًا مشروعة؟",
+   "options": {
+    "A": "التمويه",
+    "B": "الإبلاغ",
+    "C": "الدمج",
+    "D": "الإيداع"
+   },
+   "explanation": "الدمج هو المرحلة الأخيرة: نجح التمويه وتعود الأموال إلى النظام المالي وكأنها مشروعة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-08-027",
+  "exam": "CME-1A",
+  "chapter": 8,
+  "topic": "8.2 Money laundering",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 8.2.1",
+  "answer": "C",
+  "en": {
+   "stem": "At which stages are AML provisions mainly aimed at identifying and reporting suspicions?",
+   "options": {
+    "A": "Layering and integration",
+    "B": "Integration only",
+    "C": "Placement and layering",
+    "D": "Only after integration"
+   },
+   "explanation": "AML provisions aim to identify suspicious activity, including through knowing customers, and to report suspicions at the placement and layering stages. Firms must also keep records for an audit trail."
+  },
+  "ar": {
+   "stem": "في أي مراحل تهدف أحكام مكافحة غسل الأموال أساسًا إلى كشف الشبهات والإبلاغ عنها؟",
+   "options": {
+    "A": "التمويه والدمج",
+    "B": "الدمج فقط",
+    "C": "الإيداع والتمويه",
+    "D": "بعد الدمج فقط"
+   },
+   "explanation": "تهدف أحكام مكافحة غسل الأموال إلى كشف النشاط المشبوه، بما في ذلك عبر معرفة العملاء، والإبلاغ عن الشبهات في مرحلتي الإيداع والتمويه، كما يجب على الشركات حفظ السجلات لتتبع العمليات."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-08-028",
+  "exam": "CME-1A",
+  "chapter": 8,
+  "topic": "8.2 Money laundering",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 8.2.1",
+  "answer": "D",
+  "en": {
+   "stem": "Why must firms keep adequate records under AML rules?",
+   "options": {
+    "A": "To calculate staff bonuses",
+    "B": "To set client fees",
+    "C": "To report profits to shareholders",
+    "D": "So an audit trail can be established if needed"
+   },
+   "explanation": "Firms must keep adequate records so that an audit trail can be established if the need arises."
+  },
+  "ar": {
+   "stem": "لماذا يجب على الشركات حفظ سجلات كافية بموجب قواعد مكافحة غسل الأموال؟",
+   "options": {
+    "A": "لحساب مكافآت الموظفين",
+    "B": "لتحديد رسوم العملاء",
+    "C": "للإبلاغ عن الأرباح للمساهمين",
+    "D": "ليمكن تتبع العمليات عند الحاجة"
+   },
+   "explanation": "يجب على الشركات حفظ سجلات كافية ليمكن تتبع العمليات إذا دعت الحاجة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-08-029",
+  "exam": "CME-1A",
+  "chapter": 8,
+  "topic": "8.2 Terrorist financing",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 8.2.2",
+  "answer": "D",
+  "en": {
+   "stem": "Why can terrorist financing be harder to detect than other money laundering?",
+   "options": {
+    "A": "It is always in cash",
+    "B": "It never passes through banks",
+    "C": "It always involves very large sums",
+    "D": "Often only small sums are needed, and legitimate funds may be used"
+   },
+   "explanation": "Terrorist acts often need only small sums, which are harder to identify. And if legitimate funds are used, it is hard to tell when they become terrorist funds."
+  },
+  "ar": {
+   "stem": "لماذا قد يكون كشف تمويل الإرهاب أصعب من غسل الأموال الآخر؟",
+   "options": {
+    "A": "لأنه يكون دائمًا نقدًا",
+    "B": "لأنه لا يمر عبر البنوك أبدًا",
+    "C": "لأنه يتضمن دائمًا مبالغ ضخمة جدًا",
+    "D": "لأنه غالبًا يحتاج مبالغ صغيرة، وقد تُستخدم أموال مشروعة"
+   },
+   "explanation": "غالبًا لا تحتاج الأعمال الإرهابية إلا مبالغ صغيرة يصعب كشفها، وإذا استُخدمت أموال مشروعة يصعب تحديد متى تصبح أموالًا إرهابية."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-08-030",
+  "exam": "CME-1A",
+  "chapter": 8,
+  "topic": "8.2 Terrorist financing",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 8.2.2",
+  "answer": "B",
+  "en": {
+   "stem": "Why is there overlap between AML rules and rules against terrorist financing?",
+   "options": {
+    "A": "Terrorist financing always uses criminal proceeds",
+    "B": "Terrorist groups may have links to other crime and use similar techniques to move funds",
+    "C": "They are regulated by the same stock exchange",
+    "D": "There is no overlap"
+   },
+   "explanation": "Terrorist groups can have links with other criminal activity and may need significant funds moved between jurisdictions using modern techniques, which resembles money laundering."
+  },
+  "ar": {
+   "stem": "لماذا يوجد تداخل بين قواعد مكافحة غسل الأموال وقواعد مكافحة تمويل الإرهاب؟",
+   "options": {
+    "A": "لأن تمويل الإرهاب يستخدم دائمًا عائدات إجرامية",
+    "B": "لأن الجماعات الإرهابية قد ترتبط بجرائم أخرى وتستخدم تقنيات مشابهة لنقل الأموال",
+    "C": "لأن البورصة نفسها تنظمهما",
+    "D": "لا يوجد تداخل"
+   },
+   "explanation": "قد ترتبط الجماعات الإرهابية بأنشطة إجرامية أخرى وقد تحتاج أموالًا كبيرة تُنقل بين الدول بتقنيات حديثة، وهو ما يشبه غسل الأموال."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-08-031",
+  "exam": "CME-1A",
+  "chapter": 8,
+  "topic": "8.2 Fraud and cybercrime",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 8.2.2",
+  "answer": "C",
+  "en": {
+   "stem": "What is identity theft (impersonation fraud)?",
+   "options": {
+    "A": "Using your own documents to open an account",
+    "B": "Forgetting your password",
+    "C": "Misappropriating another person's identity details without their knowledge to obtain goods or services in their name",
+    "D": "Sharing your account with a family member"
+   },
+   "explanation": "Identity theft is misappropriating someone's identity, such as name, date of birth or address, without their knowledge or consent, then using it to obtain goods and services in their name."
+  },
+  "ar": {
+   "stem": "ما سرقة الهوية (الاحتيال بانتحال الشخصية)؟",
+   "options": {
+    "A": "استخدام وثائقك لفتح حساب",
+    "B": "نسيان كلمة المرور",
+    "C": "الاستيلاء على بيانات هوية شخص آخر دون علمه للحصول على سلع أو خدمات باسمه",
+    "D": "مشاركة حسابك مع أحد أفراد الأسرة"
+   },
+   "explanation": "سرقة الهوية هي الاستيلاء على هوية شخص، كاسمه وتاريخ ميلاده وعنوانه، دون علمه أو موافقته، ثم استخدامها للحصول على سلع وخدمات باسمه."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-08-032",
+  "exam": "CME-1A",
+  "chapter": 8,
+  "topic": "8.2 Fraud and cybercrime",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 8.2.2",
+  "answer": "B",
+  "en": {
+   "stem": "What are 'breeder' documents?",
+   "options": {
+    "A": "Documents that prove a client's source of wealth",
+    "B": "Documents that let the holder obtain other documents and build a false history",
+    "C": "Share certificates",
+    "D": "Contract notes from a broker"
+   },
+   "explanation": "Breeder documents allow those who have them to obtain other documentation and build up a profile that can satisfy basic customer due diligence checks."
+  },
+  "ar": {
+   "stem": "ما الوثائق 'المولّدة'؟",
+   "options": {
+    "A": "وثائق تثبت مصدر ثروة العميل",
+    "B": "وثائق تتيح لحاملها الحصول على وثائق أخرى وبناء سجل مزيف",
+    "C": "شهادات أسهم",
+    "D": "إشعارات تنفيذ من الوسيط"
+   },
+   "explanation": "الوثائق المولّدة تتيح لمن يملكها الحصول على وثائق أخرى وبناء ملف يجتاز إجراءات العناية الواجبة الأساسية."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-08-033",
+  "exam": "CME-1A",
+  "chapter": 8,
+  "topic": "8.2 Fraud and cybercrime",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 8.2.2",
+  "answer": "A",
+  "en": {
+   "stem": "Criminals accept payment for goods and never deliver them. This is:",
+   "options": {
+    "A": "Non-delivery fraud",
+    "B": "Telecom fraud",
+    "C": "Phishing",
+    "D": "A romance scam"
+   },
+   "explanation": "Non-delivery fraud is when criminals take payment for goods and never deliver them."
+  },
+  "ar": {
+   "stem": "يقبل مجرمون ثمن بضائع ولا يسلمونها أبدًا. هذا:",
+   "options": {
+    "A": "احتيال عدم التسليم",
+    "B": "الاحتيال الهاتفي",
+    "C": "التصيد الاحتيالي",
+    "D": "احتيال العلاقات العاطفية"
+   },
+   "explanation": "احتيال عدم التسليم هو أن يقبض المجرمون ثمن البضائع ولا يسلمونها."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-08-034",
+  "exam": "CME-1A",
+  "chapter": 8,
+  "topic": "8.2 Fraud and cybercrime",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 8.2.2",
+  "answer": "C",
+  "en": {
+   "stem": "A caller pretends to be a relative in trouble and persuades the victim to send money. This is:",
+   "options": {
+    "A": "Insider dealing",
+    "B": "A DDoS attack",
+    "C": "Telecom fraud",
+    "D": "Non-delivery fraud"
+   },
+   "explanation": "Telecom fraud uses telephone deception, often pretending to be a friend, relative or person in authority, to trick victims into parting with money."
+  },
+  "ar": {
+   "stem": "متصل يدّعي أنه قريب في ورطة ويقنع الضحية بإرسال المال. هذا:",
+   "options": {
+    "A": "التداول بناءً على معلومات داخلية",
+    "B": "هجوم حجب الخدمة",
+    "C": "الاحتيال الهاتفي",
+    "D": "احتيال عدم التسليم"
+   },
+   "explanation": "الاحتيال الهاتفي يستخدم الخداع عبر الهاتف، غالبًا بانتحال صفة صديق أو قريب أو صاحب سلطة، لخداع الضحايا لدفع المال."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-08-035",
+  "exam": "CME-1A",
+  "chapter": 8,
+  "topic": "8.2 Fraud and cybercrime",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 8.2.2",
+  "answer": "A",
+  "en": {
+   "stem": "What is the difference between advanced cybercrime and cyber-enabled crime?",
+   "options": {
+    "A": "Advanced cybercrime attacks hardware and software, cyber-enabled crime is traditional crime using the internet",
+    "B": "There is no difference",
+    "C": "Advanced cybercrime is legal, cyber-enabled crime is not",
+    "D": "Cyber-enabled crime only affects governments"
+   },
+   "explanation": "Advanced (high-tech) cybercrime is sophisticated attacks on computer hardware and software. Cyber-enabled crime is traditional crime, such as financial crime, that has taken a new turn through the internet."
+  },
+  "ar": {
+   "stem": "ما الفرق بين الجرائم الإلكترونية المتقدمة والجرائم المُمكّنة إلكترونيًا؟",
+   "options": {
+    "A": "المتقدمة تهاجم الأجهزة والبرمجيات، والمُمكّنة جرائم تقليدية تستخدم الإنترنت",
+    "B": "لا فرق بينهما",
+    "C": "المتقدمة قانونية والمُمكّنة غير قانونية",
+    "D": "المُمكّنة تؤثر على الحكومات فقط"
+   },
+   "explanation": "الجرائم الإلكترونية المتقدمة هجمات متطورة على أجهزة الحاسوب وبرمجياته، أما المُمكّنة فهي جرائم تقليدية، كالجرائم المالية، اتخذت شكلًا جديدًا عبر الإنترنت."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-08-036",
+  "exam": "CME-1A",
+  "chapter": 8,
+  "topic": "8.2 Fraud and cybercrime",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 8.2.2",
+  "answer": "B",
+  "en": {
+   "stem": "Emails or websites designed to trick people into revealing sensitive information are called:",
+   "options": {
+    "A": "Ransomware",
+    "B": "Phishing",
+    "C": "Encryption",
+    "D": "A DDoS attack"
+   },
+   "explanation": "Phishing is the deceptive use of emails, messages or websites to trick individuals into disclosing sensitive information."
+  },
+  "ar": {
+   "stem": "تسمى الرسائل أو المواقع المصممة لخداع الناس لكشف معلومات حساسة:",
+   "options": {
+    "A": "برامج الفدية",
+    "B": "التصيد الاحتيالي",
+    "C": "التشفير",
+    "D": "هجوم حجب الخدمة"
+   },
+   "explanation": "التصيد الاحتيالي هو الاستخدام المخادع للرسائل أو المواقع لخداع الأفراد لكشف معلومات حساسة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-08-037",
+  "exam": "CME-1A",
+  "chapter": 8,
+  "topic": "8.2 Fraud and cybercrime",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 8.2.2",
+  "answer": "C",
+  "en": {
+   "stem": "What does a Distributed Denial of Service (DDoS) attack do?",
+   "options": {
+    "A": "Steals passwords through fake emails",
+    "B": "Copies trade secrets for a competitor",
+    "C": "Overloads a target with traffic so networks or websites become unavailable",
+    "D": "Encrypts files and demands a ransom"
+   },
+   "explanation": "A DDoS attack floods a target with traffic, making networks or websites temporarily or permanently unavailable."
+  },
+  "ar": {
+   "stem": "ماذا يفعل هجوم حجب الخدمة الموزع؟",
+   "options": {
+    "A": "يسرق كلمات المرور عبر رسائل مزيفة",
+    "B": "ينسخ الأسرار التجارية لمنافس",
+    "C": "يغرق الهدف بحركة بيانات فتصبح الشبكات أو المواقع غير متاحة",
+    "D": "يشفر الملفات ويطلب فدية"
+   },
+   "explanation": "يغرق هجوم حجب الخدمة الموزع الهدف بحركة بيانات، فتصبح الشبكات أو المواقع غير متاحة مؤقتًا أو دائمًا."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-08-038",
+  "exam": "CME-1A",
+  "chapter": 8,
+  "topic": "8.2 Fraud and cybercrime",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 8.2.2",
+  "answer": "D",
+  "en": {
+   "stem": "What is cybersecurity?",
+   "options": {
+    "A": "A regulator for internet companies",
+    "B": "Insurance against online losses",
+    "C": "A type of cryptocurrency",
+    "D": "A proactive approach to safeguarding digital systems, networks and data from cyber threats"
+   },
+   "explanation": "Cybersecurity is a proactive approach using measures such as firewalls, endpoint security, access controls, encryption and staff awareness training to protect systems and data."
+  },
+  "ar": {
+   "stem": "ما الأمن السيبراني؟",
+   "options": {
+    "A": "جهة تنظيمية لشركات الإنترنت",
+    "B": "تأمين ضد الخسائر عبر الإنترنت",
+    "C": "نوع من العملات المشفرة",
+    "D": "نهج استباقي لحماية الأنظمة الرقمية والشبكات والبيانات من التهديدات الإلكترونية"
+   },
+   "explanation": "الأمن السيبراني نهج استباقي يستخدم وسائل مثل الجدران النارية وأمن الأجهزة وضوابط الوصول والتشفير وتدريب الموظفين لحماية الأنظمة والبيانات."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-08-039",
+  "exam": "CME-1A",
+  "chapter": 8,
+  "topic": "8.2 Fraud and cybercrime",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 8.2.2",
+  "answer": "B",
+  "en": {
+   "stem": "Which cybersecurity measure specifically reduces the risk of staff falling for social engineering?",
+   "options": {
+    "A": "Encryption at rest",
+    "B": "Security awareness training",
+    "C": "Intrusion detection systems",
+    "D": "Firewalls"
+   },
+   "explanation": "Security awareness training educates people within organisations about best practices, reducing the risk of falling victim to social engineering and other threats."
+  },
+  "ar": {
+   "stem": "أي إجراء أمن سيبراني يقلل تحديدًا خطر وقوع الموظفين ضحية للهندسة الاجتماعية؟",
+   "options": {
+    "A": "تشفير البيانات المخزنة",
+    "B": "التدريب على التوعية الأمنية",
+    "C": "أنظمة كشف التسلل",
+    "D": "الجدران النارية"
+   },
+   "explanation": "يثقف التدريب على التوعية الأمنية العاملين في المؤسسات بأفضل الممارسات، فيقلل خطر وقوعهم ضحية للهندسة الاجتماعية وغيرها من التهديدات."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-08-040",
+  "exam": "CME-1A",
+  "chapter": 8,
+  "topic": "8.3 Insider dealing",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 8.3.1",
+  "answer": "A",
+  "en": {
+   "stem": "Which is a required feature of inside information?",
+   "options": {
+    "A": "It has not been made public",
+    "B": "It concerns the economy generally",
+    "C": "It is vague and general",
+    "D": "It has already been published"
+   },
+   "explanation": "Inside information relates to particular securities or issuers, is specific or precise, has not been made public, and would be likely to have a significant effect on the price if it were."
+  },
+  "ar": {
+   "stem": "ما الخاصية المطلوبة في المعلومات الداخلية؟",
+   "options": {
+    "A": "لم تُعلن للجمهور",
+    "B": "تتعلق بالاقتصاد بشكل عام",
+    "C": "غامضة وعامة",
+    "D": "نُشرت بالفعل"
+   },
+   "explanation": "المعلومات الداخلية تتعلق بأوراق أو مصدرين محددين، وتكون محددة أو دقيقة، ولم تُعلن، ومن المرجح أن تؤثر بشكل كبير في السعر لو أُعلنت."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-08-041",
+  "exam": "CME-1A",
+  "chapter": 8,
+  "topic": "8.3 Insider dealing",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 8.3.1",
+  "answer": "C",
+  "en": {
+   "stem": "An analyst reaches a conclusion about a company by careful study of its published accounts. Is that inside information?",
+   "options": {
+    "A": "Yes, because the analyst is a professional",
+    "B": "Yes, because it is price-sensitive",
+    "C": "No, information obtained by diligence or expertise from public sources is treated as public",
+    "D": "Only if the analyst trades on it"
+   },
+   "explanation": "Information can be treated as public even if it can only be acquired by exercising diligence or expertise, such as careful analysis of published accounts."
+  },
+  "ar": {
+   "stem": "توصل محلل إلى استنتاج عن شركة بدراسة دقيقة لقوائمها المنشورة. هل هذه معلومات داخلية؟",
+   "options": {
+    "A": "نعم لأن المحلل محترف",
+    "B": "نعم لأنها مؤثرة في السعر",
+    "C": "لا، فالمعلومات المكتسبة بالاجتهاد أو الخبرة من مصادر عامة تُعامل كمعلومات عامة",
+    "D": "فقط إذا تداول المحلل بناءً عليها"
+   },
+   "explanation": "تُعامل المعلومات كعامة حتى لو لم يمكن الحصول عليها إلا بالاجتهاد أو الخبرة، مثل التحليل الدقيق للقوائم المنشورة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-08-042",
+  "exam": "CME-1A",
+  "chapter": 8,
+  "topic": "8.3 Insider dealing",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 8.3.1",
+  "answer": "D",
+  "en": {
+   "stem": "A company's auditor learns of unpublished results during the audit. In insider dealing terms, the auditor is:",
+   "options": {
+    "A": "Not an insider, as they are not a director",
+    "B": "Not an insider, as auditors are exempt",
+    "C": "An insider only if they own shares",
+    "D": "An insider, having gained the information through their profession"
+   },
+   "explanation": "A person is an insider if they gained the information as a director, employee or shareholder, through their employment, office or profession (such as an auditor), or directly or indirectly from such a person."
+  },
+  "ar": {
+   "stem": "علم مدقق حسابات شركة بنتائج غير منشورة أثناء التدقيق. من منظور التداول بناءً على معلومات داخلية، المدقق:",
+   "options": {
+    "A": "ليس مطلعًا لأنه ليس عضو مجلس إدارة",
+    "B": "ليس مطلعًا لأن المدققين مستثنون",
+    "C": "مطلع فقط إذا كان يملك أسهمًا",
+    "D": "مطلع داخلي لأنه حصل على المعلومة بحكم مهنته"
+   },
+   "explanation": "يكون الشخص مطلعًا إذا حصل على المعلومة كعضو مجلس إدارة أو موظف أو مساهم، أو بحكم عمله أو منصبه أو مهنته (كالمدقق)، أو منهم بشكل مباشر أو غير مباشر."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-08-043",
+  "exam": "CME-1A",
+  "chapter": 8,
+  "topic": "8.3 Insider dealing",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 8.3.1",
+  "answer": "C",
+  "en": {
+   "stem": "Which of these is NOT normally covered by insider dealing rules?",
+   "options": {
+    "A": "Shares",
+    "B": "Corporate bonds",
+    "C": "Units in open-ended collective investment schemes",
+    "D": "Contracts for difference on share indices"
+   },
+   "explanation": "Insider rules cover shares, bonds, warrants, depositary receipts, options, futures and contracts for difference. They do not normally cover commodities and their derivatives or units in open-ended funds."
+  },
+  "ar": {
+   "stem": "أي مما يلي لا تشمله عادة قواعد التداول بناءً على معلومات داخلية؟",
+   "options": {
+    "A": "الأسهم",
+    "B": "سندات الشركات",
+    "C": "وحدات برامج الاستثمار الجماعي المفتوحة",
+    "D": "عقود الفروقات على مؤشرات الأسهم"
+   },
+   "explanation": "تشمل قواعد المعلومات الداخلية الأسهم والسندات والضمانات وشهادات الإيداع والخيارات والعقود المستقبلية وعقود الفروقات، ولا تشمل عادة السلع ومشتقاتها ولا وحدات الصناديق المفتوحة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-08-044",
+  "exam": "CME-1A",
+  "chapter": 8,
+  "topic": "8.3 Insider dealing",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 8.3.1",
+  "answer": "D",
+  "en": {
+   "stem": "Are futures on agricultural products normally covered by insider dealing rules?",
+   "options": {
+    "A": "Only if settled in cash",
+    "B": "Yes, all derivatives are included",
+    "C": "Only if traded on an exchange",
+    "D": "No, commodities and commodity derivatives are not normally included"
+   },
+   "explanation": "The definition of securities for insider dealing does not normally cover commodities or derivatives on commodities, such as options and futures on agricultural products, metals or energy."
+  },
+  "ar": {
+   "stem": "هل تشمل قواعد التداول بناءً على معلومات داخلية عادة العقود المستقبلية على المنتجات الزراعية؟",
+   "options": {
+    "A": "فقط إذا سُويت نقدًا",
+    "B": "نعم، تشمل كل المشتقات",
+    "C": "فقط إذا تُدولت في البورصة",
+    "D": "لا، لا تشمل عادة السلع ومشتقاتها"
+   },
+   "explanation": "لا يشمل تعريف الأوراق المالية في قواعد المعلومات الداخلية عادة السلع ومشتقاتها، مثل الخيارات والعقود المستقبلية على المنتجات الزراعية أو المعادن أو الطاقة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-08-045",
+  "exam": "CME-1A",
+  "chapter": 8,
+  "topic": "8.3 Insider dealing",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 8.3.1",
+  "answer": "A",
+  "en": {
+   "stem": "An insider does not trade but tells a friend about unpublished results, and the friend buys shares. Has the insider committed an offence?",
+   "options": {
+    "A": "Yes, encouraging dealing or disclosing inside information is also an offence",
+    "B": "No, as long as the insider made no profit",
+    "C": "Only if the friend is a family member",
+    "D": "No, only the person who trades is guilty"
+   },
+   "explanation": "Insider dealing also covers encouraging another person to deal in price-affected securities and disclosing the information to another person other than in the proper performance of employment."
+  },
+  "ar": {
+   "stem": "لم يتداول مطلع لكنه أخبر صديقًا بنتائج غير منشورة فاشترى الصديق أسهمًا. هل ارتكب المطلع مخالفة؟",
+   "options": {
+    "A": "نعم، التشجيع على التداول أو إفشاء المعلومة الداخلية مخالفة أيضًا",
+    "B": "لا، طالما لم يربح المطلع",
+    "C": "فقط إذا كان الصديق من الأسرة",
+    "D": "لا، المذنب هو من يتداول فقط"
+   },
+   "explanation": "يشمل التداول بناءً على معلومات داخلية أيضًا تشجيع شخص آخر على التداول في الأوراق المتأثرة، وإفشاء المعلومة لغيره في غير الأداء السليم للعمل."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-08-046",
+  "exam": "CME-1A",
+  "chapter": 8,
+  "topic": "8.3 Insider dealing",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 8.3.1",
+  "answer": "C",
+  "en": {
+   "stem": "Under UK and European rules, which of these counts as 'dealing' for insider dealing purposes?",
+   "options": {
+    "A": "Reading a company's annual report",
+    "B": "Holding shares bought years ago",
+    "C": "Cancelling an order placed before obtaining the inside information",
+    "D": "Attending a public results presentation"
+   },
+   "explanation": "Dealing includes acquiring or disposing of the instruments, and also cancelling or amending an order made before the person had the inside information."
+  },
+  "ar": {
+   "stem": "بموجب القواعد البريطانية والأوروبية، أي مما يلي يُعد 'تداولًا' لأغراض المعلومات الداخلية؟",
+   "options": {
+    "A": "قراءة التقرير السنوي لشركة",
+    "B": "الاحتفاظ بأسهم اشتُريت منذ سنوات",
+    "C": "إلغاء أمر وُضع قبل الحصول على المعلومة الداخلية",
+    "D": "حضور عرض نتائج عام"
+   },
+   "explanation": "يشمل التداول شراء الأدوات أو بيعها، وكذلك إلغاء أو تعديل أمر وُضع قبل حصول الشخص على المعلومة الداخلية."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-08-047",
+  "exam": "CME-1A",
+  "chapter": 8,
+  "topic": "8.3 Market abuse",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 8.3.1",
+  "answer": "B",
+  "en": {
+   "stem": "How does market abuse differ in legal status from insider dealing?",
+   "options": {
+    "A": "Neither carries penalties",
+    "B": "Market abuse is a civil offence punished by the regulator, while insider dealing may also be criminal",
+    "C": "Market abuse is always criminal, insider dealing never is",
+    "D": "Both are only civil matters"
+   },
+   "explanation": "Market abuse is a civil offence subject to fines and sanctions by the regulator. Insider dealing and market manipulation may also be criminal offences prosecuted in the courts."
+  },
+  "ar": {
+   "stem": "كيف يختلف إساءة استغلال السوق قانونيًا عن التداول بناءً على معلومات داخلية؟",
+   "options": {
+    "A": "لا عقوبات على أي منهما",
+    "B": "إساءة استغلال السوق مخالفة مدنية تعاقب عليها الجهة الرقابية، بينما قد يكون التداول الداخلي جريمة جنائية أيضًا",
+    "C": "إساءة استغلال السوق جنائية دائمًا والتداول الداخلي ليس كذلك أبدًا",
+    "D": "كلاهما مسألة مدنية فقط"
+   },
+   "explanation": "إساءة استغلال السوق مخالفة مدنية تخضع لغرامات وعقوبات الجهة الرقابية، أما التداول الداخلي والتلاعب بالسوق فقد يكونان أيضًا جرائم جنائية تُنظر في المحاكم."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-08-048",
+  "exam": "CME-1A",
+  "chapter": 8,
+  "topic": "8.3 Market abuse",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 8.3.1",
+  "answer": "C",
+  "en": {
+   "stem": "Under the disclosure rules, what must an issuer do with inside information that directly concerns it?",
+   "options": {
+    "A": "Share it only with major shareholders",
+    "B": "Tell only its auditors",
+    "C": "Inform the public as soon as possible",
+    "D": "Keep it confidential until the next annual report"
+   },
+   "explanation": "The general disclosure obligation requires issuers to inform the public as soon as possible about inside information that directly concerns them."
+  },
+  "ar": {
+   "stem": "بموجب قواعد الإفصاح، ماذا يجب على المصدر أن يفعل بالمعلومات الداخلية التي تخصه مباشرة؟",
+   "options": {
+    "A": "مشاركتها مع كبار المساهمين فقط",
+    "B": "إبلاغ المدققين فقط",
+    "C": "إبلاغ الجمهور في أقرب وقت ممكن",
+    "D": "إبقاؤها سرية حتى التقرير السنوي التالي"
+   },
+   "explanation": "يلزم الالتزام العام بالإفصاح المصدرين بإبلاغ الجمهور في أقرب وقت ممكن بالمعلومات الداخلية التي تخصهم مباشرة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-08-049",
+  "exam": "CME-1A",
+  "chapter": 8,
+  "topic": "8.3 Market abuse",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 8.3.1",
+  "answer": "B",
+  "en": {
+   "stem": "What must issuers keep about people with access to inside information?",
+   "options": {
+    "A": "Their credit ratings",
+    "B": "Insider lists",
+    "C": "Their trading passwords",
+    "D": "Their tax returns"
+   },
+   "explanation": "Issuers are obliged to prepare and maintain insider lists of any person with access to inside information."
+  },
+  "ar": {
+   "stem": "ماذا يجب أن يحتفظ به المصدرون بشأن من لديهم وصول إلى المعلومات الداخلية؟",
+   "options": {
+    "A": "تصنيفاتهم الائتمانية",
+    "B": "قوائم المطلعين",
+    "C": "كلمات مرور تداولهم",
+    "D": "إقراراتهم الضريبية"
+   },
+   "explanation": "يلتزم المصدرون بإعداد قوائم بكل من لديه وصول إلى المعلومات الداخلية والمحافظة عليها."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-08-050",
+  "exam": "CME-1A",
+  "chapter": 8,
+  "topic": "8.3 Market abuse",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 8.3.1",
+  "answer": "B",
+  "en": {
+   "stem": "Directors with regular access to inside information must notify whom of their dealings in the issuer's shares?",
+   "options": {
+    "A": "No one, if the trade is small",
+    "B": "Both the issuer and the regulator",
+    "C": "Only their broker",
+    "D": "Only the stock exchange"
+   },
+   "explanation": "Directors and senior executives with regular access to inside information, and their closely associated persons, must notify both the issuer and the regulator of every transaction in the issuer's instruments."
+  },
+  "ar": {
+   "stem": "يجب على أعضاء مجلس الإدارة ذوي الوصول المنتظم إلى المعلومات الداخلية إبلاغ من بتعاملاتهم في أسهم المصدر؟",
+   "options": {
+    "A": "لا أحد إذا كانت الصفقة صغيرة",
+    "B": "المصدر والجهة الرقابية معًا",
+    "C": "وسيطهم فقط",
+    "D": "البورصة فقط"
+   },
+   "explanation": "يجب على أعضاء مجلس الإدارة وكبار التنفيذيين ذوي الوصول المنتظم إلى المعلومات الداخلية والأشخاص المرتبطين بهم إبلاغ المصدر والجهة الرقابية بكل صفقة في أدوات المصدر."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-08-051",
+  "exam": "CME-1A",
+  "chapter": 8,
+  "topic": "8.3 Market abuse",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 8.3.1",
+  "answer": "B",
+  "en": {
+   "stem": "A trader spreads a rumour they know is false to push up a share price. What is this?",
+   "options": {
+    "A": "Legitimate research",
+    "B": "Market manipulation",
+    "C": "Insider dealing",
+    "D": "Arbitrage"
+   },
+   "explanation": "Disseminating information likely to give false or misleading signals about price, including circulating rumours known to be false, is market manipulation."
+  },
+  "ar": {
+   "stem": "متداول ينشر إشاعة يعلم أنها كاذبة لرفع سعر سهم. ما هذا؟",
+   "options": {
+    "A": "بحث مشروع",
+    "B": "التلاعب بالسوق",
+    "C": "التداول بناءً على معلومات داخلية",
+    "D": "المراجحة"
+   },
+   "explanation": "نشر معلومات من المرجح أن تعطي إشارات كاذبة أو مضللة عن السعر، بما في ذلك تداول إشاعات يُعلم أنها كاذبة، هو تلاعب بالسوق."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-08-052",
+  "exam": "CME-1A",
+  "chapter": 8,
+  "topic": "8.3 Market abuse",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 8.3.1",
+  "answer": "A",
+  "en": {
+   "stem": "Which of these behaviours can amount to market manipulation?",
+   "options": {
+    "A": "Collaborating to secure a dominant position over the supply of a financial instrument",
+    "B": "Buying shares after reading published results",
+    "C": "Diversifying a portfolio",
+    "D": "Selling shares to pay a tax bill"
+   },
+   "explanation": "Market manipulation includes false or misleading signals, fictitious devices, spreading false information, and collaborating to secure a dominant position over supply or demand, including via algorithmic trading."
+  },
+  "ar": {
+   "stem": "أي من هذه السلوكيات قد يُعد تلاعبًا بالسوق؟",
+   "options": {
+    "A": "التنسيق للسيطرة على عرض أداة مالية",
+    "B": "شراء أسهم بعد قراءة النتائج المنشورة",
+    "C": "تنويع المحفظة",
+    "D": "بيع أسهم لسداد ضريبة"
+   },
+   "explanation": "يشمل التلاعب بالسوق الإشارات الكاذبة أو المضللة والأساليب الوهمية ونشر المعلومات الكاذبة والتنسيق للسيطرة على العرض أو الطلب، بما في ذلك عبر التداول الآلي."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-08-053",
+  "exam": "CME-1A",
+  "chapter": 8,
+  "topic": "8.3 Market abuse",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 8.3.1",
+  "answer": "A",
+  "en": {
+   "stem": "Using fictitious devices or deception likely to affect the price of a financial instrument is:",
+   "options": {
+    "A": "Market manipulation",
+    "B": "Insider dealing",
+    "C": "Front running permitted by law",
+    "D": "Hedging"
+   },
+   "explanation": "Using fictitious devices or any other form of deception or contrivance likely to affect prices is one of the specified behaviours of market manipulation."
+  },
+  "ar": {
+   "stem": "استخدام أساليب وهمية أو خداع من المرجح أن يؤثر في سعر أداة مالية هو:",
+   "options": {
+    "A": "تلاعب بالسوق",
+    "B": "تداول بناءً على معلومات داخلية",
+    "C": "تقدم مسموح به قانونًا",
+    "D": "تحوط"
+   },
+   "explanation": "استخدام أساليب وهمية أو أي شكل من أشكال الخداع أو الحيل المرجح أن يؤثر في الأسعار من السلوكيات المحددة للتلاعب بالسوق."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-08-054",
+  "exam": "CME-1A",
+  "chapter": 8,
+  "topic": "8.1 Integrity and ethics",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 8.1.4",
+  "answer": "C",
+  "en": {
+   "stem": "In the ethical checklist, what does the 'Honest' test ask?",
+   "options": {
+    "A": "Is everyone affected aware of it?",
+    "B": "Is it fair to everyone involved?",
+    "C": "Does it comply with applicable law or regulation?",
+    "D": "Is it clear to all parties what is happening?"
+   },
+   "explanation": "The checklist asks whether an action is Open (those affected know), Honest (complies with law or regulation), Transparent (clear to all parties) and Fair (fair to everyone affected)."
+  },
+  "ar": {
+   "stem": "في قائمة التحقق الأخلاقية، ماذا يسأل اختبار 'الأمانة'؟",
+   "options": {
+    "A": "هل كل المتأثرين على علم به؟",
+    "B": "هل هو عادل لكل المعنيين؟",
+    "C": "هل يلتزم بالقانون أو التنظيم المطبق؟",
+    "D": "هل ما يحدث واضح لكل الأطراف؟"
+   },
+   "explanation": "تسأل القائمة هل التصرف منفتح (المتأثرون يعلمون)، وأمين (يلتزم بالقانون أو التنظيم)، وشفاف (واضح لكل الأطراف)، وعادل (عادل لكل المتأثرين)."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-08-055",
+  "exam": "CME-1A",
+  "chapter": 8,
+  "topic": "8.1 Integrity and ethics",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 8.1.4",
+  "answer": "B",
+  "en": {
+   "stem": "In the ethical checklist, what does the 'Open' test ask?",
+   "options": {
+    "A": "Is it profitable?",
+    "B": "Is everyone affected by the decision aware of it, or will they be?",
+    "C": "Has the regulator approved it?",
+    "D": "Does it comply with the law?"
+   },
+   "explanation": "The Open test asks whether everyone affected by your action or decision is fully aware of it, or will be made aware of it."
+  },
+  "ar": {
+   "stem": "في قائمة التحقق الأخلاقية، ماذا يسأل اختبار 'الانفتاح'؟",
+   "options": {
+    "A": "هل هو مربح؟",
+    "B": "هل كل من يتأثر بالقرار على علم به أو سيُعلم به؟",
+    "C": "هل وافقت عليه الجهة الرقابية؟",
+    "D": "هل يلتزم بالقانون؟"
+   },
+   "explanation": "يسأل اختبار الانفتاح هل كل من يتأثر بتصرفك أو قرارك على علم تام به أو سيُعلم به."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-08-056",
+  "exam": "CME-1A",
+  "chapter": 8,
+  "topic": "8.1 Integrity and ethics",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 8.1.4",
+  "answer": "B",
+  "en": {
+   "stem": "What is the often-quoted simple test for an ethical decision?",
+   "options": {
+    "A": "Will it increase this year's bonus?",
+    "B": "Would you be happy to appear in the media justifying it?",
+    "C": "Has a competitor done the same?",
+    "D": "Is anyone likely to find out?"
+   },
+   "explanation": "A simple test is whether you would be happy to appear in the media in connection with, or in justification of, the transaction or decision."
+  },
+  "ar": {
+   "stem": "ما الاختبار البسيط الشائع للقرار الأخلاقي؟",
+   "options": {
+    "A": "هل سيزيد مكافأة هذا العام؟",
+    "B": "هل ستكون مرتاحًا للظهور في الإعلام مبررًا له؟",
+    "C": "هل فعل المنافس الشيء نفسه؟",
+    "D": "هل من المرجح أن يكتشفه أحد؟"
+   },
+   "explanation": "الاختبار البسيط هو هل ستكون مرتاحًا للظهور في الإعلام في سياق الصفقة أو القرار أو مبررًا له."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-08-057",
+  "exam": "CME-1A",
+  "chapter": 8,
+  "topic": "8.1 Integrity and ethics",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 8.1.4",
+  "answer": "C",
+  "en": {
+   "stem": "How should ethics be viewed in relation to regulation?",
+   "options": {
+    "A": "As a matter only for senior management",
+    "B": "As a subset of regulation only",
+    "C": "As an important topic in its own right, not just a subset of regulation",
+    "D": "As irrelevant if rules are followed"
+   },
+   "explanation": "Ethics should not be seen as a subset of regulation but as an important topic in its own right, covering both thinking and doing the right thing."
+  },
+  "ar": {
+   "stem": "كيف يجب النظر إلى الأخلاقيات في علاقتها بالتنظيم؟",
+   "options": {
+    "A": "كأمر يخص الإدارة العليا فقط",
+    "B": "كجزء من التنظيم فقط",
+    "C": "كموضوع مهم بحد ذاته لا مجرد جزء من التنظيم",
+    "D": "كأمر غير مهم إذا اتُبعت القواعد"
+   },
+   "explanation": "لا يجب اعتبار الأخلاقيات جزءًا من التنظيم بل موضوعًا مهمًا بحد ذاته، يشمل التفكير الصحيح والتصرف الصحيح معًا."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-08-058",
+  "exam": "CME-1A",
+  "chapter": 8,
+  "topic": "8.1 Codes of conduct",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 8.1.3",
+  "answer": "D",
+  "en": {
+   "stem": "What does the CISI Code of Conduct expect of members beyond complying with law and regulation?",
+   "options": {
+    "A": "Only to follow written rules",
+    "B": "To avoid all client contact",
+    "C": "To prioritise the firm's profits",
+    "D": "To act in a way beyond mere compliance"
+   },
+   "explanation": "The Institute's principles impose an obligation on members to act in a way beyond mere compliance, acting with integrity in all their work and relationships."
+  },
+  "ar": {
+   "stem": "ماذا تتوقع مدونة سلوك CISI من الأعضاء أبعد من الالتزام بالقانون والتنظيم؟",
+   "options": {
+    "A": "اتباع القواعد المكتوبة فقط",
+    "B": "تجنب كل تواصل مع العملاء",
+    "C": "تقديم أرباح الشركة",
+    "D": "التصرف بما يتجاوز مجرد الالتزام"
+   },
+   "explanation": "تفرض مبادئ المعهد على الأعضاء التزامًا بالتصرف بما يتجاوز مجرد الالتزام، والتصرف بنزاهة في كل أعمالهم وعلاقاتهم."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-08-059",
+  "exam": "CME-1A",
+  "chapter": 8,
+  "topic": "8.1 Codes of conduct",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 8.1.3",
+  "answer": "D",
+  "en": {
+   "stem": "Which CISI principle requires putting clients' interests first and never seeking personal advantage from confidential information?",
+   "options": {
+    "A": "Speak Up & Listen Up",
+    "B": "Professional Development",
+    "C": "Personal Accountability",
+    "D": "Client Focus"
+   },
+   "explanation": "Client Focus means putting clients first, treating them fairly, being a good steward of their interests, never seeking personal advantage from confidential information and using client data only for a defined purpose."
+  },
+  "ar": {
+   "stem": "أي مبدأ في مدونة CISI يتطلب تقديم مصالح العملاء وعدم السعي لمنفعة شخصية من المعلومات السرية؟",
+   "options": {
+    "A": "التحدث والاستماع",
+    "B": "التطوير المهني",
+    "C": "المساءلة الشخصية",
+    "D": "التركيز على العميل"
+   },
+   "explanation": "التركيز على العميل يعني تقديم العملاء ومعاملتهم بإنصاف ورعاية مصالحهم وعدم السعي لمنفعة شخصية من المعلومات السرية واستخدام بياناتهم لغرض محدد فقط."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-08-060",
+  "exam": "CME-1A",
+  "chapter": 8,
+  "topic": "8.1 Codes of conduct",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 8.1.3",
+  "answer": "C",
+  "en": {
+   "stem": "An adviser is asked to advise on a product they do not understand and has no access to expert help. Which CISI principle says they should decline?",
+   "options": {
+    "A": "Respect for Market Participants",
+    "B": "Respect Others and the Environment",
+    "C": "Aware of Capabilities",
+    "D": "Conflict of Interest"
+   },
+   "explanation": "Aware of Capabilities means declining to act on any matter you are not competent or qualified for, unless you have access to the advice or assistance needed to do it professionally."
+  },
+  "ar": {
+   "stem": "طُلب من مستشار تقديم المشورة في منتج لا يفهمه ولا تتوفر له مساعدة متخصصة. أي مبدأ في CISI يقول إن عليه الاعتذار؟",
+   "options": {
+    "A": "احترام المشاركين في السوق",
+    "B": "احترام الآخرين والبيئة",
+    "C": "الوعي بالقدرات",
+    "D": "تعارض المصالح"
+   },
+   "explanation": "الوعي بالقدرات يعني الاعتذار عن أي أمر لست مؤهلًا أو كفؤًا له، ما لم تتوفر لك المشورة أو المساعدة اللازمة لأدائه باحترافية."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-08-061",
+  "exam": "CME-1A",
+  "chapter": 8,
+  "topic": "8.1 Codes of conduct",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 8.1.3",
+  "answer": "A",
+  "en": {
+   "stem": "Which CISI principle covers committing to continuous professional development (CPD)?",
+   "options": {
+    "A": "Professional Development",
+    "B": "Conflict of Interest",
+    "C": "Client Focus",
+    "D": "Personal Accountability"
+   },
+   "explanation": "Professional Development means striving continually for excellence, committing to CPD and supporting the development of others."
+  },
+  "ar": {
+   "stem": "أي مبدأ في CISI يشمل الالتزام بالتطوير المهني المستمر؟",
+   "options": {
+    "A": "التطوير المهني",
+    "B": "تعارض المصالح",
+    "C": "التركيز على العميل",
+    "D": "المساءلة الشخصية"
+   },
+   "explanation": "التطوير المهني يعني السعي المستمر للتميز والالتزام بالتطوير المهني المستمر ودعم تطوير الآخرين."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-08-062",
+  "exam": "CME-1A",
+  "chapter": 8,
+  "topic": "8.1 Codes of conduct",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 8.1.3",
+  "answer": "C",
+  "en": {
+   "stem": "Which CISI principle includes challenging and reporting unlawful or unethical behaviour and being open with regulators?",
+   "options": {
+    "A": "Professional Development",
+    "B": "Aware of Capabilities",
+    "C": "Conflict of Interest",
+    "D": "Respect for Market Participants"
+   },
+   "explanation": "The Conflict of Interest principle covers managing conflicts fairly, obeying legislation and regulation, being open and cooperative with regulators, and challenging and reporting unlawful or unethical behaviour."
+  },
+  "ar": {
+   "stem": "أي مبدأ في CISI يشمل الاعتراض على السلوك غير القانوني أو غير الأخلاقي والإبلاغ عنه والانفتاح مع الجهات الرقابية؟",
+   "options": {
+    "A": "التطوير المهني",
+    "B": "الوعي بالقدرات",
+    "C": "تعارض المصالح",
+    "D": "احترام المشاركين في السوق"
+   },
+   "explanation": "يشمل مبدأ تعارض المصالح إدارة التعارضات بإنصاف، والالتزام بالتشريعات والتنظيمات، والانفتاح والتعاون مع الجهات الرقابية، والاعتراض على السلوك غير القانوني أو غير الأخلاقي والإبلاغ عنه."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-08-063",
+  "exam": "CME-1A",
+  "chapter": 8,
+  "topic": "8.1 Codes of conduct",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 8.1.3",
+  "answer": "A",
+  "en": {
+   "stem": "Which CISI principle covers treating counterparties with respect and observing standards of market integrity and confidentiality?",
+   "options": {
+    "A": "Respect for Market Participants",
+    "B": "Speak Up & Listen Up",
+    "C": "Personal Accountability",
+    "D": "Client Focus"
+   },
+   "explanation": "Respect for Market Participants means treating all counterparties and business partners with respect and observing proper standards of market integrity, good practice, conduct and confidentiality."
+  },
+  "ar": {
+   "stem": "أي مبدأ في CISI يشمل احترام الأطراف المقابلة والالتزام بمعايير نزاهة السوق والسرية؟",
+   "options": {
+    "A": "احترام المشاركين في السوق",
+    "B": "التحدث والاستماع",
+    "C": "المساءلة الشخصية",
+    "D": "التركيز على العميل"
+   },
+   "explanation": "احترام المشاركين في السوق يعني معاملة كل الأطراف المقابلة وشركاء العمل باحترام والالتزام بمعايير نزاهة السوق والممارسة الجيدة والسلوك والسرية."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-08-064",
+  "exam": "CME-1A",
+  "chapter": 8,
+  "topic": "8.1 Codes of conduct",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 8.1.3",
+  "answer": "D",
+  "en": {
+   "stem": "Which CISI principle includes considering the environmental impact of your work and embracing diversity and inclusion?",
+   "options": {
+    "A": "Client Focus",
+    "B": "Personal Accountability",
+    "C": "Aware of Capabilities",
+    "D": "Respect Others and the Environment"
+   },
+   "explanation": "Respect Others and the Environment means treating everyone fairly, supporting opportunity for all, embracing diversity and inclusion, and considering the environmental impact of your work."
+  },
+  "ar": {
+   "stem": "أي مبدأ في CISI يشمل مراعاة الأثر البيئي لعملك وتبني التنوع والشمول؟",
+   "options": {
+    "A": "التركيز على العميل",
+    "B": "المساءلة الشخصية",
+    "C": "الوعي بالقدرات",
+    "D": "احترام الآخرين والبيئة"
+   },
+   "explanation": "احترام الآخرين والبيئة يعني معاملة الجميع بإنصاف ودعم تكافؤ الفرص وتبني التنوع والشمول ومراعاة الأثر البيئي لعملك."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-08-065",
+  "exam": "CME-1A",
+  "chapter": 8,
+  "topic": "8.1 Codes of conduct",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 8.1.3",
+  "answer": "C",
+  "en": {
+   "stem": "Which CISI principle asks members to uphold the highest standards in person, remotely and digitally to protect the reputation of the profession?",
+   "options": {
+    "A": "Conflict of Interest",
+    "B": "Speak Up & Listen Up",
+    "C": "Personal Accountability",
+    "D": "Professional Development"
+   },
+   "explanation": "Personal Accountability means upholding the highest personal and professional standards with integrity, honesty, skill, care and diligence, avoiding acts in person, remotely or digitally that could damage reputations."
+  },
+  "ar": {
+   "stem": "أي مبدأ في CISI يطلب من الأعضاء الالتزام بأعلى المعايير حضوريًا وعن بعد ورقميًا لحماية سمعة المهنة؟",
+   "options": {
+    "A": "تعارض المصالح",
+    "B": "التحدث والاستماع",
+    "C": "المساءلة الشخصية",
+    "D": "التطوير المهني"
+   },
+   "explanation": "المساءلة الشخصية تعني الالتزام بأعلى المعايير الشخصية والمهنية بنزاهة وأمانة ومهارة وعناية واجتهاد، وتجنب أي تصرف حضوري أو عن بعد أو رقمي قد يضر بالسمعة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-08-066",
+  "exam": "CME-1A",
+  "chapter": 8,
+  "topic": "8.1 Codes of conduct",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 8.1.3",
+  "answer": "D",
+  "en": {
+   "stem": "Which CISI principle is about speaking up and encouraging others to do so?",
+   "options": {
+    "A": "Professional Development",
+    "B": "Aware of Capabilities",
+    "C": "Client Focus",
+    "D": "Speak Up & Listen Up"
+   },
+   "explanation": "Speak Up & Listen Up means speaking up, encouraging others to do so by listening, promoting a safe environment and recognising responsibilities to the community."
+  },
+  "ar": {
+   "stem": "أي مبدأ في CISI يتعلق بالتحدث وتشجيع الآخرين على ذلك؟",
+   "options": {
+    "A": "التطوير المهني",
+    "B": "الوعي بالقدرات",
+    "C": "التركيز على العميل",
+    "D": "التحدث والاستماع"
+   },
+   "explanation": "التحدث والاستماع يعني إبداء الرأي وتشجيع الآخرين على ذلك بالإصغاء لهم، وتعزيز بيئة آمنة، وإدراك المسؤوليات تجاه المجتمع."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-08-101",
+  "exam": "CME-1A",
+  "chapter": 8,
+  "topic": "8.1 Need for regulation",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 8.1.1",
+  "answer": "B",
+  "en": {
+   "stem": "Countries use different approaches to financial regulation, such as rules-based, principles-based and self-regulation. What common theme runs through all of them?",
+   "options": {
+    "A": "One global regulator supervises every country",
+    "B": "Firms need some form of authorisation before operating in the industry",
+    "C": "Prices of financial products are fixed by law",
+    "D": "Foreign firms are banned from entering the market"
+   },
+   "explanation": "Whatever approach is used, the common theme is that firms wishing to operate in financial services need some form of authorisation."
+  },
+  "ar": {
+   "stem": "تتبع الدول أساليب مختلفة في التنظيم المالي، مثل النظام القائم على القواعد والنظام القائم على المبادئ والتنظيم الذاتي. ما القاسم المشترك بينها جميعًا؟",
+   "options": {
+    "A": "إشراف جهة رقابية عالمية واحدة على جميع الدول",
+    "B": "حاجة الشركات إلى نوع من الترخيص قبل مزاولة العمل في القطاع",
+    "C": "تحديد أسعار المنتجات المالية بموجب القانون",
+    "D": "منع الشركات الأجنبية من دخول السوق"
+   },
+   "explanation": "أيًا كان الأسلوب المتبع، فالقاسم المشترك هو أن الشركات الراغبة في العمل في الخدمات المالية تحتاج إلى نوع من الترخيص."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-08-102",
+  "exam": "CME-1A",
+  "chapter": 8,
+  "topic": "8.1 Authorisation",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 8.1.1",
+  "answer": "D",
+  "en": {
+   "stem": "At which points do regulatory bodies set minimum standards for market participants?",
+   "options": {
+    "A": "Only when the firm closes down",
+    "B": "Only when the firm first applies",
+    "C": "Only after a client complains",
+    "D": "Both for initial authorisation and for their continued operation"
+   },
+   "explanation": "Regulators set minimum standards that firms must meet to be authorised in the first place and must keep meeting while they continue to operate."
+  },
+  "ar": {
+   "stem": "في أي المراحل تضع الجهات الرقابية حدًا أدنى من المعايير للمشاركين في السوق؟",
+   "options": {
+    "A": "عند إغلاق الشركة فقط",
+    "B": "عند تقديم الشركة طلبها لأول مرة فقط",
+    "C": "بعد تقديم أحد العملاء شكوى فقط",
+    "D": "عند الترخيص الأولي وطوال استمرار مزاولة النشاط"
+   },
+   "explanation": "تضع الجهات الرقابية حدًا أدنى من المعايير يجب أن تستوفيه الشركة للحصول على الترخيص ابتداءً، وأن تستمر في استيفائه طوال مزاولتها النشاط."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-08-103",
+  "exam": "CME-1A",
+  "chapter": 8,
+  "topic": "8.1 Need for regulation",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 8.1.1",
+  "answer": "D",
+  "en": {
+   "stem": "Which benefit of regulation comes from making financial systems hard for criminals to exploit?",
+   "options": {
+    "A": "Guaranteed investment returns",
+    "B": "Higher interest rates for savers",
+    "C": "Lower tax on investment income",
+    "D": "Reduced financial crime"
+   },
+   "explanation": "One listed benefit of regulation is that financial crime is reduced when financial systems are not an 'easy target' for criminals."
+  },
+  "ar": {
+   "stem": "ما فائدة التنظيم التي تتحقق من جعل الأنظمة المالية صعبة الاستغلال على المجرمين؟",
+   "options": {
+    "A": "ضمان عوائد الاستثمار",
+    "B": "رفع أسعار الفائدة للمدخرين",
+    "C": "خفض الضريبة على دخل الاستثمار",
+    "D": "الحد من الجرائم المالية"
+   },
+   "explanation": "من فوائد التنظيم المذكورة أن الجرائم المالية تقل عندما لا تكون الأنظمة المالية هدفًا سهلًا للمجرمين."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-08-104",
+  "exam": "CME-1A",
+  "chapter": 8,
+  "topic": "8.1 Aims of regulators",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 8.1.2",
+  "answer": "C",
+  "en": {
+   "stem": "Why do European governments cooperate regionally on financial regulation?",
+   "options": {
+    "A": "To set one tax rate for all European investors",
+    "B": "To replace all national currencies with a single global currency",
+    "C": "To encourage cross-border financial services by harmonising national approaches",
+    "D": "To stop firms operating outside their home country"
+   },
+   "explanation": "European governments cooperate to build a framework that encourages cross-border provision of financial services by standardising or harmonising each country's approach."
+  },
+  "ar": {
+   "stem": "لماذا تتعاون الحكومات الأوروبية إقليميًا في مجال التنظيم المالي؟",
+   "options": {
+    "A": "لتحديد معدل ضريبي واحد لجميع المستثمرين الأوروبيين",
+    "B": "لاستبدال جميع العملات الوطنية بعملة عالمية واحدة",
+    "C": "لتشجيع تقديم الخدمات المالية عبر الحدود من خلال مواءمة أساليب الدول",
+    "D": "لمنع الشركات من العمل خارج بلدها الأم"
+   },
+   "explanation": "تتعاون الحكومات الأوروبية لبناء إطار يشجع تقديم الخدمات المالية عبر الحدود من خلال توحيد أساليب الدول أو مواءمتها."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-08-105",
+  "exam": "CME-1A",
+  "chapter": 8,
+  "topic": "8.1 Aims of regulators",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 8.1.2",
+  "answer": "C",
+  "en": {
+   "stem": "How does securities regulation in Asia generally compare with the rest of the world?",
+   "options": {
+    "A": "It relies entirely on self-regulation by stock exchanges",
+    "B": "It is written directly by the European Securities and Markets Authority",
+    "C": "Its structure is increasingly similar to the global model, and most countries are IOSCO members",
+    "D": "It rejects IOSCO principles in favour of purely local rules"
+   },
+   "explanation": "In Asia the basic structure of securities regulation is increasingly similar to the model used elsewhere. Most countries are IOSCO members and subscribe to its principles."
+  },
+  "ar": {
+   "stem": "كيف يُقارن تنظيم الأوراق المالية في آسيا عمومًا ببقية العالم؟",
+   "options": {
+    "A": "يعتمد كليًا على التنظيم الذاتي من قبل البورصات",
+    "B": "تكتبه هيئة الأوراق المالية والأسواق الأوروبية مباشرة",
+    "C": "أصبح هيكله مشابهًا بشكل متزايد للنموذج العالمي، ومعظم الدول أعضاء في IOSCO",
+    "D": "يرفض مبادئ IOSCO ويكتفي بقواعد محلية بحتة"
+   },
+   "explanation": "أصبح الهيكل الأساسي لتنظيم الأوراق المالية في آسيا مشابهًا بشكل متزايد للنموذج المتبع في بقية العالم، ومعظم الدول أعضاء في IOSCO وتلتزم بمبادئها."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-08-106",
+  "exam": "CME-1A",
+  "chapter": 8,
+  "topic": "8.1 Aims of regulators",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 8.1.2",
+  "answer": "A",
+  "en": {
+   "stem": "Which of these is one of the main aims of financial regulation globally?",
+   "options": {
+    "A": "Promoting public understanding of how the financial services sector works",
+    "B": "Limiting how many investors can use each market",
+    "C": "Guaranteeing that every investment makes a profit",
+    "D": "Setting the share prices of listed companies"
+   },
+   "explanation": "Global aims of regulation include promoting public understanding of the financial services sector, protecting investors, minimising crime and reducing systemic risk. Regulators do not guarantee returns or set prices."
+  },
+  "ar": {
+   "stem": "أي مما يلي من الأهداف الرئيسية للتنظيم المالي على مستوى العالم؟",
+   "options": {
+    "A": "تعزيز فهم الجمهور لطريقة عمل قطاع الخدمات المالية",
+    "B": "تقييد عدد المستثمرين في كل سوق",
+    "C": "ضمان تحقيق كل استثمار للربح",
+    "D": "تحديد أسعار أسهم الشركات المدرجة"
+   },
+   "explanation": "من أهداف التنظيم عالميًا تعزيز فهم الجمهور لقطاع الخدمات المالية وحماية المستثمرين والحد من الجرائم وخفض المخاطر النظامية، ولا تضمن الجهات الرقابية العوائد ولا تحدد الأسعار."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-08-107",
+  "exam": "CME-1A",
+  "chapter": 8,
+  "topic": "8.1 Aims of regulators",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 8.1.2",
+  "answer": "A",
+  "en": {
+   "stem": "Which of the following is NOT one of the main aims of financial regulators?",
+   "options": {
+    "A": "Setting maximum lending rates to secure bank profits",
+    "B": "Protecting members of the public who invest",
+    "C": "Minimising crime and misconduct in the industry",
+    "D": "Promoting fairness, efficiency and transparency"
+   },
+   "explanation": "The listed aims include fairness, efficiency and transparency, public protection and minimising crime and misconduct. Securing bank profits by capping lending rates is not one of them."
+  },
+  "ar": {
+   "stem": "أي مما يلي ليس من الأهداف الرئيسية للجهات الرقابية المالية؟",
+   "options": {
+    "A": "تحديد حد أقصى لأسعار الإقراض لضمان أرباح البنوك",
+    "B": "حماية أفراد الجمهور الذين يستثمرون",
+    "C": "الحد من الجرائم وسوء السلوك في القطاع",
+    "D": "تعزيز العدالة والكفاءة والشفافية"
+   },
+   "explanation": "تشمل الأهداف المذكورة العدالة والكفاءة والشفافية وحماية الجمهور والحد من الجرائم وسوء السلوك، وليس من بينها ضمان أرباح البنوك بوضع حد أقصى لأسعار الإقراض."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1A-08-108",
+  "exam": "CME-1A",
+  "chapter": 8,
+  "topic": "8.1 Aims of regulators",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 8.1.2",
+  "answer": "B",
+  "en": {
+   "stem": "In the workbook's comparison of regulators' objectives, which regulator lists maintaining the ability to handle and prevent financial crises?",
+   "options": {
+    "A": "US Securities and Exchange Commission (SEC)",
+    "B": "China Securities Regulatory Commission (CSRC)",
+    "C": "Dubai Financial Services Authority (DFSA)",
+    "D": "UK Financial Conduct Authority (FCA)"
+   },
+   "explanation": "The CSRC's listed objectives include supervising securities and futures markets, maintaining the ability to handle and prevent financial crises, preparing regulations and penalising violations."
+  },
+  "ar": {
+   "stem": "في مقارنة أهداف الجهات الرقابية الواردة في الكتاب، أي جهة رقابية تذكر الحفاظ على القدرة على التعامل مع الأزمات المالية ومنعها؟",
+   "options": {
+    "A": "هيئة الأوراق المالية والبورصات الأمريكية (SEC)",
+    "B": "لجنة تنظيم الأوراق المالية الصينية (CSRC)",
+    "C": "سلطة دبي للخدمات المالية (DFSA)",
+    "D": "هيئة السلوك المالي البريطانية (FCA)"
+   },
+   "explanation": "تشمل أهداف لجنة تنظيم الأوراق المالية الصينية الإشراف على أسواق الأوراق المالية والعقود المستقبلية، والحفاظ على القدرة على التعامل مع الأزمات المالية ومنعها، وإعداد اللوائح، ومعاقبة المخالفات."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-08-109",
+  "exam": "CME-1A",
+  "chapter": 8,
+  "topic": "8.1 Aims of regulators",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 8.1.2",
+  "answer": "B",
+  "en": {
+   "stem": "Which regulator lists among its objectives facilitating access to the information investors need to make informed investment decisions?",
+   "options": {
+    "A": "UK Prudential Regulation Authority (PRA)",
+    "B": "US Securities and Exchange Commission (SEC)",
+    "C": "China Securities Regulatory Commission (CSRC)",
+    "D": "Dubai Financial Services Authority (DFSA)"
+   },
+   "explanation": "The SEC's objectives include enforcing compliance with federal securities laws, establishing an effective regulatory environment and facilitating access to the information investors need."
+  },
+  "ar": {
+   "stem": "أي جهة رقابية تذكر ضمن أهدافها تسهيل وصول المستثمرين إلى المعلومات التي يحتاجونها لاتخاذ قرارات استثمارية مدروسة؟",
+   "options": {
+    "A": "هيئة التنظيم الاحترازي البريطانية (PRA)",
+    "B": "هيئة الأوراق المالية والبورصات الأمريكية (SEC)",
+    "C": "لجنة تنظيم الأوراق المالية الصينية (CSRC)",
+    "D": "سلطة دبي للخدمات المالية (DFSA)"
+   },
+   "explanation": "تشمل أهداف هيئة الأوراق المالية والبورصات الأمريكية فرض الالتزام بقوانين الأوراق المالية الفيدرالية، وإيجاد بيئة تنظيمية فعالة، وتسهيل وصول المستثمرين إلى المعلومات التي يحتاجونها."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-08-110",
+  "exam": "CME-1A",
+  "chapter": 8,
+  "topic": "8.1 Aims of regulators",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 8.1.2",
+  "answer": "C",
+  "en": {
+   "stem": "Which regulators list promoting efficiency and choice in the market for financial services as an objective?",
+   "options": {
+    "A": "The US Securities and Exchange Commission",
+    "B": "The Dubai Financial Services Authority",
+    "C": "The UK regulators (PRA and FCA)",
+    "D": "The China Securities Regulatory Commission"
+   },
+   "explanation": "The UK objectives include firm safety and soundness, consumer protection, promoting efficiency and choice in financial services, and protecting the integrity of the financial system."
+  },
+  "ar": {
+   "stem": "أي الجهات الرقابية تذكر تعزيز الكفاءة وتنوع الخيارات في سوق الخدمات المالية ضمن أهدافها؟",
+   "options": {
+    "A": "هيئة الأوراق المالية والبورصات الأمريكية",
+    "B": "سلطة دبي للخدمات المالية",
+    "C": "الجهات الرقابية البريطانية (PRA وFCA)",
+    "D": "لجنة تنظيم الأوراق المالية الصينية"
+   },
+   "explanation": "تشمل أهداف الجهات الرقابية البريطانية سلامة الشركات ومتانتها، وحماية المستهلكين، وتعزيز الكفاءة وتنوع الخيارات في الخدمات المالية، وحماية نزاهة النظام المالي."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-08-111",
+  "exam": "CME-1A",
+  "chapter": 8,
+  "topic": "8.2 Money laundering",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 8.2.1",
+  "answer": "C",
+  "en": {
+   "stem": "Can cryptocurrencies be the subject of money laundering?",
+   "options": {
+    "A": "No, money laundering applies only to bank deposits",
+    "B": "No, money laundering applies only to physical cash",
+    "C": "Yes, crypto from crime can be turned into apparently legitimate assets",
+    "D": "Only when the cryptocurrency is legal tender"
+   },
+   "explanation": "Money laundering is defined as turning money, including cryptocurrencies, derived from crime into money or crypto that appears to have been legitimately acquired."
+  },
+  "ar": {
+   "stem": "هل يمكن أن تكون العملات المشفرة محلًا لغسل الأموال؟",
+   "options": {
+    "A": "لا، يقتصر غسل الأموال على الودائع المصرفية",
+    "B": "لا، يقتصر غسل الأموال على النقد الورقي",
+    "C": "نعم، يمكن تحويل العملات المشفرة المتأتية من الجريمة إلى أصول تبدو مشروعة",
+    "D": "فقط عندما تكون العملة المشفرة عملة قانونية"
+   },
+   "explanation": "يُعرَّف غسل الأموال بأنه تحويل الأموال، بما فيها العملات المشفرة، المتأتية من الجريمة إلى أموال أو عملات مشفرة تبدو مكتسبة بطريقة مشروعة."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1A-08-112",
+  "exam": "CME-1A",
+  "chapter": 8,
+  "topic": "8.2 Money laundering",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 8.2.1",
+  "answer": "A",
+  "en": {
+   "stem": "What do standards issued by international bodies encourage firms to follow as part of anti-money laundering efforts?",
+   "options": {
+    "A": "Due diligence procedures for identifying customers",
+    "B": "Publication of customer balances",
+    "C": "Limits on the number of accounts per customer",
+    "D": "Fixed fees for opening customer accounts"
+   },
+   "explanation": "One anti-money laundering initiative is standards from international bodies that encourage due diligence procedures for customer identification."
+  },
+  "ar": {
+   "stem": "ما الذي تشجع المعايير الصادرة عن الهيئات الدولية الشركات على اتباعه ضمن جهود مكافحة غسل الأموال؟",
+   "options": {
+    "A": "إجراءات العناية الواجبة للتحقق من هوية العملاء",
+    "B": "نشر أرصدة العملاء",
+    "C": "حدود لعدد الحسابات لكل عميل",
+    "D": "رسوم ثابتة لفتح حسابات العملاء"
+   },
+   "explanation": "من مبادرات مكافحة غسل الأموال المعايير الصادرة عن الهيئات الدولية التي تشجع على إجراءات العناية الواجبة للتحقق من هوية العملاء."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-08-113",
+  "exam": "CME-1A",
+  "chapter": 8,
+  "topic": "8.2 Money laundering",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 8.2.1",
+  "answer": "A",
+  "en": {
+   "stem": "A criminal pays cash from drug dealing into a bank account. Which stage of money laundering is this?",
+   "options": {
+    "A": "Placement",
+    "B": "Integration",
+    "C": "Layering",
+    "D": "Dissemination"
+   },
+   "explanation": "Placement, the first stage, typically involves putting criminally derived cash into an account with a bank or other financial institution."
+  },
+  "ar": {
+   "stem": "أودع مجرم نقدًا متحصلًا من تجارة المخدرات في حساب مصرفي. ما مرحلة غسل الأموال هذه؟",
+   "options": {
+    "A": "الإيداع",
+    "B": "الدمج",
+    "C": "التمويه",
+    "D": "النشر"
+   },
+   "explanation": "الإيداع هو المرحلة الأولى، ويتضمن عادةً إدخال النقد المتأتي من الجريمة في حساب لدى بنك أو مؤسسة مالية أخرى."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-08-114",
+  "exam": "CME-1A",
+  "chapter": 8,
+  "topic": "8.2 Money laundering",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 8.2.1",
+  "answer": "A",
+  "en": {
+   "stem": "What is the correct order of the three stages of money laundering?",
+   "options": {
+    "A": "Placement, layering, integration",
+    "B": "Layering, placement, integration",
+    "C": "Integration, layering, placement",
+    "D": "Placement, integration, layering"
+   },
+   "explanation": "Cash is first placed in the financial system, then layered through transactions to hide its source, and finally integrated so it appears to be legitimate funds."
+  },
+  "ar": {
+   "stem": "ما الترتيب الصحيح لمراحل غسل الأموال الثلاث؟",
+   "options": {
+    "A": "الإيداع ثم التمويه ثم الدمج",
+    "B": "التمويه ثم الإيداع ثم الدمج",
+    "C": "الدمج ثم التمويه ثم الإيداع",
+    "D": "الإيداع ثم الدمج ثم التمويه"
+   },
+   "explanation": "يُودَع النقد أولًا في النظام المالي، ثم يُموَّه عبر عمليات متعددة لإخفاء مصدره، ثم يُدمج أخيرًا ليبدو أموالًا مشروعة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-08-115",
+  "exam": "CME-1A",
+  "chapter": 8,
+  "topic": "8.2 Money laundering",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 8.2.1",
+  "answer": "C",
+  "en": {
+   "stem": "Anti-money laundering provisions aim to identify suspicious activity partly through what?",
+   "options": {
+    "A": "Publishing customers' account balances",
+    "B": "Random audits of share prices",
+    "C": "Familiarity with customers",
+    "D": "Limiting how much cash each bank holds"
+   },
+   "explanation": "AML provisions aim to identify suspicious activity, including through familiarity with customers, and to have suspicions reported at the placement and layering stages."
+  },
+  "ar": {
+   "stem": "تهدف أحكام مكافحة غسل الأموال إلى كشف النشاط المشبوه جزئيًا من خلال ماذا؟",
+   "options": {
+    "A": "نشر أرصدة حسابات العملاء",
+    "B": "التدقيق العشوائي في أسعار الأسهم",
+    "C": "معرفة العملاء والإلمام بأحوالهم",
+    "D": "تقييد حجم النقد الذي يحتفظ به كل بنك"
+   },
+   "explanation": "تهدف أحكام مكافحة غسل الأموال إلى كشف النشاط المشبوه، بما في ذلك من خلال معرفة العملاء، والإبلاغ عن الاشتباه في مرحلتي الإيداع والتمويه."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-08-116",
+  "exam": "CME-1A",
+  "chapter": 8,
+  "topic": "8.2 Fraud and cybercrime",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 8.2.2",
+  "answer": "A",
+  "en": {
+   "stem": "What is identity fraud?",
+   "options": {
+    "A": "Using a misappropriated identity to obtain goods or services by deception",
+    "B": "Refusing to show identity documents when opening an account",
+    "C": "Lending one's own passport to a family member for travel",
+    "D": "Opening an account in one's own name in another country"
+   },
+   "explanation": "Identity fraud is the use of a misappropriated identity in criminal activity to obtain goods or services by deception, usually with stolen or forged documents such as a passport or driving licence."
+  },
+  "ar": {
+   "stem": "ما المقصود بالاحتيال في الهوية؟",
+   "options": {
+    "A": "استخدام هوية مستولى عليها للحصول على سلع أو خدمات بالخداع",
+    "B": "رفض تقديم وثائق الهوية عند فتح حساب",
+    "C": "إعارة الشخص جواز سفره لأحد أفراد أسرته للسفر",
+    "D": "فتح حساب باسم الشخص نفسه في بلد آخر"
+   },
+   "explanation": "الاحتيال في الهوية هو استخدام هوية مستولى عليها في نشاط إجرامي للحصول على سلع أو خدمات بالخداع، وعادةً ما يكون باستخدام وثائق مسروقة أو مزورة كجواز السفر أو رخصة القيادة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-08-117",
+  "exam": "CME-1A",
+  "chapter": 8,
+  "topic": "8.2 Fraud and cybercrime",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 8.2.2",
+  "answer": "A",
+  "en": {
+   "stem": "Why do financial organisations check the information supplied by people applying for credit or investment services?",
+   "options": {
+    "A": "To confirm the applicant is who they say they are and lives where they claim",
+    "B": "To set the share price of the organisation",
+    "C": "To decide the applicant's personal tax rate",
+    "D": "To sell the applicant's details to other firms"
+   },
+   "explanation": "Organisations must verify that an applicant is who they say they are and lives where they claim. These checks help detect and prevent most identity fraud."
+  },
+  "ar": {
+   "stem": "لماذا تتحقق المؤسسات المالية من المعلومات التي يقدمها المتقدمون للحصول على الائتمان أو خدمات الاستثمار؟",
+   "options": {
+    "A": "للتأكد من أن المتقدم هو من يدّعي ويقيم حيث يذكر",
+    "B": "لتحديد سعر سهم المؤسسة",
+    "C": "لتحديد معدل الضريبة الشخصي للمتقدم",
+    "D": "لبيع بيانات المتقدم لشركات أخرى"
+   },
+   "explanation": "يجب على المؤسسات التحقق من أن المتقدم هو من يدّعي ويقيم حيث يذكر، وتساعد هذه الإجراءات في كشف معظم حالات الاحتيال في الهوية ومنعها."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-08-118",
+  "exam": "CME-1A",
+  "chapter": 8,
+  "topic": "8.2 Fraud and cybercrime",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 8.2.2",
+  "answer": "B",
+  "en": {
+   "stem": "A criminal builds a 'relationship' with someone through social media with the aim of getting money from them. What type of fraud is this?",
+   "options": {
+    "A": "Insider dealing",
+    "B": "Romance scam",
+    "C": "Telecom fraud",
+    "D": "Non-delivery fraud"
+   },
+   "explanation": "In a romance scam, criminals develop a 'relationship' with victims, usually through social media, with the ultimate goal of obtaining money."
+  },
+  "ar": {
+   "stem": "يبني مجرم \"علاقة\" مع شخص عبر وسائل التواصل الاجتماعي بهدف الحصول على أمواله. ما نوع هذا الاحتيال؟",
+   "options": {
+    "A": "التداول بناءً على معلومات داخلية",
+    "B": "احتيال عاطفي",
+    "C": "احتيال هاتفي",
+    "D": "احتيال عدم التسليم"
+   },
+   "explanation": "في الاحتيال العاطفي يبني المجرمون \"علاقة\" مع الضحايا، غالبًا عبر وسائل التواصل الاجتماعي، بهدف الحصول على أموالهم في النهاية."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-08-119",
+  "exam": "CME-1A",
+  "chapter": 8,
+  "topic": "8.2 Fraud and cybercrime",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 8.2.2",
+  "answer": "D",
+  "en": {
+   "stem": "Viruses, worms, ransomware and spyware are all forms of which type of cyber attack?",
+   "options": {
+    "A": "Cyber espionage",
+    "B": "Distributed Denial of Service (DDoS)",
+    "C": "Phishing",
+    "D": "Malware"
+   },
+   "explanation": "Malware attacks include viruses, worms, ransomware and spyware, designed to disrupt, damage or gain unauthorised access to computer systems."
+  },
+  "ar": {
+   "stem": "الفيروسات والديدان وبرامج الفدية وبرامج التجسس كلها أشكال لأي نوع من الهجمات الإلكترونية؟",
+   "options": {
+    "A": "التجسس الإلكتروني",
+    "B": "حجب الخدمة الموزع (DDoS)",
+    "C": "التصيد الاحتيالي",
+    "D": "البرمجيات الخبيثة"
+   },
+   "explanation": "تشمل هجمات البرمجيات الخبيثة الفيروسات والديدان وبرامج الفدية وبرامج التجسس، وتهدف إلى تعطيل أنظمة الحاسب أو إتلافها أو الدخول إليها دون تصريح."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-08-120",
+  "exam": "CME-1A",
+  "chapter": 8,
+  "topic": "8.2 Fraud and cybercrime",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 8.2.2",
+  "answer": "C",
+  "en": {
+   "stem": "Which cybersecurity measure makes sensitive data unreadable to unauthorised users, both in transit and at rest?",
+   "options": {
+    "A": "Firewalls",
+    "B": "Intrusion detection systems",
+    "C": "Encryption",
+    "D": "Security awareness training"
+   },
+   "explanation": "Encryption technologies protect sensitive data in transit and at rest by making it unreadable to unauthorised users."
+  },
+  "ar": {
+   "stem": "أي إجراءات الأمن السيبراني يجعل البيانات الحساسة غير قابلة للقراءة لغير المصرح لهم أثناء نقلها وأثناء تخزينها؟",
+   "options": {
+    "A": "جدران الحماية",
+    "B": "أنظمة كشف التسلل",
+    "C": "التشفير",
+    "D": "التدريب على التوعية الأمنية"
+   },
+   "explanation": "تحمي تقنيات التشفير البيانات الحساسة أثناء نقلها وتخزينها بجعلها غير قابلة للقراءة لغير المصرح لهم."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-08-121",
+  "exam": "CME-1A",
+  "chapter": 8,
+  "topic": "8.3 Insider dealing",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 8.3.1",
+  "answer": "D",
+  "en": {
+   "stem": "In nearly all markets, how is insider dealing treated?",
+   "options": {
+    "A": "As an issue only for the company's own board",
+    "B": "As a minor breach dealt with by a warning letter",
+    "C": "As acceptable if the profit is small",
+    "D": "As a criminal offence punishable by a fine and/or a jail term"
+   },
+   "explanation": "In nearly all markets, insider dealing is a criminal offence punishable by a fine and/or imprisonment."
+  },
+  "ar": {
+   "stem": "كيف يُعامَل التداول بناءً على معلومات داخلية في جميع الأسواق تقريبًا؟",
+   "options": {
+    "A": "مسألة تخص مجلس إدارة الشركة وحده",
+    "B": "مخالفة بسيطة تُعالج بخطاب تحذير",
+    "C": "أمر مقبول إذا كان الربح صغيرًا",
+    "D": "جريمة جنائية يُعاقب عليها بغرامة أو بالسجن أو بهما معًا"
+   },
+   "explanation": "في جميع الأسواق تقريبًا يُعد التداول بناءً على معلومات داخلية جريمة جنائية يُعاقب عليها بالغرامة أو السجن أو بهما معًا."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-08-122",
+  "exam": "CME-1A",
+  "chapter": 8,
+  "topic": "8.3 Insider dealing",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 8.3.1",
+  "answer": "A",
+  "en": {
+   "stem": "A manager knows unpublished information about securities markets in general, but nothing that relates to a particular issuer or particular securities. Is this inside information?",
+   "options": {
+    "A": "No, inside information must relate to particular securities or a particular issuer",
+    "B": "Yes, any unpublished information is inside information",
+    "C": "No, because only directors can hold inside information",
+    "D": "Yes, as long as the manager works for a financial firm"
+   },
+   "explanation": "Inside information relates to particular securities or a particular issuer, not to securities or issuers generally. It must also be specific or precise, unpublished, and likely to have a significant effect on price."
+  },
+  "ar": {
+   "stem": "يعلم مدير معلومات غير منشورة عن أسواق الأوراق المالية بشكل عام، لكنها لا تتعلق بمُصدر معين ولا بأوراق مالية معينة. هل تُعد هذه معلومات داخلية؟",
+   "options": {
+    "A": "لا، يجب أن تتعلق المعلومات الداخلية بأوراق مالية معينة أو بمُصدر معين",
+    "B": "نعم، كل معلومة غير منشورة تُعد معلومة داخلية",
+    "C": "لا، لأن أعضاء مجلس الإدارة وحدهم يمكنهم حيازة معلومات داخلية",
+    "D": "نعم، طالما أن المدير يعمل في شركة مالية"
+   },
+   "explanation": "تتعلق المعلومات الداخلية بأوراق مالية معينة أو بمُصدر معين، لا بالأوراق المالية أو المُصدرين عمومًا، ويجب أيضًا أن تكون محددة أو دقيقة وغير منشورة ومن المرجح أن تؤثر تأثيرًا كبيرًا في السعر."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-08-123",
+  "exam": "CME-1A",
+  "chapter": 8,
+  "topic": "8.3 Insider dealing",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 8.3.1",
+  "answer": "B",
+  "en": {
+   "stem": "Inside information is also commonly referred to as:",
+   "options": {
+    "A": "Consensus forecast information",
+    "B": "Unpublished price-sensitive information",
+    "C": "General economic information",
+    "D": "Published market data"
+   },
+   "explanation": "Inside information is generally called unpublished price-sensitive information, and the securities concerned are called price-affected securities."
+  },
+  "ar": {
+   "stem": "يُشار إلى المعلومات الداخلية عادةً أيضًا باسم:",
+   "options": {
+    "A": "معلومات التوقعات المجمّعة",
+    "B": "المعلومات غير المنشورة المؤثرة في السعر",
+    "C": "المعلومات الاقتصادية العامة",
+    "D": "بيانات السوق المنشورة"
+   },
+   "explanation": "تُسمى المعلومات الداخلية عمومًا المعلومات غير المنشورة المؤثرة في السعر، وتُسمى الأوراق المالية المعنية الأوراق المالية المتأثرة سعريًا."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-08-124",
+  "exam": "CME-1A",
+  "chapter": 8,
+  "topic": "8.3 Insider dealing",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 8.3.1",
+  "answer": "D",
+  "en": {
+   "stem": "Which of these instruments is normally covered by insider dealing rules?",
+   "options": {
+    "A": "Units in open-ended collective investment schemes",
+    "B": "Futures on metals",
+    "C": "Options on agricultural products",
+    "D": "Depositary receipts"
+   },
+   "explanation": "Covered 'securities' include shares, bonds, warrants, depositary receipts, and options, futures and CFDs on securities. Commodity derivatives and units in open-ended schemes are not normally covered."
+  },
+  "ar": {
+   "stem": "أي من الأدوات التالية تشمله عادةً قواعد التداول بناءً على معلومات داخلية؟",
+   "options": {
+    "A": "وحدات صناديق الاستثمار الجماعي المفتوحة",
+    "B": "العقود المستقبلية على المعادن",
+    "C": "عقود الخيارات على المنتجات الزراعية",
+    "D": "إيصالات الإيداع"
+   },
+   "explanation": "تشمل \"الأوراق المالية\" المشمولة الأسهم والسندات وأذونات الاكتتاب وإيصالات الإيداع، وعقود الخيارات والعقود المستقبلية وعقود الفروقات على الأوراق المالية، ولا تشمل عادةً مشتقات السلع ولا وحدات الصناديق المفتوحة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-08-125",
+  "exam": "CME-1A",
+  "chapter": 8,
+  "topic": "8.3 Insider dealing",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 8.3.1",
+  "answer": "C",
+  "en": {
+   "stem": "Someone hears unpublished results from a friend, who was told them by the company's director. They know it is inside information and buy the company's shares. Are they insider dealing?",
+   "options": {
+    "A": "No, because they did not learn it through their own job",
+    "B": "Only if they paid the friend for the information",
+    "C": "Yes, information sourced indirectly from an insider still makes them an insider",
+    "D": "No, only directors and employees can be insiders"
+   },
+   "explanation": "A person is an insider if they know information is inside information from an inside source. This includes information sourced directly or indirectly from a director, employee, shareholder or professional adviser of the issuer."
+  },
+  "ar": {
+   "stem": "سمع شخص نتائج غير منشورة من صديق له علم بها من عضو مجلس إدارة الشركة، وهو يعلم أنها معلومات داخلية فاشترى أسهم الشركة. هل يُعد ذلك تداولًا بناءً على معلومات داخلية؟",
+   "options": {
+    "A": "لا، لأنه لم يعلم بها من خلال عمله",
+    "B": "فقط إذا دفع للصديق مقابل المعلومة",
+    "C": "نعم، فالحصول على المعلومة من مطلع بشكل غير مباشر يجعله مطلعًا أيضًا",
+    "D": "لا، فأعضاء مجلس الإدارة والموظفون وحدهم يمكن أن يكونوا مطلعين"
+   },
+   "explanation": "يُعد الشخص مطلعًا إذا علم أن المعلومة داخلية ومصدرها مطلع، ويشمل ذلك المعلومات المستقاة بشكل مباشر أو غير مباشر من عضو مجلس إدارة المُصدر أو موظفيه أو مساهميه أو مستشاريه المهنيين."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-08-126",
+  "exam": "CME-1A",
+  "chapter": 8,
+  "topic": "8.3 Market abuse",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 8.3.1",
+  "answer": "A",
+  "en": {
+   "stem": "An issuer's securities are admitted to trading on a regulated market. Besides informing the public as soon as possible, where must it also disclose inside information that directly concerns it?",
+   "options": {
+    "A": "To the officially appointed central storage mechanism",
+    "B": "Privately to its largest shareholders first",
+    "C": "To IOSCO's head office",
+    "D": "Only to its external auditors"
+   },
+   "explanation": "Under the general disclosure obligation, issuers must inform the public as soon as possible. Where their securities trade on a regulated market, disclosure must also go to the officially appointed central storage mechanism."
+  },
+  "ar": {
+   "stem": "أوراق أحد المُصدرين مقبولة للتداول في سوق منظمة. إضافة إلى إبلاغ الجمهور في أقرب وقت ممكن، أين يجب عليه أيضًا الإفصاح عن المعلومات الداخلية التي تخصه مباشرة؟",
+   "options": {
+    "A": "إلى آلية التخزين المركزية المعينة رسميًا",
+    "B": "إلى كبار مساهميه بشكل خاص أولًا",
+    "C": "إلى المقر الرئيسي لمنظمة IOSCO",
+    "D": "إلى مراجعي حساباته الخارجيين فقط"
+   },
+   "explanation": "بموجب التزام الإفصاح العام يجب على المُصدرين إبلاغ الجمهور في أقرب وقت ممكن، وإذا كانت أوراقهم متداولة في سوق منظمة فيجب أيضًا الإفصاح لآلية التخزين المركزية المعينة رسميًا."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-08-127",
+  "exam": "CME-1A",
+  "chapter": 8,
+  "topic": "8.3 Market abuse",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 8.3.1",
+  "answer": "B",
+  "en": {
+   "stem": "Under UK and European rules, when does a person who acts on a recommendation from someone holding inside information also commit insider dealing?",
+   "options": {
+    "A": "Only if they are a director of the issuer",
+    "B": "When they know, or ought to know, the recommendation is based on inside information",
+    "C": "Never, as only the person recommending is liable",
+    "D": "Only if they make a profit on the deal"
+   },
+   "explanation": "A person using a recommendation or inducement is also insider dealing where they know, or ought to know, that it is based on inside information. In the UK, the regulator judges what a reasonable person would know."
+  },
+  "ar": {
+   "stem": "بموجب القواعد البريطانية والأوروبية، متى يرتكب الشخص الذي يتصرف بناءً على توصية من حائز معلومات داخلية جريمة التداول بناءً على معلومات داخلية أيضًا؟",
+   "options": {
+    "A": "فقط إذا كان عضوًا في مجلس إدارة المُصدر",
+    "B": "عندما يعلم، أو كان ينبغي أن يعلم، أن التوصية مبنية على معلومات داخلية",
+    "C": "مطلقًا، فالمسؤولية على صاحب التوصية وحده",
+    "D": "فقط إذا حقق ربحًا من الصفقة"
+   },
+   "explanation": "يُعد الشخص الذي يستخدم التوصية أو الحث مرتكبًا للتداول بناءً على معلومات داخلية إذا علم، أو كان ينبغي أن يعلم، أنها مبنية على معلومات داخلية، وفي المملكة المتحدة تقدّر الجهة الرقابية ما يعلمه الشخص المعتاد."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-08-128",
+  "exam": "CME-1A",
+  "chapter": 8,
+  "topic": "8.3 Market abuse",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 8.3.1",
+  "answer": "C",
+  "en": {
+   "stem": "Directors and senior executives with regular access to inside information must report transactions in which of the issuer's instruments?",
+   "options": {
+    "A": "Its debt instruments only",
+    "B": "Its ordinary shares only",
+    "C": "Its shares, debt instruments, derivatives or other linked instruments",
+    "D": "Only instruments bought on an overseas exchange"
+   },
+   "explanation": "Directors, senior executives and their closely associated persons must notify every transaction in the issuer's shares, debt instruments, derivatives or other linked financial instruments."
+  },
+  "ar": {
+   "stem": "يجب على أعضاء مجلس الإدارة وكبار التنفيذيين الذين يطلعون بانتظام على معلومات داخلية الإبلاغ عن صفقاتهم في أي من أدوات المُصدر؟",
+   "options": {
+    "A": "أدوات الدين الخاصة به فقط",
+    "B": "أسهمه العادية فقط",
+    "C": "أسهمه وأدوات الدين والمشتقات وغيرها من الأدوات المرتبطة",
+    "D": "الأدوات المشتراة في بورصة أجنبية فقط"
+   },
+   "explanation": "يجب على أعضاء مجلس الإدارة وكبار التنفيذيين والأشخاص وثيقي الصلة بهم الإبلاغ عن كل صفقة في أسهم المُصدر أو أدوات الدين أو المشتقات أو غيرها من الأدوات المالية المرتبطة."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1A-08-129",
+  "exam": "CME-1A",
+  "chapter": 8,
+  "topic": "8.3 Market abuse",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 8.3.1",
+  "answer": "D",
+  "en": {
+   "stem": "When can algorithmic and high-frequency trading (HFT) amount to market manipulation?",
+   "options": {
+    "A": "Whenever orders are placed by a computer",
+    "B": "Never, as automated trading is exempt",
+    "C": "Only when government bonds are traded",
+    "D": "When it is used to create unfair trading conditions"
+   },
+   "explanation": "Market manipulation includes creating unfair trading conditions, including by algorithmic and high-frequency trading. Automated trading is not manipulation in itself."
+  },
+  "ar": {
+   "stem": "متى يمكن أن يرقى التداول الخوارزمي والتداول عالي التردد إلى التلاعب بالسوق؟",
+   "options": {
+    "A": "كلما أُدخلت الأوامر بواسطة الحاسب",
+    "B": "مطلقًا، فالتداول الآلي مستثنى",
+    "C": "فقط عند تداول السندات الحكومية",
+    "D": "عند استخدامه لخلق ظروف تداول غير عادلة"
+   },
+   "explanation": "يشمل التلاعب بالسوق خلق ظروف تداول غير عادلة، بما في ذلك من خلال التداول الخوارزمي والتداول عالي التردد، ولا يُعد التداول الآلي بحد ذاته تلاعبًا."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1A-08-130",
+  "exam": "CME-1A",
+  "chapter": 8,
+  "topic": "8.3 Market abuse",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 8.3.1",
+  "answer": "A",
+  "en": {
+   "stem": "In which circumstances may market abuse arise?",
+   "options": {
+    "A": "When investors are unreasonably disadvantaged by others behaving unlawfully",
+    "B": "When an investor loses money on a high-risk investment",
+    "C": "When a company decides not to pay a dividend",
+    "D": "When a share price falls after poor results are published"
+   },
+   "explanation": "Market abuse may arise where investors have been unreasonably disadvantaged, directly or indirectly, by others who behave unlawfully, for example through insider dealing or market manipulation."
+  },
+  "ar": {
+   "stem": "في أي الظروف قد تنشأ إساءة استخدام السوق؟",
+   "options": {
+    "A": "عندما يتضرر المستثمرون بشكل غير معقول من سلوك غير مشروع يقوم به آخرون",
+    "B": "عندما يخسر مستثمر أمواله في استثمار عالي المخاطر",
+    "C": "عندما تقرر شركة عدم توزيع أرباح",
+    "D": "عندما ينخفض سعر السهم بعد نشر نتائج ضعيفة"
+   },
+   "explanation": "قد تنشأ إساءة استخدام السوق عندما يتضرر المستثمرون بشكل غير معقول، بصورة مباشرة أو غير مباشرة، من سلوك غير مشروع يقوم به آخرون، مثل التداول بناءً على معلومات داخلية أو التلاعب بالسوق."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-08-131",
+  "exam": "CME-1A",
+  "chapter": 8,
+  "topic": "8.1 Integrity and ethics",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 8.1.4",
+  "answer": "B",
+  "en": {
+   "stem": "In the ethical checklist, what does the 'Transparent' test ask?",
+   "options": {
+    "A": "Is it fair to everyone affected by it?",
+    "B": "Is it clear to all parties what is happening or will happen?",
+    "C": "Does it comply with applicable law or regulation?",
+    "D": "Will it be profitable for the firm?"
+   },
+   "explanation": "The Transparent test asks whether it is clear to all parties involved what is happening or will happen."
+  },
+  "ar": {
+   "stem": "في قائمة التحقق الأخلاقية، ماذا يسأل اختبار \"الشفافية\"؟",
+   "options": {
+    "A": "هل هو عادل لكل من يتأثر به؟",
+    "B": "هل ما يحدث أو سيحدث واضح لجميع الأطراف؟",
+    "C": "هل يتوافق مع القوانين أو الأنظمة المطبقة؟",
+    "D": "هل سيكون مربحًا للشركة؟"
+   },
+   "explanation": "يسأل اختبار الشفافية عمّا إذا كان ما يحدث أو سيحدث واضحًا لجميع الأطراف المعنية."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1A-08-132",
+  "exam": "CME-1A",
+  "chapter": 8,
+  "topic": "8.1 Integrity and ethics",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 8.1.4",
+  "answer": "D",
+  "en": {
+   "stem": "In the ethical checklist, what does the 'Fair' test ask?",
+   "options": {
+    "A": "Has the client signed a written agreement?",
+    "B": "Is everyone affected by it aware of it?",
+    "C": "Is it clear to all parties what is happening?",
+    "D": "Is it fair to everyone involved in it or affected by it?"
+   },
+   "explanation": "The Fair test asks whether the transaction or decision is fair to everyone involved in it or affected by it."
+  },
+  "ar": {
+   "stem": "في قائمة التحقق الأخلاقية، ماذا يسأل اختبار \"العدالة\"؟",
+   "options": {
+    "A": "هل وقّع العميل اتفاقية مكتوبة؟",
+    "B": "هل كل من يتأثر به على علم به؟",
+    "C": "هل ما يحدث واضح لجميع الأطراف؟",
+    "D": "هل هو عادل لكل من يشارك فيه أو يتأثر به؟"
+   },
+   "explanation": "يسأل اختبار العدالة عمّا إذا كانت الصفقة أو القرار عادلًا لكل من يشارك فيه أو يتأثر به."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1A-08-133",
+  "exam": "CME-1A",
+  "chapter": 8,
+  "topic": "8.1 Integrity and ethics",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 8.1.4",
+  "answer": "B",
+  "en": {
+   "stem": "Which four tests make up the simple ethical checklist?",
+   "options": {
+    "A": "Compliant, Safe, Efficient, Fast",
+    "B": "Open, Honest, Transparent, Fair",
+    "C": "Open, Profitable, Timely, Legal",
+    "D": "Legal, Profitable, Approved, Confidential"
+   },
+   "explanation": "The checklist asks whether a decision is Open, Honest, Transparent and Fair."
+  },
+  "ar": {
+   "stem": "ما الاختبارات الأربعة التي تتكون منها قائمة التحقق الأخلاقية البسيطة؟",
+   "options": {
+    "A": "الالتزام، الأمان، الكفاءة، السرعة",
+    "B": "الانفتاح، الأمانة، الشفافية، العدالة",
+    "C": "الانفتاح، الربحية، التوقيت، القانونية",
+    "D": "القانونية، الربحية، الاعتماد، السرية"
+   },
+   "explanation": "تسأل قائمة التحقق عمّا إذا كان القرار يتسم بالانفتاح والأمانة والشفافية والعدالة."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1A-08-134",
+  "exam": "CME-1A",
+  "chapter": 8,
+  "topic": "8.1 Codes of conduct",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 8.1.3",
+  "answer": "C",
+  "en": {
+   "stem": "Which stakeholders are listed for the CISI principle of Client Focus?",
+   "options": {
+    "A": "Society and colleagues",
+    "B": "Clients and regulators",
+    "C": "Clients",
+    "D": "Market participants and the firm"
+   },
+   "explanation": "Client Focus lists clients as its stakeholders: members put the interests of clients and customers first and treat them fairly."
+  },
+  "ar": {
+   "stem": "من أصحاب المصلحة المذكورون لمبدأ \"التركيز على العميل\" في مدونة سلوك CISI؟",
+   "options": {
+    "A": "المجتمع والزملاء",
+    "B": "العملاء والجهات الرقابية",
+    "C": "العملاء",
+    "D": "المشاركون في السوق والشركة"
+   },
+   "explanation": "يذكر مبدأ التركيز على العميل العملاء بوصفهم أصحاب المصلحة، إذ يقدّم الأعضاء مصالح العملاء أولًا ويعاملونهم بعدل."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1A-08-135",
+  "exam": "CME-1A",
+  "chapter": 8,
+  "topic": "8.1 Codes of conduct",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 8.1.3",
+  "answer": "B",
+  "en": {
+   "stem": "Which stakeholders are listed for the CISI principle 'Speak Up & Listen Up'?",
+   "options": {
+    "A": "Self and the firm",
+    "B": "Society and colleagues",
+    "C": "Market participants and the profession",
+    "D": "Clients and regulators"
+   },
+   "explanation": "Speak Up & Listen Up lists society and colleagues as stakeholders. It covers speaking up, encouraging others to do so, promoting a safe environment and recognising responsibilities to communities."
+  },
+  "ar": {
+   "stem": "من أصحاب المصلحة المذكورون لمبدأ \"تحدَّث واستمع\" في مدونة سلوك CISI؟",
+   "options": {
+    "A": "الشخص نفسه والشركة",
+    "B": "المجتمع والزملاء",
+    "C": "المشاركون في السوق والمهنة",
+    "D": "العملاء والجهات الرقابية"
+   },
+   "explanation": "يذكر مبدأ تحدَّث واستمع المجتمع والزملاء بوصفهم أصحاب المصلحة، ويشمل المبادرة بالتحدث وتشجيع الآخرين على ذلك وتعزيز بيئة آمنة للجميع وإدراك المسؤوليات تجاه المجتمعات."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1A-08-136",
+  "exam": "CME-1A",
+  "chapter": 8,
+  "topic": "8.1 Codes of conduct",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 8.1.3",
+  "answer": "D",
+  "en": {
+   "stem": "Under the CISI principle of Client Focus, how should members use client data?",
+   "options": {
+    "A": "Freely, once the client relationship ends",
+    "B": "For any purpose that benefits the firm",
+    "C": "By sharing it with other firms for marketing",
+    "D": "Only for a defined purpose"
+   },
+   "explanation": "Client Focus requires members to treat clients fairly, never seek personal advantage from confidential information, and use client data only for a defined purpose."
+  },
+  "ar": {
+   "stem": "بموجب مبدأ التركيز على العميل في مدونة سلوك CISI، كيف ينبغي للأعضاء استخدام بيانات العملاء؟",
+   "options": {
+    "A": "بحرية بعد انتهاء العلاقة مع العميل",
+    "B": "لأي غرض يفيد الشركة",
+    "C": "بمشاركتها مع شركات أخرى لأغراض التسويق",
+    "D": "لغرض محدد فقط"
+   },
+   "explanation": "يتطلب مبدأ التركيز على العميل معاملة العملاء بعدل، وعدم السعي إلى منفعة شخصية من المعلومات السرية، واستخدام بيانات العملاء لغرض محدد فقط."
+  },
+  "status": "draft",
+  "origin": "new"
+ }
+]

@@ -1,0 +1,4546 @@
+[
+ {
+  "id": "1A-04-001",
+  "exam": "CME-1A",
+  "chapter": 4,
+  "topic": "4.1 Bond characteristics",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 4.1.1",
+  "answer": "D",
+  "en": {
+   "stem": "What is a bond?",
+   "options": {
+    "A": "An insurance contract",
+    "B": "A share in a company's ownership",
+    "C": "A deposit with a bank",
+    "D": "A tradeable form of borrowing where the issuer promises interest and repayment"
+   },
+   "explanation": "A bond is borrowed debt. The investor lends in return for interest payments and repayment on a set date. Unlike most loans, bonds are tradeable on a secondary market."
+  },
+  "ar": {
+   "stem": "ما المقصود بالسند؟",
+   "options": {
+    "A": "عقد تأمين",
+    "B": "حصة في ملكية شركة",
+    "C": "وديعة لدى بنك",
+    "D": "أداة اقتراض قابلة للتداول يتعهد فيها المصدر بدفع الفائدة وسداد الأصل"
+   },
+   "explanation": "السند دين مقترض، يقرض فيه المستثمر مقابل مدفوعات الفائدة والسداد في تاريخ محدد، وخلافًا لمعظم القروض يمكن تداول السندات في سوق ثانوية."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-04-002",
+  "exam": "CME-1A",
+  "chapter": 4,
+  "topic": "4.1 Bond characteristics",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 4.1.1",
+  "answer": "A",
+  "en": {
+   "stem": "What is a bond's nominal value?",
+   "options": {
+    "A": "The amount on which interest is paid and which is repaid at maturity",
+    "B": "The coupon rate",
+    "C": "Its current market price",
+    "D": "The amount the investor paid"
+   },
+   "explanation": "Nominal, also called par or face value, is the amount on which interest is calculated and which is repaid at redemption. It is not the price paid."
+  },
+  "ar": {
+   "stem": "ما المقصود بالقيمة الاسمية للسند؟",
+   "options": {
+    "A": "المبلغ الذي تُحسب عليه الفائدة ويُسدد عند الاستحقاق",
+    "B": "معدل الكوبون",
+    "C": "سعره السوقي الحالي",
+    "D": "المبلغ الذي دفعه المستثمر"
+   },
+   "explanation": "القيمة الاسمية، وتُسمى أيضًا القيمة الدفترية أو قيمة الوجه، هي المبلغ الذي تُحسب عليه الفائدة ويُسدد عند الاسترداد، وليست السعر المدفوع."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-04-003",
+  "exam": "CME-1A",
+  "chapter": 4,
+  "topic": "4.1 Bond characteristics",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 4.1.1",
+  "answer": "C",
+  "en": {
+   "stem": "What is a bond's coupon?",
+   "options": {
+    "A": "The price per $100 nominal",
+    "B": "The credit rating",
+    "C": "The annual interest as a percentage of nominal value",
+    "D": "The redemption date"
+   },
+   "explanation": "The coupon is the annual interest, expressed as a percentage of the face value. It is quoted gross and often paid in two half-yearly instalments."
+  },
+  "ar": {
+   "stem": "ما المقصود بكوبون السند؟",
+   "options": {
+    "A": "السعر لكل 100 دولار اسمية",
+    "B": "التصنيف الائتماني",
+    "C": "الفائدة السنوية كنسبة من القيمة الاسمية",
+    "D": "تاريخ الاسترداد"
+   },
+   "explanation": "الكوبون هو الفائدة السنوية معبرًا عنها كنسبة من القيمة الاسمية، ويُعلن إجماليًا ويُدفع غالبًا على قسطين نصف سنويين."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-04-004",
+  "exam": "CME-1A",
+  "chapter": 4,
+  "topic": "4.1 Bond characteristics",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 4.1.1",
+  "answer": "D",
+  "en": {
+   "stem": "How are bond prices conventionally quoted?",
+   "options": {
+    "A": "Per 1,000 bonds",
+    "B": "Per single bond",
+    "C": "As a yield only",
+    "D": "Per 100 units of nominal value"
+   },
+   "explanation": "Bond prices are quoted per 100 of nominal. A price of 96.18 means each 100 nominal costs 96.18."
+  },
+  "ar": {
+   "stem": "كيف تُعلن أسعار السندات عادة؟",
+   "options": {
+    "A": "لكل 1,000 سند",
+    "B": "لكل سند منفرد",
+    "C": "كعائد فقط",
+    "D": "لكل 100 وحدة من القيمة الاسمية"
+   },
+   "explanation": "تُعلن أسعار السندات لكل 100 من القيمة الاسمية، فالسعر 96.18 يعني أن كل 100 اسمية تكلف 96.18."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-04-005",
+  "exam": "CME-1A",
+  "chapter": 4,
+  "topic": "4.1 Bond characteristics",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 4.1.1",
+  "answer": "A",
+  "en": {
+   "stem": "What are unsecured bonds sometimes called?",
+   "options": {
+    "A": "Debentures",
+    "B": "Gilts",
+    "C": "Eurobonds",
+    "D": "Strips"
+   },
+   "explanation": "Bonds may be called loan stock, debentures (unsecured bonds) or, if they pay fixed income, fixed-interest securities."
+  },
+  "ar": {
+   "stem": "ما الاسم الذي يُطلق أحيانًا على السندات غير المضمونة؟",
+   "options": {
+    "A": "سندات الدين غير المضمونة (ديبنتشر)",
+    "B": "السندات الذهبية",
+    "C": "السندات الأوروبية",
+    "D": "السندات المجزأة"
+   },
+   "explanation": "قد تُسمى السندات أسهم قروض، أو سندات دين غير مضمونة (ديبنتشر)، أو أوراقًا مالية ثابتة الدخل إذا كانت تدفع دخلًا ثابتًا."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-04-006",
+  "exam": "CME-1A",
+  "chapter": 4,
+  "topic": "4.1 Bond characteristics",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 4.1.1",
+  "answer": "A",
+  "en": {
+   "stem": "When is the principal of a conventional bond repaid?",
+   "options": {
+    "A": "At redemption, with the final interest payment",
+    "B": "In equal instalments over its life",
+    "C": "At the first coupon date",
+    "D": "Whenever the investor asks"
+   },
+   "explanation": "The nominal amount is repaid on the redemption (maturity) date, at the same time as the final interest payment."
+  },
+  "ar": {
+   "stem": "متى يُسدد أصل السند التقليدي؟",
+   "options": {
+    "A": "عند الاسترداد مع آخر دفعة فائدة",
+    "B": "على أقساط متساوية طوال عمره",
+    "C": "في أول موعد للكوبون",
+    "D": "متى طلب المستثمر"
+   },
+   "explanation": "تُسدد القيمة الاسمية في تاريخ الاسترداد (الاستحقاق)، في الوقت نفسه مع آخر دفعة فائدة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-04-007",
+  "exam": "CME-1A",
+  "chapter": 4,
+  "topic": "4.4 Advantages and risks",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 4.4.1",
+  "answer": "D",
+  "en": {
+   "stem": "What is the relationship between interest rates and bond prices?",
+   "options": {
+    "A": "Prices only change at maturity",
+    "B": "There is no relationship",
+    "C": "They move together",
+    "D": "They move inversely"
+   },
+   "explanation": "If interest rates rise, existing bonds with lower coupons become less attractive and their prices fall. If rates fall, bond prices rise."
+  },
+  "ar": {
+   "stem": "ما العلاقة بين أسعار الفائدة وأسعار السندات؟",
+   "options": {
+    "A": "تتغير الأسعار عند الاستحقاق فقط",
+    "B": "لا علاقة بينهما",
+    "C": "تتحركان في الاتجاه نفسه",
+    "D": "تتحركان عكسيًا"
+   },
+   "explanation": "إذا ارتفعت أسعار الفائدة، تصبح السندات القائمة ذات الكوبونات الأقل أقل جاذبية فتنخفض أسعارها، وإذا انخفضت الفائدة ارتفعت أسعار السندات."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-04-008",
+  "exam": "CME-1A",
+  "chapter": 4,
+  "topic": "4.4 Advantages and risks",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 4.4.1",
+  "answer": "D",
+  "en": {
+   "stem": "A government issues a 5% bond when rates are 5%. Rates then fall to 2.5%. What happens to the bond's price?",
+   "options": {
+    "A": "It falls",
+    "B": "It stays the same",
+    "C": "It is redeemed early by law",
+    "D": "It rises"
+   },
+   "explanation": "A 5% coupon is now very attractive compared with 2.5% market rates, so buyers will pay more for it and the price rises."
+  },
+  "ar": {
+   "stem": "أصدرت حكومة سندًا بكوبون 5% عندما كانت الفائدة 5%، ثم انخفضت الفائدة إلى 2.5%. ماذا يحدث لسعر السند؟",
+   "options": {
+    "A": "ينخفض",
+    "B": "يبقى كما هو",
+    "C": "يُسترد مبكرًا بحكم النظام",
+    "D": "يرتفع"
+   },
+   "explanation": "أصبح كوبون 5% جذابًا جدًا مقارنة بفائدة السوق البالغة 2.5%، فيدفع المشترون أكثر مقابله ويرتفع السعر."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-04-009",
+  "exam": "CME-1A",
+  "chapter": 4,
+  "topic": "4.4 Advantages and risks",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 4.4.1",
+  "answer": "C",
+  "en": {
+   "stem": "When does a bond have little price risk?",
+   "options": {
+    "A": "When it has a very long maturity",
+    "B": "When it is unrated",
+    "C": "When its coupon is close to market interest rates",
+    "D": "When it is a zero coupon bond"
+   },
+   "explanation": "Price risk matters mainly when the coupon differs markedly from market rates. If they are close, the resale value is unlikely to differ much from the purchase price."
+  },
+  "ar": {
+   "stem": "متى تكون مخاطر السعر للسند منخفضة؟",
+   "options": {
+    "A": "عندما يكون أجله طويلًا جدًا",
+    "B": "عندما يكون غير مصنف",
+    "C": "عندما يكون الكوبون قريبًا من أسعار الفائدة في السوق",
+    "D": "عندما يكون سندًا صفري الكوبون"
+   },
+   "explanation": "تبرز مخاطر السعر أساسًا عندما يختلف الكوبون كثيرًا عن أسعار السوق، أما إذا تقاربا فمن غير المرجح أن تختلف قيمة إعادة البيع كثيرًا عن سعر الشراء."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-04-010",
+  "exam": "CME-1A",
+  "chapter": 4,
+  "topic": "4.4 Advantages and risks",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 4.4.1",
+  "answer": "A",
+  "en": {
+   "stem": "Which is a main advantage of fixed-interest bonds?",
+   "options": {
+    "A": "A regular and certain flow of income",
+    "B": "Voting rights",
+    "C": "Protection from inflation",
+    "D": "Unlimited upside"
+   },
+   "explanation": "Fixed-interest bonds give a regular and certain income, usually a fixed maturity date, a range of yields and relative capital security for highly rated issues."
+  },
+  "ar": {
+   "stem": "أيٌّ مما يلي من المزايا الرئيسية للسندات ثابتة الفائدة؟",
+   "options": {
+    "A": "تدفق دخل منتظم ومؤكد",
+    "B": "حقوق تصويت",
+    "C": "الحماية من التضخم",
+    "D": "مكاسب غير محدودة"
+   },
+   "explanation": "توفر السندات ثابتة الفائدة دخلًا منتظمًا ومؤكدًا، وعادة تاريخ استحقاق محدد، ومجموعة من العوائد، وأمانًا نسبيًا لرأس المال في الإصدارات عالية التصنيف."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-04-011",
+  "exam": "CME-1A",
+  "chapter": 4,
+  "topic": "4.4 Advantages and risks",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 4.4.1",
+  "answer": "D",
+  "en": {
+   "stem": "Which bonds avoid the erosion of income by inflation?",
+   "options": {
+    "A": "Junk bonds",
+    "B": "Callable bonds",
+    "C": "Zero coupon bonds",
+    "D": "Index-linked bonds"
+   },
+   "explanation": "Inflation erodes the real value of fixed income, except for index-linked bonds, whose payments are adjusted for inflation."
+  },
+  "ar": {
+   "stem": "أي السندات تتجنب تآكل الدخل بسبب التضخم؟",
+   "options": {
+    "A": "السندات عالية المخاطر",
+    "B": "السندات القابلة للاستدعاء",
+    "C": "السندات صفرية الكوبون",
+    "D": "السندات المرتبطة بالمؤشر"
+   },
+   "explanation": "يقلل التضخم القيمة الحقيقية للدخل الثابت، باستثناء السندات المرتبطة بالمؤشر التي تُعدل مدفوعاتها وفق التضخم."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-04-012",
+  "exam": "CME-1A",
+  "chapter": 4,
+  "topic": "4.4 Advantages and risks",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 4.4.1",
+  "answer": "C",
+  "en": {
+   "stem": "A company raises new borrowing that must be repaid before its existing bonds. What risk have the existing bondholders suffered?",
+   "options": {
+    "A": "Early redemption risk",
+    "B": "Exchange rate risk",
+    "C": "Seniority risk",
+    "D": "Inflation risk"
+   },
+   "explanation": "Seniority risk arises when new debt ranks ahead of existing bonds in a liquidation, pushing existing bondholders further back in the queue."
+  },
+  "ar": {
+   "stem": "اقترضت شركة قرضًا جديدًا يُسدد قبل سنداتها القائمة. ما الخطر الذي تعرض له حملة السندات القائمة؟",
+   "options": {
+    "A": "مخاطر الاسترداد المبكر",
+    "B": "مخاطر سعر الصرف",
+    "C": "مخاطر الأسبقية",
+    "D": "مخاطر التضخم"
+   },
+   "explanation": "تنشأ مخاطر الأسبقية عندما يتقدم دين جديد على السندات القائمة عند التصفية، فيتأخر ترتيب حملة السندات القائمة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-04-013",
+  "exam": "CME-1A",
+  "chapter": 4,
+  "topic": "4.4 Advantages and risks",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 4.4.1",
+  "answer": "A",
+  "en": {
+   "stem": "What is early redemption risk for a bondholder?",
+   "options": {
+    "A": "The issuer may call the bond and repay it before maturity",
+    "B": "The bond may default",
+    "C": "Inflation may rise",
+    "D": "The investor may need cash early"
+   },
+   "explanation": "If a bond is callable, the issuer may redeem it early, usually when rates have fallen, leaving the investor to reinvest at lower rates."
+  },
+  "ar": {
+   "stem": "ما المقصود بمخاطر الاسترداد المبكر لحامل السند؟",
+   "options": {
+    "A": "قد يستدعي المصدر السند ويسدده قبل الاستحقاق",
+    "B": "قد يتعثر السند",
+    "C": "قد يرتفع التضخم",
+    "D": "قد يحتاج المستثمر إلى النقد مبكرًا"
+   },
+   "explanation": "إذا كان السند قابلًا للاستدعاء، فقد يسترده المصدر مبكرًا، غالبًا عند انخفاض الفائدة، فيضطر المستثمر لإعادة الاستثمار بعائد أقل."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-04-014",
+  "exam": "CME-1A",
+  "chapter": 4,
+  "topic": "4.4 Credit ratings",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 4.4.3",
+  "answer": "B",
+  "en": {
+   "stem": "Which is the lowest investment grade rating on the S&P scale?",
+   "options": {
+    "A": "AAA",
+    "B": "BBB",
+    "C": "A",
+    "D": "BB"
+   },
+   "explanation": "On S&P and Fitch scales, BBB is the lowest investment grade rating. BB and below are non-investment grade (speculative or high yield)."
+  },
+  "ar": {
+   "stem": "ما أدنى تصنيف ضمن الدرجة الاستثمارية على مقياس ستاندرد آند بورز؟",
+   "options": {
+    "A": "AAA",
+    "B": "BBB",
+    "C": "A",
+    "D": "BB"
+   },
+   "explanation": "على مقياسي ستاندرد آند بورز وفيتش، يُعد BBB أدنى تصنيف ضمن الدرجة الاستثمارية، أما BB فما دونه فدرجة غير استثمارية (مضاربية أو عالية العائد)."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-04-015",
+  "exam": "CME-1A",
+  "chapter": 4,
+  "topic": "4.4 Credit ratings",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 4.4.3",
+  "answer": "B",
+  "en": {
+   "stem": "What is Moody's equivalent of S&P's BBB?",
+   "options": {
+    "A": "A",
+    "B": "Baa",
+    "C": "Aaa",
+    "D": "Ba"
+   },
+   "explanation": "Moody's medium grade, the lowest investment grade, is Baa, equivalent to BBB at S&P and Fitch."
+  },
+  "ar": {
+   "stem": "ما التصنيف المقابل لـBBB من ستاندرد آند بورز لدى موديز؟",
+   "options": {
+    "A": "A",
+    "B": "Baa",
+    "C": "Aaa",
+    "D": "Ba"
+   },
+   "explanation": "الدرجة المتوسطة لدى موديز، وهي أدنى درجة استثمارية، هي Baa، وتقابل BBB لدى ستاندرد آند بورز وفيتش."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-04-016",
+  "exam": "CME-1A",
+  "chapter": 4,
+  "topic": "4.4 Credit ratings",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 4.4.3",
+  "answer": "D",
+  "en": {
+   "stem": "A bond is rated BB by S&P. How would it usually be described?",
+   "options": {
+    "A": "Investment grade",
+    "B": "In default",
+    "C": "Highest quality",
+    "D": "Non-investment grade or high yield"
+   },
+   "explanation": "BB is below investment grade. Such bonds are called speculative, high-yield or, for the worst ratings, junk."
+  },
+  "ar": {
+   "stem": "سند مصنف BB لدى ستاندرد آند بورز. كيف يوصف عادة؟",
+   "options": {
+    "A": "درجة استثمارية",
+    "B": "متعثر",
+    "C": "أعلى جودة",
+    "D": "درجة غير استثمارية أو عالية العائد"
+   },
+   "explanation": "BB دون الدرجة الاستثمارية، وتوصف هذه السندات بأنها مضاربية أو عالية العائد، أو «رديئة» لأسوأ التصنيفات."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-04-017",
+  "exam": "CME-1A",
+  "chapter": 4,
+  "topic": "4.4 Credit ratings",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 4.4.3",
+  "answer": "D",
+  "en": {
+   "stem": "How does Moody's show relative standing within a rating category?",
+   "options": {
+    "A": "It does not",
+    "B": "By adding stars",
+    "C": "By adding + or −",
+    "D": "By adding 1, 2 or 3"
+   },
+   "explanation": "S&P and Fitch add a plus or minus sign, while Moody's adds 1, 2 or 3."
+  },
+  "ar": {
+   "stem": "كيف تبين موديز الترتيب النسبي داخل فئة التصنيف؟",
+   "options": {
+    "A": "لا تبين ذلك",
+    "B": "بإضافة نجوم",
+    "C": "بإضافة + أو −",
+    "D": "بإضافة 1 أو 2 أو 3"
+   },
+   "explanation": "تضيف ستاندرد آند بورز وفيتش علامة زائد أو ناقص، بينما تضيف موديز الأرقام 1 أو 2 أو 3."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-04-018",
+  "exam": "CME-1A",
+  "chapter": 4,
+  "topic": "4.4 Credit ratings",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 4.4.3",
+  "answer": "B",
+  "en": {
+   "stem": "When are bonds assessed for a credit rating?",
+   "options": {
+    "A": "Every month by law",
+    "B": "At issue, and again if circumstances change",
+    "C": "Only once, at issue",
+    "D": "Only at maturity"
+   },
+   "explanation": "Bonds are rated when first issued and reassessed if circumstances change, so ratings can be upgraded or downgraded, with an effect on price."
+  },
+  "ar": {
+   "stem": "متى تُقيّم السندات للحصول على تصنيف ائتماني؟",
+   "options": {
+    "A": "كل شهر بحكم النظام",
+    "B": "عند الإصدار ثم مجددًا إذا تغيرت الظروف",
+    "C": "مرة واحدة عند الإصدار فقط",
+    "D": "عند الاستحقاق فقط"
+   },
+   "explanation": "تُصنف السندات عند إصدارها لأول مرة، ويُعاد تقييمها إذا تغيرت الظروف، فقد يُرفع التصنيف أو يُخفض مع أثر على السعر."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-04-019",
+  "exam": "CME-1A",
+  "chapter": 4,
+  "topic": "4.4 Credit ratings",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 4.4.3",
+  "answer": "A",
+  "en": {
+   "stem": "Which issuers are most likely to hold a triple-A rating?",
+   "options": {
+    "A": "Supranational agencies and some western governments",
+    "B": "Local councils in emerging markets",
+    "C": "Most large corporations",
+    "D": "Start-up companies"
+   },
+   "explanation": "Very few organisations, apart from supranational agencies and some western governments, are rated AAA. Most large corporations are rated within investment grade but below AAA."
+  },
+  "ar": {
+   "stem": "أي الجهات المصدرة الأكثر احتمالًا للحصول على تصنيف AAA؟",
+   "options": {
+    "A": "الهيئات فوق الوطنية وبعض الحكومات الغربية",
+    "B": "المجالس المحلية في الأسواق الناشئة",
+    "C": "معظم الشركات الكبرى",
+    "D": "الشركات الناشئة"
+   },
+   "explanation": "قلة من الجهات، باستثناء الهيئات فوق الوطنية وبعض الحكومات الغربية، تحصل على تصنيف AAA، ومعظم الشركات الكبرى ضمن الدرجة الاستثمارية لكن دون AAA."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-04-020",
+  "exam": "CME-1A",
+  "chapter": 4,
+  "topic": "4.2 Government bonds",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 4.2.1",
+  "answer": "A",
+  "en": {
+   "stem": "What are US Treasury bills?",
+   "options": {
+    "A": "Short-term zero coupon instruments issued at a discount, maturing in under a year",
+    "B": "Inflation-linked bonds",
+    "C": "Municipal bonds",
+    "D": "Long-term coupon bonds"
+   },
+   "explanation": "T-bills finance short-term government borrowing. They mature in under a year, typically 28, 91, 182 or 365 days, pay no coupon and are issued at a discount."
+  },
+  "ar": {
+   "stem": "ما أذونات الخزانة الأمريكية؟",
+   "options": {
+    "A": "أدوات قصيرة الأجل صفرية الكوبون تُصدر بخصم وتستحق خلال أقل من سنة",
+    "B": "سندات مرتبطة بالتضخم",
+    "C": "سندات بلدية",
+    "D": "سندات طويلة الأجل بكوبون"
+   },
+   "explanation": "تمول أذونات الخزانة الاقتراض الحكومي قصير الأجل، وتستحق خلال أقل من سنة (عادة 28 أو 91 أو 182 أو 365 يومًا)، ولا تدفع كوبونًا، وتُصدر بخصم."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-04-021",
+  "exam": "CME-1A",
+  "chapter": 4,
+  "topic": "4.2 Government bonds",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 4.2.1",
+  "answer": "A",
+  "en": {
+   "stem": "What maturity do US Treasury notes have?",
+   "options": {
+    "A": "Between one and ten years",
+    "B": "Exactly 30 years",
+    "C": "More than ten years",
+    "D": "Under one year"
+   },
+   "explanation": "Treasury notes have maturities between one and ten years, commonly two, five and ten. Treasury bonds have more than ten years, typically 20 to 30."
+  },
+  "ar": {
+   "stem": "ما آجال استحقاق سندات الخزانة الأمريكية المتوسطة (Treasury notes)؟",
+   "options": {
+    "A": "بين سنة وعشر سنوات",
+    "B": "30 سنة بالضبط",
+    "C": "أكثر من عشر سنوات",
+    "D": "أقل من سنة"
+   },
+   "explanation": "تتراوح آجال سندات الخزانة المتوسطة بين سنة وعشر سنوات، وغالبًا سنتان أو خمس أو عشر، أما سندات الخزانة الطويلة فأكثر من عشر سنوات، عادة 20 إلى 30."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-04-022",
+  "exam": "CME-1A",
+  "chapter": 4,
+  "topic": "4.2 Government bonds",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 4.2.1",
+  "answer": "C",
+  "en": {
+   "stem": "How do US TIPS protect against inflation?",
+   "options": {
+    "A": "The coupon rate rises with inflation",
+    "B": "They pay no interest",
+    "C": "The principal is adjusted by CPI and the fixed coupon is paid on the adjusted principal",
+    "D": "They are repaid early when inflation rises"
+   },
+   "explanation": "For TIPS, the principal is adjusted regularly in line with CPI. The coupon rate stays constant but is paid on the changing principal."
+  },
+  "ar": {
+   "stem": "كيف تحمي سندات الخزانة الأمريكية المحمية من التضخم (TIPS) من التضخم؟",
+   "options": {
+    "A": "يرتفع معدل الكوبون مع التضخم",
+    "B": "لا تدفع فائدة",
+    "C": "يُعدل الأصل وفق مؤشر أسعار المستهلك ويُدفع الكوبون الثابت على الأصل المعدل",
+    "D": "تُسدد مبكرًا عند ارتفاع التضخم"
+   },
+   "explanation": "في هذه السندات يُعدل الأصل دوريًا وفق مؤشر أسعار المستهلك، ويبقى معدل الكوبون ثابتًا لكنه يُدفع على الأصل المتغير."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-04-023",
+  "exam": "CME-1A",
+  "chapter": 4,
+  "topic": "4.2 Government bonds",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 4.2.1",
+  "answer": "C",
+  "en": {
+   "stem": "What are STRIPS?",
+   "options": {
+    "A": "Bonds stripped of their credit rating",
+    "B": "Floating rate notes",
+    "C": "Each interest and principal payment of a bond traded separately as a zero coupon bond",
+    "D": "Short-term bills"
+   },
+   "explanation": "STRIPS break a bond into its individual cash flows, each coupon and the redemption payment, and trade each as a separate zero coupon bond."
+  },
+  "ar": {
+   "stem": "ما المقصود بسندات STRIPS؟",
+   "options": {
+    "A": "سندات أُلغي تصنيفها الائتماني",
+    "B": "سندات بفائدة عائمة",
+    "C": "فصل كل دفعة فائدة وأصل للسند وتداولها منفردة كسند صفري الكوبون",
+    "D": "أذونات قصيرة الأجل"
+   },
+   "explanation": "تفصل STRIPS السند إلى تدفقاته النقدية المنفردة، أي كل كوبون ودفعة الاسترداد، وتُتداول كل منها كسند صفري الكوبون مستقل."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-04-024",
+  "exam": "CME-1A",
+  "chapter": 4,
+  "topic": "4.2 Government bonds",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 4.2.1",
+  "answer": "B",
+  "en": {
+   "stem": "Who issues bonds to raise money for schools, highways and hospitals in the US, often with tax exemptions?",
+   "options": {
+    "A": "The Federal Reserve",
+    "B": "States, cities and other local government entities through municipal bonds",
+    "C": "Fannie Mae",
+    "D": "Commercial banks"
+   },
+   "explanation": "Municipal bonds are issued by states, cities, counties and other government entities for public projects. Many are exempt from federal and state taxes."
+  },
+  "ar": {
+   "stem": "من يصدر سندات لتمويل المدارس والطرق والمستشفيات في الولايات المتحدة وغالبًا بإعفاءات ضريبية؟",
+   "options": {
+    "A": "الاحتياطي الفيدرالي",
+    "B": "الولايات والمدن والجهات الحكومية المحلية عبر السندات البلدية",
+    "C": "فاني ماي",
+    "D": "البنوك التجارية"
+   },
+   "explanation": "تصدر الولايات والمدن والمقاطعات والجهات الحكومية الأخرى السندات البلدية لتمويل المشاريع العامة، ويُعفى كثير منها من الضرائب الفيدرالية والمحلية."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-04-025",
+  "exam": "CME-1A",
+  "chapter": 4,
+  "topic": "4.2 Government bonds",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 4.2.1",
+  "answer": "A",
+  "en": {
+   "stem": "What are UK government bonds called?",
+   "options": {
+    "A": "Gilts",
+    "B": "JGBs",
+    "C": "Treasuries",
+    "D": "Bunds"
+   },
+   "explanation": "UK government bonds are called gilts, from the gilt edge of the old paper certificates. They are issued by the Debt Management Office."
+  },
+  "ar": {
+   "stem": "ماذا تُسمى السندات الحكومية البريطانية؟",
+   "options": {
+    "A": "جيلتس",
+    "B": "السندات الحكومية اليابانية",
+    "C": "سندات الخزانة",
+    "D": "بوندز"
+   },
+   "explanation": "تُسمى السندات الحكومية البريطانية «جيلتس» نسبة إلى الحافة المذهبة لشهاداتها الورقية القديمة، ويصدرها مكتب إدارة الدين."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-04-026",
+  "exam": "CME-1A",
+  "chapter": 4,
+  "topic": "4.2 Government bonds",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 4.2.1",
+  "answer": "D",
+  "en": {
+   "stem": "How is a gilt with eight years remaining to redemption classified?",
+   "options": {
+    "A": "Ultra short-dated",
+    "B": "Long-dated",
+    "C": "Short-dated",
+    "D": "Medium-dated"
+   },
+   "explanation": "Gilts with 0–3 years are ultra short, 3–7 short, 7–15 medium and over 15 long-dated. Eight years is medium-dated."
+  },
+  "ar": {
+   "stem": "كيف يُصنف سند جيلت متبقٍ على استرداده ثماني سنوات؟",
+   "options": {
+    "A": "قصير جدًا",
+    "B": "طويل الأجل",
+    "C": "قصير الأجل",
+    "D": "متوسط الأجل"
+   },
+   "explanation": "تُصنف سندات جيلت: 0 إلى 3 سنوات قصيرة جدًا، و3 إلى 7 قصيرة، و7 إلى 15 متوسطة، وأكثر من 15 طويلة، فثماني سنوات متوسطة الأجل."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-04-027",
+  "exam": "CME-1A",
+  "chapter": 4,
+  "topic": "4.2 Government bonds",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 4.2.1",
+  "answer": "C",
+  "en": {
+   "stem": "UK index-linked gilts adjust which payments for inflation?",
+   "options": {
+    "A": "Only the redemption amount",
+    "B": "Neither",
+    "C": "Both the coupon and the redemption amount",
+    "D": "Only the coupon"
+   },
+   "explanation": "Index-linked gilts adjust both the coupon and the redemption amount in line with the Retail Prices Index."
+  },
+  "ar": {
+   "stem": "ما المدفوعات التي تُعدل وفق التضخم في سندات جيلت المرتبطة بالمؤشر؟",
+   "options": {
+    "A": "مبلغ الاسترداد فقط",
+    "B": "لا شيء منهما",
+    "C": "الكوبون ومبلغ الاسترداد معًا",
+    "D": "الكوبون فقط"
+   },
+   "explanation": "تُعدل سندات جيلت المرتبطة بالمؤشر الكوبون ومبلغ الاسترداد معًا وفق مؤشر أسعار التجزئة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-04-028",
+  "exam": "CME-1A",
+  "chapter": 4,
+  "topic": "4.2 Government bonds",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 4.2.1",
+  "answer": "D",
+  "en": {
+   "stem": "What are German two-year government bonds called?",
+   "options": {
+    "A": "Bobls",
+    "B": "Gilts",
+    "C": "Bunds",
+    "D": "Schatz"
+   },
+   "explanation": "Schatz have two-year maturities, Bobls five years, and Bunds are longer, usually ten years."
+  },
+  "ar": {
+   "stem": "ماذا تُسمى السندات الحكومية الألمانية لأجل سنتين؟",
+   "options": {
+    "A": "بوبلز",
+    "B": "جيلتس",
+    "C": "بوندز",
+    "D": "شاتز"
+   },
+   "explanation": "سندات شاتز لأجل سنتين، وبوبلز لخمس سنوات، وبوندز أطول، عادة عشر سنوات."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-04-029",
+  "exam": "CME-1A",
+  "chapter": 4,
+  "topic": "4.2 Government bonds",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 4.2.1",
+  "answer": "A",
+  "en": {
+   "stem": "How often is interest paid on German Bunds?",
+   "options": {
+    "A": "Annually",
+    "B": "Semi-annually",
+    "C": "Monthly",
+    "D": "Quarterly"
+   },
+   "explanation": "Bund interest is paid annually, unlike US Treasuries and UK gilts, which pay semi-annually."
+  },
+  "ar": {
+   "stem": "ما تكرار دفع الفائدة على سندات بوندز الألمانية؟",
+   "options": {
+    "A": "سنويًا",
+    "B": "نصف سنويًا",
+    "C": "شهريًا",
+    "D": "ربع سنويًا"
+   },
+   "explanation": "تُدفع فائدة سندات بوندز سنويًا، خلافًا لسندات الخزانة الأمريكية والجيلت البريطانية التي تدفع نصف سنويًا."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-04-030",
+  "exam": "CME-1A",
+  "chapter": 4,
+  "topic": "4.2 Government bonds",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 4.2.1",
+  "answer": "A",
+  "en": {
+   "stem": "Which Chinese bonds are quasi-sovereign, issued by institutions such as the China Development Bank?",
+   "options": {
+    "A": "Policy bank bonds",
+    "B": "Local government bonds",
+    "C": "Panda bonds",
+    "D": "Treasury bills"
+   },
+   "explanation": "Policy bank bonds are quasi-sovereign, issued by the China Development Bank, the Agricultural Development Bank and the Export-Import Bank, with slightly higher yields than government bonds."
+  },
+  "ar": {
+   "stem": "أي السندات الصينية شبه سيادية وتصدرها مؤسسات مثل بنك التنمية الصيني؟",
+   "options": {
+    "A": "سندات بنوك السياسات",
+    "B": "سندات الحكومات المحلية",
+    "C": "سندات الباندا",
+    "D": "أذونات الخزانة"
+   },
+   "explanation": "سندات بنوك السياسات شبه سيادية، يصدرها بنك التنمية الصيني وبنك التنمية الزراعية وبنك التصدير والاستيراد، وعوائدها أعلى قليلًا من السندات الحكومية."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-04-031",
+  "exam": "CME-1A",
+  "chapter": 4,
+  "topic": "4.2 Government bonds",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 4.2.1",
+  "answer": "A",
+  "en": {
+   "stem": "How are short-term Japanese government bonds (JGBs) issued?",
+   "options": {
+    "A": "As zero coupon bonds at a discount",
+    "B": "As floating rate notes",
+    "C": "As perpetual bonds",
+    "D": "As index-linked bonds"
+   },
+   "explanation": "Short-term JGBs, with six-month and one-year maturities, are zero coupon bonds issued at a discount and repaid at face value."
+  },
+  "ar": {
+   "stem": "كيف تُصدر السندات الحكومية اليابانية قصيرة الأجل؟",
+   "options": {
+    "A": "كسندات صفرية الكوبون بخصم",
+    "B": "كسندات بفائدة عائمة",
+    "C": "كسندات دائمة",
+    "D": "كسندات مرتبطة بالمؤشر"
+   },
+   "explanation": "تُصدر السندات اليابانية قصيرة الأجل، لأجل ستة أشهر وسنة، كسندات صفرية الكوبون بخصم وتُسدد بقيمتها الاسمية."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-04-032",
+  "exam": "CME-1A",
+  "chapter": 4,
+  "topic": "4.2 Government bonds",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 4.2.1",
+  "answer": "B",
+  "en": {
+   "stem": "In a UK gilt auction, what price does a successful non-competitive bidder pay?",
+   "options": {
+    "A": "The highest accepted price",
+    "B": "The average of the prices paid by competitive bidders",
+    "C": "Par",
+    "D": "The lowest accepted price"
+   },
+   "explanation": "Non-competitive bids, up to £500,000 from approved smaller investors, pay the average of the prices paid by competitive bidders."
+  },
+  "ar": {
+   "stem": "في مزاد سندات جيلت البريطانية، ما السعر الذي يدفعه مقدم العطاء غير التنافسي؟",
+   "options": {
+    "A": "أعلى سعر مقبول",
+    "B": "متوسط الأسعار التي دفعها مقدمو العطاءات التنافسية",
+    "C": "القيمة الاسمية",
+    "D": "أدنى سعر مقبول"
+   },
+   "explanation": "يدفع مقدمو العطاءات غير التنافسية، حتى 500,000 جنيه من صغار المستثمرين المعتمدين، متوسط الأسعار التي دفعها مقدمو العطاءات التنافسية."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-04-033",
+  "exam": "CME-1A",
+  "chapter": 4,
+  "topic": "4.2 Government bonds",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 4.2.1",
+  "answer": "A",
+  "en": {
+   "stem": "Which body issues US government bonds?",
+   "options": {
+    "A": "The Bureau of the Fiscal Service",
+    "B": "The Federal Reserve",
+    "C": "The SEC",
+    "D": "The Debt Management Office"
+   },
+   "explanation": "Issuers are the Bureau of the Fiscal Service (US), the Debt Management Office (UK), Finanzagentur (Germany) and the Ministry of Finance (China and Japan)."
+  },
+  "ar": {
+   "stem": "أي جهة تصدر السندات الحكومية الأمريكية؟",
+   "options": {
+    "A": "مكتب الخدمة المالية",
+    "B": "الاحتياطي الفيدرالي",
+    "C": "هيئة الأوراق المالية والبورصات",
+    "D": "مكتب إدارة الدين"
+   },
+   "explanation": "الجهات المصدرة هي مكتب الخدمة المالية (الولايات المتحدة)، ومكتب إدارة الدين (المملكة المتحدة)، والوكالة المالية (ألمانيا)، ووزارة المالية (الصين واليابان)."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-04-034",
+  "exam": "CME-1A",
+  "chapter": 4,
+  "topic": "4.3 Corporate bonds",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 4.3.1",
+  "answer": "B",
+  "en": {
+   "stem": "What is the difference between a fixed and a floating charge as bond security?",
+   "options": {
+    "A": "Only governments can give fixed charges",
+    "B": "A fixed charge covers specific assets such as a building; a floating charge covers general assets such as cash and stock",
+    "C": "They are the same",
+    "D": "A fixed charge covers general assets; a floating charge covers specific assets"
+   },
+   "explanation": "A fixed charge secures specific assets, such as a building. A floating charge secures the company's general assets, such as cash, trade debtors or stock."
+  },
+  "ar": {
+   "stem": "ما الفرق بين الرهن الثابت والرهن العائم كضمان للسند؟",
+   "options": {
+    "A": "الحكومات فقط تقدم رهونًا ثابتة",
+    "B": "الرهن الثابت يشمل أصولًا محددة كمبنى، والعائم يشمل الأصول العامة كالنقد والمخزون",
+    "C": "لا فرق بينهما",
+    "D": "الرهن الثابت يشمل الأصول العامة والعائم يشمل أصولًا محددة"
+   },
+   "explanation": "يضمن الرهن الثابت أصولًا محددة كمبنى، أما الرهن العائم فيضمن الأصول العامة للشركة كالنقد والذمم المدينة والمخزون."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-04-035",
+  "exam": "CME-1A",
+  "chapter": 4,
+  "topic": "4.3 Corporate bonds",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 4.3.1",
+  "answer": "B",
+  "en": {
+   "stem": "Why do investors usually demand a higher yield on callable bonds?",
+   "options": {
+    "A": "They pay no coupon",
+    "B": "The issuer may redeem early when rates fall, which is a disadvantage to investors",
+    "C": "They are always unsecured",
+    "D": "They cannot be traded"
+   },
+   "explanation": "A call provision lets the issuer refinance when rates fall below the coupon, which suits the issuer but not the investor, so investors want extra yield."
+  },
+  "ar": {
+   "stem": "لماذا يطلب المستثمرون عادة عائدًا أعلى على السندات القابلة للاستدعاء؟",
+   "options": {
+    "A": "لأنها لا تدفع كوبونًا",
+    "B": "لأن المصدر قد يستردها مبكرًا عند انخفاض الفائدة، وهو أمر في غير صالح المستثمرين",
+    "C": "لأنها غير مضمونة دائمًا",
+    "D": "لأنها غير قابلة للتداول"
+   },
+   "explanation": "يتيح شرط الاستدعاء للمصدر إعادة التمويل عندما تنخفض الفائدة دون الكوبون، وهو في صالح المصدر لا المستثمر، فيطلب المستثمرون عائدًا إضافيًا."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-04-036",
+  "exam": "CME-1A",
+  "chapter": 4,
+  "topic": "4.3 Corporate bonds",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 4.3.1",
+  "answer": "C",
+  "en": {
+   "stem": "What is a sinking fund requirement?",
+   "options": {
+    "A": "A fund to pay coupons",
+    "B": "An insurance policy on the bond",
+    "C": "A requirement for the issuer to redeem a set amount of the bond at regular intervals",
+    "D": "A requirement for investors to reinvest coupons"
+   },
+   "explanation": "A sinking fund is a form of call provision that requires the issuer to redeem a specified amount at regular intervals."
+  },
+  "ar": {
+   "stem": "ما المقصود بشرط صندوق الاستهلاك؟",
+   "options": {
+    "A": "صندوق لدفع الكوبونات",
+    "B": "وثيقة تأمين على السند",
+    "C": "التزام المصدر باسترداد مبلغ محدد من السند على فترات منتظمة",
+    "D": "التزام المستثمرين بإعادة استثمار الكوبونات"
+   },
+   "explanation": "صندوق الاستهلاك صورة من شروط الاستدعاء تلزم المصدر باسترداد مبلغ محدد على فترات منتظمة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-04-037",
+  "exam": "CME-1A",
+  "chapter": 4,
+  "topic": "4.3 Corporate bonds",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 4.3.1",
+  "answer": "D",
+  "en": {
+   "stem": "What does a puttable bond allow?",
+   "options": {
+    "A": "Conversion into shares",
+    "B": "The issuer to redeem early",
+    "C": "Interest to float",
+    "D": "The bondholder to require the issuer to redeem early"
+   },
+   "explanation": "A put provision gives the bondholder the right to make the issuer redeem early, which attracts investors but adds refinancing risk for the issuer."
+  },
+  "ar": {
+   "stem": "ماذا يتيح السند القابل للبيع للمصدر (Puttable)؟",
+   "options": {
+    "A": "التحويل إلى أسهم",
+    "B": "استرداد المصدر للسند مبكرًا",
+    "C": "جعل الفائدة عائمة",
+    "D": "مطالبة حامل السند للمصدر بالاسترداد المبكر"
+   },
+   "explanation": "يمنح شرط البيع حامل السند حق إلزام المصدر بالاسترداد المبكر، مما يجذب المستثمرين لكنه يزيد مخاطر إعادة التمويل على المصدر."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-04-038",
+  "exam": "CME-1A",
+  "chapter": 4,
+  "topic": "4.3 Corporate bonds",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 4.3.1",
+  "answer": "A",
+  "en": {
+   "stem": "How do medium-term notes (MTNs) differ from other bond issues?",
+   "options": {
+    "A": "They are offered continually over time by an agent, rather than as one underwritten issue",
+    "B": "They are only issued by governments",
+    "C": "They are always floating rate",
+    "D": "They pay no interest"
+   },
+   "explanation": "MTNs are offered continually by an agent of the issuer, instead of in one large underwritten tranche. The market began in the US to fill the gap between commercial paper and long-term bonds."
+  },
+  "ar": {
+   "stem": "كيف تختلف السندات متوسطة الأجل عن إصدارات السندات الأخرى؟",
+   "options": {
+    "A": "تُطرح باستمرار عبر الزمن من خلال وكيل بدلًا من إصدار واحد مضمون التغطية",
+    "B": "تصدرها الحكومات فقط",
+    "C": "فائدتها عائمة دائمًا",
+    "D": "لا تدفع فائدة"
+   },
+   "explanation": "تُطرح السندات متوسطة الأجل باستمرار عبر وكيل للمصدر بدلًا من شريحة واحدة كبيرة مضمونة التغطية، وقد نشأت سوقها في الولايات المتحدة لسد الفجوة بين الأوراق التجارية والسندات طويلة الأجل."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-04-039",
+  "exam": "CME-1A",
+  "chapter": 4,
+  "topic": "4.3 Corporate bonds",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 4.3.1",
+  "answer": "D",
+  "en": {
+   "stem": "How is the interest on a floating rate note (FRN) set?",
+   "options": {
+    "A": "At the issuer's discretion each year",
+    "B": "By the investor",
+    "C": "It is fixed for life",
+    "D": "A benchmark rate such as SOFR or SONIA plus a margin"
+   },
+   "explanation": "FRNs pay a variable rate, usually a benchmark such as SOFR in the US or SONIA in the UK, which replaced LIBOR, plus a quoted margin."
+  },
+  "ar": {
+   "stem": "كيف تُحدد الفائدة على السندات ذات الفائدة العائمة؟",
+   "options": {
+    "A": "حسب تقدير المصدر كل سنة",
+    "B": "يحددها المستثمر",
+    "C": "ثابتة طوال العمر",
+    "D": "سعر مرجعي مثل SOFR أو SONIA مضافًا إليه هامش"
+   },
+   "explanation": "تدفع هذه السندات فائدة متغيرة، عادة سعرًا مرجعيًا مثل SOFR في الولايات المتحدة أو SONIA في المملكة المتحدة، اللذين حلا محل ليبور، مضافًا إليه هامش."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-04-040",
+  "exam": "CME-1A",
+  "chapter": 4,
+  "topic": "4.3 Corporate bonds",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 4.3.1",
+  "answer": "D",
+  "en": {
+   "stem": "Which choice does a convertible bond give the investor?",
+   "options": {
+    "A": "Swap the coupon for a floating rate",
+    "B": "Sell it back to the issuer at any time",
+    "C": "Convert it into another company's bonds",
+    "D": "Convert into a set number of the issuer's ordinary shares, or keep the bond to maturity"
+   },
+   "explanation": "A convertible bond can be held for interest and repayment, or converted into a predefined number of the issuer's ordinary shares on set dates."
+  },
+  "ar": {
+   "stem": "ما الخيار الذي يمنحه السند القابل للتحويل للمستثمر؟",
+   "options": {
+    "A": "مبادلة الكوبون بفائدة عائمة",
+    "B": "إعادة بيعه للمصدر في أي وقت",
+    "C": "تحويله إلى سندات شركة أخرى",
+    "D": "التحويل إلى عدد محدد من أسهم المصدر العادية أو الاحتفاظ بالسند حتى الاستحقاق"
+   },
+   "explanation": "يمكن الاحتفاظ بالسند القابل للتحويل للحصول على الفائدة والسداد، أو تحويله إلى عدد محدد مسبقًا من أسهم المصدر العادية في تواريخ محددة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-04-041",
+  "exam": "CME-1A",
+  "chapter": 4,
+  "topic": "4.3 Corporate bonds",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 4.3.1",
+  "answer": "D",
+  "en": {
+   "stem": "Why can a company usually borrow more cheaply through a convertible bond?",
+   "options": {
+    "A": "Convertibles are always secured",
+    "B": "Convertibles are tax-free",
+    "C": "Regulators subsidise them",
+    "D": "Investors pay more for the chance of a capital gain on conversion"
+   },
+   "explanation": "Investors pay a higher price for the conversion option, so the company gets relatively cheap finance. The downside for existing shareholders is possible dilution."
+  },
+  "ar": {
+   "stem": "لماذا تستطيع الشركة عادة الاقتراض بتكلفة أقل عبر السندات القابلة للتحويل؟",
+   "options": {
+    "A": "لأنها مضمونة دائمًا",
+    "B": "لأنها معفاة من الضرائب",
+    "C": "لأن الجهات التنظيمية تدعمها",
+    "D": "لأن المستثمرين يدفعون أكثر مقابل فرصة الربح الرأسمالي عند التحويل"
+   },
+   "explanation": "يدفع المستثمرون سعرًا أعلى مقابل خيار التحويل، فتحصل الشركة على تمويل أرخص نسبيًا، والجانب السلبي للمساهمين الحاليين احتمال تخفيف ملكيتهم."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-04-042",
+  "exam": "CME-1A",
+  "chapter": 4,
+  "topic": "4.3 Corporate bonds",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 4.3.1",
+  "answer": "B",
+  "en": {
+   "stem": "Where do 'preferreds' (preferred bonds) rank in an issuer's capital structure?",
+   "options": {
+    "A": "Above senior debt",
+    "B": "Below senior debt but above equity",
+    "C": "Equal to ordinary shares",
+    "D": "Below equity"
+   },
+   "explanation": "Preferreds are bonds with equity-like features, usually perpetual and paying dividends. They rank below senior debt but above equity."
+  },
+  "ar": {
+   "stem": "أين تأتي السندات الممتازة (Preferreds) في هيكل رأس مال المصدر؟",
+   "options": {
+    "A": "فوق الدين الممتاز",
+    "B": "دون الدين الممتاز وفوق حقوق الملكية",
+    "C": "مساوية للأسهم العادية",
+    "D": "دون حقوق الملكية"
+   },
+   "explanation": "السندات الممتازة سندات ذات سمات تشبه الملكية، عادة دائمة وتدفع توزيعات، وتأتي بعد الدين الممتاز وقبل حقوق الملكية."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-04-043",
+  "exam": "CME-1A",
+  "chapter": 4,
+  "topic": "4.3 Corporate bonds",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 4.3.1",
+  "answer": "B",
+  "en": {
+   "stem": "How does an investor earn a return on a zero coupon bond?",
+   "options": {
+    "A": "Through regular interest",
+    "B": "By buying at a discount and receiving par at redemption",
+    "C": "Through conversion to shares",
+    "D": "Through dividends"
+   },
+   "explanation": "A zero coupon bond pays no interest. It is issued at a discount and redeemed at par, so the whole return is capital growth."
+  },
+  "ar": {
+   "stem": "كيف يحقق المستثمر عائدًا من السند صفري الكوبون؟",
+   "options": {
+    "A": "من خلال فائدة منتظمة",
+    "B": "بالشراء بخصم والحصول على القيمة الاسمية عند الاسترداد",
+    "C": "من خلال التحويل إلى أسهم",
+    "D": "من خلال التوزيعات"
+   },
+   "explanation": "لا يدفع السند صفري الكوبون فائدة، بل يُصدر بخصم ويُسترد بالقيمة الاسمية، فيكون العائد كله نموًا رأسماليًا."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-04-044",
+  "exam": "CME-1A",
+  "chapter": 4,
+  "topic": "4.3 Corporate bonds",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 4.3.1",
+  "answer": "B",
+  "en": {
+   "stem": "Where does most trading in corporate bonds take place in developed markets?",
+   "options": {
+    "A": "Through retail banks",
+    "B": "Over the counter, directly between counterparties",
+    "C": "Through central banks",
+    "D": "On stock exchanges"
+   },
+   "explanation": "Most corporate bonds are listed, but most trading in developed markets takes place over the counter, directly between counterparties."
+  },
+  "ar": {
+   "stem": "أين يتم معظم تداول سندات الشركات في الأسواق المتقدمة؟",
+   "options": {
+    "A": "عبر بنوك التجزئة",
+    "B": "خارج المقصورة مباشرة بين الأطراف",
+    "C": "عبر البنوك المركزية",
+    "D": "في البورصات"
+   },
+   "explanation": "معظم سندات الشركات مدرجة، لكن معظم تداولها في الأسواق المتقدمة يتم خارج المقصورة مباشرة بين الأطراف."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-04-045",
+  "exam": "CME-1A",
+  "chapter": 4,
+  "topic": "4.3 Asset-backed and covered bonds",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 4.3.1",
+  "answer": "D",
+  "en": {
+   "stem": "What is securitisation?",
+   "options": {
+    "A": "Buying back bonds",
+    "B": "Issuing new shares",
+    "C": "Guaranteeing a loan",
+    "D": "Pooling non-marketable assets such as mortgages and issuing bonds backed by them"
+   },
+   "explanation": "Securitisation bundles non-marketable assets, such as mortgages or credit card debt, and issues bonds backed by them. These are asset-backed securities."
+  },
+  "ar": {
+   "stem": "ما المقصود بالتوريق؟",
+   "options": {
+    "A": "إعادة شراء السندات",
+    "B": "إصدار أسهم جديدة",
+    "C": "ضمان قرض",
+    "D": "تجميع أصول غير قابلة للتداول كالقروض العقارية وإصدار سندات مدعومة بها"
+   },
+   "explanation": "يجمع التوريق أصولًا غير قابلة للتداول، كالقروض العقارية أو ديون بطاقات الائتمان، ويصدر سندات مدعومة بها، وهي الأوراق المالية المدعومة بالأصول."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-04-046",
+  "exam": "CME-1A",
+  "chapter": 4,
+  "topic": "4.3 Asset-backed and covered bonds",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 4.3.1",
+  "answer": "D",
+  "en": {
+   "stem": "In a securitisation, who issues the bonds backed by the mortgage pool?",
+   "options": {
+    "A": "The mortgage borrowers",
+    "B": "The central bank",
+    "C": "The bank directly",
+    "D": "A special purpose vehicle (SPV)"
+   },
+   "explanation": "The bank sells the mortgage pool to an SPV set up for the purpose, which issues bonds backed by the mortgages plus credit enhancements."
+  },
+  "ar": {
+   "stem": "في عملية التوريق، من يصدر السندات المدعومة بمجموعة القروض العقارية؟",
+   "options": {
+    "A": "المقترضون العقاريون",
+    "B": "البنك المركزي",
+    "C": "البنك مباشرة",
+    "D": "منشأة ذات غرض خاص"
+   },
+   "explanation": "يبيع البنك مجموعة القروض العقارية إلى منشأة ذات غرض خاص أُنشئت لهذا الغرض، فتصدر سندات مدعومة بالقروض مع تعزيزات ائتمانية."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-04-047",
+  "exam": "CME-1A",
+  "chapter": 4,
+  "topic": "4.3 Asset-backed and covered bonds",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 4.3.1",
+  "answer": "B",
+  "en": {
+   "stem": "Which is an advantage of securitisation for the bank?",
+   "options": {
+    "A": "It no longer needs deposits by law",
+    "B": "It gains funding from capital markets and removes the mortgages from its balance sheet",
+    "C": "The mortgages stay on its balance sheet",
+    "D": "It pays no tax"
+   },
+   "explanation": "Securitisation widens the bank's funding beyond deposits, moves the mortgages off its balance sheet, diversifies risk and helps liquidity."
+  },
+  "ar": {
+   "stem": "أيٌّ مما يلي من مزايا التوريق للبنك؟",
+   "options": {
+    "A": "لم يعد بحاجة للودائع نظامًا",
+    "B": "يحصل على تمويل من أسواق رأس المال ويخرج القروض من ميزانيته",
+    "C": "تبقى القروض في ميزانيته",
+    "D": "لا يدفع ضرائب"
+   },
+   "explanation": "يوسع التوريق مصادر تمويل البنك خارج الودائع، ويخرج القروض من ميزانيته، وينوع المخاطر، ويحسن السيولة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-04-048",
+  "exam": "CME-1A",
+  "chapter": 4,
+  "topic": "4.3 Asset-backed and covered bonds",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 4.3.1",
+  "answer": "B",
+  "en": {
+   "stem": "What went wrong with mortgage-backed securities in the sub-prime crisis?",
+   "options": {
+    "A": "They were all government guaranteed",
+    "B": "Poor-quality mortgages were added to pools, which collapsed in value when the US property market fell",
+    "C": "They paid too much interest",
+    "D": "They were banned by regulators"
+   },
+   "explanation": "Sub-prime mortgages were added to the pools, leaving them exposed to the US property downturn. Bond prices collapsed, including many rated as safe."
+  },
+  "ar": {
+   "stem": "ما الذي حدث للأوراق المدعومة بالرهون العقارية في أزمة الرهن العقاري عالي المخاطر؟",
+   "options": {
+    "A": "كانت جميعها مضمونة حكوميًا",
+    "B": "أُضيفت قروض رديئة الجودة إلى المجموعات فانهارت قيمتها مع تراجع سوق العقار الأمريكي",
+    "C": "دفعت فائدة مرتفعة جدًا",
+    "D": "حظرتها الجهات التنظيمية"
+   },
+   "explanation": "أُضيفت قروض عقارية عالية المخاطر إلى المجموعات فأصبحت عرضة لتراجع سوق العقار الأمريكي، وانهارت أسعار السندات، بما فيها كثير مما صُنف آمنًا."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-04-049",
+  "exam": "CME-1A",
+  "chapter": 4,
+  "topic": "4.3 Asset-backed and covered bonds",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 4.3.1",
+  "answer": "A",
+  "en": {
+   "stem": "How does a covered bond differ from an asset-backed security?",
+   "options": {
+    "A": "The assets stay on the issuer's balance sheet",
+    "B": "It has no collateral",
+    "C": "It is issued by governments only",
+    "D": "It pays no interest"
+   },
+   "explanation": "In a covered bond the asset pool stays on the issuer's balance sheet, must cover bondholder claims throughout the bond's life, and bondholders have a priority claim on it."
+  },
+  "ar": {
+   "stem": "كيف يختلف السند المغطى عن الورقة المالية المدعومة بالأصول؟",
+   "options": {
+    "A": "تبقى الأصول في ميزانية المصدر",
+    "B": "لا يوجد له ضمان",
+    "C": "تصدره الحكومات فقط",
+    "D": "لا يدفع فائدة"
+   },
+   "explanation": "في السند المغطى تبقى مجموعة الأصول في ميزانية المصدر، ويجب أن تغطي مطالبات حملة السندات طوال عمر السند، ولهم أولوية المطالبة بها."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-04-050",
+  "exam": "CME-1A",
+  "chapter": 4,
+  "topic": "4.3 International bonds",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 4.3.1",
+  "answer": "A",
+  "en": {
+   "stem": "A German company issues a sterling bond to UK investors. What type of bond is this?",
+   "options": {
+    "A": "Foreign bond",
+    "B": "Domestic bond",
+    "C": "Covered bond",
+    "D": "Eurobond"
+   },
+   "explanation": "A foreign bond is issued by an overseas entity into a domestic market in the domestic currency."
+  },
+  "ar": {
+   "stem": "أصدرت شركة ألمانية سندًا بالجنيه الإسترليني لمستثمرين بريطانيين. ما نوع هذا السند؟",
+   "options": {
+    "A": "سند أجنبي",
+    "B": "سند محلي",
+    "C": "سند مغطى",
+    "D": "سند أوروبي"
+   },
+   "explanation": "السند الأجنبي يصدره كيان أجنبي في سوق محلية بعملة تلك السوق."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-04-051",
+  "exam": "CME-1A",
+  "chapter": 4,
+  "topic": "4.3 International bonds",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 4.3.1",
+  "answer": "D",
+  "en": {
+   "stem": "What is the defining feature of a eurobond?",
+   "options": {
+    "A": "It is secured on property",
+    "B": "It is denominated in euros",
+    "C": "It is issued only in Europe",
+    "D": "It is denominated in a currency different from that of the centre where it is issued"
+   },
+   "explanation": "A eurobond is denominated in a currency other than that of the financial centre where it is issued. The 'euro' prefix is historical and does not mean the euro currency."
+  },
+  "ar": {
+   "stem": "ما السمة المميزة للسند الأوروبي (Eurobond)؟",
+   "options": {
+    "A": "مضمون بعقار",
+    "B": "مقوم باليورو",
+    "C": "يُصدر في أوروبا فقط",
+    "D": "مقوم بعملة تختلف عن عملة المركز المالي الذي يُصدر فيه"
+   },
+   "explanation": "السند الأوروبي مقوم بعملة غير عملة المركز المالي الذي يُصدر فيه، والبادئة «يورو» تاريخية ولا تعني عملة اليورو."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-04-052",
+  "exam": "CME-1A",
+  "chapter": 4,
+  "topic": "4.3 International bonds",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 4.3.1",
+  "answer": "D",
+  "en": {
+   "stem": "Why do eurobond issuers often give a negative pledge?",
+   "options": {
+    "A": "To promise not to pay coupons late",
+    "B": "To allow early redemption",
+    "C": "To avoid credit ratings",
+    "D": "To stop later secured or more senior issues ranking ahead of existing bondholders unless they get equal security"
+   },
+   "explanation": "Eurobonds are often unsecured. A negative pledge stops the issuer making later secured or more senior issues unless existing holders get equivalent security."
+  },
+  "ar": {
+   "stem": "لماذا يقدم مصدرو السندات الأوروبية غالبًا تعهدًا سلبيًا؟",
+   "options": {
+    "A": "للتعهد بعدم تأخير الكوبونات",
+    "B": "للسماح بالاسترداد المبكر",
+    "C": "لتجنب التصنيف الائتماني",
+    "D": "لمنع الإصدارات اللاحقة المضمونة أو الأعلى أسبقية من التقدم على حملة السندات الحاليين ما لم يحصلوا على ضمان مماثل"
+   },
+   "explanation": "غالبًا ما تكون السندات الأوروبية غير مضمونة، ويمنع التعهد السلبي المصدر من إصدارات لاحقة مضمونة أو أعلى أسبقية ما لم يحصل الحملة الحاليون على ضمان مماثل."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-04-053",
+  "exam": "CME-1A",
+  "chapter": 4,
+  "topic": "4.3 International bonds",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 4.3.1",
+  "answer": "C",
+  "en": {
+   "stem": "Which is an advantage of the eurobond market for issuers and investors?",
+   "options": {
+    "A": "Heavy regulation",
+    "B": "Only domestic lenders",
+    "C": "Bearer form anonymity and gross interest payments",
+    "D": "Slow issuance"
+   },
+   "explanation": "Advantages include innovative products, international lenders, bearer-form anonymity, gross interest, lower costs, short-notice issues and less regulation and disclosure."
+  },
+  "ar": {
+   "stem": "أيٌّ مما يلي من مزايا سوق السندات الأوروبية للمصدرين والمستثمرين؟",
+   "options": {
+    "A": "التنظيم المشدد",
+    "B": "المقرضون المحليون فقط",
+    "C": "سرية الهوية بإصدارها لحاملها ودفع الفائدة إجمالية",
+    "D": "بطء الإصدار"
+   },
+   "explanation": "من المزايا المنتجات المبتكرة، والمقرضون الدوليون، وسرية الهوية لإصدارها لحاملها، ودفع الفائدة إجمالية، والتكلفة الأقل، والإصدار السريع، وقلة التنظيم والإفصاح."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-04-054",
+  "exam": "CME-1A",
+  "chapter": 4,
+  "topic": "4.3 International bonds",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 4.3.1",
+  "answer": "A",
+  "en": {
+   "stem": "What originally drove the rapid growth of the eurobond market in the early 1970s?",
+   "options": {
+    "A": "Recycling OPEC oil dollar revenues while US banks faced caps on deposit rates",
+    "B": "The creation of the euro",
+    "C": "The end of the gold standard only",
+    "D": "US tax cuts"
+   },
+   "explanation": "The market expanded to recycle OPEC dollar revenues from oil sales at a time when US institutions were limited in the interest they could pay on dollar deposits."
+  },
+  "ar": {
+   "stem": "ما الذي دفع النمو السريع لسوق السندات الأوروبية في أوائل السبعينيات؟",
+   "options": {
+    "A": "إعادة تدوير عائدات النفط الدولارية لدول أوبك في وقت خضعت فيه البنوك الأمريكية لسقوف على فائدة الودائع",
+    "B": "إنشاء اليورو",
+    "C": "نهاية قاعدة الذهب فقط",
+    "D": "التخفيضات الضريبية الأمريكية"
+   },
+   "explanation": "توسعت السوق لإعادة تدوير عائدات أوبك الدولارية من النفط في وقت كانت فيه المؤسسات الأمريكية مقيدة في الفائدة التي تدفعها على ودائع الدولار."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-04-055",
+  "exam": "CME-1A",
+  "chapter": 4,
+  "topic": "4.4 Yields",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 4.4.2",
+  "answer": "C",
+  "en": {
+   "stem": "How is a bond's flat (running) yield calculated?",
+   "options": {
+    "A": "Coupon ÷ nominal × 100",
+    "B": "Coupon × years to maturity",
+    "C": "Annual coupon ÷ market price × 100",
+    "D": "Price ÷ coupon"
+   },
+   "explanation": "Flat yield = annual coupon ÷ market price × 100. It measures income only and ignores any gain or loss at redemption."
+  },
+  "ar": {
+   "stem": "كيف يُحسب العائد الجاري للسند؟",
+   "options": {
+    "A": "الكوبون ÷ القيمة الاسمية × 100",
+    "B": "الكوبون × سنوات الاستحقاق",
+    "C": "الكوبون السنوي ÷ سعر السوق × 100",
+    "D": "السعر ÷ الكوبون"
+   },
+   "explanation": "العائد الجاري = الكوبون السنوي ÷ سعر السوق × 100، ويقيس الدخل فقط ويتجاهل أي ربح أو خسارة عند الاسترداد."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-04-056",
+  "exam": "CME-1A",
+  "chapter": 4,
+  "topic": "4.4 Yields",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 4.4.2",
+  "answer": "C",
+  "en": {
+   "stem": "A bond trades below par. How does its yield to maturity compare with its flat yield?",
+   "options": {
+    "A": "They are equal",
+    "B": "It is lower",
+    "C": "It is higher, because there is a capital gain at redemption",
+    "D": "It cannot be calculated"
+   },
+   "explanation": "Yield to maturity adds the gain or loss to redemption. Bought below par, the bond gains at redemption, so YTM is above the flat yield. Above par, YTM is below the flat yield."
+  },
+  "ar": {
+   "stem": "يُتداول سند دون قيمته الاسمية. كيف يقارن عائده حتى الاستحقاق بعائده الجاري؟",
+   "options": {
+    "A": "متساويان",
+    "B": "أقل",
+    "C": "أعلى، لأن هناك ربحًا رأسماليًا عند الاسترداد",
+    "D": "لا يمكن حسابه"
+   },
+   "explanation": "يضيف العائد حتى الاستحقاق الربح أو الخسارة حتى الاسترداد، فإذا اشتُري السند دون القيمة الاسمية يتحقق ربح عند الاسترداد فيكون العائد حتى الاستحقاق أعلى من العائد الجاري، والعكس إذا اشتُري فوقها."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-04-057",
+  "exam": "CME-1A",
+  "chapter": 4,
+  "topic": "4.4 Yields",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 4.4.2",
+  "answer": "B",
+  "en": {
+   "stem": "What shape does the yield curve usually have in normal markets?",
+   "options": {
+    "A": "Hump-shaped",
+    "B": "Upward sloping (positive)",
+    "C": "Flat",
+    "D": "Downward sloping"
+   },
+   "explanation": "Normally the yield curve slopes upward, because investors want higher rates for tying up capital for longer."
+  },
+  "ar": {
+   "stem": "ما شكل منحنى العائد عادة في الظروف الطبيعية للسوق؟",
+   "options": {
+    "A": "محدب",
+    "B": "منحدر للأعلى (موجب)",
+    "C": "مستوٍ",
+    "D": "منحدر للأسفل"
+   },
+   "explanation": "يميل منحنى العائد عادة إلى الأعلى، لأن المستثمرين يطلبون فائدة أعلى مقابل ربط رأس مالهم مدة أطول."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-04-058",
+  "exam": "CME-1A",
+  "chapter": 4,
+  "topic": "4.4 Yields",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 4.4.2",
+  "answer": "C",
+  "en": {
+   "stem": "A bond with a 1.875% coupon is priced at 96.18. What is its flat yield?",
+   "options": {
+    "A": "1.80%",
+    "B": "1.88%",
+    "C": "1.95%",
+    "D": "2.45%"
+   },
+   "explanation": "Flat yield = coupon ÷ price × 100 = 1.875 ÷ 96.18 × 100 = 1.95%."
+  },
+  "ar": {
+   "stem": "سند بكوبون 1.875% سعره 96.18. ما عائده الجاري؟",
+   "options": {
+    "A": "1.80%",
+    "B": "1.88%",
+    "C": "1.95%",
+    "D": "2.45%"
+   },
+   "explanation": "العائد الجاري = الكوبون ÷ السعر × 100 = 1.875 ÷ 96.18 × 100 = 1.95%."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-04-059",
+  "exam": "CME-1A",
+  "chapter": 4,
+  "topic": "4.4 Yields",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 4.4.2",
+  "answer": "D",
+  "en": {
+   "stem": "A bond with a 1.5% coupon is priced at 101.15. What is its flat yield?",
+   "options": {
+    "A": "1.98%",
+    "B": "1.52%",
+    "C": "1.50%",
+    "D": "1.48%"
+   },
+   "explanation": "Flat yield = coupon ÷ price × 100 = 1.5 ÷ 101.15 × 100 = 1.48%."
+  },
+  "ar": {
+   "stem": "سند بكوبون 1.5% سعره 101.15. ما عائده الجاري؟",
+   "options": {
+    "A": "1.98%",
+    "B": "1.52%",
+    "C": "1.50%",
+    "D": "1.48%"
+   },
+   "explanation": "العائد الجاري = الكوبون ÷ السعر × 100 = 1.5 ÷ 101.15 × 100 = 1.48%."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-04-060",
+  "exam": "CME-1A",
+  "chapter": 4,
+  "topic": "4.4 Yields",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 4.4.2",
+  "answer": "C",
+  "en": {
+   "stem": "A bond with a 4.0% coupon is priced at 80.00. What is its flat yield?",
+   "options": {
+    "A": "3.20%",
+    "B": "4.00%",
+    "C": "5.00%",
+    "D": "5.50%"
+   },
+   "explanation": "Flat yield = coupon ÷ price × 100 = 4.0 ÷ 80.00 × 100 = 5.00%."
+  },
+  "ar": {
+   "stem": "سند بكوبون 4.0% سعره 80.00. ما عائده الجاري؟",
+   "options": {
+    "A": "3.20%",
+    "B": "4.00%",
+    "C": "5.00%",
+    "D": "5.50%"
+   },
+   "explanation": "العائد الجاري = الكوبون ÷ السعر × 100 = 4.0 ÷ 80.00 × 100 = 5.00%."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-04-061",
+  "exam": "CME-1A",
+  "chapter": 4,
+  "topic": "4.4 Yields",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 4.4.2",
+  "answer": "A",
+  "en": {
+   "stem": "A bond with a 6.0% coupon is priced at 120.00. What is its flat yield?",
+   "options": {
+    "A": "5.00%",
+    "B": "5.50%",
+    "C": "6.00%",
+    "D": "7.20%"
+   },
+   "explanation": "Flat yield = coupon ÷ price × 100 = 6.0 ÷ 120.00 × 100 = 5.00%."
+  },
+  "ar": {
+   "stem": "سند بكوبون 6.0% سعره 120.00. ما عائده الجاري؟",
+   "options": {
+    "A": "5.00%",
+    "B": "5.50%",
+    "C": "6.00%",
+    "D": "7.20%"
+   },
+   "explanation": "العائد الجاري = الكوبون ÷ السعر × 100 = 6.0 ÷ 120.00 × 100 = 5.00%."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-04-062",
+  "exam": "CME-1A",
+  "chapter": 4,
+  "topic": "4.4 Yields",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 4.4.2",
+  "answer": "C",
+  "en": {
+   "stem": "A bond with a 3.25% coupon is priced at 92.50. What is its flat yield?",
+   "options": {
+    "A": "3.01%",
+    "B": "3.25%",
+    "C": "3.51%",
+    "D": "4.01%"
+   },
+   "explanation": "Flat yield = coupon ÷ price × 100 = 3.25 ÷ 92.50 × 100 = 3.51%."
+  },
+  "ar": {
+   "stem": "سند بكوبون 3.25% سعره 92.50. ما عائده الجاري؟",
+   "options": {
+    "A": "3.01%",
+    "B": "3.25%",
+    "C": "3.51%",
+    "D": "4.01%"
+   },
+   "explanation": "العائد الجاري = الكوبون ÷ السعر × 100 = 3.25 ÷ 92.50 × 100 = 3.51%."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-04-063",
+  "exam": "CME-1A",
+  "chapter": 4,
+  "topic": "4.1 Bond characteristics",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 4.1.1",
+  "answer": "D",
+  "en": {
+   "stem": "An investor holds $10,000 nominal of a 1.875% bond. How much interest do they receive each year?",
+   "options": {
+    "A": "$375.00",
+    "B": "$93.75",
+    "C": "$287.50",
+    "D": "$187.50"
+   },
+   "explanation": "Annual interest = nominal × coupon = $10,000 × 1.875% = $187.50, usually paid in two half-yearly instalments."
+  },
+  "ar": {
+   "stem": "يملك مستثمر سندًا بقيمة اسمية 10,000 دولار وكوبون 1.875%. كم يحصل من الفائدة سنويًا؟",
+   "options": {
+    "A": "375.00 دولار",
+    "B": "93.75 دولار",
+    "C": "287.50 دولار",
+    "D": "187.50 دولار"
+   },
+   "explanation": "الفائدة السنوية = القيمة الاسمية × الكوبون = 10,000 × 1.875% = 187.50 دولار، تُدفع عادة على قسطين نصف سنويين."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-04-064",
+  "exam": "CME-1A",
+  "chapter": 4,
+  "topic": "4.1 Bond characteristics",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 4.1.1",
+  "answer": "D",
+  "en": {
+   "stem": "An investor holds $50,000 nominal of a 4.5% bond. How much interest do they receive each year?",
+   "options": {
+    "A": "$4,500.00",
+    "B": "$2,350.00",
+    "C": "$1,125.00",
+    "D": "$2,250.00"
+   },
+   "explanation": "Annual interest = nominal × coupon = $50,000 × 4.5% = $2,250.00, usually paid in two half-yearly instalments."
+  },
+  "ar": {
+   "stem": "يملك مستثمر سندًا بقيمة اسمية 50,000 دولار وكوبون 4.5%. كم يحصل من الفائدة سنويًا؟",
+   "options": {
+    "A": "4,500.00 دولار",
+    "B": "2,350.00 دولار",
+    "C": "1,125.00 دولار",
+    "D": "2,250.00 دولار"
+   },
+   "explanation": "الفائدة السنوية = القيمة الاسمية × الكوبون = 50,000 × 4.5% = 2,250.00 دولار، تُدفع عادة على قسطين نصف سنويين."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-04-065",
+  "exam": "CME-1A",
+  "chapter": 4,
+  "topic": "4.1 Bond characteristics",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 4.1.1",
+  "answer": "D",
+  "en": {
+   "stem": "An investor holds $25,000 nominal of a 3.0% bond. How much interest do they receive each year?",
+   "options": {
+    "A": "$850.00",
+    "B": "$1,500.00",
+    "C": "$375.00",
+    "D": "$750.00"
+   },
+   "explanation": "Annual interest = nominal × coupon = $25,000 × 3.0% = $750.00, usually paid in two half-yearly instalments."
+  },
+  "ar": {
+   "stem": "يملك مستثمر سندًا بقيمة اسمية 25,000 دولار وكوبون 3.0%. كم يحصل من الفائدة سنويًا؟",
+   "options": {
+    "A": "850.00 دولار",
+    "B": "1,500.00 دولار",
+    "C": "375.00 دولار",
+    "D": "750.00 دولار"
+   },
+   "explanation": "الفائدة السنوية = القيمة الاسمية × الكوبون = 25,000 × 3.0% = 750.00 دولار، تُدفع عادة على قسطين نصف سنويين."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-04-066",
+  "exam": "CME-1A",
+  "chapter": 4,
+  "topic": "4.1 Bond characteristics",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 4.1.1",
+  "answer": "C",
+  "en": {
+   "stem": "An investor holds $10,000 nominal of a bond priced at 96.18. What is the market value of the holding?",
+   "options": {
+    "A": "$961,800.00",
+    "B": "$10,000.00",
+    "C": "$9,618.00",
+    "D": "$10,579.80"
+   },
+   "explanation": "Prices are per 100 nominal, so value = nominal × price ÷ 100 = $10,000 × 96.18 ÷ 100 = $9,618.00."
+  },
+  "ar": {
+   "stem": "يملك مستثمر سندًا بقيمة اسمية 10,000 دولار وسعره 96.18. ما القيمة السوقية لملكيته؟",
+   "options": {
+    "A": "961,800.00 دولار",
+    "B": "10,000.00 دولار",
+    "C": "9,618.00 دولار",
+    "D": "10,579.80 دولار"
+   },
+   "explanation": "تُعلن الأسعار لكل 100 اسمية، فالقيمة = القيمة الاسمية × السعر ÷ 100 = 10,000 × 96.18 ÷ 100 = 9,618.00 دولار."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-04-067",
+  "exam": "CME-1A",
+  "chapter": 4,
+  "topic": "4.1 Bond characteristics",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 4.1.1",
+  "answer": "B",
+  "en": {
+   "stem": "An investor holds $20,000 nominal of a bond priced at 103.50. What is the market value of the holding?",
+   "options": {
+    "A": "$22,770.00",
+    "B": "$20,700.00",
+    "C": "$2,070,000.00",
+    "D": "$20,000.00"
+   },
+   "explanation": "Prices are per 100 nominal, so value = nominal × price ÷ 100 = $20,000 × 103.50 ÷ 100 = $20,700.00."
+  },
+  "ar": {
+   "stem": "يملك مستثمر سندًا بقيمة اسمية 20,000 دولار وسعره 103.50. ما القيمة السوقية لملكيته؟",
+   "options": {
+    "A": "22,770.00 دولار",
+    "B": "20,700.00 دولار",
+    "C": "2,070,000.00 دولار",
+    "D": "20,000.00 دولار"
+   },
+   "explanation": "تُعلن الأسعار لكل 100 اسمية، فالقيمة = القيمة الاسمية × السعر ÷ 100 = 20,000 × 103.50 ÷ 100 = 20,700.00 دولار."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-04-068",
+  "exam": "CME-1A",
+  "chapter": 4,
+  "topic": "4.1 Bond characteristics",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 4.1.1",
+  "answer": "A",
+  "en": {
+   "stem": "An investor holds $5,000 nominal of a bond priced at 88.00. What is the market value of the holding?",
+   "options": {
+    "A": "$4,400.00",
+    "B": "$440,000.00",
+    "C": "$5,000.00",
+    "D": "$4,840.00"
+   },
+   "explanation": "Prices are per 100 nominal, so value = nominal × price ÷ 100 = $5,000 × 88.00 ÷ 100 = $4,400.00."
+  },
+  "ar": {
+   "stem": "يملك مستثمر سندًا بقيمة اسمية 5,000 دولار وسعره 88.00. ما القيمة السوقية لملكيته؟",
+   "options": {
+    "A": "4,400.00 دولار",
+    "B": "440,000.00 دولار",
+    "C": "5,000.00 دولار",
+    "D": "4,840.00 دولار"
+   },
+   "explanation": "تُعلن الأسعار لكل 100 اسمية، فالقيمة = القيمة الاسمية × السعر ÷ 100 = 5,000 × 88.00 ÷ 100 = 4,400.00 دولار."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-04-101",
+  "exam": "CME-1A",
+  "chapter": 4,
+  "topic": "4.1 Bond characteristics",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 4.1.1",
+  "answer": "B",
+  "en": {
+   "stem": "Measured by global investment value, how does the bond market compare with the equity market?",
+   "options": {
+    "A": "The two markets are always exactly equal",
+    "B": "The bond market is the larger of the two",
+    "C": "The bond market is the smaller of the two",
+    "D": "The bond market is about one-tenth the size"
+   },
+   "explanation": "Bonds attract less media attention than shares, but in terms of global investment value the bond market is the larger of the two."
+  },
+  "ar": {
+   "stem": "من حيث القيمة الاستثمارية العالمية، كيف يُقارن سوق السندات بسوق الأسهم؟",
+   "options": {
+    "A": "السوقان متساويان دائمًا تمامًا",
+    "B": "سوق السندات هو الأكبر بين السوقين",
+    "C": "سوق السندات هو الأصغر بين السوقين",
+    "D": "سوق السندات يعادل نحو عُشر حجم سوق الأسهم"
+   },
+   "explanation": "تحظى السندات باهتمام إعلامي أقل من الأسهم، لكن سوق السندات هو الأكبر بين السوقين من حيث القيمة الاستثمارية العالمية."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-04-102",
+  "exam": "CME-1A",
+  "chapter": 4,
+  "topic": "4.1 Bond characteristics",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 4.1.1",
+  "answer": "A",
+  "en": {
+   "stem": "How is the bond market broadly divided between issuer types?",
+   "options": {
+    "A": "Roughly equally between government and corporate bonds",
+    "B": "Almost entirely corporate bonds",
+    "C": "Almost entirely supranational bonds",
+    "D": "Mostly municipal bonds, with few government issues"
+   },
+   "explanation": "Bonds are roughly equally split between government bonds and corporate bonds."
+  },
+  "ar": {
+   "stem": "كيف ينقسم سوق السندات تقريبًا بين فئات المصدرين؟",
+   "options": {
+    "A": "بالتساوي تقريبًا بين السندات الحكومية وسندات الشركات",
+    "B": "سندات شركات بالكامل تقريبًا",
+    "C": "سندات صادرة عن هيئات فوق وطنية بالكامل تقريبًا",
+    "D": "سندات بلديات في الغالب مع قليل من الإصدارات الحكومية"
+   },
+   "explanation": "تنقسم السندات بالتساوي تقريبًا بين السندات الحكومية وسندات الشركات."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-04-103",
+  "exam": "CME-1A",
+  "chapter": 4,
+  "topic": "4.1 Bond characteristics",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 4.1.1",
+  "answer": "C",
+  "en": {
+   "stem": "Which other terms are used for a bond's nominal value?",
+   "options": {
+    "A": "Market value or dealing value",
+    "B": "Running value or flat value",
+    "C": "Par value or face value",
+    "D": "Redemption yield or gross value"
+   },
+   "explanation": "The nominal value is also called the par or face value. It is the amount on which interest is paid and the amount repaid at redemption."
+  },
+  "ar": {
+   "stem": "ما المصطلحات الأخرى المستخدمة للدلالة على القيمة الاسمية للسند؟",
+   "options": {
+    "A": "القيمة السوقية أو قيمة التداول",
+    "B": "القيمة الجارية أو القيمة الثابتة",
+    "C": "القيمة الاسمية أو قيمة الوجه (Par/Face)",
+    "D": "عائد الاسترداد أو القيمة الإجمالية"
+   },
+   "explanation": "تُسمى القيمة الاسمية أيضًا القيمة الاسمية الأصلية (Par) أو قيمة الوجه (Face)، وهي المبلغ الذي تُحسب عليه الفائدة ويُسدد عند الاسترداد."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-04-104",
+  "exam": "CME-1A",
+  "chapter": 4,
+  "topic": "4.1 Bond characteristics",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 4.1.1",
+  "answer": "D",
+  "en": {
+   "stem": "What is another name for a bond's redemption date?",
+   "options": {
+    "A": "Settlement date",
+    "B": "Issue date",
+    "C": "Ex-coupon date",
+    "D": "Maturity date"
+   },
+   "explanation": "The redemption date, when the borrower repays the sum borrowed, is also known as the maturity date."
+  },
+  "ar": {
+   "stem": "ما الاسم الآخر لتاريخ استرداد السند؟",
+   "options": {
+    "A": "تاريخ التسوية",
+    "B": "تاريخ الإصدار",
+    "C": "تاريخ ما بعد الكوبون",
+    "D": "تاريخ الاستحقاق"
+   },
+   "explanation": "تاريخ الاسترداد، وهو التاريخ الذي يسدد فيه المقترض المبلغ المقترض، يُعرف أيضًا بتاريخ الاستحقاق."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-04-105",
+  "exam": "CME-1A",
+  "chapter": 4,
+  "topic": "4.1 Bond characteristics",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 4.1.1",
+  "answer": "C",
+  "en": {
+   "stem": "How is the coupon on a conventional bond normally quoted and paid?",
+   "options": {
+    "A": "Quoted net of tax, usually paid in monthly instalments",
+    "B": "Quoted net of tax, paid once a year in advance",
+    "C": "Quoted gross, usually paid in two equal half-yearly instalments",
+    "D": "Quoted gross, paid only in one sum at redemption"
+   },
+   "explanation": "The coupon is the annual interest expressed as a percentage of nominal value. It is quoted gross and is normally paid in two equal half-yearly payments."
+  },
+  "ar": {
+   "stem": "كيف يُعلن عادة عن كوبون السند التقليدي وكيف يُدفع؟",
+   "options": {
+    "A": "يُعلن صافيًا بعد الضريبة ويُدفع عادة على أقساط شهرية",
+    "B": "يُعلن صافيًا بعد الضريبة ويُدفع مرة سنويًا مقدمًا",
+    "C": "يُعلن إجماليًا ويُدفع عادة على قسطين نصف سنويين متساويين",
+    "D": "يُعلن إجماليًا ويُدفع مرة واحدة فقط عند الاسترداد"
+   },
+   "explanation": "الكوبون هو الفائدة السنوية كنسبة من القيمة الاسمية، ويُعلن إجماليًا (قبل الضريبة) ويُدفع عادة على دفعتين نصف سنويتين متساويتين."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-04-106",
+  "exam": "CME-1A",
+  "chapter": 4,
+  "topic": "4.1 Bond characteristics",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 4.1.1",
+  "answer": "B",
+  "en": {
+   "stem": "An investor buys $25,000 nominal of a bond priced at 94.40 and holds it to redemption at par. How much principal will they receive at redemption?",
+   "options": {
+    "A": "$26,400.00",
+    "B": "$25,000.00",
+    "C": "$23,600.00",
+    "D": "$1,400.00"
+   },
+   "explanation": "At redemption the issuer repays the nominal amount held, $25,000, regardless of the price paid. The $23,600 cost (25,000 x 94.40 / 100) is what was paid, and the $1,400 difference is a capital gain."
+  },
+  "ar": {
+   "stem": "اشترى مستثمر سندًا بقيمة اسمية 25,000 دولار بسعر 94.40 واحتفظ به حتى استرداده بالقيمة الاسمية. ما مبلغ الأصل الذي سيحصل عليه عند الاسترداد؟",
+   "options": {
+    "A": "26,400.00 دولار",
+    "B": "25,000.00 دولار",
+    "C": "23,600.00 دولار",
+    "D": "1,400.00 دولار"
+   },
+   "explanation": "عند الاسترداد يسدد المصدر القيمة الاسمية المملوكة، أي 25,000 دولار، بصرف النظر عن سعر الشراء. أما 23,600 دولار (25,000 × 94.40 ÷ 100) فهي تكلفة الشراء، والفرق البالغ 1,400 دولار ربح رأسمالي."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-04-107",
+  "exam": "CME-1A",
+  "chapter": 4,
+  "topic": "4.4 Advantages and risks",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 4.4.1",
+  "answer": "C",
+  "en": {
+   "stem": "Which of the following is listed as an advantage of investing in bonds?",
+   "options": {
+    "A": "A guaranteed capital gain if held to maturity",
+    "B": "Complete freedom from price risk",
+    "C": "A range of income yields to suit different investment and tax situations",
+    "D": "Full protection of income against inflation for all bonds"
+   },
+   "explanation": "The advantages of bonds include a regular income for fixed-interest bonds, a fixed maturity for most bonds, a range of income yields to suit different investment and tax situations, and relative security of capital for highly rated bonds."
+  },
+  "ar": {
+   "stem": "أيٌّ مما يلي يُعد من مزايا الاستثمار في السندات؟",
+   "options": {
+    "A": "ربح رأسمالي مضمون عند الاحتفاظ بالسند حتى الاستحقاق",
+    "B": "التحرر التام من مخاطر السعر",
+    "C": "مجموعة من عوائد الدخل تناسب أوضاعًا استثمارية وضريبية مختلفة",
+    "D": "حماية كاملة للدخل من التضخم في جميع السندات"
+   },
+   "explanation": "من مزايا السندات: دخل منتظم للسندات ثابتة الفائدة، وتاريخ استحقاق محدد لمعظمها، ومجموعة من عوائد الدخل تناسب أوضاعًا استثمارية وضريبية مختلفة، وأمان نسبي لرأس المال في السندات ذات التصنيف المرتفع."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-04-108",
+  "exam": "CME-1A",
+  "chapter": 4,
+  "topic": "4.4 Advantages and risks",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 4.4.1",
+  "answer": "D",
+  "en": {
+   "stem": "Relative security of capital is an advantage mainly associated with which bonds?",
+   "options": {
+    "A": "Unrated bonds of new companies",
+    "B": "Bonds backed by sub-prime mortgages",
+    "C": "Junk bonds",
+    "D": "More highly rated bonds"
+   },
+   "explanation": "Relative security of capital is listed as an advantage of more highly rated bonds, where the risk of the issuer failing to repay is lower."
+  },
+  "ar": {
+   "stem": "يرتبط الأمان النسبي لرأس المال أساسًا بأي نوع من السندات؟",
+   "options": {
+    "A": "سندات الشركات الناشئة غير المصنفة",
+    "B": "السندات المدعومة بقروض عقارية عالية المخاطر",
+    "C": "السندات الخردة (Junk)",
+    "D": "السندات ذات التصنيف الائتماني الأعلى"
+   },
+   "explanation": "يُعد الأمان النسبي لرأس المال ميزة للسندات ذات التصنيف الأعلى، إذ يقل فيها خطر عجز المصدر عن السداد."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-04-109",
+  "exam": "CME-1A",
+  "chapter": 4,
+  "topic": "4.4 Advantages and risks",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 4.4.1",
+  "answer": "A",
+  "en": {
+   "stem": "What is default risk on a bond?",
+   "options": {
+    "A": "The risk the issuer fails to pay interest or repay the capital",
+    "B": "The risk that the issuer redeems the bond early",
+    "C": "The risk the bond is hard to sell at a fair price",
+    "D": "The risk that inflation erodes the value of the coupons"
+   },
+   "explanation": "Default risk is the risk that the issuer, for example a company that goes out of business, does not pay the interest or does not repay the capital at maturity."
+  },
+  "ar": {
+   "stem": "ما المقصود بمخاطر التعثر في السند؟",
+   "options": {
+    "A": "خطر عجز المصدر عن دفع الفائدة أو سداد رأس المال",
+    "B": "خطر استرداد المصدر للسند مبكرًا",
+    "C": "خطر صعوبة بيع السند بسعر عادل",
+    "D": "خطر تآكل قيمة الكوبونات بسبب التضخم"
+   },
+   "explanation": "مخاطر التعثر هي خطر ألا يدفع المصدر الفائدة أو لا يسدد رأس المال عند الاستحقاق، كأن تخرج الشركة المصدرة من السوق."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-04-110",
+  "exam": "CME-1A",
+  "chapter": 4,
+  "topic": "4.4 Advantages and risks",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 4.4.1",
+  "answer": "A",
+  "en": {
+   "stem": "In the context of bonds, what is liquidity risk?",
+   "options": {
+    "A": "The risk that a bond cannot easily be sold at a fair market price",
+    "B": "The risk of losses from currency movements",
+    "C": "The risk that the issuer fails to repay the principal",
+    "D": "The risk that new senior debt ranks ahead of the bond"
+   },
+   "explanation": "Liquidity is the ease with which a security can be turned into cash. Some bonds are more easily sold at a fair market price than others, and this difference is liquidity risk."
+  },
+  "ar": {
+   "stem": "ما المقصود بمخاطر السيولة في سياق السندات؟",
+   "options": {
+    "A": "خطر عدم إمكانية بيع السند بسهولة بسعر سوقي عادل",
+    "B": "خطر الخسارة بسبب تحركات أسعار العملات",
+    "C": "خطر عجز المصدر عن سداد الأصل",
+    "D": "خطر تقدم دين جديد ذي أولوية على السند"
+   },
+   "explanation": "السيولة هي سهولة تحويل الورقة المالية إلى نقد، وبعض السندات يسهل بيعها بسعر سوقي عادل أكثر من غيرها، وهذا هو جوهر مخاطر السيولة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-04-111",
+  "exam": "CME-1A",
+  "chapter": 4,
+  "topic": "4.4 Advantages and risks",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 4.4.1",
+  "answer": "A",
+  "en": {
+   "stem": "An investor whose home currency is the Saudi riyal buys a bond denominated in Japanese yen. Which risk does this add?",
+   "options": {
+    "A": "Exchange rate risk",
+    "B": "Sinking fund risk",
+    "C": "Seniority risk",
+    "D": "Early redemption risk"
+   },
+   "explanation": "Bonds denominated in a currency other than the investor's home currency are exposed to adverse exchange rate movements."
+  },
+  "ar": {
+   "stem": "اشترى مستثمر عملته المحلية الريال السعودي سندًا مقومًا بالين الياباني. ما الخطر الذي يضيفه ذلك؟",
+   "options": {
+    "A": "مخاطر سعر الصرف",
+    "B": "مخاطر صندوق الاستهلاك",
+    "C": "مخاطر الأولوية (الأقدمية)",
+    "D": "مخاطر الاسترداد المبكر"
+   },
+   "explanation": "السندات المقومة بعملة غير العملة المحلية للمستثمر معرضة لتحركات غير مواتية في أسعار الصرف."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-04-112",
+  "exam": "CME-1A",
+  "chapter": 4,
+  "topic": "4.4 Advantages and risks",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 4.4.1",
+  "answer": "B",
+  "en": {
+   "stem": "Inflation rises unexpectedly. What is the main effect on an investor holding a conventional fixed-coupon bond?",
+   "options": {
+    "A": "The coupon is automatically raised in line with prices",
+    "B": "The real value of both the coupons and the redemption payment falls",
+    "C": "The nominal amount repaid at maturity increases",
+    "D": "The issuer must redeem the bond immediately"
+   },
+   "explanation": "Inflation risk is the risk that inflation rises unexpectedly and erodes the real value of a bond's coupon and redemption payment. Only index-linked bonds adjust for it."
+  },
+  "ar": {
+   "stem": "ارتفع التضخم بشكل غير متوقع. ما الأثر الرئيسي على مستثمر يحمل سندًا تقليديًا بكوبون ثابت؟",
+   "options": {
+    "A": "يُرفع الكوبون تلقائيًا بما يتماشى مع الأسعار",
+    "B": "تنخفض القيمة الحقيقية للكوبونات ولمبلغ الاسترداد معًا",
+    "C": "تزداد القيمة الاسمية المسددة عند الاستحقاق",
+    "D": "يلتزم المصدر باسترداد السند فورًا"
+   },
+   "explanation": "مخاطر التضخم هي خطر ارتفاع التضخم بشكل غير متوقع بما يُضعف القيمة الحقيقية للكوبون ومبلغ الاسترداد، ولا تتكيف معه سوى السندات المرتبطة بالمؤشر."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1A-04-113",
+  "exam": "CME-1A",
+  "chapter": 4,
+  "topic": "4.4 Advantages and risks",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 4.4.1",
+  "answer": "B",
+  "en": {
+   "stem": "It used to be said that most government bonds carried only price risk. What challenged this view?",
+   "options": {
+    "A": "The replacement of fixed coupons with floating coupons on all gilts",
+    "B": "Fears after the financial crisis that some European governments could not meet their obligations",
+    "C": "A ban on secondary market trading in government bonds",
+    "D": "Rules requiring all government bonds to be issued with call provisions"
+   },
+   "explanation": "Following the financial crisis, fears that certain European governments might be unable to meet their obligations caused their bond prices to fall sharply, showing that government bonds can also carry default risk."
+  },
+  "ar": {
+   "stem": "كان يُقال إن معظم السندات الحكومية لا تحمل إلا مخاطر السعر. ما الذي تحدى هذا الرأي؟",
+   "options": {
+    "A": "استبدال الكوبونات الثابتة بكوبونات معومة في جميع سندات جيلت",
+    "B": "المخاوف بعد الأزمة المالية من عجز بعض الحكومات الأوروبية عن الوفاء بالتزاماتها",
+    "C": "حظر تداول السندات الحكومية في السوق الثانوية",
+    "D": "قواعد تلزم بإصدار جميع السندات الحكومية بشرط استدعاء"
+   },
+   "explanation": "بعد الأزمة المالية أدت المخاوف من عجز بعض الحكومات الأوروبية عن الوفاء بالتزاماتها إلى هبوط حاد في أسعار سنداتها، مما بيّن أن السندات الحكومية قد تحمل مخاطر تعثر أيضًا."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-04-114",
+  "exam": "CME-1A",
+  "chapter": 4,
+  "topic": "4.4 Advantages and risks",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 4.4.1",
+  "answer": "B",
+  "en": {
+   "stem": "Which two risks are bonds generally exposed to?",
+   "options": {
+    "A": "Dilution risk and settlement risk",
+    "B": "Default risk and price risk",
+    "C": "Gearing risk and dividend risk",
+    "D": "Underwriting risk and voting risk"
+   },
+   "explanation": "Bonds generally carry default risk (the issuer may not pay) and price, or market, risk (the value moves with interest rates)."
+  },
+  "ar": {
+   "stem": "ما الخطران اللذان تتعرض لهما السندات بوجه عام؟",
+   "options": {
+    "A": "مخاطر التخفيف ومخاطر التسوية",
+    "B": "مخاطر التعثر ومخاطر السعر",
+    "C": "مخاطر الرفع المالي ومخاطر توزيعات الأرباح",
+    "D": "مخاطر التعهد بالتغطية ومخاطر التصويت"
+   },
+   "explanation": "تحمل السندات عمومًا مخاطر التعثر (احتمال ألا يدفع المصدر) ومخاطر السعر أو السوق (تغير القيمة مع أسعار الفائدة)."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1A-04-115",
+  "exam": "CME-1A",
+  "chapter": 4,
+  "topic": "4.4 Credit ratings",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 4.4.3",
+  "answer": "B",
+  "en": {
+   "stem": "Which are the three most prominent credit rating agencies?",
+   "options": {
+    "A": "Standard & Poor's, FTSE Russell and MSCI",
+    "B": "Standard & Poor's, Moody's and Fitch Ratings",
+    "C": "Fitch Ratings, Morningstar and Dow Jones",
+    "D": "Morningstar, Moody's and Bloomberg"
+   },
+   "explanation": "There are many rating agencies worldwide, but the three most prominent are Standard & Poor's, Moody's and Fitch Ratings."
+  },
+  "ar": {
+   "stem": "ما وكالات التصنيف الائتماني الثلاث الأبرز؟",
+   "options": {
+    "A": "ستاندرد آند بورز وفوتسي راسل وإم إس سي آي",
+    "B": "ستاندرد آند بورز وموديز وفيتش",
+    "C": "فيتش ومورنينغ ستار وداو جونز",
+    "D": "مورنينغ ستار وموديز وبلومبرغ"
+   },
+   "explanation": "توجد وكالات تصنيف عديدة حول العالم، لكن الثلاث الأبرز هي ستاندرد آند بورز وموديز وفيتش."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-04-116",
+  "exam": "CME-1A",
+  "chapter": 4,
+  "topic": "4.4 Credit ratings",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 4.4.3",
+  "answer": "C",
+  "en": {
+   "stem": "What does a bond's credit rating assess?",
+   "options": {
+    "A": "The tax treatment of the bond's coupon payments",
+    "B": "The likely movement of the bond's price over the next year",
+    "C": "The probability of the issuer defaulting and the extent of the resulting loss",
+    "D": "The liquidity of the exchange on which the bond is listed"
+   },
+   "explanation": "Credit risk is the probability of an issuer defaulting on its payment obligations and the extent of the resulting loss. Independent credit ratings help investors assess it."
+  },
+  "ar": {
+   "stem": "ماذا يقيس التصنيف الائتماني للسند؟",
+   "options": {
+    "A": "المعاملة الضريبية لمدفوعات كوبون السند",
+    "B": "التحرك المتوقع لسعر السند خلال العام المقبل",
+    "C": "احتمال تعثر المصدر وحجم الخسارة الناتجة",
+    "D": "سيولة البورصة المدرج فيها السند"
+   },
+   "explanation": "مخاطر الائتمان هي احتمال تعثر المصدر في التزامات الدفع وحجم الخسارة الناتجة، وتساعد التصنيفات الائتمانية المستقلة المستثمرين على تقييمها."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-04-117",
+  "exam": "CME-1A",
+  "chapter": 4,
+  "topic": "4.4 Credit ratings",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 4.4.3",
+  "answer": "B",
+  "en": {
+   "stem": "What are non-investment grade bonds also commonly called?",
+   "options": {
+    "A": "Straights",
+    "B": "High-yield bonds, or junk bonds for the worst-rated",
+    "C": "Gilt-edged bonds",
+    "D": "Covered bonds"
+   },
+   "explanation": "Bonds rated below investment grade are described as speculative, also known as high-yield or, for the worst-rated, junk bonds."
+  },
+  "ar": {
+   "stem": "ما الاسم الشائع الآخر للسندات ذات الدرجة غير الاستثمارية؟",
+   "options": {
+    "A": "السندات التقليدية (Straights)",
+    "B": "السندات عالية العائد، أو السندات الخردة لأدناها تصنيفًا",
+    "C": "السندات المذهبة الحواف (جيلت)",
+    "D": "السندات المغطاة"
+   },
+   "explanation": "توصف السندات المصنفة دون الدرجة الاستثمارية بأنها مضاربية، وتُعرف أيضًا بالسندات عالية العائد، أو السندات الخردة لأدناها تصنيفًا."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-04-118",
+  "exam": "CME-1A",
+  "chapter": 4,
+  "topic": "4.4 Credit ratings",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 4.4.3",
+  "answer": "A",
+  "en": {
+   "stem": "Where do the labels 'investment grade', 'high-yield' and 'junk' come from?",
+   "options": {
+    "A": "Industry practice; the agencies do not actually use these terms",
+    "B": "The stock exchanges on which the bonds are listed",
+    "C": "The official rating scales published by each agency",
+    "D": "Securities regulators, which set them in law"
+   },
+   "explanation": "The investment grade and non-investment grade (high-yield, junk) labels are not used by the rating agencies themselves; they are inferred by industry practice."
+  },
+  "ar": {
+   "stem": "من أين جاءت تسميات «الدرجة الاستثمارية» و«عالية العائد» و«الخردة»؟",
+   "options": {
+    "A": "من العرف السائد في القطاع، ولا تستخدمها الوكالات فعليًا",
+    "B": "من البورصات المدرجة فيها السندات",
+    "C": "من سلالم التصنيف الرسمية التي تنشرها كل وكالة",
+    "D": "من الجهات التنظيمية للأوراق المالية التي تنص عليها في القانون"
+   },
+   "explanation": "تسميات الدرجة الاستثمارية وغير الاستثمارية (عالية العائد، الخردة) لا تستخدمها وكالات التصنيف نفسها، بل هي مستمدة من العرف السائد في القطاع."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-04-119",
+  "exam": "CME-1A",
+  "chapter": 4,
+  "topic": "4.4 Credit ratings",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 4.4.3",
+  "answer": "D",
+  "en": {
+   "stem": "Moody's rates a bond Ba2. How would this bond usually be classified?",
+   "options": {
+    "A": "Investment grade, in the medium grade band",
+    "B": "Investment grade, in the high quality band",
+    "C": "In default, with a bankruptcy petition filed",
+    "D": "Non-investment grade, in the somewhat speculative band"
+   },
+   "explanation": "Moody's Ba is equivalent to BB at S&P and Fitch, the highest non-investment grade band (lower medium grade, somewhat speculative). The '2' only shows the bond's relative standing within the Ba category."
+  },
+  "ar": {
+   "stem": "صنفت موديز سندًا عند Ba2. كيف يُصنف هذا السند عادة؟",
+   "options": {
+    "A": "درجة استثمارية ضمن فئة الجودة المتوسطة",
+    "B": "درجة استثمارية ضمن فئة الجودة العالية",
+    "C": "متعثر مع تقديم طلب إفلاس",
+    "D": "درجة غير استثمارية ضمن فئة المضاربة المحدودة"
+   },
+   "explanation": "يعادل تصنيف Ba لدى موديز تصنيف BB لدى ستاندرد آند بورز وفيتش، وهو أعلى فئات الدرجة غير الاستثمارية (جودة دون المتوسطة، مضاربة محدودة)، أما الرقم 2 فيبيّن موقعه النسبي داخل فئة Ba فقط."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-04-120",
+  "exam": "CME-1A",
+  "chapter": 4,
+  "topic": "4.4 Credit ratings",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 4.4.3",
+  "answer": "A",
+  "en": {
+   "stem": "According to the workbook, which bond issues offer the greatest liquidity and certainty of repayment?",
+   "options": {
+    "A": "Investment grade issues",
+    "B": "Unrated private placements",
+    "C": "Junk bond issues",
+    "D": "High-yield issues"
+   },
+   "explanation": "Investment grade issues offer the greatest liquidity and certainty of repayment; non-investment grade issues are speculative."
+  },
+  "ar": {
+   "stem": "وفقًا للكتاب، أي إصدارات السندات توفر أعلى سيولة وأكبر يقين بالسداد؟",
+   "options": {
+    "A": "الإصدارات ذات الدرجة الاستثمارية",
+    "B": "الطروحات الخاصة غير المصنفة",
+    "C": "إصدارات السندات الخردة",
+    "D": "الإصدارات عالية العائد"
+   },
+   "explanation": "توفر الإصدارات ذات الدرجة الاستثمارية أعلى سيولة وأكبر يقين بالسداد، أما الإصدارات غير الاستثمارية فمضاربية."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-04-121",
+  "exam": "CME-1A",
+  "chapter": 4,
+  "topic": "4.4 Credit ratings",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 4.4.3",
+  "answer": "C",
+  "en": {
+   "stem": "A rating agency downgrades a bond after the issuer's circumstances worsen. What is the likely effect on the bond's price?",
+   "options": {
+    "A": "The price is reset to par",
+    "B": "The price is unaffected until maturity",
+    "C": "The price is likely to fall",
+    "D": "The price is likely to rise"
+   },
+   "explanation": "Ratings are reassessed when circumstances change; a downgrade signals higher credit risk and has a consequent effect on price, normally causing it to fall."
+  },
+  "ar": {
+   "stem": "خفّضت وكالة تصنيف سندًا بعد تدهور أوضاع المصدر. ما الأثر المرجح على سعر السند؟",
+   "options": {
+    "A": "يُعاد ضبط السعر عند القيمة الاسمية",
+    "B": "لا يتأثر السعر حتى الاستحقاق",
+    "C": "يُرجح أن ينخفض السعر",
+    "D": "يُرجح أن يرتفع السعر"
+   },
+   "explanation": "يُعاد تقييم التصنيف عند تغير الظروف، ويشير خفضه إلى مخاطر ائتمان أعلى فيؤثر في السعر، وعادة ما يؤدي إلى انخفاضه."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-04-122",
+  "exam": "CME-1A",
+  "chapter": 4,
+  "topic": "4.2 Government bonds",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 4.2.1",
+  "answer": "C",
+  "en": {
+   "stem": "Why do governments issue bonds?",
+   "options": {
+    "A": "To reduce the amount of money held by commercial banks",
+    "B": "To raise equity capital from foreign shareholders",
+    "C": "To finance spending and bridge the gap between spending and tax income",
+    "D": "To provide collateral for central bank deposits"
+   },
+   "explanation": "Governments issue bonds to finance spending and investment plans and to bridge the gap between what they spend and the tax and other income they receive. Issuance is high when tax revenues fall well short of spending."
+  },
+  "ar": {
+   "stem": "لماذا تُصدر الحكومات السندات؟",
+   "options": {
+    "A": "لتقليص الأموال المحتفظ بها لدى البنوك التجارية",
+    "B": "لجمع رأس مال من مساهمين أجانب",
+    "C": "لتمويل الإنفاق وسد الفجوة بين الإنفاق والإيرادات الضريبية",
+    "D": "لتوفير ضمانات لودائع البنك المركزي"
+   },
+   "explanation": "تُصدر الحكومات السندات لتمويل خطط الإنفاق والاستثمار وسد الفجوة بين إنفاقها وإيراداتها الضريبية وغيرها، ويرتفع الإصدار حين تقل الإيرادات الضريبية كثيرًا عن الإنفاق."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-04-123",
+  "exam": "CME-1A",
+  "chapter": 4,
+  "topic": "4.2 Government bonds",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 4.2.1",
+  "answer": "A",
+  "en": {
+   "stem": "Which country has the largest and most liquid government bond market?",
+   "options": {
+    "A": "The US",
+    "B": "Japan",
+    "C": "Germany",
+    "D": "China"
+   },
+   "explanation": "The US government bond market, the Treasury market, is the largest and most liquid in the world."
+  },
+  "ar": {
+   "stem": "أي دولة تملك أكبر سوق للسندات الحكومية وأكثرها سيولة؟",
+   "options": {
+    "A": "الولايات المتحدة",
+    "B": "اليابان",
+    "C": "ألمانيا",
+    "D": "الصين"
+   },
+   "explanation": "سوق السندات الحكومية الأمريكية (سوق سندات الخزانة) هي الأكبر والأكثر سيولة في العالم."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-04-124",
+  "exam": "CME-1A",
+  "chapter": 4,
+  "topic": "4.2 Government bonds",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 4.2.1",
+  "answer": "C",
+  "en": {
+   "stem": "Which list shows the four main marketable types of US Treasury securities?",
+   "options": {
+    "A": "Bills, Bobls, bonds and TIPS",
+    "B": "Bills, notes, gilts and STRIPS",
+    "C": "Bills, notes, bonds and TIPS",
+    "D": "Notes, bonds, municipals and Schatz"
+   },
+   "explanation": "The four main marketable Treasuries are Treasury bills, Treasury notes, Treasury bonds and Treasury inflation-protected securities (TIPS). Gilts are UK, and Bobls and Schatz are German."
+  },
+  "ar": {
+   "stem": "أي قائمة تبين الأنواع الأربعة الرئيسية القابلة للتداول من أوراق الخزانة الأمريكية؟",
+   "options": {
+    "A": "الأذونات وسندات Bobl والسندات وTIPS",
+    "B": "الأذونات والسندات المتوسطة وسندات جيلت وSTRIPS",
+    "C": "الأذونات والسندات المتوسطة (Notes) والسندات (Bonds) وسندات TIPS",
+    "D": "السندات المتوسطة والسندات وسندات البلديات وسندات Schatz"
+   },
+   "explanation": "الأنواع الأربعة الرئيسية هي أذونات الخزانة وسندات الخزانة المتوسطة (Notes) وسندات الخزانة (Bonds) والأوراق المحمية من التضخم (TIPS)، أما جيلت فبريطانية، وBobl وSchatz ألمانية."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-04-125",
+  "exam": "CME-1A",
+  "chapter": 4,
+  "topic": "4.2 Government bonds",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 4.2.1",
+  "answer": "B",
+  "en": {
+   "stem": "Once US Treasury bills have been issued, on what basis are they priced in the secondary market?",
+   "options": {
+    "A": "At the coupon rate plus a margin",
+    "B": "On a yield-to-maturity basis",
+    "C": "On a flat yield basis",
+    "D": "At a fixed price set by the issuer"
+   },
+   "explanation": "T-bills are zero coupon instruments issued at a discount. Once issued they trade in the secondary market and are priced on a yield-to-maturity basis."
+  },
+  "ar": {
+   "stem": "بعد إصدار أذونات الخزانة الأمريكية، على أي أساس تُسعّر في السوق الثانوية؟",
+   "options": {
+    "A": "بسعر الكوبون مضافًا إليه هامش",
+    "B": "على أساس العائد حتى الاستحقاق",
+    "C": "على أساس العائد الجاري",
+    "D": "بسعر ثابت يحدده المصدر"
+   },
+   "explanation": "أذونات الخزانة أدوات صفرية الكوبون تُصدر بخصم، وبعد إصدارها تُتداول في السوق الثانوية وتُسعّر على أساس العائد حتى الاستحقاق."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-04-126",
+  "exam": "CME-1A",
+  "chapter": 4,
+  "topic": "4.2 Government bonds",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 4.2.1",
+  "answer": "C",
+  "en": {
+   "stem": "How are US Treasuries held and settled?",
+   "options": {
+    "A": "In book-entry form, settling after two weeks",
+    "B": "As bearer certificates, settling in five days",
+    "C": "In book-entry form, settling the next day",
+    "D": "As paper certificates, settling on the same day"
+   },
+   "explanation": "Since 1986 US Treasuries have been issued in book-entry form, so transfers are electronic and no certificates are issued. They settle the next day and pay interest semi-annually."
+  },
+  "ar": {
+   "stem": "كيف تُحفظ أوراق الخزانة الأمريكية وكيف تُسوّى؟",
+   "options": {
+    "A": "بالقيد الدفتري، وتُسوّى بعد أسبوعين",
+    "B": "كشهادات لحاملها، وتُسوّى خلال خمسة أيام",
+    "C": "بالقيد الدفتري، وتُسوّى في اليوم التالي",
+    "D": "كشهادات ورقية، وتُسوّى في اليوم نفسه"
+   },
+   "explanation": "منذ عام 1986 تُصدر أوراق الخزانة الأمريكية بالقيد الدفتري، فتتم التحويلات إلكترونيًا دون شهادات، وتُسوّى في اليوم التالي وتدفع الفائدة نصف سنويًا."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-04-127",
+  "exam": "CME-1A",
+  "chapter": 4,
+  "topic": "4.2 Government bonds",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 4.2.1",
+  "answer": "B",
+  "en": {
+   "stem": "Which index is used to adjust the coupon and redemption amount of UK index-linked gilts?",
+   "options": {
+    "A": "The Bloomberg Aggregate Bond Index",
+    "B": "The General Index of Retail Prices (RPI)",
+    "C": "The Sterling Overnight Index Average (SONIA)",
+    "D": "The FTSE All-Share index"
+   },
+   "explanation": "UK index-linked gilts have their coupon and redemption amount adjusted in line with the General Index of Retail Prices (RPI). US TIPS use the consumer price index (CPI)."
+  },
+  "ar": {
+   "stem": "ما المؤشر المستخدم لتعديل الكوبون ومبلغ الاسترداد في سندات جيلت البريطانية المرتبطة بالمؤشر؟",
+   "options": {
+    "A": "مؤشر بلومبرغ الإجمالي للسندات",
+    "B": "مؤشر أسعار التجزئة العام (RPI)",
+    "C": "متوسط مؤشر الإسترليني لليلة واحدة (SONIA)",
+    "D": "مؤشر فوتسي لجميع الأسهم"
+   },
+   "explanation": "تُعدَّل كوبونات سندات جيلت المرتبطة بالمؤشر ومبالغ استردادها وفق مؤشر أسعار التجزئة العام (RPI)، بينما تستخدم سندات TIPS الأمريكية مؤشر أسعار المستهلك (CPI)."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-04-128",
+  "exam": "CME-1A",
+  "chapter": 4,
+  "topic": "4.2 Government bonds",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 4.2.1",
+  "answer": "C",
+  "en": {
+   "stem": "Which US federal agencies are among the biggest issuers of bonds to support house purchase?",
+   "options": {
+    "A": "The Federal Reserve and the SEC",
+    "B": "The Bureau of the Fiscal Service and FINRA",
+    "C": "Fannie Mae and Freddie Mac",
+    "D": "The Treasury and the Debt Management Office"
+   },
+   "explanation": "Besides the government itself, federal agencies issue bonds; Fannie Mae and Freddie Mac are among the biggest, issuing bonds to support house purchase."
+  },
+  "ar": {
+   "stem": "أي الوكالات الفيدرالية الأمريكية من أكبر مصدري السندات لدعم شراء المساكن؟",
+   "options": {
+    "A": "الاحتياطي الفيدرالي وهيئة الأوراق المالية والبورصات",
+    "B": "مكتب الخدمة المالية وهيئة FINRA",
+    "C": "فاني ماي وفريدي ماك",
+    "D": "وزارة الخزانة ومكتب إدارة الدين"
+   },
+   "explanation": "إلى جانب الحكومة، تصدر الوكالات الفيدرالية سندات، ومن أكبرها فاني ماي وفريدي ماك اللتان تصدران سندات لدعم شراء المساكن."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1A-04-129",
+  "exam": "CME-1A",
+  "chapter": 4,
+  "topic": "4.2 Government bonds",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 4.2.1",
+  "answer": "C",
+  "en": {
+   "stem": "Why are UK government bonds known as 'gilts'?",
+   "options": {
+    "A": "They can be converted into gold on redemption",
+    "B": "They were first issued by gold merchants",
+    "C": "Their paper certificates used to have a gold or gilt edge",
+    "D": "They are backed by the UK's gold reserves"
+   },
+   "explanation": "Historically, when physical certificates were issued, they had a gold or gilt edge, so the bonds became known as gilts or gilt-edged stock."
+  },
+  "ar": {
+   "stem": "لماذا تُسمى السندات الحكومية البريطانية «جيلت»؟",
+   "options": {
+    "A": "لأنه يمكن تحويلها إلى ذهب عند الاسترداد",
+    "B": "لأن تجار الذهب أصدروها أول مرة",
+    "C": "لأن شهاداتها الورقية كانت ذات حواف ذهبية أو مذهبة",
+    "D": "لأنها مدعومة باحتياطيات الذهب البريطانية"
+   },
+   "explanation": "تاريخيًا، حين كانت تُصدر شهادات ورقية، كانت لها حواف ذهبية أو مذهبة، فعُرفت هذه السندات باسم جيلت أو الأوراق المذهبة الحواف."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-04-130",
+  "exam": "CME-1A",
+  "chapter": 4,
+  "topic": "4.2 Government bonds",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 4.2.1",
+  "answer": "C",
+  "en": {
+   "stem": "Which body issues gilts on behalf of the UK government?",
+   "options": {
+    "A": "The London Stock Exchange",
+    "B": "The Financial Conduct Authority",
+    "C": "The Debt Management Office (DMO)",
+    "D": "The Bank of England's Monetary Policy Committee"
+   },
+   "explanation": "Gilts are issued on behalf of the government by the Debt Management Office (DMO), an agency acting for HM Treasury."
+  },
+  "ar": {
+   "stem": "ما الجهة التي تصدر سندات جيلت نيابة عن الحكومة البريطانية؟",
+   "options": {
+    "A": "بورصة لندن",
+    "B": "هيئة السلوك المالي",
+    "C": "مكتب إدارة الدين (DMO)",
+    "D": "لجنة السياسة النقدية في بنك إنجلترا"
+   },
+   "explanation": "تُصدر سندات جيلت نيابة عن الحكومة عبر مكتب إدارة الدين (DMO)، وهو جهة تعمل لصالح وزارة الخزانة البريطانية."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-04-131",
+  "exam": "CME-1A",
+  "chapter": 4,
+  "topic": "4.2 Government bonds",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 4.2.1",
+  "answer": "A",
+  "en": {
+   "stem": "In 2005 the DMO first issued gilts with 50 years to redemption. How are these treated?",
+   "options": {
+    "A": "Classified as long-dated (15 years and over), but often called ultra-long gilts",
+    "B": "Classified in a separate 'perpetual' band with no redemption date",
+    "C": "Treated as index-linked gilts, because of their length",
+    "D": "Classified as medium-dated, because their coupon is fixed"
+   },
+   "explanation": "The 50-year gilts fall within the 15-years-and-over (long-dated) band, but they are often referred to as ultra-long gilts."
+  },
+  "ar": {
+   "stem": "في عام 2005 أصدر مكتب إدارة الدين لأول مرة سندات جيلت مدة استردادها 50 سنة. كيف تُعامل هذه السندات؟",
+   "options": {
+    "A": "تُصنف ضمن الأجل الطويل (15 سنة فأكثر) لكنها تُسمى غالبًا سندات جيلت فائقة الطول",
+    "B": "تُصنف ضمن فئة «دائمة» مستقلة بلا تاريخ استرداد",
+    "C": "تُعامل كسندات مرتبطة بالمؤشر بسبب طول أجلها",
+    "D": "تُصنف متوسطة الأجل لأن كوبونها ثابت"
+   },
+   "explanation": "تقع سندات جيلت ذات الخمسين سنة ضمن فئة 15 سنة فأكثر (طويلة الأجل)، لكنها كثيرًا ما تُسمى سندات جيلت فائقة الطول."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-04-132",
+  "exam": "CME-1A",
+  "chapter": 4,
+  "topic": "4.2 Government bonds",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 4.2.1",
+  "answer": "C",
+  "en": {
+   "stem": "With what maturity are German Bobls issued?",
+   "options": {
+    "A": "Ten years",
+    "B": "Thirty years",
+    "C": "Five years",
+    "D": "Two years"
+   },
+   "explanation": "German Schatz are issued with two-year maturities, Bobls with five-year maturities, and Bunds are longer-term instruments of eight to 30 years."
+  },
+  "ar": {
+   "stem": "ما أجل الاستحقاق الذي تُصدر به سندات Bobl الألمانية؟",
+   "options": {
+    "A": "عشر سنوات",
+    "B": "ثلاثون سنة",
+    "C": "خمس سنوات",
+    "D": "سنتان"
+   },
+   "explanation": "تُصدر سندات Schatz الألمانية لأجل سنتين، وسندات Bobl لخمس سنوات، أما Bund فأدوات أطول أجلًا من ثماني إلى 30 سنة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-04-133",
+  "exam": "CME-1A",
+  "chapter": 4,
+  "topic": "4.2 Government bonds",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 4.2.1",
+  "answer": "C",
+  "en": {
+   "stem": "German Bunds are issued with maturities of between eight and 30 years. What is the most common maturity?",
+   "options": {
+    "A": "Eight years",
+    "B": "Thirty years",
+    "C": "Ten years",
+    "D": "Twenty years"
+   },
+   "explanation": "Bunds are issued with maturities of eight to 30 years, but the most common maturity is ten years."
+  },
+  "ar": {
+   "stem": "تُصدر سندات Bund الألمانية بآجال بين ثماني سنوات و30 سنة. ما الأجل الأكثر شيوعًا؟",
+   "options": {
+    "A": "ثماني سنوات",
+    "B": "ثلاثون سنة",
+    "C": "عشر سنوات",
+    "D": "عشرون سنة"
+   },
+   "explanation": "تُصدر سندات Bund بآجال من ثماني إلى 30 سنة، لكن الأجل الأكثر شيوعًا هو عشر سنوات."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-04-134",
+  "exam": "CME-1A",
+  "chapter": 4,
+  "topic": "4.2 Government bonds",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 4.2.1",
+  "answer": "A",
+  "en": {
+   "stem": "Why is the German Bund market important beyond Germany?",
+   "options": {
+    "A": "The Bund yield sets the benchmark for other European government bonds",
+    "B": "Bund prices are fixed by the European Central Bank",
+    "C": "Bunds are the only euro bonds that pay interest semi-annually",
+    "D": "Bunds are issued by the European Investment Bank"
+   },
+   "explanation": "The Bund market is large and liquid, and the yield on Bunds sets the benchmark for other European government bonds. Bund interest is paid annually."
+  },
+  "ar": {
+   "stem": "لماذا تتجاوز أهمية سوق سندات Bund الألمانية حدود ألمانيا؟",
+   "options": {
+    "A": "لأن عائد Bund يمثل المعيار لسائر السندات الحكومية الأوروبية",
+    "B": "لأن البنك المركزي الأوروبي يحدد أسعارها",
+    "C": "لأنها السندات الوحيدة باليورو التي تدفع الفائدة نصف سنويًا",
+    "D": "لأن بنك الاستثمار الأوروبي هو من يصدرها"
+   },
+   "explanation": "سوق Bund كبيرة وعالية السيولة، وعائدها يمثل المعيار لسائر السندات الحكومية الأوروبية، وتُدفع فائدتها سنويًا."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-04-135",
+  "exam": "CME-1A",
+  "chapter": 4,
+  "topic": "4.2 Government bonds",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 4.2.1",
+  "answer": "C",
+  "en": {
+   "stem": "What is the settlement period for trades in German Bunds?",
+   "options": {
+    "A": "The same day as the trade (T+0)",
+    "B": "Five business days after trade date (T+5)",
+    "C": "Two business days after trade date (T+2)",
+    "D": "The next business day (T+1)"
+   },
+   "explanation": "Domestic Bund trades settle two business days after trade date, and international trades follow eurobond practice of T+2. Settlement is electronic by book entry."
+  },
+  "ar": {
+   "stem": "ما فترة تسوية صفقات سندات Bund الألمانية؟",
+   "options": {
+    "A": "يوم التداول نفسه (T+0)",
+    "B": "خمسة أيام عمل بعد تاريخ التداول (T+5)",
+    "C": "يوما عمل بعد تاريخ التداول (T+2)",
+    "D": "يوم العمل التالي (T+1)"
+   },
+   "explanation": "تُسوّى صفقات Bund المحلية بعد يومي عمل من تاريخ التداول، وتتبع الصفقات الدولية عرف سوق السندات الأوروبية (T+2)، وتتم التسوية إلكترونيًا بالقيد الدفتري."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-04-136",
+  "exam": "CME-1A",
+  "chapter": 4,
+  "topic": "4.2 Government bonds",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 4.2.1",
+  "answer": "B",
+  "en": {
+   "stem": "Which body issues German government bonds?",
+   "options": {
+    "A": "The European Central Bank",
+    "B": "Finanzagentur GmbH",
+    "C": "The Ministry of Finance of Germany",
+    "D": "The Bundesbank"
+   },
+   "explanation": "Government bonds are issued through agencies linked to each country's treasury: Finanzagentur GmbH in Germany, the DMO in the UK, the Bureau of the Fiscal Service in the US, and the Ministry of Finance in China and Japan."
+  },
+  "ar": {
+   "stem": "ما الجهة التي تصدر السندات الحكومية الألمانية؟",
+   "options": {
+    "A": "البنك المركزي الأوروبي",
+    "B": "الوكالة المالية الألمانية (Finanzagentur GmbH)",
+    "C": "وزارة المالية الألمانية",
+    "D": "البنك المركزي الألماني (Bundesbank)"
+   },
+   "explanation": "تُصدر السندات الحكومية عبر جهات تابعة لوزارة المالية في كل دولة: Finanzagentur GmbH في ألمانيا، ومكتب إدارة الدين في بريطانيا، ومكتب الخدمة المالية في الولايات المتحدة، ووزارة المالية في الصين واليابان."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1A-04-137",
+  "exam": "CME-1A",
+  "chapter": 4,
+  "topic": "4.2 Government bonds",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 4.2.1",
+  "answer": "A",
+  "en": {
+   "stem": "Which statement about Chinese local government bonds is correct?",
+   "options": {
+    "A": "They usually mature in one to ten years and vary more with each issuer's credit quality",
+    "B": "They are issued by the China Development Bank with maturities of up to 50 years",
+    "C": "They are issued by the Ministry of Finance with maturities from three months",
+    "D": "They all carry the same yield as sovereign bonds"
+   },
+   "explanation": "Local government bonds, issued by provincial and local governments, typically mature in one to ten years and show greater differentiation by the issuer's credit quality and fiscal position. Sovereign bonds come from the Ministry of Finance; policy bank bonds come from banks such as the China Development Bank."
+  },
+  "ar": {
+   "stem": "أي العبارات التالية صحيحة بشأن سندات الحكومات المحلية الصينية؟",
+   "options": {
+    "A": "تستحق عادة خلال سنة إلى عشر سنوات وتتفاوت أكثر بحسب الجودة الائتمانية لكل مصدر",
+    "B": "يصدرها بنك التنمية الصيني بآجال تصل إلى 50 سنة",
+    "C": "تصدرها وزارة المالية بآجال تبدأ من ثلاثة أشهر",
+    "D": "تحمل جميعها عائد السندات السيادية نفسه"
+   },
+   "explanation": "تصدر الحكومات الإقليمية والمحلية هذه السندات بآجال من سنة إلى عشر سنوات عادة، وتتفاوت أكثر بحسب الجودة الائتمانية والوضع المالي للمصدر، بينما تصدر وزارة المالية السندات السيادية، وتصدر بنوك مثل بنك التنمية الصيني سندات البنوك السياسية."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-04-138",
+  "exam": "CME-1A",
+  "chapter": 4,
+  "topic": "4.2 Government bonds",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 4.2.1",
+  "answer": "A",
+  "en": {
+   "stem": "Where does most trading in Japanese government bonds (JGBs) take place?",
+   "options": {
+    "A": "In the over-the-counter (OTC) market",
+    "B": "Through the Bank of Japan's retail counters",
+    "C": "Through monthly Ministry of Finance auctions only",
+    "D": "On the Tokyo Stock Exchange order book"
+   },
+   "explanation": "Not all JGBs are listed, and most trading takes place in the over-the-counter (OTC) market."
+  },
+  "ar": {
+   "stem": "أين يجري معظم تداول السندات الحكومية اليابانية (JGBs)؟",
+   "options": {
+    "A": "في السوق غير المنظمة (خارج البورصة OTC)",
+    "B": "عبر منافذ التجزئة لدى بنك اليابان",
+    "C": "عبر مزادات وزارة المالية الشهرية فقط",
+    "D": "عبر سجل أوامر بورصة طوكيو"
+   },
+   "explanation": "ليست كل السندات الحكومية اليابانية مدرجة، ويجري معظم تداولها في السوق غير المنظمة (OTC)."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-04-139",
+  "exam": "CME-1A",
+  "chapter": 4,
+  "topic": "4.2 Government bonds",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 4.2.1",
+  "answer": "B",
+  "en": {
+   "stem": "In a UK gilt auction, which competitive bids does the DMO accept?",
+   "options": {
+    "A": "Those offering the lowest prices",
+    "B": "Those from bidders prepared to pay the highest prices",
+    "C": "Those received first, regardless of price",
+    "D": "An equal share for every bidder"
+   },
+   "explanation": "Large investors submit competitive bids and the DMO accepts bids from those prepared to pay the highest price. Non-competitive bidders pay the average of the accepted competitive prices."
+  },
+  "ar": {
+   "stem": "في مزاد سندات جيلت البريطانية، أي العروض التنافسية يقبلها مكتب إدارة الدين؟",
+   "options": {
+    "A": "العروض التي تقدم أدنى الأسعار",
+    "B": "عروض المزايدين المستعدين لدفع أعلى الأسعار",
+    "C": "العروض الواردة أولًا بصرف النظر عن السعر",
+    "D": "حصة متساوية لكل مزايد"
+   },
+   "explanation": "يقدم كبار المستثمرين عروضًا تنافسية، ويقبل مكتب إدارة الدين عروض المستعدين لدفع أعلى سعر، أما أصحاب العروض غير التنافسية فيدفعون متوسط الأسعار التنافسية المقبولة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-04-140",
+  "exam": "CME-1A",
+  "chapter": 4,
+  "topic": "4.2 Government bonds",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 4.2.1",
+  "answer": "A",
+  "en": {
+   "stem": "A smaller investor wants to make a non-competitive bid in a UK gilt auction. Which conditions apply?",
+   "options": {
+    "A": "They must join the Approved Group of Investors, pass AML checks, and bid up to £500,000",
+    "B": "They must be a pension fund and bid at least £0.5 billion",
+    "C": "They may bid any amount, provided they pay the lowest accepted price",
+    "D": "They may bid up to £2 billion without any checks"
+   },
+   "explanation": "Non-competitive bidders must be accepted into the Approved Group of Investors and undergo anti-money laundering checks. They can bid for up to £500,000 and pay the average price paid by competitive bidders."
+  },
+  "ar": {
+   "stem": "يريد مستثمر صغير تقديم عرض غير تنافسي في مزاد سندات جيلت البريطانية. ما الشروط المطبقة؟",
+   "options": {
+    "A": "أن ينضم إلى مجموعة المستثمرين المعتمدين ويجتاز فحوص مكافحة غسل الأموال، وألا يتجاوز عرضه 500,000 جنيه",
+    "B": "أن يكون صندوق تقاعد وألا يقل عرضه عن 0.5 مليار جنيه",
+    "C": "يجوز له عرض أي مبلغ بشرط دفع أدنى سعر مقبول",
+    "D": "يجوز له عرض ما يصل إلى ملياري جنيه دون أي فحوص"
+   },
+   "explanation": "يجب قبول أصحاب العروض غير التنافسية في مجموعة المستثمرين المعتمدين وخضوعهم لفحوص مكافحة غسل الأموال، ويمكنهم تقديم عروض حتى 500,000 جنيه، ويدفعون متوسط الأسعار التي دفعها المزايدون التنافسيون."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1A-04-141",
+  "exam": "CME-1A",
+  "chapter": 4,
+  "topic": "4.3 Corporate bonds",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 4.3.1",
+  "answer": "A",
+  "en": {
+   "stem": "A company issues a debt instrument maturing in six months. Which term is normally used for it, rather than 'corporate bond'?",
+   "options": {
+    "A": "Commercial paper",
+    "B": "Debenture",
+    "C": "Covered bond",
+    "D": "Medium-term note"
+   },
+   "explanation": "'Corporate bond' usually refers to debt maturing in more than 12 months. Shorter-dated corporate borrowing instruments are called commercial paper."
+  },
+  "ar": {
+   "stem": "أصدرت شركة أداة دين تستحق خلال ستة أشهر. ما المصطلح المستخدم لها عادة بدلًا من «سند شركة»؟",
+   "options": {
+    "A": "الأوراق التجارية",
+    "B": "سند دين غير مضمون (ديبنتشر)",
+    "C": "سند مغطى",
+    "D": "سند متوسط الأجل"
+   },
+   "explanation": "يُطلق مصطلح «سند الشركة» عادة على الديون التي تستحق بعد أكثر من 12 شهرًا، أما أدوات الاقتراض الأقصر أجلًا فتُسمى الأوراق التجارية."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-04-142",
+  "exam": "CME-1A",
+  "chapter": 4,
+  "topic": "4.3 Corporate bonds",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 4.3.1",
+  "answer": "C",
+  "en": {
+   "stem": "Which companies can issue bonds with a maturity of more than ten years at an acceptable cost?",
+   "options": {
+    "A": "Only companies with no existing debt",
+    "B": "Any company listed on a stock exchange",
+    "C": "Only companies with high credit ratings",
+    "D": "Only companies that offer a floating charge"
+   },
+   "explanation": "Only companies with high credit ratings can issue bonds with a maturity greater than ten years at an acceptable cost."
+  },
+  "ar": {
+   "stem": "أي الشركات يمكنها إصدار سندات بآجال تتجاوز عشر سنوات بتكلفة مقبولة؟",
+   "options": {
+    "A": "الشركات التي ليس عليها ديون قائمة فقط",
+    "B": "أي شركة مدرجة في بورصة",
+    "C": "الشركات ذات التصنيف الائتماني المرتفع فقط",
+    "D": "الشركات التي تقدم رهنًا عائمًا فقط"
+   },
+   "explanation": "لا يمكن إلا للشركات ذات التصنيف الائتماني المرتفع إصدار سندات تتجاوز آجالها عشر سنوات بتكلفة مقبولة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-04-143",
+  "exam": "CME-1A",
+  "chapter": 4,
+  "topic": "4.3 Corporate bonds",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 4.3.1",
+  "answer": "A",
+  "en": {
+   "stem": "In general, what happens to a company's cost of borrowing as it offers bondholders more security?",
+   "options": {
+    "A": "It should fall",
+    "B": "It becomes linked to the share price",
+    "C": "It should rise",
+    "D": "It stays the same"
+   },
+   "explanation": "Security gives bondholders a claim on assets ahead of other creditors, making the loan safer, so the greater the security offered, the lower the cost of borrowing should be."
+  },
+  "ar": {
+   "stem": "بوجه عام، ماذا يحدث لتكلفة اقتراض الشركة كلما قدمت ضمانات أكبر لحملة السندات؟",
+   "options": {
+    "A": "ينبغي أن تنخفض",
+    "B": "تصبح مرتبطة بسعر السهم",
+    "C": "ينبغي أن ترتفع",
+    "D": "تبقى كما هي"
+   },
+   "explanation": "تمنح الضمانات حملة السندات حقًا في الأصول قبل الدائنين الآخرين فيصبح القرض أكثر أمانًا، لذا كلما زادت الضمانات المقدمة انخفضت تكلفة الاقتراض."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-04-144",
+  "exam": "CME-1A",
+  "chapter": 4,
+  "topic": "4.3 Corporate bonds",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 4.3.1",
+  "answer": "D",
+  "en": {
+   "stem": "Apart from a charge over the issuer's assets, what other form can security on a bond take?",
+   "options": {
+    "A": "A credit rating from one of the main agencies",
+    "B": "A promise by the issuer to pay a higher coupon after default",
+    "C": "A listing of the bond on a recognised stock exchange",
+    "D": "A third-party guarantee, such as a bank agreeing to repay if the issuer defaults"
+   },
+   "explanation": "Security usually means a charge over the issuer's assets, but it can also be a third-party guarantee, for example a bank undertaking to repay bondholders if the issuer defaults."
+  },
+  "ar": {
+   "stem": "بخلاف الرهن على أصول المصدر، ما الشكل الآخر الذي قد يتخذه ضمان السند؟",
+   "options": {
+    "A": "حصول السند على تصنيف من إحدى الوكالات الرئيسية",
+    "B": "تعهد المصدر بدفع كوبون أعلى بعد التعثر",
+    "C": "إدراج السند في بورصة معترف بها",
+    "D": "ضمان من طرف ثالث، كأن يتعهد بنك بالسداد إذا تعثر المصدر"
+   },
+   "explanation": "يعني الضمان عادة رهنًا على أصول المصدر، لكنه قد يكون أيضًا ضمانًا من طرف ثالث، كتعهد بنك بسداد حملة السندات إذا تعثر المصدر."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-04-145",
+  "exam": "CME-1A",
+  "chapter": 4,
+  "topic": "4.3 Corporate bonds",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 4.3.1",
+  "answer": "C",
+  "en": {
+   "stem": "What does a call provision in a corporate bond give the issuer?",
+   "options": {
+    "A": "The obligation to pay a higher coupon if rates rise",
+    "B": "The right to extend the maturity date",
+    "C": "The option to buy back all or part of the issue before maturity",
+    "D": "The right to convert the bond into shares"
+   },
+   "explanation": "A call provision gives the issuer the option to buy back all or part of the issue before maturity; such bonds are known as callable bonds."
+  },
+  "ar": {
+   "stem": "ماذا يمنح شرط الاستدعاء في سند الشركة للمصدر؟",
+   "options": {
+    "A": "التزام بدفع كوبون أعلى إذا ارتفعت الفائدة",
+    "B": "حق تمديد تاريخ الاستحقاق",
+    "C": "خيار إعادة شراء الإصدار كله أو جزء منه قبل الاستحقاق",
+    "D": "حق تحويل السند إلى أسهم"
+   },
+   "explanation": "يمنح شرط الاستدعاء المصدر خيار إعادة شراء الإصدار كله أو جزء منه قبل الاستحقاق، وتُسمى هذه السندات السندات القابلة للاستدعاء."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1A-04-146",
+  "exam": "CME-1A",
+  "chapter": 4,
+  "topic": "4.3 Corporate bonds",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 4.3.1",
+  "answer": "C",
+  "en": {
+   "stem": "A company is considering adding a put provision to a new bond. What is the main drawback for the company?",
+   "options": {
+    "A": "It makes the bond harder to sell to investors",
+    "B": "It forces the company to pay a higher yield to compensate investors",
+    "C": "It may have to refinance the bond at an inconvenient time",
+    "D": "It prevents the company issuing any further secured debt"
+   },
+   "explanation": "A put provision lets bondholders require early redemption. That makes the bond more attractive to investors, but increases the issuer's risk of having to refinance at an inconvenient time. Higher yield demands are associated with call, not put, provisions."
+  },
+  "ar": {
+   "stem": "تدرس شركة إضافة شرط البيع للمصدر (Put) إلى سند جديد. ما العيب الرئيسي بالنسبة إلى الشركة؟",
+   "options": {
+    "A": "يجعل بيع السند للمستثمرين أصعب",
+    "B": "يُلزم الشركة بدفع عائد أعلى لتعويض المستثمرين",
+    "C": "قد تضطر إلى إعادة تمويل السند في وقت غير مناسب",
+    "D": "يمنع الشركة من إصدار أي دين مضمون آخر"
+   },
+   "explanation": "يتيح شرط البيع لحملة السندات طلب الاسترداد المبكر، فيجعل السند أكثر جاذبية للمستثمرين لكنه يزيد خطر اضطرار المصدر لإعادة التمويل في وقت غير مناسب، أما طلب عائد أعلى فيرتبط بشرط الاستدعاء لا بشرط البيع."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-04-147",
+  "exam": "CME-1A",
+  "chapter": 4,
+  "topic": "4.3 Corporate bonds",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 4.3.1",
+  "answer": "B",
+  "en": {
+   "stem": "Which benchmark rates have replaced LIBOR as the usual basis for floating rate notes in the US and the UK?",
+   "options": {
+    "A": "The T-bill yield in the US and the gilt yield in the UK",
+    "B": "SOFR in the US and SONIA in the UK",
+    "C": "SONIA in the US and SOFR in the UK",
+    "D": "The Fed Funds rate in the US and Bank Rate in the UK"
+   },
+   "explanation": "FRN coupons are typically linked to a benchmark plus a margin. SOFR (Secured Overnight Financing Rate) in the US and SONIA (Sterling Overnight Index Average) in the UK replaced LIBOR."
+  },
+  "ar": {
+   "stem": "ما أسعار الفائدة المرجعية التي حلت محل ليبور كأساس معتاد لسندات الفائدة المعومة في الولايات المتحدة والمملكة المتحدة؟",
+   "options": {
+    "A": "عائد أذونات الخزانة في الولايات المتحدة وعائد جيلت في المملكة المتحدة",
+    "B": "SOFR في الولايات المتحدة وSONIA في المملكة المتحدة",
+    "C": "SONIA في الولايات المتحدة وSOFR في المملكة المتحدة",
+    "D": "سعر الأموال الفيدرالية في الولايات المتحدة وسعر بنك إنجلترا في المملكة المتحدة"
+   },
+   "explanation": "ترتبط كوبونات السندات المعومة عادة بسعر مرجعي مضافًا إليه هامش، وقد حل SOFR (سعر التمويل المضمون لليلة واحدة) في الولايات المتحدة وSONIA (متوسط مؤشر الإسترليني لليلة واحدة) في المملكة المتحدة محل ليبور."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1A-04-148",
+  "exam": "CME-1A",
+  "chapter": 4,
+  "topic": "4.3 Corporate bonds",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 4.3.1",
+  "answer": "D",
+  "en": {
+   "stem": "What is the main drawback of a convertible bond issue for the issuer's existing shareholders?",
+   "options": {
+    "A": "They lose their right to receive dividends",
+    "B": "They must guarantee the bond's repayment personally",
+    "C": "They must buy part of the issue",
+    "D": "Their interests may be diluted when bondholders convert"
+   },
+   "explanation": "Convertibles give the company relatively cheap finance, but when holders exercise their option to convert, new shares are created and existing shareholders' interests are diluted."
+  },
+  "ar": {
+   "stem": "ما العيب الرئيسي لإصدار سندات قابلة للتحويل بالنسبة إلى المساهمين الحاليين في الشركة؟",
+   "options": {
+    "A": "يفقدون حقهم في توزيعات الأرباح",
+    "B": "يتعين عليهم ضمان سداد السند شخصيًا",
+    "C": "يتعين عليهم شراء جزء من الإصدار",
+    "D": "قد تتخفف حصصهم عندما يحوّل حملة السندات سنداتهم"
+   },
+   "explanation": "توفر السندات القابلة للتحويل تمويلًا رخيصًا نسبيًا للشركة، لكن عند ممارسة حملتها خيار التحويل تُصدر أسهم جديدة فتتخفف حصص المساهمين الحاليين."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-04-149",
+  "exam": "CME-1A",
+  "chapter": 4,
+  "topic": "4.3 Corporate bonds",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 4.3.1",
+  "answer": "C",
+  "en": {
+   "stem": "Which set of features best describes 'preferreds' (preferred bonds)?",
+   "options": {
+    "A": "Issued at a discount, paying nothing until redemption at par",
+    "B": "Short-dated, non-callable, and paying a coupon linked to SOFR",
+    "C": "Usually undated, callable within five to ten years, and paying dividends rather than coupons",
+    "D": "Secured on mortgages, kept on the issuer's balance sheet, and paying fixed coupons"
+   },
+   "explanation": "Preferreds are bonds with equity-like features, generally issued by large banks and insurers. They are usually undated or perpetual, callable by the issuer within the first five to ten years, and pay dividends rather than coupons."
+  },
+  "ar": {
+   "stem": "أي مجموعة من الخصائص تصف «السندات الممتازة» (Preferreds) على أفضل وجه؟",
+   "options": {
+    "A": "تُصدر بخصم ولا تدفع شيئًا حتى استردادها بالقيمة الاسمية",
+    "B": "قصيرة الأجل وغير قابلة للاستدعاء، وتدفع كوبونًا مرتبطًا بمؤشر SOFR",
+    "C": "غير محددة الأجل عادة، وقابلة للاستدعاء خلال خمس إلى عشر سنوات، وتدفع توزيعات بدلًا من الكوبونات",
+    "D": "مضمونة بقروض عقارية وتبقى في ميزانية المصدر وتدفع كوبونات ثابتة"
+   },
+   "explanation": "السندات الممتازة سندات ذات خصائص شبيهة بالأسهم، تصدرها عادة البنوك وشركات التأمين الكبرى، وتكون غالبًا غير محددة الأجل أو دائمة، وقابلة للاستدعاء خلال أول خمس إلى عشر سنوات، وتدفع توزيعات لا كوبونات."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-04-150",
+  "exam": "CME-1A",
+  "chapter": 4,
+  "topic": "4.3 Asset-backed and covered bonds",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 4.3.1",
+  "answer": "C",
+  "en": {
+   "stem": "What is the largest market within asset-backed securities?",
+   "options": {
+    "A": "Student loan bonds",
+    "B": "Credit card receivable bonds",
+    "C": "Mortgage-backed securities",
+    "D": "Car loan bonds"
+   },
+   "explanation": "ABS pools can contain mortgages, credit card debt or accounts receivable, but the largest market is for mortgage-backed securities."
+  },
+  "ar": {
+   "stem": "ما أكبر سوق ضمن الأوراق المالية المدعومة بالأصول؟",
+   "options": {
+    "A": "السندات المدعومة بقروض الطلاب",
+    "B": "السندات المدعومة بمستحقات بطاقات الائتمان",
+    "C": "الأوراق المالية المدعومة بالقروض العقارية",
+    "D": "السندات المدعومة بقروض السيارات"
+   },
+   "explanation": "قد تضم مجمعات الأوراق المدعومة بالأصول قروضًا عقارية أو ديون بطاقات ائتمان أو ذممًا مدينة، لكن أكبر سوق هي سوق الأوراق المدعومة بالقروض العقارية."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-04-151",
+  "exam": "CME-1A",
+  "chapter": 4,
+  "topic": "4.3 Asset-backed and covered bonds",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 4.3.1",
+  "answer": "A",
+  "en": {
+   "stem": "Where and how did securitisation begin?",
+   "options": {
+    "A": "In the US in 1970, when government agencies issued mortgage certificates",
+    "B": "In the UK in 1986, when gilts moved to book entry",
+    "C": "In Japan in 2005, with the first retail JGBs",
+    "D": "In Germany in 1963, with the first Bund auction"
+   },
+   "explanation": "Securitisation began in the US in 1970, when the government first issued mortgage certificates representing ownership of a pool of mortgages. Being agency-issued, they carried guarantees and little risk."
+  },
+  "ar": {
+   "stem": "أين وكيف بدأ التوريق؟",
+   "options": {
+    "A": "في الولايات المتحدة عام 1970 حين أصدرت جهات حكومية شهادات رهون عقارية",
+    "B": "في المملكة المتحدة عام 1986 حين تحولت سندات جيلت إلى القيد الدفتري",
+    "C": "في اليابان عام 2005 مع أول سندات حكومية للأفراد",
+    "D": "في ألمانيا عام 1963 مع أول مزاد لسندات Bund"
+   },
+   "explanation": "بدأ التوريق في الولايات المتحدة عام 1970 حين أصدرت الحكومة لأول مرة شهادات رهون تمثل ملكية مجمع من القروض العقارية، وكانت تحمل ضمانات ومخاطر قليلة لصدورها عن جهات حكومية."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-04-152",
+  "exam": "CME-1A",
+  "chapter": 4,
+  "topic": "4.3 Asset-backed and covered bonds",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 4.3.1",
+  "answer": "D",
+  "en": {
+   "stem": "In a mortgage securitisation, which of these is a form of credit enhancement for the bonds?",
+   "options": {
+    "A": "A call provision",
+    "B": "A sinking fund",
+    "C": "A negative pledge",
+    "D": "Over-collateralisation"
+   },
+   "explanation": "The SPV's bonds are secured on the mortgages and supported by credit enhancements such as guarantees from the bank, insurance and over-collateralisation."
+  },
+  "ar": {
+   "stem": "في توريق القروض العقارية، أيٌّ مما يلي يُعد شكلًا من أشكال التعزيز الائتماني للسندات؟",
+   "options": {
+    "A": "شرط الاستدعاء",
+    "B": "صندوق الاستهلاك",
+    "C": "التعهد السلبي",
+    "D": "الضمان الزائد (Over-collateralisation)"
+   },
+   "explanation": "تُضمن سندات المنشأة ذات الغرض الخاص بالقروض العقارية وتُدعم بتعزيزات ائتمانية مثل ضمانات البنك والتأمين والضمان الزائد."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-04-153",
+  "exam": "CME-1A",
+  "chapter": 4,
+  "topic": "4.3 Asset-backed and covered bonds",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 4.3.1",
+  "answer": "B",
+  "en": {
+   "stem": "Who issues covered bonds, and what backs them?",
+   "options": {
+    "A": "Investment trusts, backed by listed shares",
+    "B": "Financial institutions, backed by mortgages or public sector loans",
+    "C": "Governments, backed by tax revenues",
+    "D": "Special purpose vehicles, backed by credit card debt"
+   },
+   "explanation": "Covered bonds are corporate bonds issued by financial institutions and backed by cash flows from a pool of mortgages or public sector loans, which provide the 'cover'."
+  },
+  "ar": {
+   "stem": "من يُصدر السندات المغطاة، وما الذي يدعمها؟",
+   "options": {
+    "A": "صناديق الاستثمار المقفلة، وتدعمها أسهم مدرجة",
+    "B": "المؤسسات المالية، وتدعمها قروض عقارية أو قروض للقطاع العام",
+    "C": "الحكومات، وتدعمها الإيرادات الضريبية",
+    "D": "المنشآت ذات الغرض الخاص، وتدعمها ديون بطاقات الائتمان"
+   },
+   "explanation": "السندات المغطاة سندات شركات تصدرها المؤسسات المالية وتدعمها تدفقات نقدية من مجمع قروض عقارية أو قروض للقطاع العام توفر لها «الغطاء»."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-04-154",
+  "exam": "CME-1A",
+  "chapter": 4,
+  "topic": "4.3 International bonds",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 4.3.1",
+  "answer": "D",
+  "en": {
+   "stem": "A Saudi company issues riyal-denominated bonds to investors in Saudi Arabia. What type of bond is this?",
+   "options": {
+    "A": "A covered bond",
+    "B": "A foreign bond",
+    "C": "A eurobond",
+    "D": "A domestic bond"
+   },
+   "explanation": "A domestic bond is issued by a domestic issuer into its own domestic market, in the domestic currency."
+  },
+  "ar": {
+   "stem": "أصدرت شركة سعودية سندات مقومة بالريال لمستثمرين في المملكة العربية السعودية. ما نوع هذا السند؟",
+   "options": {
+    "A": "سند مغطى",
+    "B": "سند أجنبي",
+    "C": "سند أوروبي (Eurobond)",
+    "D": "سند محلي"
+   },
+   "explanation": "السند المحلي يصدره مصدر محلي في سوقه المحلية بالعملة المحلية."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1A-04-155",
+  "exam": "CME-1A",
+  "chapter": 4,
+  "topic": "4.3 International bonds",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 4.3.1",
+  "answer": "C",
+  "en": {
+   "stem": "In which financial centre is most eurobond activity concentrated?",
+   "options": {
+    "A": "Paris",
+    "B": "Frankfurt",
+    "C": "London",
+    "D": "Brussels"
+   },
+   "explanation": "The eurobond market has become the world's largest market for longer-term capital, and most of its activity is concentrated in London."
+  },
+  "ar": {
+   "stem": "في أي مركز مالي يتركز معظم نشاط السندات الأوروبية (Eurobonds)؟",
+   "options": {
+    "A": "باريس",
+    "B": "فرانكفورت",
+    "C": "لندن",
+    "D": "بروكسل"
+   },
+   "explanation": "أصبحت سوق السندات الأوروبية أكبر سوق عالمية لرأس المال طويل الأجل، ويتركز معظم نشاطها في لندن."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-04-156",
+  "exam": "CME-1A",
+  "chapter": 4,
+  "topic": "4.3 International bonds",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 4.3.1",
+  "answer": "B",
+  "en": {
+   "stem": "What is a 'euro sterling' bond?",
+   "options": {
+    "A": "A bond paying coupons in euros and repaying in sterling",
+    "B": "A bond denominated in sterling and issued outside the UK",
+    "C": "A bond denominated in euros and issued in London",
+    "D": "A UK government bond sold only to eurozone investors"
+   },
+   "explanation": "The 'euro' prefix is historical and does not refer to the euro currency. A euro sterling issue is denominated in sterling and issued outside the UK, not necessarily in a European centre."
+  },
+  "ar": {
+   "stem": "ما المقصود بسند «اليورو إسترليني»؟",
+   "options": {
+    "A": "سند يدفع الكوبونات باليورو ويُسدد بالإسترليني",
+    "B": "سند مقوم بالجنيه الإسترليني ويُصدر خارج المملكة المتحدة",
+    "C": "سند مقوم باليورو ويُصدر في لندن",
+    "D": "سند حكومي بريطاني يُباع لمستثمري منطقة اليورو فقط"
+   },
+   "explanation": "البادئة «يورو» تاريخية ولا تشير إلى عملة اليورو، فإصدار اليورو إسترليني مقوم بالإسترليني ويُصدر خارج المملكة المتحدة، وليس بالضرورة في مركز أوروبي."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-04-157",
+  "exam": "CME-1A",
+  "chapter": 4,
+  "topic": "4.3 International bonds",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 4.3.1",
+  "answer": "A",
+  "en": {
+   "stem": "What is a dual-currency eurobond?",
+   "options": {
+    "A": "One with its par value in one currency and its coupons in another",
+    "B": "One issued simultaneously by two companies in different countries",
+    "C": "One that can be converted into shares in two currencies",
+    "D": "One that pays a floating coupon linked to two benchmarks"
+   },
+   "explanation": "Most eurobonds are straights, but other types include FRNs, zero coupon bonds, convertibles and dual-currency bonds, which may have their par value in one currency and coupon payments in another."
+  },
+  "ar": {
+   "stem": "ما السند الأوروبي ثنائي العملة؟",
+   "options": {
+    "A": "سند تكون قيمته الاسمية بعملة وكوبوناته بعملة أخرى",
+    "B": "سند تصدره شركتان في دولتين مختلفتين في آن واحد",
+    "C": "سند يمكن تحويله إلى أسهم بعملتين",
+    "D": "سند يدفع كوبونًا معومًا مرتبطًا بسعرين مرجعيين"
+   },
+   "explanation": "معظم السندات الأوروبية سندات تقليدية، ومن أنواعها الأخرى السندات المعومة وصفرية الكوبون والقابلة للتحويل وثنائية العملة، التي قد تكون قيمتها الاسمية بعملة وكوبوناتها بعملة أخرى."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-04-158",
+  "exam": "CME-1A",
+  "chapter": 4,
+  "topic": "4.4 Yields",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 4.4.2",
+  "answer": "D",
+  "en": {
+   "stem": "A bond is trading above par. How does its yield to maturity compare with its flat yield?",
+   "options": {
+    "A": "It cannot be compared, because one ignores the coupon",
+    "B": "It is the same, because the coupon is fixed",
+    "C": "It is higher, because a capital gain is made if held to maturity",
+    "D": "It is lower, because a capital loss is made if held to maturity"
+   },
+   "explanation": "Yield to maturity combines income with the gain or loss to redemption. If the price is above par, the holder loses capital at redemption, so the yield to maturity is below the flat yield."
+  },
+  "ar": {
+   "stem": "سند يُتداول فوق قيمته الاسمية. كيف يُقارن عائده حتى الاستحقاق بعائده الجاري؟",
+   "options": {
+    "A": "لا تمكن المقارنة لأن أحدهما يتجاهل الكوبون",
+    "B": "مساوٍ له، لأن الكوبون ثابت",
+    "C": "أعلى، لأن الاحتفاظ به حتى الاستحقاق يحقق ربحًا رأسماليًا",
+    "D": "أقل، لأن الاحتفاظ به حتى الاستحقاق يحقق خسارة رأسمالية"
+   },
+   "explanation": "يجمع العائد حتى الاستحقاق بين الدخل والربح أو الخسارة حتى الاسترداد، فإذا كان السعر فوق القيمة الاسمية خسر الحامل جزءًا من رأس المال عند الاسترداد، فيكون العائد حتى الاستحقاق أقل من العائد الجاري."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-04-159",
+  "exam": "CME-1A",
+  "chapter": 4,
+  "topic": "4.4 Yields",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 4.4.2",
+  "answer": "B",
+  "en": {
+   "stem": "What is another name for a bond's yield to maturity?",
+   "options": {
+    "A": "Coupon rate",
+    "B": "Gross redemption yield",
+    "C": "Flat yield",
+    "D": "Dividend yield"
+   },
+   "explanation": "The yield to maturity is also called the redemption yield or gross redemption yield. Flat yield and running yield are the same income-only measure."
+  },
+  "ar": {
+   "stem": "ما الاسم الآخر للعائد حتى الاستحقاق للسند؟",
+   "options": {
+    "A": "سعر الكوبون",
+    "B": "عائد الاسترداد الإجمالي",
+    "C": "العائد الجاري",
+    "D": "عائد التوزيعات"
+   },
+   "explanation": "يُسمى العائد حتى الاستحقاق أيضًا عائد الاسترداد أو عائد الاسترداد الإجمالي، أما العائد الجاري (Flat/Running) فمقياس للدخل فقط."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-04-160",
+  "exam": "CME-1A",
+  "chapter": 4,
+  "topic": "4.4 Yields",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 4.4.2",
+  "answer": "C",
+  "en": {
+   "stem": "What does a yield curve show?",
+   "options": {
+    "A": "The credit ratings of bonds against their trading volumes",
+    "B": "The relationship between share prices and interest rates",
+    "C": "The yields on similar debt instruments with different maturity dates",
+    "D": "The change in inflation over a ten-year period"
+   },
+   "explanation": "A yield curve illustrates the different rates of interest available for similar debt instruments with different maturity dates. Normally it slopes upward."
+  },
+  "ar": {
+   "stem": "ماذا يُظهر منحنى العائد؟",
+   "options": {
+    "A": "التصنيفات الائتمانية للسندات مقابل أحجام تداولها",
+    "B": "العلاقة بين أسعار الأسهم وأسعار الفائدة",
+    "C": "عوائد أدوات دين متشابهة ذات تواريخ استحقاق مختلفة",
+    "D": "تغير التضخم خلال فترة عشر سنوات"
+   },
+   "explanation": "يوضح منحنى العائد أسعار الفائدة المختلفة المتاحة لأدوات دين متشابهة ذات تواريخ استحقاق مختلفة، ويميل عادة إلى الأعلى."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1A-04-161",
+  "exam": "CME-1A",
+  "chapter": 4,
+  "topic": "4.4 Yields",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 4.4.2",
+  "answer": "C",
+  "en": {
+   "stem": "A bond with a 3.6% coupon is priced at 90.00. What is its flat yield?",
+   "options": {
+    "A": "3.24%",
+    "B": "3.60%",
+    "C": "4.00%",
+    "D": "4.40%"
+   },
+   "explanation": "Flat yield = annual coupon ÷ price × 100 = 3.6 ÷ 90.00 × 100 = 4.00%. Because the price is below par, the flat yield is above the coupon."
+  },
+  "ar": {
+   "stem": "سند بكوبون 3.6% سعره 90.00. ما عائده الجاري؟",
+   "options": {
+    "A": "3.24%",
+    "B": "3.60%",
+    "C": "4.00%",
+    "D": "4.40%"
+   },
+   "explanation": "العائد الجاري = الكوبون السنوي ÷ السعر × 100 = 3.6 ÷ 90.00 × 100 = 4.00%. ولأن السعر دون القيمة الاسمية فالعائد الجاري أعلى من الكوبون."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-04-162",
+  "exam": "CME-1A",
+  "chapter": 4,
+  "topic": "4.4 Yields",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 4.4.2",
+  "answer": "C",
+  "en": {
+   "stem": "A bond with a 2% coupon is priced exactly at par (100.00). What is its flat yield?",
+   "options": {
+    "A": "4.00%",
+    "B": "2.50%",
+    "C": "2.00%",
+    "D": "1.00%"
+   },
+   "explanation": "Flat yield = annual coupon ÷ price × 100 = 2 ÷ 100 × 100 = 2.00%. When a bond is priced at par, its flat yield equals its coupon."
+  },
+  "ar": {
+   "stem": "سند بكوبون 2% سعره يساوي قيمته الاسمية تمامًا (100.00). ما عائده الجاري؟",
+   "options": {
+    "A": "4.00%",
+    "B": "2.50%",
+    "C": "2.00%",
+    "D": "1.00%"
+   },
+   "explanation": "العائد الجاري = الكوبون السنوي ÷ السعر × 100 = 2 ÷ 100 × 100 = 2.00%. وعندما يكون السعر عند القيمة الاسمية يساوي العائد الجاري الكوبون."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-04-163",
+  "exam": "CME-1A",
+  "chapter": 4,
+  "topic": "4.4 Yields",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 4.4.2",
+  "answer": "B",
+  "en": {
+   "stem": "A bond with a 2.5% coupon is priced at 95.00. What is its flat yield?",
+   "options": {
+    "A": "2.75%",
+    "B": "2.63%",
+    "C": "2.50%",
+    "D": "2.38%"
+   },
+   "explanation": "Flat yield = annual coupon ÷ price × 100 = 2.5 ÷ 95.00 × 100 = 2.63%."
+  },
+  "ar": {
+   "stem": "سند بكوبون 2.5% سعره 95.00. ما عائده الجاري؟",
+   "options": {
+    "A": "2.75%",
+    "B": "2.63%",
+    "C": "2.50%",
+    "D": "2.38%"
+   },
+   "explanation": "العائد الجاري = الكوبون السنوي ÷ السعر × 100 = 2.5 ÷ 95.00 × 100 = 2.63%."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-04-164",
+  "exam": "CME-1A",
+  "chapter": 4,
+  "topic": "4.4 Yields",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 4.4.2",
+  "answer": "C",
+  "en": {
+   "stem": "A bond with a 4.25% coupon is priced at 104.00. What is its flat yield?",
+   "options": {
+    "A": "4.42%",
+    "B": "4.25%",
+    "C": "4.09%",
+    "D": "3.85%"
+   },
+   "explanation": "Flat yield = annual coupon ÷ price × 100 = 4.25 ÷ 104.00 × 100 = 4.09%. Because the price is above par, the flat yield is below the coupon."
+  },
+  "ar": {
+   "stem": "سند بكوبون 4.25% سعره 104.00. ما عائده الجاري؟",
+   "options": {
+    "A": "4.42%",
+    "B": "4.25%",
+    "C": "4.09%",
+    "D": "3.85%"
+   },
+   "explanation": "العائد الجاري = الكوبون السنوي ÷ السعر × 100 = 4.25 ÷ 104.00 × 100 = 4.09%. ولأن السعر فوق القيمة الاسمية فالعائد الجاري أقل من الكوبون."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-04-165",
+  "exam": "CME-1A",
+  "chapter": 4,
+  "topic": "4.4 Yields",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 4.4.2",
+  "answer": "B",
+  "en": {
+   "stem": "A bond with a 7% coupon is priced at 87.50. What is its flat yield?",
+   "options": {
+    "A": "8.75%",
+    "B": "8.00%",
+    "C": "7.00%",
+    "D": "6.13%"
+   },
+   "explanation": "Flat yield = annual coupon ÷ price × 100 = 7 ÷ 87.50 × 100 = 8.00%."
+  },
+  "ar": {
+   "stem": "سند بكوبون 7% سعره 87.50. ما عائده الجاري؟",
+   "options": {
+    "A": "8.75%",
+    "B": "8.00%",
+    "C": "7.00%",
+    "D": "6.13%"
+   },
+   "explanation": "العائد الجاري = الكوبون السنوي ÷ السعر × 100 = 7 ÷ 87.50 × 100 = 8.00%."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-04-166",
+  "exam": "CME-1A",
+  "chapter": 4,
+  "topic": "4.4 Yields",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 4.4.2",
+  "answer": "A",
+  "en": {
+   "stem": "A bond with a 6% coupon is priced at 75.00. Its price then rises to 80.00. What happens to its flat yield?",
+   "options": {
+    "A": "It falls from 8.00% to 7.50%",
+    "B": "It stays at 6.00%",
+    "C": "It falls from 8.00% to 6.00%",
+    "D": "It rises from 7.50% to 8.00%"
+   },
+   "explanation": "At 75.00 the flat yield is 6 ÷ 75 × 100 = 8.00%; at 80.00 it is 6 ÷ 80 × 100 = 7.50%. A higher price for the same coupon means a lower flat yield."
+  },
+  "ar": {
+   "stem": "سند بكوبون 6% سعره 75.00، ثم ارتفع سعره إلى 80.00. ماذا يحدث لعائده الجاري؟",
+   "options": {
+    "A": "ينخفض من 8.00% إلى 7.50%",
+    "B": "يبقى عند 6.00%",
+    "C": "ينخفض من 8.00% إلى 6.00%",
+    "D": "يرتفع من 7.50% إلى 8.00%"
+   },
+   "explanation": "عند سعر 75.00 يكون العائد الجاري 6 ÷ 75 × 100 = 8.00%، وعند 80.00 يصبح 6 ÷ 80 × 100 = 7.50%، فارتفاع السعر مع ثبات الكوبون يعني انخفاض العائد الجاري."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-04-167",
+  "exam": "CME-1A",
+  "chapter": 4,
+  "topic": "4.1 Bond characteristics",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 4.1.1",
+  "answer": "C",
+  "en": {
+   "stem": "An investor holds $40,000 nominal of a 2.25% bond. How much interest do they receive each year?",
+   "options": {
+    "A": "$9,000.00",
+    "B": "$450.00",
+    "C": "$900.00",
+    "D": "$90.00"
+   },
+   "explanation": "Annual interest = nominal × coupon = $40,000 × 2.25% = $900.00. The coupon is always applied to the nominal amount, not the market value."
+  },
+  "ar": {
+   "stem": "يملك مستثمر سندًا بقيمة اسمية 40,000 دولار وكوبون 2.25%. كم يحصل من الفائدة سنويًا؟",
+   "options": {
+    "A": "9,000.00 دولار",
+    "B": "450.00 دولار",
+    "C": "900.00 دولار",
+    "D": "90.00 دولار"
+   },
+   "explanation": "الفائدة السنوية = القيمة الاسمية × الكوبون = 40,000 × 2.25% = 900.00 دولار، إذ يُطبق الكوبون دائمًا على القيمة الاسمية لا القيمة السوقية."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-04-168",
+  "exam": "CME-1A",
+  "chapter": 4,
+  "topic": "4.1 Bond characteristics",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 4.1.1",
+  "answer": "A",
+  "en": {
+   "stem": "An investor holds $15,000 nominal of a 5.2% bond. How much interest do they receive each year?",
+   "options": {
+    "A": "$780.00",
+    "B": "$78.00",
+    "C": "$390.00",
+    "D": "$7,800.00"
+   },
+   "explanation": "Annual interest = nominal × coupon = $15,000 × 5.2% = $780.00."
+  },
+  "ar": {
+   "stem": "يملك مستثمر سندًا بقيمة اسمية 15,000 دولار وكوبون 5.2%. كم يحصل من الفائدة سنويًا؟",
+   "options": {
+    "A": "780.00 دولار",
+    "B": "78.00 دولار",
+    "C": "390.00 دولار",
+    "D": "7,800.00 دولار"
+   },
+   "explanation": "الفائدة السنوية = القيمة الاسمية × الكوبون = 15,000 × 5.2% = 780.00 دولار."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-04-169",
+  "exam": "CME-1A",
+  "chapter": 4,
+  "topic": "4.1 Bond characteristics",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 4.1.1",
+  "answer": "A",
+  "en": {
+   "stem": "An investor holds $30,000 nominal of a 4% bond that pays interest in two equal half-yearly instalments. How much is each payment?",
+   "options": {
+    "A": "$600.00",
+    "B": "$300.00",
+    "C": "$2,400.00",
+    "D": "$1,200.00"
+   },
+   "explanation": "Annual interest = $30,000 × 4% = $1,200. Paid in two equal half-yearly instalments, each payment is $1,200 ÷ 2 = $600.00."
+  },
+  "ar": {
+   "stem": "يملك مستثمر سندًا بقيمة اسمية 30,000 دولار وكوبون 4% يدفع الفائدة على قسطين نصف سنويين متساويين. كم تبلغ كل دفعة؟",
+   "options": {
+    "A": "600.00 دولار",
+    "B": "300.00 دولار",
+    "C": "2,400.00 دولار",
+    "D": "1,200.00 دولار"
+   },
+   "explanation": "الفائدة السنوية = 30,000 × 4% = 1,200 دولار، وتُدفع على قسطين نصف سنويين متساويين، فتبلغ كل دفعة 1,200 ÷ 2 = 600.00 دولار."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-04-170",
+  "exam": "CME-1A",
+  "chapter": 4,
+  "topic": "4.1 Bond characteristics",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 4.1.1",
+  "answer": "C",
+  "en": {
+   "stem": "An investor holds $30,000 nominal of a bond priced at 97.25. What is the market value of the holding?",
+   "options": {
+    "A": "$30,000.00",
+    "B": "$30,825.00",
+    "C": "$29,175.00",
+    "D": "$2,917.50"
+   },
+   "explanation": "Prices are quoted per $100 nominal, so value = nominal × price ÷ 100 = $30,000 × 97.25 ÷ 100 = $29,175.00."
+  },
+  "ar": {
+   "stem": "يملك مستثمر سندًا بقيمة اسمية 30,000 دولار وسعره 97.25. ما القيمة السوقية لملكيته؟",
+   "options": {
+    "A": "30,000.00 دولار",
+    "B": "30,825.00 دولار",
+    "C": "29,175.00 دولار",
+    "D": "2,917.50 دولار"
+   },
+   "explanation": "تُعلن الأسعار لكل 100 دولار اسمية، فالقيمة = القيمة الاسمية × السعر ÷ 100 = 30,000 × 97.25 ÷ 100 = 29,175.00 دولار."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-04-171",
+  "exam": "CME-1A",
+  "chapter": 4,
+  "topic": "4.1 Bond characteristics",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 4.1.1",
+  "answer": "C",
+  "en": {
+   "stem": "An investor holds $8,000 nominal of a bond priced at 112.40. What is the market value of the holding?",
+   "options": {
+    "A": "$899.20",
+    "B": "$8,000.00",
+    "C": "$8,992.00",
+    "D": "$7,117.44"
+   },
+   "explanation": "Value = nominal × price ÷ 100 = $8,000 × 112.40 ÷ 100 = $8,992.00. The bond trades above par, so the holding is worth more than its nominal value."
+  },
+  "ar": {
+   "stem": "يملك مستثمر سندًا بقيمة اسمية 8,000 دولار وسعره 112.40. ما القيمة السوقية لملكيته؟",
+   "options": {
+    "A": "899.20 دولار",
+    "B": "8,000.00 دولار",
+    "C": "8,992.00 دولار",
+    "D": "7,117.44 دولار"
+   },
+   "explanation": "القيمة = القيمة الاسمية × السعر ÷ 100 = 8,000 × 112.40 ÷ 100 = 8,992.00 دولار، ولأن السند يُتداول فوق قيمته الاسمية فقيمة الملكية أعلى من قيمتها الاسمية."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-04-172",
+  "exam": "CME-1A",
+  "chapter": 4,
+  "topic": "4.1 Bond characteristics",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 4.1.1",
+  "answer": "A",
+  "en": {
+   "stem": "An investor holds $60,000 nominal of a bond priced at 99.10. What is the market value of the holding?",
+   "options": {
+    "A": "$59,460.00",
+    "B": "$60,000.00",
+    "C": "$60,540.00",
+    "D": "$5,946.00"
+   },
+   "explanation": "Value = nominal × price ÷ 100 = $60,000 × 99.10 ÷ 100 = $59,460.00."
+  },
+  "ar": {
+   "stem": "يملك مستثمر سندًا بقيمة اسمية 60,000 دولار وسعره 99.10. ما القيمة السوقية لملكيته؟",
+   "options": {
+    "A": "59,460.00 دولار",
+    "B": "60,000.00 دولار",
+    "C": "60,540.00 دولار",
+    "D": "5,946.00 دولار"
+   },
+   "explanation": "القيمة = القيمة الاسمية × السعر ÷ 100 = 60,000 × 99.10 ÷ 100 = 59,460.00 دولار."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-04-173",
+  "exam": "CME-1A",
+  "chapter": 4,
+  "topic": "4.3 Corporate bonds",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 4.3.1",
+  "answer": "D",
+  "en": {
+   "stem": "An investor buys $5,000 nominal of a newly issued zero coupon bond at 85.00 and holds it until it is redeemed at par. What is their total return in dollars?",
+   "options": {
+    "A": "$4,250.00",
+    "B": "$425.00",
+    "C": "$850.00",
+    "D": "$750.00"
+   },
+   "explanation": "Cost = $5,000 × 85 ÷ 100 = $4,250. At redemption the investor receives the par value of $5,000, so the return is $5,000 − $4,250 = $750.00, all in the form of capital growth."
+  },
+  "ar": {
+   "stem": "اشترى مستثمر سندًا صفري الكوبون حديث الإصدار بقيمة اسمية 5,000 دولار بسعر 85.00، واحتفظ به حتى استرداده بالقيمة الاسمية. ما إجمالي عائده بالدولار؟",
+   "options": {
+    "A": "4,250.00 دولار",
+    "B": "425.00 دولار",
+    "C": "850.00 دولار",
+    "D": "750.00 دولار"
+   },
+   "explanation": "التكلفة = 5,000 × 85 ÷ 100 = 4,250 دولار، ويحصل المستثمر عند الاسترداد على القيمة الاسمية 5,000 دولار، فيكون العائد 5,000 − 4,250 = 750.00 دولار، وكله نمو رأسمالي."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-04-174",
+  "exam": "CME-1A",
+  "chapter": 4,
+  "topic": "4.4 Yields",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 4.4.2",
+  "answer": "B",
+  "en": {
+   "stem": "An investor buys $24,000 nominal of a 4% bond priced at 80.00. What do they pay for it (before costs), and what is its flat yield?",
+   "options": {
+    "A": "$24,000 and 4.00%",
+    "B": "$19,200 and 5.00%",
+    "C": "$19,200 and 4.00%",
+    "D": "$24,000 and 5.00%"
+   },
+   "explanation": "Cost = $24,000 × 80 ÷ 100 = $19,200. Annual interest = $24,000 × 4% = $960. Flat yield = 4 ÷ 80 × 100 = 5.00%, which matches $960 ÷ $19,200."
+  },
+  "ar": {
+   "stem": "اشترى مستثمر سندًا بقيمة اسمية 24,000 دولار وكوبون 4% بسعر 80.00. كم يدفع ثمنًا له (قبل التكاليف)، وما عائده الجاري؟",
+   "options": {
+    "A": "24,000 دولار و4.00%",
+    "B": "19,200 دولار و5.00%",
+    "C": "19,200 دولار و4.00%",
+    "D": "24,000 دولار و5.00%"
+   },
+   "explanation": "التكلفة = 24,000 × 80 ÷ 100 = 19,200 دولار، والفائدة السنوية = 24,000 × 4% = 960 دولارًا، والعائد الجاري = 4 ÷ 80 × 100 = 5.00%، وهو ما يساوي 960 ÷ 19,200."
+  },
+  "status": "draft",
+  "origin": "new"
+ }
+]

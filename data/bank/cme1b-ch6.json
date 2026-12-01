@@ -1,0 +1,2946 @@
+[
+ {
+  "id": "1B-06-001",
+  "exam": "CME-1B",
+  "chapter": 6,
+  "topic": "6.1 Untrue statements",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "Market Conduct Regulations Part 4",
+  "answer": "D",
+  "en": {
+   "stem": "What is the purpose of the prohibitions in the capital market rules on untrue statements, manipulation and insider trading?",
+   "options": {
+    "A": "To limit the number of listed companies",
+    "B": "To guarantee that investors never lose money",
+    "C": "To protect brokers from client complaints",
+    "D": "To ensure the market works efficiently, honestly and transparently"
+   },
+   "explanation": "The prohibitions exist so the market works efficiently, honestly and transparently. Each carries penalties to deter participants from breaking them. They do not protect investors from ordinary market losses."
+  },
+  "ar": {
+   "stem": "ما الغرض من أحكام الحظر المتعلقة بالتصريحات غير الصحيحة والتلاعب والتداول بناءً على معلومات داخلية؟",
+   "options": {
+    "A": "الحد من عدد الشركات المدرجة",
+    "B": "ضمان ألا يخسر المستثمرون أبدًا",
+    "C": "حماية الوسطاء من شكاوى العملاء",
+    "D": "ضمان عمل السوق بكفاءة ونزاهة وشفافية"
+   },
+   "explanation": "وُضعت أحكام الحظر لضمان عمل السوق بكفاءة ونزاهة وشفافية، وتقترن كل منها بعقوبات لردع المشاركين عن مخالفتها، ولا تحمي المستثمرين من الخسائر العادية في السوق."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-06-002",
+  "exam": "CME-1B",
+  "chapter": 6,
+  "topic": "6.1 Untrue statements",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "Market Conduct Regulations Art.7",
+  "answer": "D",
+  "en": {
+   "stem": "Under the Market Conduct Regulations, what is a 'material fact'?",
+   "options": {
+    "A": "Information approved by the board",
+    "B": "Any information printed in a newspaper",
+    "C": "Any figure in the annual report",
+    "D": "Information that would have affected the price at which an investor was willing to buy or sell, had they known the truth"
+   },
+   "explanation": "A material fact is information about a security that would have changed the price an investor was willing to deal at, had the investor known the truth."
+  },
+  "ar": {
+   "stem": "ما المقصود بـ«الواقعة الجوهرية» وفق لائحة سلوكيات السوق؟",
+   "options": {
+    "A": "معلومة اعتمدها مجلس الإدارة",
+    "B": "أي معلومة منشورة في صحيفة",
+    "C": "أي رقم في التقرير السنوي",
+    "D": "معلومة كانت ستؤثر في السعر الذي يقبل به المستثمر للشراء أو البيع لو علم الحقيقة"
+   },
+   "explanation": "الواقعة الجوهرية معلومة تتعلق بورقة مالية كانت ستغير السعر الذي يقبل به المستثمر للتعامل لو علم الحقيقة."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-06-003",
+  "exam": "CME-1B",
+  "chapter": 6,
+  "topic": "6.1 Untrue statements",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "Market Conduct Regulations Art.7",
+  "answer": "A",
+  "en": {
+   "stem": "Which of the following counts as an untrue statement under the Market Conduct Regulations?",
+   "options": {
+    "A": "A false statement or an omission of a material fact, made directly or by someone on the person's behalf, to influence the price or induce trading",
+    "B": "Only a false statement published in the media",
+    "C": "Any opinion that later proves wrong",
+    "D": "Only a false written statement signed by the maker"
+   },
+   "explanation": "Untrue statements cover false statements of material fact and omissions of material facts, verbal or written, made by the person or by someone on their behalf, with the aim of influencing the price or getting someone to trade."
+  },
+  "ar": {
+   "stem": "أيٌّ مما يلي يُعد تصريحًا غير صحيح وفق لائحة سلوكيات السوق؟",
+   "options": {
+    "A": "التصريح الكاذب أو إغفال واقعة جوهرية، مباشرة أو من خلال شخص آخر نيابة عنه، للتأثير في السعر أو الحث على التداول",
+    "B": "التصريح الكاذب المنشور في وسائل الإعلام فقط",
+    "C": "أي رأي يثبت خطؤه لاحقًا",
+    "D": "التصريح الكتابي الكاذب الموقّع من صاحبه فقط"
+   },
+   "explanation": "تشمل التصريحات غير الصحيحة التصريح الكاذب بواقعة جوهرية وإغفال الوقائع الجوهرية، شفهيًا أو كتابيًا، سواء صدر من الشخص نفسه أو من شخص نيابة عنه، بهدف التأثير في السعر أو حث الآخرين على التداول."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-06-004",
+  "exam": "CME-1B",
+  "chapter": 6,
+  "topic": "6.1 Untrue statements",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "Market Conduct Regulations Art.7",
+  "answer": "C",
+  "en": {
+   "stem": "A company spokesperson deliberately leaves out a major lawsuit from a briefing to keep the share price up. How is this treated?",
+   "options": {
+    "A": "As insider trading",
+    "B": "As unlicensed brokerage",
+    "C": "As an untrue statement by omission of a material fact",
+    "D": "As allowed, since nothing false was said"
+   },
+   "explanation": "Omitting a material fact in order to influence the price is treated as an untrue statement, even if every word actually said was true."
+  },
+  "ar": {
+   "stem": "أغفل المتحدث باسم شركة عمدًا ذكر دعوى قضائية كبيرة في إحاطة إعلامية للحفاظ على سعر السهم. كيف يُعامل هذا التصرف؟",
+   "options": {
+    "A": "تداول بناءً على معلومات داخلية",
+    "B": "ممارسة الوساطة دون ترخيص",
+    "C": "تصريح غير صحيح بإغفال واقعة جوهرية",
+    "D": "مسموح لأنه لم يقل شيئًا كاذبًا"
+   },
+   "explanation": "يُعد إغفال واقعة جوهرية بهدف التأثير في السعر تصريحًا غير صحيح، حتى لو كانت كل كلمة قيلت صحيحة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-06-005",
+  "exam": "CME-1B",
+  "chapter": 6,
+  "topic": "6.1 Untrue statements",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "Market Conduct Regulations Art.10",
+  "answer": "A",
+  "en": {
+   "stem": "To claim damages for an untrue statement, what must the claimant prove about their own knowledge?",
+   "options": {
+    "A": "That they did not know the statement was untrue",
+    "B": "That they held the shares for over a year",
+    "C": "That they knew the statement was untrue",
+    "D": "That they told the Authority about it"
+   },
+   "explanation": "The claimant must show they were unaware the statement was untrue, and that they would not have dealt, or would have dealt at a different price, had they known the truth."
+  },
+  "ar": {
+   "stem": "للمطالبة بالتعويض عن تصريح غير صحيح، ماذا يجب أن يثبت المدعي بشأن علمه هو؟",
+   "options": {
+    "A": "أنه لم يكن يعلم أن التصريح غير صحيح",
+    "B": "أنه احتفظ بالأسهم أكثر من سنة",
+    "C": "أنه كان يعلم أن التصريح غير صحيح",
+    "D": "أنه أبلغ الهيئة به"
+   },
+   "explanation": "يجب أن يثبت المدعي أنه لم يكن يعلم بعدم صحة التصريح، وأنه لم يكن ليتعامل، أو كان سيتعامل بسعر مختلف، لو علم الحقيقة."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-06-006",
+  "exam": "CME-1B",
+  "chapter": 6,
+  "topic": "6.1 Untrue statements",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "Market Conduct Regulations Art.10",
+  "answer": "B",
+  "en": {
+   "stem": "What must be proven about the person who made an untrue statement for them to be liable for damages?",
+   "options": {
+    "A": "That they are a licensed person",
+    "B": "That they knew it was untrue",
+    "C": "That they profited from it",
+    "D": "That they made it by accident"
+   },
+   "explanation": "Liability requires proof that the maker knew the statement was untrue. The claim must also relate to a purchase or sale of a security."
+  },
+  "ar": {
+   "stem": "ماذا يجب إثباته بشأن الشخص الذي أدلى بتصريح غير صحيح لكي يكون مسؤولًا عن التعويض؟",
+   "options": {
+    "A": "أنه شخص مرخص له",
+    "B": "أنه كان يعلم أنه غير صحيح",
+    "C": "أنه حقق ربحًا منه",
+    "D": "أنه أدلى به خطأً"
+   },
+   "explanation": "تتطلب المسؤولية إثبات أن صاحب التصريح كان يعلم بعدم صحته، كما يجب أن تتعلق المطالبة بشراء ورقة مالية أو بيعها."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-06-007",
+  "exam": "CME-1B",
+  "chapter": 6,
+  "topic": "6.1 Untrue statements",
+  "difficulty": 3,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "Market Conduct Regulations Art.10",
+  "answer": "D",
+  "en": {
+   "stem": "An investor read a false statement but did not trade, and later claims damages because the share price fell. Will the claim succeed?",
+   "options": {
+    "A": "Yes, if the fall exceeded 10%",
+    "B": "Only if the maker was a listed company",
+    "C": "Yes, because the statement was false",
+    "D": "No, because the claim must relate to a purchase or sale of a security"
+   },
+   "explanation": "A damages claim for an untrue statement must relate to an actual purchase or sale. An investor who did not trade has no claim under this rule."
+  },
+  "ar": {
+   "stem": "قرأ مستثمر تصريحًا كاذبًا لكنه لم يتداول، ثم طالب بالتعويض لانخفاض سعر السهم لاحقًا. هل تنجح مطالبته؟",
+   "options": {
+    "A": "نعم، إذا تجاوز الانخفاض 10%",
+    "B": "فقط إذا كان صاحب التصريح شركة مدرجة",
+    "C": "نعم، لأن التصريح كاذب",
+    "D": "لا، لأن المطالبة يجب أن تتعلق بشراء ورقة مالية أو بيعها"
+   },
+   "explanation": "يجب أن ترتبط المطالبة بالتعويض عن تصريح غير صحيح بعملية شراء أو بيع فعلية، ولا يحق لمستثمر لم يتداول المطالبة وفق هذه القاعدة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-06-008",
+  "exam": "CME-1B",
+  "chapter": 6,
+  "topic": "6.1 Rumours",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "Market Conduct Regulations Art.8",
+  "answer": "B",
+  "en": {
+   "stem": "How does the Oxford English Dictionary define a rumour, as cited in the workbook?",
+   "options": {
+    "A": "An official announcement by a regulator",
+    "B": "An unverified story or report of uncertain or doubtful truth",
+    "C": "A forecast made by an analyst",
+    "D": "A verified report published on Tadawul"
+   },
+   "explanation": "A rumour is an unverified story or report of uncertain or doubtful truth. Rumours spread fast and their source is often impossible to identify."
+  },
+  "ar": {
+   "stem": "كيف يعرّف قاموس أكسفورد الشائعة، كما ورد في المنهج؟",
+   "options": {
+    "A": "إعلان رسمي من جهة تنظيمية",
+    "B": "قصة أو خبر لم يُتحقق منه ومشكوك في صحته",
+    "C": "توقع يصدره محلل مالي",
+    "D": "تقرير موثق منشور في تداول"
+   },
+   "explanation": "الشائعة قصة أو خبر لم يُتحقق منه ومشكوك في صحته، وتنتشر الشائعات بسرعة ويصعب غالبًا تحديد مصدرها."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-06-009",
+  "exam": "CME-1B",
+  "chapter": 6,
+  "topic": "6.1 Rumours",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "Market Conduct Regulations Art.8",
+  "answer": "D",
+  "en": {
+   "stem": "An investor holding shares spreads a false story that a bigger rival will buy the company at a premium, then sells after the price jumps. What is the aim of this conduct?",
+   "options": {
+    "A": "To get the shares suspended",
+    "B": "To help the company raise capital",
+    "C": "To raise interest rates",
+    "D": "To push the price up so the originator can sell at a profit"
+   },
+   "explanation": "Deliberately spreading a false takeover story aims to get others to buy, pushing the price up so the person who started it can sell at a profit. This is a prohibited use of rumours."
+  },
+  "ar": {
+   "stem": "نشر مستثمر يملك أسهمًا خبرًا كاذبًا بأن منافسًا أكبر سيشتري الشركة بعلاوة، ثم باع بعد ارتفاع السعر. ما هدف هذا التصرف؟",
+   "options": {
+    "A": "تعليق تداول الأسهم",
+    "B": "مساعدة الشركة في زيادة رأس مالها",
+    "C": "رفع أسعار الفائدة",
+    "D": "دفع السعر إلى الارتفاع ليبيع صاحب الشائعة بربح"
+   },
+   "explanation": "يهدف نشر خبر استحواذ كاذب عمدًا إلى دفع الآخرين للشراء ورفع السعر، ليبيع صاحب الشائعة بربح، وهذا استخدام محظور للشائعات."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-06-010",
+  "exam": "CME-1B",
+  "chapter": 6,
+  "topic": "6.1 Rumours",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "Market Conduct Regulations Art.8",
+  "answer": "A",
+  "en": {
+   "stem": "Which statement about people who pass on rumours is correct?",
+   "options": {
+    "A": "Some pass on rumours without knowing they are false, while others do it deliberately to affect the market",
+    "B": "Everyone who passes on a rumour does so deliberately",
+    "C": "Passing on rumours is always legal",
+    "D": "Only licensed persons can spread rumours"
+   },
+   "explanation": "Not everyone who passes on a rumour does so on purpose. Some are unaware the story is false. Others start or spread rumours knowing they are false in order to affect the market, which is what the rules target."
+  },
+  "ar": {
+   "stem": "أي العبارات التالية عن الأشخاص الذين ينقلون الشائعات صحيحة؟",
+   "options": {
+    "A": "بعضهم ينقل الشائعة دون علم بكذبها، وآخرون يفعلون ذلك عمدًا للتأثير في السوق",
+    "B": "كل من ينقل شائعة يفعل ذلك عمدًا",
+    "C": "نقل الشائعات نظامي دائمًا",
+    "D": "لا يستطيع نشر الشائعات إلا الأشخاص المرخص لهم"
+   },
+   "explanation": "ليس كل من ينقل شائعة يفعل ذلك عمدًا، فبعضهم لا يعلم بكذبها، بينما يبدأ آخرون الشائعات أو ينشرونها مع علمهم بكذبها للتأثير في السوق، وهذا ما تستهدفه القواعد."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-06-011",
+  "exam": "CME-1B",
+  "chapter": 6,
+  "topic": "6.1 Rumours",
+  "difficulty": 3,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "Market Conduct Regulations Art.8",
+  "answer": "A",
+  "en": {
+   "stem": "Why can rumours move a market even when they have no basis in fact?",
+   "options": {
+    "A": "Because investors may act on them, causing price moves before the truth is known",
+    "B": "Because the Authority confirms every rumour",
+    "C": "Because brokers must trade on every rumour",
+    "D": "Because rumours are published as official disclosures"
+   },
+   "explanation": "Investors may decide to act on a rumour, and if enough do, prices move even though the story has no basis in fact. This is why deliberately spreading false rumours is prohibited."
+  },
+  "ar": {
+   "stem": "لماذا يمكن أن تحرك الشائعات السوق حتى لو لم يكن لها أساس من الصحة؟",
+   "options": {
+    "A": "لأن المستثمرين قد يتصرفون بناءً عليها فتتحرك الأسعار قبل معرفة الحقيقة",
+    "B": "لأن الهيئة تؤكد كل شائعة",
+    "C": "لأن الوسطاء ملزمون بالتداول بناءً على كل شائعة",
+    "D": "لأن الشائعات تُنشر كإفصاحات رسمية"
+   },
+   "explanation": "قد يقرر المستثمرون التصرف بناءً على الشائعة، فإذا فعل ذلك عدد كافٍ منهم تحركت الأسعار رغم أن الخبر لا أساس له، ولهذا يُحظر نشر الشائعات الكاذبة عمدًا."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-06-012",
+  "exam": "CME-1B",
+  "chapter": 6,
+  "topic": "6.2 Market manipulation",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "Capital Market Law Art.49",
+  "answer": "A",
+  "en": {
+   "stem": "What is the core feature of market manipulation?",
+   "options": {
+    "A": "An intentional act to create a false or misleading impression of the market, prices or value of a security",
+    "B": "Trading on a public announcement",
+    "C": "Holding more than 5% of a company",
+    "D": "Managing a portfolio without a written contract"
+   },
+   "explanation": "Market manipulation means intentional acts aimed at creating a false or misleading impression of the market, prices or value of a security. Both manipulating and inducing others to manipulate are prohibited."
+  },
+  "ar": {
+   "stem": "ما السمة الأساسية للتلاعب في السوق؟",
+   "options": {
+    "A": "فعل متعمد لإيجاد انطباع زائف أو مضلل عن السوق أو الأسعار أو قيمة ورقة مالية",
+    "B": "التداول بناءً على إعلان عام",
+    "C": "تملك أكثر من 5% من شركة",
+    "D": "إدارة محفظة دون عقد مكتوب"
+   },
+   "explanation": "التلاعب في السوق هو الأفعال المتعمدة التي تهدف إلى إيجاد انطباع زائف أو مضلل عن السوق أو الأسعار أو قيمة ورقة مالية، ويُحظر التلاعب وحث الآخرين عليه."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-06-013",
+  "exam": "CME-1B",
+  "chapter": 6,
+  "topic": "6.2 Market manipulation",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "Capital Market Law Art.49",
+  "answer": "A",
+  "en": {
+   "stem": "Which law prohibits market manipulation and inducing others to manipulate?",
+   "options": {
+    "A": "The Capital Market Law",
+    "B": "The Banking Control Law",
+    "C": "The Companies Law only",
+    "D": "The Anti-Money Laundering Law"
+   },
+   "explanation": "Market manipulation is prohibited under the Capital Market Law, Chapter 8, Article 49."
+  },
+  "ar": {
+   "stem": "أي الأنظمة يحظر التلاعب في السوق وحث الآخرين عليه؟",
+   "options": {
+    "A": "نظام السوق المالية",
+    "B": "نظام مراقبة البنوك",
+    "C": "نظام الشركات فقط",
+    "D": "نظام مكافحة غسل الأموال"
+   },
+   "explanation": "يحظر نظام السوق المالية التلاعب في السوق في الفصل الثامن، المادة 49."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-06-014",
+  "exam": "CME-1B",
+  "chapter": 6,
+  "topic": "6.2 Market manipulation",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "Capital Market Law Art.49",
+  "answer": "A",
+  "en": {
+   "stem": "An investor places a buy order knowing that a matching sell order of the same size, time and price has been or will be placed by an associate. What is this?",
+   "options": {
+    "A": "Market manipulation creating a false impression of trading activity",
+    "B": "A legitimate block trade",
+    "C": "Best execution",
+    "D": "Stabilisation permitted by law"
+   },
+   "explanation": "Prearranged matching orders create a false or misleading impression of the price and number of trades in a security. This is a form of market manipulation."
+  },
+  "ar": {
+   "stem": "أدخل مستثمر أمر شراء وهو يعلم أن شريكًا له أدخل أو سيُدخل أمر بيع مطابقًا في الكمية والتوقيت والسعر. ما هذا التصرف؟",
+   "options": {
+    "A": "تلاعب في السوق يوجد انطباعًا زائفًا عن نشاط التداول",
+    "B": "صفقة خاصة نظامية",
+    "C": "أفضل تنفيذ",
+    "D": "استقرار سعري يسمح به النظام"
+   },
+   "explanation": "الأوامر المطابقة المتفق عليها مسبقًا توجد انطباعًا زائفًا أو مضللًا عن السعر وعدد الصفقات المنفذة على الورقة المالية، وهي صورة من صور التلاعب في السوق."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-06-015",
+  "exam": "CME-1B",
+  "chapter": 6,
+  "topic": "6.2 Market manipulation",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "Capital Market Law Art.49",
+  "answer": "B",
+  "en": {
+   "stem": "How does the Capital Market Law treat a series of trades made to create actual or apparent active trading in order to move a share's price?",
+   "options": {
+    "A": "As allowed in the first 10 days after listing",
+    "B": "As a prohibited form of manipulation",
+    "C": "As allowed for market makers without limit",
+    "D": "As a disclosure breach only"
+   },
+   "explanation": "Executing a series of trades that create actual or apparent active trading, or that raise or lower prices, is listed in the law as manipulation."
+  },
+  "ar": {
+   "stem": "كيف يعامل نظام السوق المالية سلسلة صفقات تُنفذ لإيجاد تداول نشط فعلي أو ظاهري بهدف تحريك سعر السهم؟",
+   "options": {
+    "A": "مسموح خلال الأيام العشرة الأولى بعد الإدراج",
+    "B": "صورة محظورة من صور التلاعب",
+    "C": "مسموح لصانعي السوق دون قيود",
+    "D": "مخالفة إفصاح فقط"
+   },
+   "explanation": "يعد النظام تنفيذ سلسلة صفقات توجد تداولًا نشطًا فعليًا أو ظاهريًا، أو ترفع الأسعار أو تخفضها، من صور التلاعب."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-06-016",
+  "exam": "CME-1B",
+  "chapter": 6,
+  "topic": "6.2 Market manipulation",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "Capital Market Law Art.49",
+  "answer": "D",
+  "en": {
+   "stem": "Why does the Capital Market Law treat pegging or stabilising a share price through a series of trades as manipulation?",
+   "options": {
+    "A": "Because it is only allowed for banks",
+    "B": "Because it lowers the company's dividends",
+    "C": "Because it breaches AML rules",
+    "D": "Because it interferes with the free forces of supply and demand"
+   },
+   "explanation": "Trading to peg or stabilise a price prevents the price from reflecting genuine supply and demand, which gives a misleading picture of the security's value."
+  },
+  "ar": {
+   "stem": "لماذا يعد نظام السوق المالية تثبيت سعر السهم أو تحقيق استقراره عبر سلسلة صفقات تلاعبًا؟",
+   "options": {
+    "A": "لأنه مسموح للبنوك فقط",
+    "B": "لأنه يخفض توزيعات أرباح الشركة",
+    "C": "لأنه يخالف قواعد مكافحة غسل الأموال",
+    "D": "لأنه يتعارض مع قوى العرض والطلب الحرة"
+   },
+   "explanation": "يمنع التداول بهدف تثبيت السعر أو تحقيق استقراره السعر من أن يعكس العرض والطلب الحقيقيين، فيعطي صورة مضللة عن قيمة الورقة المالية."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-06-017",
+  "exam": "CME-1B",
+  "chapter": 6,
+  "topic": "6.2 Market manipulation",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "Capital Market Law Art.49",
+  "answer": "B",
+  "en": {
+   "stem": "Which of the following is NOT market manipulation?",
+   "options": {
+    "A": "Placing orders to create an impression of active trading",
+    "B": "Buying shares after reading a company's published annual results",
+    "C": "Trading in a series to hold a share at a fixed price",
+    "D": "Buying and selling between related accounts to inflate volume"
+   },
+   "explanation": "Acting on published information is normal investing. Manipulation involves intentional acts to create a false or misleading picture of prices or trading activity."
+  },
+  "ar": {
+   "stem": "أيٌّ مما يلي لا يُعد تلاعبًا في السوق؟",
+   "options": {
+    "A": "إدخال أوامر لإيجاد انطباع بوجود تداول نشط",
+    "B": "شراء أسهم بعد قراءة النتائج السنوية المنشورة للشركة",
+    "C": "التداول المتتابع لإبقاء سعر السهم ثابتًا",
+    "D": "البيع والشراء بين حسابات مرتبطة لتضخيم حجم التداول"
+   },
+   "explanation": "التصرف بناءً على معلومات منشورة استثمار عادي، أما التلاعب فهو أفعال متعمدة لإيجاد صورة زائفة أو مضللة عن الأسعار أو نشاط التداول."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-06-018",
+  "exam": "CME-1B",
+  "chapter": 6,
+  "topic": "6.2 Market manipulation",
+  "difficulty": 3,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "Capital Market Law Art.49",
+  "answer": "B",
+  "en": {
+   "stem": "A trader buys a thinly traded share in small lots throughout the last minutes of trading so that it closes at a higher price, raising the value of their portfolio. How is this treated?",
+   "options": {
+    "A": "As acceptable if under 5% of daily volume",
+    "B": "As manipulation, because the trades aim to move the price and give a misleading value",
+    "C": "As legitimate trading, since he paid real money",
+    "D": "As insider trading"
+   },
+   "explanation": "A series of trades whose purpose is to raise the price, rather than to invest, creates a misleading impression of the security's value. Using real money does not make it legitimate."
+  },
+  "ar": {
+   "stem": "اشترى متداول سهمًا قليل التداول بكميات صغيرة خلال الدقائق الأخيرة من الجلسة ليغلق بسعر أعلى، فترتفع قيمة محفظته. كيف يُعامل هذا التصرف؟",
+   "options": {
+    "A": "مقبول إذا كان أقل من 5% من حجم التداول اليومي",
+    "B": "تلاعب، لأن الصفقات تهدف إلى تحريك السعر وإعطاء قيمة مضللة",
+    "C": "تداول نظامي لأنه دفع أموالًا حقيقية",
+    "D": "تداول بناءً على معلومات داخلية"
+   },
+   "explanation": "سلسلة الصفقات التي يكون هدفها رفع السعر لا الاستثمار توجد انطباعًا مضللًا عن قيمة الورقة المالية، ولا يجعلها استخدام أموال حقيقية نظامية."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-06-019",
+  "exam": "CME-1B",
+  "chapter": 6,
+  "topic": "6.2 Insiders and inside information",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "Capital Market Law Art.50",
+  "answer": "B",
+  "en": {
+   "stem": "Who is an insider under the Capital Market Law?",
+   "options": {
+    "A": "Only board members of listed companies",
+    "B": "A person who obtains inside information through family, business or contractual relationships",
+    "C": "Any retail investor on Nomu",
+    "D": "Only employees of the Authority"
+   },
+   "explanation": "An insider is anyone who obtains inside information through a family, business or contractual relationship. It is not limited to directors or employees."
+  },
+  "ar": {
+   "stem": "من هو الشخص المطلع وفق نظام السوق المالية؟",
+   "options": {
+    "A": "أعضاء مجالس إدارة الشركات المدرجة فقط",
+    "B": "شخص يحصل على معلومات داخلية بحكم علاقة عائلية أو علاقة عمل أو علاقة تعاقدية",
+    "C": "أي مستثمر فرد في السوق الموازية (نمو)",
+    "D": "موظفو الهيئة فقط"
+   },
+   "explanation": "الشخص المطلع هو كل من يحصل على معلومات داخلية بحكم علاقة عائلية أو علاقة عمل أو علاقة تعاقدية، ولا يقتصر على أعضاء مجلس الإدارة أو الموظفين."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-06-020",
+  "exam": "CME-1B",
+  "chapter": 6,
+  "topic": "6.2 Insiders and inside information",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "Capital Market Law Art.50",
+  "answer": "C",
+  "en": {
+   "stem": "An external contractor obtains confidential, price-sensitive information while working for a listed company. How is the contractor classified?",
+   "options": {
+    "A": "As a market maker",
+    "B": "As a money launderer",
+    "C": "As an insider",
+    "D": "As an exempt person"
+   },
+   "explanation": "Anyone who obtains inside information through a contractual relationship is an insider, so a contractor in this position is regarded as an insider."
+  },
+  "ar": {
+   "stem": "حصل مقاول خارجي على معلومات سرية مؤثرة في السعر أثناء عمله لدى شركة مدرجة. كيف يُصنف؟",
+   "options": {
+    "A": "صانع سوق",
+    "B": "غاسل أموال",
+    "C": "شخص مطلع",
+    "D": "شخص مستثنى"
+   },
+   "explanation": "كل من يحصل على معلومات داخلية بحكم علاقة تعاقدية يُعد شخصًا مطلعًا، ولذلك يُعد المقاول في هذه الحالة شخصًا مطلعًا."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-06-021",
+  "exam": "CME-1B",
+  "chapter": 6,
+  "topic": "6.2 Insiders and inside information",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "Capital Market Law Art.50",
+  "answer": "C",
+  "en": {
+   "stem": "Which description fits 'inside information'?",
+   "options": {
+    "A": "Any internal company email",
+    "B": "Information on the company's public website",
+    "C": "Non-public, undisclosed information that a reasonable person would expect to have a material effect on the price",
+    "D": "Information reported in the financial press"
+   },
+   "explanation": "Inside information is not available to the public, has not been disclosed, and a reasonable person would realise it would have a material effect on the price or value of the security if released."
+  },
+  "ar": {
+   "stem": "أي الأوصاف التالية ينطبق على «المعلومات الداخلية»؟",
+   "options": {
+    "A": "أي بريد إلكتروني داخلي في الشركة",
+    "B": "معلومات منشورة على الموقع الإلكتروني للشركة",
+    "C": "معلومات غير متاحة للعموم ولم يُفصح عنها، يدرك الشخص العادي أن لها أثرًا جوهريًا على السعر",
+    "D": "معلومات نشرتها الصحافة المالية"
+   },
+   "explanation": "المعلومات الداخلية غير متاحة للعموم ولم يُفصح عنها، ويدرك الشخص العادي أن نشرها سيكون له أثر جوهري على سعر الورقة المالية أو قيمتها."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-06-022",
+  "exam": "CME-1B",
+  "chapter": 6,
+  "topic": "6.2 Insiders and inside information",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "Capital Market Law Art.50",
+  "answer": "C",
+  "en": {
+   "stem": "What is an insider prohibited from doing with inside information?",
+   "options": {
+    "A": "Keeping it confidential",
+    "B": "Discussing it with the company's compliance officer",
+    "C": "Trading in the related security directly or indirectly, or passing it to someone expecting them to trade",
+    "D": "Recording it in an insider list"
+   },
+   "explanation": "An insider must not trade in the security directly or indirectly, and must not disclose the information to another person expecting that person to trade."
+  },
+  "ar": {
+   "stem": "ما المحظور على الشخص المطلع فعله بالمعلومات الداخلية؟",
+   "options": {
+    "A": "الحفاظ على سريتها",
+    "B": "مناقشتها مع مسؤول المطابقة والالتزام في الشركة",
+    "C": "التداول في الورقة المالية المعنية بشكل مباشر أو غير مباشر، أو نقلها لشخص آخر يتوقع أن يتداول بناءً عليها",
+    "D": "تسجيلها في قائمة المطلعين"
+   },
+   "explanation": "يُحظر على الشخص المطلع التداول في الورقة المالية بشكل مباشر أو غير مباشر، ويُحظر عليه الإفصاح عن المعلومات لشخص آخر يتوقع أن يتداول بناءً عليها."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-06-023",
+  "exam": "CME-1B",
+  "chapter": 6,
+  "topic": "6.2 Insiders and inside information",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "Capital Market Law Art.50",
+  "answer": "C",
+  "en": {
+   "stem": "A finance manager learns of an unannounced loss and, without trading, tells their brother, expecting the brother to sell. Has the finance manager broken the law?",
+   "options": {
+    "A": "No, because he did not trade",
+    "B": "Only if the brother makes a profit",
+    "C": "Yes, disclosing inside information expecting another person to trade is prohibited",
+    "D": "Only if the brother is a licensed person"
+   },
+   "explanation": "Passing inside information to someone with the expectation that they will trade is prohibited, whether or not the insider trades personally and whether or not the other person profits."
+  },
+  "ar": {
+   "stem": "علم مدير مالي بخسارة لم يُعلن عنها، فأخبر أخاه دون أن يتداول هو، متوقعًا أن يبيع أخوه. هل خالف المدير النظام؟",
+   "options": {
+    "A": "لا، لأنه لم يتداول",
+    "B": "فقط إذا حقق أخوه ربحًا",
+    "C": "نعم، الإفصاح عن معلومات داخلية مع توقع تداول الشخص الآخر محظور",
+    "D": "فقط إذا كان أخوه شخصًا مرخصًا له"
+   },
+   "explanation": "يُحظر نقل المعلومات الداخلية لشخص آخر مع توقع تداوله بناءً عليها، سواء تداول الشخص المطلع بنفسه أم لا، وسواء ربح الشخص الآخر أم لا."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-06-024",
+  "exam": "CME-1B",
+  "chapter": 6,
+  "topic": "6.2 Insiders and inside information",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "Capital Market Law Art.50",
+  "answer": "D",
+  "en": {
+   "stem": "A board member's brother receives inside information from the board member and sells his shares. How is the brother treated?",
+   "options": {
+    "A": "As an ordinary investor, since he does not work for the company",
+    "B": "As exempt if he held the shares for more than a year",
+    "C": "As a market maker",
+    "D": "As an insider, because he obtained the information through a family relationship"
+   },
+   "explanation": "A person who obtains inside information through a family relationship is an insider. Selling on that information is insider trading."
+  },
+  "ar": {
+   "stem": "تلقى شقيق أحد أعضاء مجلس الإدارة معلومات داخلية منه، فباع أسهمه. كيف يُعامل الشقيق؟",
+   "options": {
+    "A": "مستثمر عادي لأنه لا يعمل في الشركة",
+    "B": "مستثنى إذا احتفظ بالأسهم أكثر من سنة",
+    "C": "صانع سوق",
+    "D": "شخص مطلع لأنه حصل على المعلومات بحكم علاقة عائلية"
+   },
+   "explanation": "يُعد شخصًا مطلعًا كل من حصل على معلومات داخلية بحكم علاقة عائلية، وبيعه بناءً عليها تداول بناءً على معلومات داخلية."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-06-025",
+  "exam": "CME-1B",
+  "chapter": 6,
+  "topic": "6.2 Insiders and inside information",
+  "difficulty": 3,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "Capital Market Law Art.50",
+  "answer": "D",
+  "en": {
+   "stem": "Which situation does NOT involve inside information?",
+   "options": {
+    "A": "A lawyer learns of a confidential merger negotiation",
+    "B": "A director knows of an unannounced takeover offer",
+    "C": "An auditor sees unpublished results showing a large loss",
+    "D": "An analyst forms a view from the company's published reports and public market data"
+   },
+   "explanation": "Inside information must be non-public and undisclosed. Analysis built from published reports and public data uses available information, so it is not inside information."
+  },
+  "ar": {
+   "stem": "أي الحالات التالية لا تنطوي على معلومات داخلية؟",
+   "options": {
+    "A": "يعلم محامٍ بمفاوضات اندماج سرية",
+    "B": "يعلم عضو مجلس إدارة بعرض استحواذ لم يُعلن",
+    "C": "يطّلع مراجع حسابات على نتائج غير منشورة تظهر خسارة كبيرة",
+    "D": "يكوّن محلل رأيًا من التقارير المنشورة للشركة وبيانات السوق العامة"
+   },
+   "explanation": "يجب أن تكون المعلومات الداخلية غير متاحة للعموم ولم يُفصح عنها، والتحليل المبني على التقارير المنشورة والبيانات العامة يستخدم معلومات متاحة، فلا يُعد معلومات داخلية."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-06-026",
+  "exam": "CME-1B",
+  "chapter": 6,
+  "topic": "6.2 Insiders and inside information",
+  "difficulty": 3,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "Capital Market Law Art.50",
+  "answer": "C",
+  "en": {
+   "stem": "For information to be inside information, what must the insider know?",
+   "options": {
+    "A": "That other insiders already have it",
+    "B": "That it will be published within 30 days",
+    "C": "That it is not generally available and would have a material effect on the price if it were",
+    "D": "That the Authority has verified it"
+   },
+   "explanation": "The insider knows that the information is not generally available and that, if it were, it would have a material effect on the price or value of the security."
+  },
+  "ar": {
+   "stem": "لكي تُعد المعلومات داخلية، ماذا يجب أن يعلم الشخص المطلع؟",
+   "options": {
+    "A": "أن مطلعين آخرين يملكونها",
+    "B": "أنها ستُنشر خلال 30 يومًا",
+    "C": "أنها غير متاحة للعموم، وأن لها أثرًا جوهريًا على السعر لو أُتيحت",
+    "D": "أن الهيئة تحققت منها"
+   },
+   "explanation": "يعلم الشخص المطلع أن المعلومات غير متاحة للعموم، وأنها لو أُتيحت لكان لها أثر جوهري على سعر الورقة المالية أو قيمتها."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-06-027",
+  "exam": "CME-1B",
+  "chapter": 6,
+  "topic": "6.3 CRSD sanctions",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "Capital Market Law Art.59",
+  "answer": "A",
+  "en": {
+   "stem": "Which body issues sanctions when the Authority brings legal action over a breach of the Capital Market Law?",
+   "options": {
+    "A": "The Committee for the Resolution of Securities Disputes",
+    "B": "The Saudi Central Bank",
+    "C": "The board of the Saudi Exchange",
+    "D": "The Ministry of Commerce"
+   },
+   "explanation": "When the Authority believes a person has broken, is breaking or is about to break the law, it can bring legal action before the Committee for the Resolution of Securities Disputes, which issues the sanction."
+  },
+  "ar": {
+   "stem": "أي جهة تصدر العقوبات عندما ترفع الهيئة دعوى بشأن مخالفة نظام السوق المالية؟",
+   "options": {
+    "A": "لجنة الفصل في منازعات الأوراق المالية",
+    "B": "البنك المركزي السعودي",
+    "C": "مجلس إدارة السوق المالية السعودية",
+    "D": "وزارة التجارة"
+   },
+   "explanation": "إذا رأت الهيئة أن شخصًا خالف النظام أو يخالفه أو على وشك مخالفته، يجوز لها رفع دعوى أمام لجنة الفصل في منازعات الأوراق المالية التي تصدر العقوبة."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-06-028",
+  "exam": "CME-1B",
+  "chapter": 6,
+  "topic": "6.3 CRSD sanctions",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "Capital Market Law Art.59",
+  "answer": "B",
+  "en": {
+   "stem": "Up to what multiple of realised gains or avoided losses can the Committee order a violator to pay?",
+   "options": {
+    "A": "Five times",
+    "B": "Three times",
+    "C": "Two times",
+    "D": "One times"
+   },
+   "explanation": "The Committee can order the violator to pay damages caused by the breach, or a penalty of up to three times any gains realised or losses avoided as a result of it."
+  },
+  "ar": {
+   "stem": "حتى كم ضعفًا من الأرباح المحققة أو الخسائر المتجنبة يجوز للجنة إلزام المخالف بدفعه؟",
+   "options": {
+    "A": "خمسة أضعاف",
+    "B": "ثلاثة أضعاف",
+    "C": "ضعفان",
+    "D": "مرة واحدة"
+   },
+   "explanation": "يجوز للجنة إلزام المخالف بدفع التعويض عن الضرر الناتج عن المخالفة، أو غرامة تصل إلى ثلاثة أضعاف الأرباح المحققة أو الخسائر المتجنبة نتيجة لها."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-06-029",
+  "exam": "CME-1B",
+  "chapter": 6,
+  "topic": "6.3 CRSD sanctions",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "Capital Market Law Art.59",
+  "answer": "C",
+  "en": {
+   "stem": "A person avoided a loss of SAR 2 million through a violation. What is the most the Committee can order as a penalty linked to that loss?",
+   "options": {
+    "A": "SAR 4 million",
+    "B": "SAR 25 million",
+    "C": "SAR 6 million",
+    "D": "SAR 2 million"
+   },
+   "explanation": "The penalty can be up to three times the gain realised or loss avoided. Three times SAR 2 million is SAR 6 million."
+  },
+  "ar": {
+   "stem": "تجنب شخص خسارة قدرها مليونا ريال من خلال مخالفة. ما أقصى غرامة مرتبطة بهذه الخسارة يمكن للجنة الأمر بها؟",
+   "options": {
+    "A": "4 ملايين ريال",
+    "B": "25 مليون ريال",
+    "C": "6 ملايين ريال",
+    "D": "مليونا ريال"
+   },
+   "explanation": "يجوز أن تصل الغرامة إلى ثلاثة أضعاف الربح المحقق أو الخسارة المتجنبة، وثلاثة أضعاف مليوني ريال تساوي 6 ملايين ريال."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-06-030",
+  "exam": "CME-1B",
+  "chapter": 6,
+  "topic": "6.3 CRSD sanctions",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "Capital Market Law Art.59",
+  "answer": "C",
+  "en": {
+   "stem": "What is the maximum fine per violation that can be imposed when the Authority takes a case before the Committee?",
+   "options": {
+    "A": "SAR 5 million",
+    "B": "SAR 10 million",
+    "C": "SAR 25 million",
+    "D": "SAR 20 million"
+   },
+   "explanation": "When legal action goes before the Committee, a fine of not more than SAR 25 million per violation may be imposed, in addition to the other sanctions."
+  },
+  "ar": {
+   "stem": "ما الحد الأقصى للغرامة عن كل مخالفة عندما ترفع الهيئة القضية إلى اللجنة؟",
+   "options": {
+    "A": "5 ملايين ريال",
+    "B": "10 ملايين ريال",
+    "C": "25 مليون ريال",
+    "D": "20 مليون ريال"
+   },
+   "explanation": "عند رفع الدعوى أمام اللجنة، يجوز فرض غرامة لا تزيد على 25 مليون ريال عن كل مخالفة، إضافة إلى العقوبات الأخرى."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-06-031",
+  "exam": "CME-1B",
+  "chapter": 6,
+  "topic": "6.3 CRSD sanctions",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "Capital Market Law Art.59",
+  "answer": "D",
+  "en": {
+   "stem": "Which of these is NOT a sanction the Committee can impose for a breach of the Capital Market Law?",
+   "options": {
+    "A": "Seizing and executing property",
+    "B": "A travel ban",
+    "C": "A warning",
+    "D": "Removing the violator's nationality"
+   },
+   "explanation": "The Committee's sanctions include a warning, orders to stop or correct, damages or a penalty of up to three times the gain, trading suspension, a ban on acting as broker, portfolio manager or adviser, seizing property, a travel ban and a ban on working with supervised entities. Nationality is not affected."
+  },
+  "ar": {
+   "stem": "أيٌّ مما يلي ليس من العقوبات التي يجوز للجنة فرضها لمخالفة نظام السوق المالية؟",
+   "options": {
+    "A": "الحجز على الممتلكات والتنفيذ عليها",
+    "B": "المنع من السفر",
+    "C": "الإنذار",
+    "D": "سحب جنسية المخالف"
+   },
+   "explanation": "تشمل عقوبات اللجنة الإنذار، والإلزام بالتوقف أو التصحيح، والتعويض أو غرامة تصل إلى ثلاثة أضعاف الربح، وتعليق التداول، والمنع من العمل وسيطًا أو مدير محافظ أو مستشار استثمار، والحجز على الممتلكات، والمنع من السفر، والمنع من العمل لدى الجهات الخاضعة لإشراف الهيئة، ولا تمس الجنسية."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-06-032",
+  "exam": "CME-1B",
+  "chapter": 6,
+  "topic": "6.3 CRSD sanctions",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "Capital Market Law Art.59",
+  "answer": "C",
+  "en": {
+   "stem": "For how long can the Committee bar a violator from acting as a broker, portfolio manager or investment adviser?",
+   "options": {
+    "A": "A maximum of 12 months",
+    "B": "Permanently in every case",
+    "C": "For as long as is necessary for market safety and investor protection",
+    "D": "A maximum of 3 years"
+   },
+   "explanation": "The ban lasts for such period as is necessary for the safety of the market and the protection of investors. The law does not fix a single maximum period."
+  },
+  "ar": {
+   "stem": "ما المدة التي يجوز للجنة خلالها منع المخالف من العمل وسيطًا أو مدير محافظ أو مستشار استثمار؟",
+   "options": {
+    "A": "12 شهرًا كحد أقصى",
+    "B": "بشكل دائم في جميع الحالات",
+    "C": "المدة اللازمة لسلامة السوق وحماية المستثمرين",
+    "D": "3 سنوات كحد أقصى"
+   },
+   "explanation": "يستمر المنع المدة اللازمة لسلامة السوق وحماية المستثمرين، ولا يحدد النظام مدة قصوى ثابتة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-06-033",
+  "exam": "CME-1B",
+  "chapter": 6,
+  "topic": "6.3 CRSD sanctions",
+  "difficulty": 3,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "Capital Market Law Art.59",
+  "answer": "D",
+  "en": {
+   "stem": "How are compensation funds set up by the Authority financed, and who approves the distribution?",
+   "options": {
+    "A": "By broker contributions; distribution approved by the broker's board",
+    "B": "By government grants; distribution approved by the Minister of Finance",
+    "C": "By investor fees; distribution approved by the Saudi Exchange",
+    "D": "By illegal gains collected in the Authority's accounts; distribution approved by a decision of the Committee"
+   },
+   "explanation": "The Authority regulates compensation procedures and may set up compensation funds financed by illegal gains collected in its accounts. Distribution is approved by a decision of the Committee."
+  },
+  "ar": {
+   "stem": "كيف تُموَّل صناديق التعويض التي تنشئها الهيئة، ومن يعتمد توزيع التعويضات؟",
+   "options": {
+    "A": "من مساهمات الوسطاء، ويعتمد التوزيع مجلس إدارة الوسيط",
+    "B": "من منح حكومية، ويعتمد التوزيع وزير المالية",
+    "C": "من رسوم المستثمرين، ويعتمد التوزيع السوق المالية السعودية",
+    "D": "من المكاسب غير المشروعة المحصلة في حسابات الهيئة، ويُعتمد التوزيع بقرار من اللجنة"
+   },
+   "explanation": "تنظم الهيئة إجراءات التعويض، ويجوز لها إنشاء صناديق تعويض تُموَّل من المكاسب غير المشروعة المحصلة في حساباتها، ويُعتمد التوزيع بقرار من اللجنة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-06-034",
+  "exam": "CME-1B",
+  "chapter": 6,
+  "topic": "6.3 Authority sanctions and licences",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "Capital Market Law Art.59",
+  "answer": "A",
+  "en": {
+   "stem": "Instead of going to the Committee, the Authority acts directly. What is the maximum fine it can impose per violation?",
+   "options": {
+    "A": "SAR 5 million",
+    "B": "SAR 1 million",
+    "C": "SAR 25 million",
+    "D": "SAR 2 million"
+   },
+   "explanation": "Acting directly, the Authority may warn the person, require corrective steps and impose a fine of up to SAR 5 million per violation. The SAR 25 million limit applies to cases taken before the Committee."
+  },
+  "ar": {
+   "stem": "بدلًا من اللجوء إلى اللجنة، تصرفت الهيئة مباشرة. ما الحد الأقصى للغرامة التي يجوز لها فرضها عن كل مخالفة؟",
+   "options": {
+    "A": "5 ملايين ريال",
+    "B": "مليون ريال",
+    "C": "25 مليون ريال",
+    "D": "مليونا ريال"
+   },
+   "explanation": "عند التصرف مباشرة، يجوز للهيئة إنذار الشخص وإلزامه باتخاذ الإجراءات التصحيحية وفرض غرامة تصل إلى 5 ملايين ريال عن كل مخالفة، أما حد 25 مليون ريال فينطبق على القضايا المرفوعة أمام اللجنة."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-06-035",
+  "exam": "CME-1B",
+  "chapter": 6,
+  "topic": "6.3 Authority sanctions and licences",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "Capital Market Law Art.62",
+  "answer": "B",
+  "en": {
+   "stem": "The Authority reprimands a licensed firm involved in someone else's violation. Which may accompany the reprimand?",
+   "options": {
+    "A": "Forced liquidation of all the firm's assets",
+    "B": "Suspension of its activities for up to 12 months",
+    "C": "A travel ban on every employee",
+    "D": "A fine of ten times its annual revenue"
+   },
+   "explanation": "A reprimand may come with restrictions on licensed activities or functions, suspension of activities for a maximum of 12 months, or revocation of the licence."
+  },
+  "ar": {
+   "stem": "وجهت الهيئة لومًا لمؤسسة مرخص لها شاركت في مخالفة ارتكبها شخص آخر. أيٌّ مما يلي يجوز أن يصاحب اللوم؟",
+   "options": {
+    "A": "التصفية الإجبارية لجميع أصول المؤسسة",
+    "B": "إيقاف نشاطها مدة لا تتجاوز 12 شهرًا",
+    "C": "منع جميع موظفيها من السفر",
+    "D": "غرامة تعادل عشرة أضعاف إيراداتها السنوية"
+   },
+   "explanation": "يجوز أن يصاحب اللوم تقييد الأنشطة المرخص لها أو المهام، أو إيقاف النشاط مدة أقصاها 12 شهرًا، أو إلغاء الترخيص."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-06-036",
+  "exam": "CME-1B",
+  "chapter": 6,
+  "topic": "6.3 Authority sanctions and licences",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "Capital Market Law Art.62",
+  "answer": "B",
+  "en": {
+   "stem": "What must the Authority do before restricting or revoking a licence?",
+   "options": {
+    "A": "Obtain a Royal Decree",
+    "B": "Give sufficient notice and the opportunity of a hearing",
+    "C": "Publish the decision for public comment",
+    "D": "Get approval from the general assembly of the firm"
+   },
+   "explanation": "Before restricting or revoking a licence, the Authority must give sufficient notice and the chance to be heard. The hearing considers whether the person deliberately gave materially false statements or deliberately broke laws or judgments in the Kingdom or abroad."
+  },
+  "ar": {
+   "stem": "ماذا يجب على الهيئة فعله قبل تقييد الترخيص أو إلغائه؟",
+   "options": {
+    "A": "الحصول على أمر ملكي",
+    "B": "تقديم إشعار كافٍ وإتاحة فرصة الاستماع",
+    "C": "نشر القرار لاستطلاع الرأي العام",
+    "D": "الحصول على موافقة الجمعية العامة للمؤسسة"
+   },
+   "explanation": "قبل تقييد الترخيص أو إلغائه، يجب على الهيئة تقديم إشعار كافٍ وإتاحة فرصة الاستماع، ويُنظر خلالها فيما إذا كان الشخص قد أدلى عمدًا بتصريحات جوهرية كاذبة أو خالف عمدًا الأنظمة أو الأحكام القضائية داخل المملكة أو خارجها."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-06-037",
+  "exam": "CME-1B",
+  "chapter": 6,
+  "topic": "6.3 Authority sanctions and licences",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "Capital Market Law Art.62",
+  "answer": "A",
+  "en": {
+   "stem": "In an urgent case, for how long can the Authority suspend a brokerage licence without notice or a hearing?",
+   "options": {
+    "A": "60 days",
+    "B": "30 days",
+    "C": "14 days",
+    "D": "1 business day"
+   },
+   "explanation": "In urgent cases, a licence may be suspended for a maximum of 60 days without a hearing or notice."
+  },
+  "ar": {
+   "stem": "في الحالات العاجلة، ما المدة التي يجوز للهيئة خلالها إيقاف ترخيص الوساطة دون إشعار أو استماع؟",
+   "options": {
+    "A": "60 يومًا",
+    "B": "30 يومًا",
+    "C": "14 يومًا",
+    "D": "يوم عمل واحد"
+   },
+   "explanation": "في الحالات العاجلة، يجوز إيقاف الترخيص مدة أقصاها 60 يومًا دون استماع أو إشعار."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-06-038",
+  "exam": "CME-1B",
+  "chapter": 6,
+  "topic": "6.3 Authority sanctions and licences",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "Capital Market Law Art.62",
+  "answer": "D",
+  "en": {
+   "stem": "When can the Authority suspend a brokerage licence while a hearing is still pending?",
+   "options": {
+    "A": "Only if the firm agrees",
+    "B": "Only after the Committee rules",
+    "C": "Never, it must wait for the final result",
+    "D": "When it considers this necessary for market safety and investor protection"
+   },
+   "explanation": "If the Authority finds it necessary for market safety and investor protection, it may suspend the brokerage licence pending the final result of the hearing."
+  },
+  "ar": {
+   "stem": "متى يجوز للهيئة إيقاف ترخيص الوساطة قبل صدور نتيجة الاستماع؟",
+   "options": {
+    "A": "فقط إذا وافقت المؤسسة",
+    "B": "فقط بعد صدور حكم اللجنة",
+    "C": "لا يجوز أبدًا، بل يجب انتظار النتيجة النهائية",
+    "D": "عندما ترى ذلك ضروريًا لسلامة السوق وحماية المستثمرين"
+   },
+   "explanation": "إذا رأت الهيئة ضرورة ذلك لسلامة السوق وحماية المستثمرين، يجوز لها إيقاف ترخيص الوساطة إلى حين صدور النتيجة النهائية للاستماع."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-06-039",
+  "exam": "CME-1B",
+  "chapter": 6,
+  "topic": "6.3 Misstatement damages",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "Capital Market Law Art.56",
+  "answer": "A",
+  "en": {
+   "stem": "How are damages calculated for a misstatement or omission of a material fact?",
+   "options": {
+    "A": "The difference between the price paid or received, capped at the public offer price, and the market price before the claim",
+    "B": "A fixed amount set by the Authority",
+    "C": "Three times the investor's loss",
+    "D": "The full amount the investor invested"
+   },
+   "explanation": "Damages are the difference between the price paid or received, capped at the price at which the security was offered to the public, and the price on the Exchange before the claim was made."
+  },
+  "ar": {
+   "stem": "كيف يُحسب التعويض عن تصريح غير صحيح أو إغفال واقعة جوهرية؟",
+   "options": {
+    "A": "الفرق بين السعر المدفوع أو المقبوض، بحد أقصى سعر الطرح العام، وسعر السوق قبل رفع المطالبة",
+    "B": "مبلغ ثابت تحدده الهيئة",
+    "C": "ثلاثة أضعاف خسارة المستثمر",
+    "D": "كامل المبلغ الذي استثمره المستثمر"
+   },
+   "explanation": "التعويض هو الفرق بين السعر المدفوع أو المقبوض، بحد أقصى سعر طرح الورقة المالية للعموم، وسعرها في السوق قبل رفع المطالبة."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-06-040",
+  "exam": "CME-1B",
+  "chapter": 6,
+  "topic": "6.3 Misstatement damages",
+  "difficulty": 3,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "Capital Market Law Art.56",
+  "answer": "B",
+  "en": {
+   "stem": "An investor bought shares at SAR 60 after a misleading prospectus. The public offer price was SAR 50, and the market price before the claim was SAR 35. What are the maximum damages per share?",
+   "options": {
+    "A": "SAR 25",
+    "B": "SAR 15",
+    "C": "SAR 60",
+    "D": "SAR 10"
+   },
+   "explanation": "The price paid is capped at the public offer price of SAR 50. The damages are SAR 50 minus SAR 35, which is SAR 15 per share."
+  },
+  "ar": {
+   "stem": "اشترى مستثمر أسهمًا بسعر 60 ريالًا بعد نشرة إصدار مضللة، وكان سعر الطرح العام 50 ريالًا، وسعر السوق قبل رفع المطالبة 35 ريالًا. ما الحد الأقصى للتعويض لكل سهم؟",
+   "options": {
+    "A": "25 ريالًا",
+    "B": "15 ريالًا",
+    "C": "60 ريالًا",
+    "D": "10 ريالات"
+   },
+   "explanation": "يُحد السعر المدفوع بسعر الطرح العام البالغ 50 ريالًا، فيكون التعويض 50 ناقص 35، أي 15 ريالًا لكل سهم."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-06-041",
+  "exam": "CME-1B",
+  "chapter": 6,
+  "topic": "6.3 Misstatement damages",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "Capital Market Law Art.56",
+  "answer": "B",
+  "en": {
+   "stem": "How can a defendant reduce the damages awarded for a misstatement?",
+   "options": {
+    "A": "By issuing a public apology",
+    "B": "By proving that part of the fall in value was not caused by the misstatement or omission",
+    "C": "By paying a fee to the Exchange",
+    "D": "By proving the Authority knew of the misstatement"
+   },
+   "explanation": "If the defendant proves that any part of the fall in value is unrelated to the misstatement or omission, the damages are reduced accordingly."
+  },
+  "ar": {
+   "stem": "كيف يمكن للمدعى عليه تخفيض التعويض المحكوم به عن تصريح غير صحيح؟",
+   "options": {
+    "A": "بإصدار اعتذار علني",
+    "B": "بإثبات أن جزءًا من انخفاض القيمة لم يكن بسبب التصريح أو الإغفال",
+    "C": "بدفع رسم للسوق المالية",
+    "D": "بإثبات أن الهيئة كانت تعلم بالتصريح"
+   },
+   "explanation": "إذا أثبت المدعى عليه أن جزءًا من انخفاض القيمة لا علاقة له بالتصريح غير الصحيح أو الإغفال، يُخفض التعويض بقدر ذلك."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-06-042",
+  "exam": "CME-1B",
+  "chapter": 6,
+  "topic": "6.3 Misstatement damages",
+  "difficulty": 3,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "Capital Market Law Art.56",
+  "answer": "A",
+  "en": {
+   "stem": "Damages of SAR 20 per share are claimed. The defendant proves that SAR 8 of the fall came from a market-wide crash unrelated to the misstatement. What damages remain?",
+   "options": {
+    "A": "SAR 12",
+    "B": "SAR 20",
+    "C": "SAR 28",
+    "D": "SAR 8"
+   },
+   "explanation": "Damages are reduced by the part of the fall the defendant proves is unrelated to the misstatement. SAR 20 minus SAR 8 leaves SAR 12 per share."
+  },
+  "ar": {
+   "stem": "طُلب تعويض قدره 20 ريالًا للسهم، وأثبت المدعى عليه أن 8 ريالات من الانخفاض نتجت عن هبوط عام في السوق لا علاقة له بالتصريح. ما التعويض المتبقي؟",
+   "options": {
+    "A": "12 ريالًا",
+    "B": "20 ريالًا",
+    "C": "28 ريالًا",
+    "D": "8 ريالات"
+   },
+   "explanation": "يُخفض التعويض بمقدار الجزء من الانخفاض الذي يثبت المدعى عليه أنه لا علاقة له بالتصريح، فيكون 20 ناقص 8، أي 12 ريالًا للسهم."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-06-043",
+  "exam": "CME-1B",
+  "chapter": 6,
+  "topic": "6.3 Unlicensed brokerage",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "Capital Market Law Art.60",
+  "answer": "C",
+  "en": {
+   "stem": "What is the legal status of a securities contract made through an unlicensed broker?",
+   "options": {
+    "A": "Valid if both parties agree in writing",
+    "B": "Valid after 30 days",
+    "C": "Void",
+    "D": "Valid, with a fee payable to the Exchange"
+   },
+   "explanation": "Carrying on brokerage without a licence breaks the law, and any securities agreement made by an unlicensed broker is void."
+  },
+  "ar": {
+   "stem": "ما الوضع النظامي لعقد أوراق مالية أُبرم من خلال وسيط غير مرخص له؟",
+   "options": {
+    "A": "صحيح إذا وافق الطرفان كتابيًا",
+    "B": "صحيح بعد مرور 30 يومًا",
+    "C": "باطل",
+    "D": "صحيح مع دفع رسم للسوق"
+   },
+   "explanation": "ممارسة الوساطة دون ترخيص مخالفة للنظام، وأي اتفاق أو عقد أوراق مالية يبرمه وسيط غير مرخص له يكون باطلًا."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-06-044",
+  "exam": "CME-1B",
+  "chapter": 6,
+  "topic": "6.3 Unlicensed brokerage",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "Capital Market Law Art.60",
+  "answer": "A",
+  "en": {
+   "stem": "Can an unlicensed broker bring a complaint against the client in a deal it arranged?",
+   "options": {
+    "A": "No, it cannot raise a complaint against the other party",
+    "B": "Yes, if the deal was under SAR 1 million",
+    "C": "Yes, through the Committee",
+    "D": "Yes, but only for its commission"
+   },
+   "explanation": "An unlicensed broker cannot raise a complaint against the other party in the transaction."
+  },
+  "ar": {
+   "stem": "هل يجوز لوسيط غير مرخص له رفع شكوى ضد العميل في صفقة رتبها؟",
+   "options": {
+    "A": "لا، لا يجوز له رفع شكوى ضد الطرف الآخر",
+    "B": "نعم، إذا كانت الصفقة أقل من مليون ريال",
+    "C": "نعم، أمام اللجنة",
+    "D": "نعم، لكن للمطالبة بعمولته فقط"
+   },
+   "explanation": "لا يجوز للوسيط غير المرخص له رفع شكوى ضد الطرف الآخر في الصفقة."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-06-045",
+  "exam": "CME-1B",
+  "chapter": 6,
+  "topic": "6.3 Unlicensed brokerage",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "Capital Market Law Art.60",
+  "answer": "D",
+  "en": {
+   "stem": "What right does a client have after dealing through an unlicensed broker?",
+   "options": {
+    "A": "Only to file a complaint with the Exchange",
+    "B": "No rights, as they should have checked the licence",
+    "C": "To claim three times their investment",
+    "D": "To cancel the contract and get back their money or securities"
+   },
+   "explanation": "The other party may cancel the contract and recover either their money or their securities."
+  },
+  "ar": {
+   "stem": "ما الحق الذي يملكه العميل بعد التعامل من خلال وسيط غير مرخص له؟",
+   "options": {
+    "A": "تقديم شكوى إلى السوق فقط",
+    "B": "لا حقوق له لأنه كان عليه التحقق من الترخيص",
+    "C": "المطالبة بثلاثة أضعاف استثماره",
+    "D": "فسخ العقد واسترداد أمواله أو أوراقه المالية"
+   },
+   "explanation": "يحق للطرف الآخر فسخ العقد واسترداد أمواله أو أوراقه المالية."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-06-046",
+  "exam": "CME-1B",
+  "chapter": 6,
+  "topic": "6.3 Unlicensed brokerage",
+  "difficulty": 3,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "Capital Market Law Art.60",
+  "answer": "A",
+  "en": {
+   "stem": "An unlicensed person buys shares for a client, who then refuses to pay. The person sues the client for payment. What is the likely outcome?",
+   "options": {
+    "A": "The claim fails, because the contract is void and the unlicensed broker cannot complain against the client",
+    "B": "The client must pay but may claim damages later",
+    "C": "The court splits the loss equally",
+    "D": "The client must pay plus interest"
+   },
+   "explanation": "Contracts made by an unlicensed broker are void, and the broker cannot raise a complaint against the other party. The risk falls on the unlicensed broker, not the client."
+  },
+  "ar": {
+   "stem": "اشترى شخص غير مرخص له أسهمًا لصالح عميل، ثم رفض العميل الدفع، فرفع الشخص دعوى للمطالبة بالمبلغ. ما النتيجة المرجحة؟",
+   "options": {
+    "A": "تُرفض المطالبة لأن العقد باطل ولا يجوز للوسيط غير المرخص له الشكوى ضد العميل",
+    "B": "يلزم العميل بالدفع ويجوز له المطالبة بالتعويض لاحقًا",
+    "C": "تقسم المحكمة الخسارة بالتساوي",
+    "D": "يلزم العميل بالدفع مع الفوائد"
+   },
+   "explanation": "العقود التي يبرمها وسيط غير مرخص له باطلة، ولا يجوز له رفع شكوى ضد الطرف الآخر، فتقع المخاطر على الوسيط غير المرخص له لا على العميل."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-06-101",
+  "exam": "CME-1B",
+  "chapter": 6,
+  "topic": "6.1 Untrue statements",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 6",
+  "answer": "A",
+  "en": {
+   "stem": "Apart from untrue statements, manipulation and insider trading, which other matters do the market prohibitions cover?",
+   "options": {
+    "A": "Proxy solicitations and carrying on securities business without a licence",
+    "B": "The level of brokerage commissions charged to retail clients",
+    "C": "The choice of external auditor by listed companies",
+    "D": "The approval of dividend payments by listed companies"
+   },
+   "explanation": "The prohibitions deal with untrue statements, manipulation and insider trading, and also with proxy solicitations and conducting securities business without a licence. Commission levels, dividends and auditor selection are not part of these prohibitions."
+  },
+  "ar": {
+   "stem": "إلى جانب التصريحات غير الصحيحة والتلاعب والتداول بناءً على معلومات داخلية، ما الأمور الأخرى التي تشملها أحكام الحظر في السوق؟",
+   "options": {
+    "A": "طلبات التوكيل وممارسة أعمال الأوراق المالية دون ترخيص",
+    "B": "مستوى عمولات الوساطة المفروضة على العملاء الأفراد",
+    "C": "اختيار الشركات المدرجة لمراجع حساباتها الخارجي",
+    "D": "اعتماد توزيعات الأرباح في الشركات المدرجة"
+   },
+   "explanation": "تتناول أحكام الحظر التصريحات غير الصحيحة والتلاعب والتداول بناءً على معلومات داخلية، وكذلك طلبات التوكيل وممارسة أعمال الأوراق المالية دون ترخيص. أما مستوى العمولات وتوزيعات الأرباح واختيار المراجع فليست من هذه المحظورات."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-06-102",
+  "exam": "CME-1B",
+  "chapter": 6,
+  "topic": "6.1 Untrue statements",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 6",
+  "answer": "B",
+  "en": {
+   "stem": "Why does each of the market prohibitions carry penalties?",
+   "options": {
+    "A": "To pay for the training of licensed persons",
+    "B": "To deter market participants from committing violations",
+    "C": "To raise income for the Exchange's operating budget",
+    "D": "To compensate brokers for commission they lose"
+   },
+   "explanation": "Penalties are attached to the prohibitions to deter market participants from breaking them, which supports an efficient, honest and transparent market. They are not a source of income or compensation for brokers."
+  },
+  "ar": {
+   "stem": "لماذا تقترن كل من أحكام الحظر في السوق بعقوبات؟",
+   "options": {
+    "A": "لتمويل تدريب الأشخاص المرخص لهم",
+    "B": "لردع المشاركين في السوق عن ارتكاب المخالفات",
+    "C": "لتوفير دخل لميزانية تشغيل السوق المالية",
+    "D": "لتعويض الوسطاء عن العمولات التي يخسرونها"
+   },
+   "explanation": "تقترن أحكام الحظر بعقوبات لردع المشاركين في السوق عن مخالفتها، بما يدعم عمل السوق بكفاءة ونزاهة وشفافية، وليست مصدر دخل أو تعويض للوسطاء."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-06-103",
+  "exam": "CME-1B",
+  "chapter": 6,
+  "topic": "6.1 Untrue statements",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 6.1",
+  "answer": "C",
+  "en": {
+   "stem": "Which regulations contain the prohibition on untrue statements and the rules on rumours?",
+   "options": {
+    "A": "The Capital Market Institutions Regulations",
+    "B": "The Anti-Money Laundering Law",
+    "C": "The Market Conduct Regulations",
+    "D": "The Securities Depository Center Rules"
+   },
+   "explanation": "Untrue statements, rumours and liability for damages for untrue statements are dealt with in Part 4 of the Market Conduct Regulations."
+  },
+  "ar": {
+   "stem": "ما اللائحة التي تتضمن حظر التصريحات غير الصحيحة والأحكام الخاصة بالإشاعات؟",
+   "options": {
+    "A": "لائحة مؤسسات السوق المالية",
+    "B": "نظام مكافحة غسل الأموال",
+    "C": "لائحة سلوكيات السوق",
+    "D": "قواعد مركز إيداع الأوراق المالية"
+   },
+   "explanation": "تُعالج التصريحات غير الصحيحة والإشاعات والمسؤولية عن التعويض عن التصريحات غير الصحيحة في الباب الرابع من لائحة سلوكيات السوق."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-06-104",
+  "exam": "CME-1B",
+  "chapter": 6,
+  "topic": "6.1 Untrue statements",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 6.1",
+  "answer": "B",
+  "en": {
+   "stem": "In what form can a prohibited untrue statement be made?",
+   "options": {
+    "A": "Only in an approved prospectus",
+    "B": "Either verbally or in writing",
+    "C": "Verbally only",
+    "D": "In writing only"
+   },
+   "explanation": "A person must not make any untrue statement, whether verbal or written, with the purpose of influencing the price or value of a security or tempting someone else to trade in it."
+  },
+  "ar": {
+   "stem": "بأي شكل يمكن أن يصدر التصريح غير الصحيح المحظور؟",
+   "options": {
+    "A": "في نشرة إصدار معتمدة فقط",
+    "B": "شفهيًا أو كتابيًا",
+    "C": "شفهيًا فقط",
+    "D": "كتابيًا فقط"
+   },
+   "explanation": "لا يجوز لأي شخص الإدلاء بأي تصريح غير صحيح، شفهيًا كان أو كتابيًا، بقصد التأثير في سعر الورقة المالية أو قيمتها أو حمل غيره على التداول فيها."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-06-105",
+  "exam": "CME-1B",
+  "chapter": 6,
+  "topic": "6.1 Untrue statements",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 6.1",
+  "answer": "D",
+  "en": {
+   "stem": "A listed company's director asks a public relations agency to issue a press release with false sales figures to lift the share price. Who is treated as having made the untrue statement?",
+   "options": {
+    "A": "Only the company's external auditor, who should have checked it",
+    "B": "Nobody, because press releases fall outside the prohibition",
+    "C": "Only the agency, because it is the party that published the release",
+    "D": "The director, because a statement made on their behalf counts as theirs"
+   },
+   "explanation": "An untrue statement covers a false statement or omission made by the person themselves or by someone else on their behalf. Using an agency does not shield the director who arranged it."
+  },
+  "ar": {
+   "stem": "طلب عضو مجلس إدارة في شركة مدرجة من وكالة علاقات عامة إصدار بيان صحفي يتضمن أرقام مبيعات غير صحيحة لرفع سعر السهم. من يُعدّ مُدليًا بالتصريح غير الصحيح؟",
+   "options": {
+    "A": "المراجع الخارجي للشركة وحده، لأنه كان عليه التحقق منه",
+    "B": "لا أحد، لأن البيانات الصحفية خارج نطاق الحظر",
+    "C": "الوكالة وحدها، لأنها الجهة التي نشرت البيان",
+    "D": "عضو مجلس الإدارة، لأن التصريح الصادر نيابةً عنه يُعدّ صادرًا عنه"
+   },
+   "explanation": "يشمل التصريح غير الصحيح أي تصريح كاذب أو إغفال يصدر عن الشخص نفسه أو عن غيره نيابةً عنه، ولذلك فإن الاستعانة بوكالة لا تعفي عضو مجلس الإدارة الذي رتّب لذلك."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-06-106",
+  "exam": "CME-1B",
+  "chapter": 6,
+  "topic": "6.1 Untrue statements",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 6.1",
+  "answer": "A",
+  "en": {
+   "stem": "Which of the following is NOT one of the purposes that make an untrue statement prohibited?",
+   "options": {
+    "A": "To reduce the company's tax bill",
+    "B": "To influence the value of a security",
+    "C": "To tempt another person to trade in the security",
+    "D": "To influence the price of a security"
+   },
+   "explanation": "The prohibition targets untrue statements made to influence the price or value of a security or to tempt someone else to trade in it. Tax matters are not part of this definition."
+  },
+  "ar": {
+   "stem": "أي مما يلي ليس من المقاصد التي تجعل التصريح غير الصحيح محظورًا؟",
+   "options": {
+    "A": "تخفيض الضرائب المستحقة على الشركة",
+    "B": "التأثير في قيمة ورقة مالية",
+    "C": "حمل شخص آخر على التداول في الورقة المالية",
+    "D": "التأثير في سعر ورقة مالية"
+   },
+   "explanation": "يستهدف الحظر التصريحات غير الصحيحة التي يُقصد بها التأثير في سعر الورقة المالية أو قيمتها أو حمل الغير على التداول فيها، ولا تدخل المسائل الضريبية في هذا التعريف."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-06-107",
+  "exam": "CME-1B",
+  "chapter": 6,
+  "topic": "6.1 Untrue statements",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 6.1",
+  "answer": "C",
+  "en": {
+   "stem": "Which piece of information is most likely to be a material fact about a listed company's shares?",
+   "options": {
+    "A": "The name of the caterer used for staff events",
+    "B": "The brand of furniture in the company's offices",
+    "C": "The unannounced loss of the company's largest customer contract",
+    "D": "The colour scheme chosen for the company's new logo"
+   },
+   "explanation": "A material fact is information that would have changed the price at which an investor was willing to buy or sell had they known it. Losing a major contract would affect that price; the other items would not."
+  },
+  "ar": {
+   "stem": "أي المعلومات التالية يُرجَّح أن تكون واقعة جوهرية تتعلق بأسهم شركة مدرجة؟",
+   "options": {
+    "A": "اسم متعهد الطعام في فعاليات الموظفين",
+    "B": "العلامة التجارية لأثاث مكاتب الشركة",
+    "C": "خسارة الشركة غير المعلنة لأكبر عقد مع عملائها",
+    "D": "الألوان المختارة لشعار الشركة الجديد"
+   },
+   "explanation": "الواقعة الجوهرية هي المعلومة التي لو علم بها المستثمر لتغير السعر الذي يقبل الشراء أو البيع به. وخسارة عقد رئيسي تؤثر في ذلك السعر، بخلاف البنود الأخرى."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-06-108",
+  "exam": "CME-1B",
+  "chapter": 6,
+  "topic": "6.1 Untrue statements",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 6.1",
+  "answer": "B",
+  "en": {
+   "stem": "A listed company's investor relations team is preparing several communications. Which one would breach the prohibition on untrue statements?",
+   "options": {
+    "A": "A board decision to change the company's office hours",
+    "B": "A presentation to analysts that knowingly overstates expected profits",
+    "C": "A correct notice of the date of the general assembly",
+    "D": "An accurate summary of the company's published results"
+   },
+   "explanation": "An untrue statement includes a false or inaccurate statement or misrepresentation about a material fact. Knowingly overstating profits is a misrepresentation that could move the price; accurate information is not."
+  },
+  "ar": {
+   "stem": "يُعدّ فريق علاقات المستثمرين في شركة مدرجة عدة مراسلات. أيها يخالف حظر التصريحات غير الصحيحة؟",
+   "options": {
+    "A": "قرار مجلس الإدارة بتغيير ساعات عمل مكاتب الشركة",
+    "B": "عرض أمام المحللين يبالغ عمدًا في الأرباح المتوقعة",
+    "C": "إشعار صحيح بموعد انعقاد الجمعية العامة",
+    "D": "ملخص دقيق لنتائج الشركة المنشورة"
+   },
+   "explanation": "يشمل التصريح غير الصحيح أي تصريح كاذب أو غير دقيق أو تحريف لواقعة جوهرية. والمبالغة المتعمدة في الأرباح تحريف قد يؤثر في السعر، بخلاف المعلومات الدقيقة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-06-109",
+  "exam": "CME-1B",
+  "chapter": 6,
+  "topic": "6.1 Responsibility for statements",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 6.1.2",
+  "answer": "B",
+  "en": {
+   "stem": "Besides showing they did not know a statement was untrue, what else must a claimant prove to recover damages?",
+   "options": {
+    "A": "That they held at least 5% of the company's shares at the time",
+    "B": "That they would not have traded, or would have traded at another price, had they known",
+    "C": "That they reported the statement to the Exchange within 30 days",
+    "D": "That they are classified as an institutional client of a broker"
+   },
+   "explanation": "The claimant must show both that they were unaware the statement was untrue and that they would not have bought or sold, or would have done so at a different price, had they known. The claim must relate to a purchase or sale of a security."
+  },
+  "ar": {
+   "stem": "إلى جانب إثبات عدم علمه بأن التصريح غير صحيح، ما الذي يجب على المدعي إثباته أيضًا للحصول على تعويض؟",
+   "options": {
+    "A": "أنه كان يملك 5% على الأقل من أسهم الشركة حينها",
+    "B": "أنه لم يكن ليتداول، أو كان سيتداول بسعر مختلف، لو علم بالحقيقة",
+    "C": "أنه أبلغ السوق المالية عن التصريح خلال 30 يومًا",
+    "D": "أنه مصنف عميلًا مؤسسيًا لدى أحد الوسطاء"
+   },
+   "explanation": "يجب على المدعي إثبات أمرين: أنه لم يكن يعلم بعدم صحة التصريح، وأنه لم يكن ليشتري أو يبيع، أو كان سيفعل ذلك بسعر مختلف، لو علم بالحقيقة. ويجب أن تتعلق المطالبة بشراء ورقة مالية أو بيعها."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-06-110",
+  "exam": "CME-1B",
+  "chapter": 6,
+  "topic": "6.1 Responsibility for statements",
+  "difficulty": 3,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 6.1.2",
+  "answer": "C",
+  "en": {
+   "stem": "An investor bought shares after reading a director's false statement, but admits they would have bought the same number at the same price even if they had known the truth. Can they recover damages for the untrue statement?",
+   "options": {
+    "A": "No, because only institutional investors may claim damages",
+    "B": "Yes, because any false statement gives an automatic right to damages",
+    "C": "No, because the statement did not change their decision or price",
+    "D": "Yes, as long as the director made the statement in writing"
+   },
+   "explanation": "A claimant must prove they would not have traded, or would have traded at a different price, had they known the truth. If the statement made no difference to the decision or price, this condition fails."
+  },
+  "ar": {
+   "stem": "اشترى مستثمر أسهمًا بعد اطلاعه على تصريح كاذب لأحد أعضاء مجلس الإدارة، لكنه يقر بأنه كان سيشتري العدد نفسه بالسعر نفسه حتى لو علم بالحقيقة. هل يمكنه الحصول على تعويض عن التصريح غير الصحيح؟",
+   "options": {
+    "A": "لا، لأن المطالبة بالتعويض مقصورة على المستثمرين المؤسسيين",
+    "B": "نعم، لأن أي تصريح كاذب يمنح حقًا تلقائيًا في التعويض",
+    "C": "لا، لأن التصريح لم يغيّر قراره ولا السعر",
+    "D": "نعم، ما دام عضو مجلس الإدارة قد أدلى بالتصريح كتابيًا"
+   },
+   "explanation": "يجب على المدعي إثبات أنه لم يكن ليتداول، أو كان سيتداول بسعر مختلف، لو علم بالحقيقة. فإذا لم يكن للتصريح أثر في القرار أو السعر، لم يتحقق هذا الشرط."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-06-111",
+  "exam": "CME-1B",
+  "chapter": 6,
+  "topic": "6.1 Responsibility for statements",
+  "difficulty": 3,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 6.1.2",
+  "answer": "A",
+  "en": {
+   "stem": "An investor sues over a false statement. Evidence shows the investor already knew the statement was untrue before buying. What is the likely outcome?",
+   "options": {
+    "A": "The claim fails, because the claimant must have been unaware it was untrue",
+    "B": "The claim succeeds, but the damages awarded are halved",
+    "C": "The claim succeeds, because the maker also knew it was false",
+    "D": "The claim is sent to the Exchange to impose a fine instead"
+   },
+   "explanation": "One of the conditions for damages is that the claimant was not aware the statement was untrue. An investor who knew the truth and still traded cannot meet that condition."
+  },
+  "ar": {
+   "stem": "رفع مستثمر دعوى بسبب تصريح كاذب، وتبيّن من الأدلة أنه كان يعلم بعدم صحة التصريح قبل الشراء. ما النتيجة المرجحة؟",
+   "options": {
+    "A": "تُرفض المطالبة، لأنه يُشترط ألا يكون المدعي عالمًا بعدم صحة التصريح",
+    "B": "تُقبل المطالبة، لكن يُخفض التعويض إلى النصف",
+    "C": "تُقبل المطالبة، لأن مُدلي التصريح كان يعلم أيضًا بكذبه",
+    "D": "تُحال المطالبة إلى السوق المالية لفرض غرامة بدلًا منها"
+   },
+   "explanation": "من شروط التعويض ألا يكون المدعي عالمًا بعدم صحة التصريح، والمستثمر الذي علم بالحقيقة ثم تداول لا يستوفي هذا الشرط."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-06-112",
+  "exam": "CME-1B",
+  "chapter": 6,
+  "topic": "6.1 Responsibility for statements",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 6.1.2",
+  "answer": "C",
+  "en": {
+   "stem": "A company officer made an inaccurate statement that they honestly believed was true. An investor traded on it and lost money. Is the officer liable for damages for an untrue statement?",
+   "options": {
+    "A": "No, because officers of listed companies cannot be sued",
+    "B": "Yes, but only if the investor is a retail client",
+    "C": "No, because it must be proven that the maker knew it was untrue",
+    "D": "Yes, because liability arises whenever a statement is inaccurate"
+   },
+   "explanation": "Liability for damages requires proof that the person who made the statement knew it was untrue. An honest mistake does not meet this requirement."
+  },
+  "ar": {
+   "stem": "أدلى مسؤول في شركة بتصريح غير دقيق كان يعتقد بصدق أنه صحيح، فتداول مستثمر بناءً عليه وتكبد خسارة. هل يتحمل المسؤول التعويض عن تصريح غير صحيح؟",
+   "options": {
+    "A": "لا، لأنه لا يجوز مقاضاة مسؤولي الشركات المدرجة",
+    "B": "نعم، ولكن فقط إذا كان المستثمر عميلًا فردًا",
+    "C": "لا، لأنه يجب إثبات علم مُدلي التصريح بعدم صحته",
+    "D": "نعم، لأن المسؤولية تقوم متى كان التصريح غير دقيق"
+   },
+   "explanation": "تتطلب المسؤولية عن التعويض إثبات أن من أدلى بالتصريح كان يعلم بعدم صحته، والخطأ الذي يقع بحسن نية لا يحقق هذا الشرط."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-06-113",
+  "exam": "CME-1B",
+  "chapter": 6,
+  "topic": "6.1 Rumours",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 6.1.1",
+  "answer": "A",
+  "en": {
+   "stem": "Why is it often hard to deal with rumours in today's interconnected markets?",
+   "options": {
+    "A": "They spread quickly and their source is often hard or impossible to find",
+    "B": "They can only be spread by persons licensed by the Authority",
+    "C": "They are always published in the company's official announcements",
+    "D": "They never have any effect on the prices of securities"
+   },
+   "explanation": "In a global, interconnected world rumours spread rapidly, and it is often difficult or impossible to identify where they started."
+  },
+  "ar": {
+   "stem": "لماذا يصعب في الغالب التعامل مع الإشاعات في الأسواق المترابطة اليوم؟",
+   "options": {
+    "A": "لأنها تنتشر بسرعة ويصعب غالبًا أو يستحيل تحديد مصدرها",
+    "B": "لأنه لا ينشرها إلا الأشخاص المرخص لهم من الهيئة",
+    "C": "لأنها تُنشر دائمًا في الإعلانات الرسمية للشركة",
+    "D": "لأنها لا تؤثر أبدًا في أسعار الأوراق المالية"
+   },
+   "explanation": "في عالم مترابط عالميًا تنتشر الإشاعات بسرعة، وكثيرًا ما يصعب أو يستحيل تحديد مصدرها."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-06-114",
+  "exam": "CME-1B",
+  "chapter": 6,
+  "topic": "6.1 Rumours",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 6.1.1",
+  "answer": "A",
+  "en": {
+   "stem": "How easy is it to predict the effect a rumour will have on the market?",
+   "options": {
+    "A": "It is not easy to judge whether a rumour will affect the market or by how much",
+    "B": "A rumour always moves the price by a predictable amount",
+    "C": "A rumour cannot move prices unless it later proves to be true",
+    "D": "A rumour only affects the market once the company confirms it"
+   },
+   "explanation": "It is hard to assess whether a rumour will affect a market and how large any effect will be. Investors may or may not act on it, so prices can move without any basis in fact."
+  },
+  "ar": {
+   "stem": "ما مدى سهولة توقع الأثر الذي ستحدثه الإشاعة في السوق؟",
+   "options": {
+    "A": "ليس من السهل تقدير ما إذا كانت الإشاعة ستؤثر في السوق أو حجم أثرها",
+    "B": "الإشاعة تحرك السعر دائمًا بمقدار يمكن توقعه",
+    "C": "لا تحرك الإشاعة الأسعار ما لم يثبت صحتها لاحقًا",
+    "D": "لا تؤثر الإشاعة في السوق إلا بعد أن تؤكدها الشركة"
+   },
+   "explanation": "يصعب تقدير ما إذا كانت الإشاعة ستؤثر في السوق وما حجم أثرها، فقد يتصرف المستثمرون بناءً عليها أو لا، ولذلك قد تتحرك الأسعار دون أي أساس من الواقع."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-06-115",
+  "exam": "CME-1B",
+  "chapter": 6,
+  "topic": "6.2 Market manipulation",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 6.2",
+  "answer": "D",
+  "en": {
+   "stem": "A trader repeatedly buys and sells the same share between two accounts they control, so it looks heavily traded although ownership does not really change. How is this treated?",
+   "options": {
+    "A": "As insider trading, because the trader controls both accounts",
+    "B": "As an untrue statement under the Market Conduct Regulations",
+    "C": "As permitted, because no outside investor takes part in the trades",
+    "D": "As manipulation, because it gives a false impression of the number of trades"
+   },
+   "explanation": "Any act or practice intended to create a false or misleading impression of the price or number of transactions in a security is manipulation. Trading between one's own accounts with no real change of ownership does exactly that."
+  },
+  "ar": {
+   "stem": "يشتري متداول السهم نفسه ويبيعه مرارًا بين حسابين يسيطر عليهما، فيبدو أن تداوله كثيف مع أن الملكية لا تنتقل فعليًا. كيف يُعامل هذا التصرف؟",
+   "options": {
+    "A": "تداولًا بناءً على معلومات داخلية، لأن المتداول يسيطر على الحسابين",
+    "B": "تصريحًا غير صحيح بموجب لائحة سلوكيات السوق",
+    "C": "تصرفًا مسموحًا، لأنه لا يشارك فيه أي مستثمر خارجي",
+    "D": "تلاعبًا، لأنه يعطي انطباعًا مضللًا عن عدد الصفقات"
+   },
+   "explanation": "يُعدّ تلاعبًا كل عمل أو ممارسة يُقصد بها إيجاد انطباع كاذب أو مضلل عن سعر الورقة المالية أو عدد الصفقات المنفذة عليها، والتداول بين حسابات الشخص نفسه دون انتقال فعلي للملكية يحقق ذلك تمامًا."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-06-116",
+  "exam": "CME-1B",
+  "chapter": 6,
+  "topic": "6.2 Market manipulation",
+  "difficulty": 3,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 6.2",
+  "answer": "C",
+  "en": {
+   "stem": "Before selling a large stake, a shareholder places buy orders every time the price dips below SAR 40, keeping it at that level for weeks. Which prohibited practice does this describe?",
+   "options": {
+    "A": "Carrying on brokerage activities without a licence",
+    "B": "Making an untrue statement about a material fact",
+    "C": "Pegging or stabilising the price through a series of transactions",
+    "D": "Trading on inside information gained through a contract"
+   },
+   "explanation": "Undertaking a series of transactions to peg or stabilise a security's price is one of the listed types of manipulation. No false statement, inside information or unlicensed brokerage is involved here."
+  },
+  "ar": {
+   "stem": "قبل بيع حصة كبيرة، يضع أحد المساهمين أوامر شراء كلما انخفض السعر عن 40 ريالًا، فيُبقي السعر عند هذا المستوى أسابيع. ما الممارسة المحظورة التي يصفها ذلك؟",
+   "options": {
+    "A": "ممارسة أعمال الوساطة دون ترخيص",
+    "B": "الإدلاء بتصريح غير صحيح عن واقعة جوهرية",
+    "C": "تثبيت السعر أو استقراره من خلال سلسلة من الصفقات",
+    "D": "التداول بناءً على معلومات داخلية حُصل عليها عبر عقد"
+   },
+   "explanation": "القيام بسلسلة من الصفقات بقصد تثبيت سعر ورقة مالية أو استقراره أحد أنواع التلاعب المنصوص عليها، ولا يتضمن هذا المثال تصريحًا كاذبًا أو معلومات داخلية أو وساطة دون ترخيص."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-06-117",
+  "exam": "CME-1B",
+  "chapter": 6,
+  "topic": "6.2 Market manipulation",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 6.2",
+  "answer": "C",
+  "en": {
+   "stem": "A group sells a share heavily over a short period to drive the price down, planning to buy it back cheaply. Is this manipulation?",
+   "options": {
+    "A": "No, because selling one's own shares is always allowed",
+    "B": "Only if the shares are listed on the parallel market",
+    "C": "Yes, trades meant to push a price down are also manipulation",
+    "D": "No, manipulation only covers pushing prices up"
+   },
+   "explanation": "Executing a series of trades on the Exchange that create actual or apparent active trading, or that cause the price to rise or fall, is manipulation. The direction of the price move does not matter."
+  },
+  "ar": {
+   "stem": "تبيع مجموعة سهمًا بكثافة خلال فترة قصيرة لخفض سعره، بنية إعادة شرائه بسعر منخفض. هل يُعدّ هذا تلاعبًا؟",
+   "options": {
+    "A": "لا، لأن بيع الشخص أسهمه مسموح دائمًا",
+    "B": "فقط إذا كانت الأسهم مدرجة في السوق الموازية",
+    "C": "نعم، فالصفقات التي يُقصد بها خفض السعر تُعدّ تلاعبًا أيضًا",
+    "D": "لا، فالتلاعب يقتصر على رفع الأسعار"
+   },
+   "explanation": "يُعدّ تلاعبًا تنفيذ سلسلة من الصفقات في السوق تُحدث تداولًا نشطًا فعليًا أو ظاهريًا أو تؤدي إلى ارتفاع السعر أو انخفاضه، ولا عبرة باتجاه حركة السعر."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-06-118",
+  "exam": "CME-1B",
+  "chapter": 6,
+  "topic": "6.2 Market manipulation",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 6.2",
+  "answer": "A",
+  "en": {
+   "stem": "A person does not trade themselves but persuades a friend to place trades designed to give a false impression of a share's price. Has the person breached the Capital Market Law?",
+   "options": {
+    "A": "Yes, inducing others to manipulate is also prohibited",
+    "B": "Only if the friend is a licensed broker",
+    "C": "No, only the person who places the trades is liable",
+    "D": "No, unless the person shares in the profits made"
+   },
+   "explanation": "The Capital Market Law prohibits both market manipulation and inducing others to manipulate. Persuading someone else to carry out the trades is itself a breach."
+  },
+  "ar": {
+   "stem": "لم يتداول شخص بنفسه، لكنه أقنع صديقًا بتنفيذ صفقات تهدف إلى إعطاء انطباع مضلل عن سعر سهم. هل خالف هذا الشخص نظام السوق المالية؟",
+   "options": {
+    "A": "نعم، فحمل الآخرين على التلاعب محظور أيضًا",
+    "B": "فقط إذا كان الصديق وسيطًا مرخصًا",
+    "C": "لا، فالمسؤولية على من ينفذ الصفقات وحده",
+    "D": "لا، ما لم يشارك الشخص في الأرباح المحققة"
+   },
+   "explanation": "يحظر نظام السوق المالية التلاعب بالسوق وحمل الآخرين على التلاعب كليهما، فإقناع شخص آخر بتنفيذ الصفقات يُعدّ مخالفة بحد ذاته."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-06-119",
+  "exam": "CME-1B",
+  "chapter": 6,
+  "topic": "6.2 Insiders and inside information",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 6.2",
+  "answer": "C",
+  "en": {
+   "stem": "A person trades in a security using inside information. Which prohibited practice is this?",
+   "options": {
+    "A": "Proxy solicitation",
+    "B": "Unlicensed brokerage",
+    "C": "Insider trading",
+    "D": "Market manipulation"
+   },
+   "explanation": "Dealing in a security on the basis of inside information is insider trading. Manipulation is about creating a false impression of the market, which is a separate prohibition."
+  },
+  "ar": {
+   "stem": "تداول شخص في ورقة مالية مستخدمًا معلومات داخلية. ما الممارسة المحظورة في هذه الحالة؟",
+   "options": {
+    "A": "طلب التوكيل",
+    "B": "ممارسة الوساطة دون ترخيص",
+    "C": "التداول بناءً على معلومات داخلية",
+    "D": "التلاعب بالسوق"
+   },
+   "explanation": "التعامل في ورقة مالية بناءً على معلومات داخلية هو تداول بناءً على معلومات داخلية، أما التلاعب فيتعلق بإيجاد انطباع مضلل عن السوق، وهو حظر مستقل."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-06-120",
+  "exam": "CME-1B",
+  "chapter": 6,
+  "topic": "6.2 Insiders and inside information",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 6.2",
+  "answer": "D",
+  "en": {
+   "stem": "From which source is information about a listed company most likely to be inside information?",
+   "options": {
+    "A": "A press release issued by the company",
+    "B": "The company's published annual report",
+    "C": "A report printed in a daily newspaper",
+    "D": "A senior manager of the company, before any announcement"
+   },
+   "explanation": "Inside information is not available to the public and has not yet been disclosed. Newspapers, published reports and press releases are public sources, whereas unannounced information from a senior manager is not."
+  },
+  "ar": {
+   "stem": "من أي مصدر يُرجَّح أن تكون المعلومات عن شركة مدرجة معلومات داخلية؟",
+   "options": {
+    "A": "بيان صحفي صادر عن الشركة",
+    "B": "التقرير السنوي المنشور للشركة",
+    "C": "تقرير منشور في صحيفة يومية",
+    "D": "أحد كبار المديرين في الشركة قبل أي إعلان"
+   },
+   "explanation": "المعلومات الداخلية غير متاحة للجمهور ولم يُفصح عنها بعد. والصحف والتقارير المنشورة والبيانات الصحفية مصادر عامة، بخلاف المعلومات غير المعلنة الواردة من أحد كبار المديرين."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-06-121",
+  "exam": "CME-1B",
+  "chapter": 6,
+  "topic": "6.2 Insiders and inside information",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 6.2",
+  "answer": "D",
+  "en": {
+   "stem": "Once a listed company has publicly announced a planned merger, is information about the merger still inside information?",
+   "options": {
+    "A": "Yes, for 60 days after the announcement is made",
+    "B": "Yes, for anyone who learned of it before the announcement",
+    "C": "Yes, until the merger has been fully completed",
+    "D": "No, because inside information is information not yet made public"
+   },
+   "explanation": "Inside information is information that is not available to the general public and has not yet been disclosed. Once the merger has been publicly announced, that information is no longer inside information."
+  },
+  "ar": {
+   "stem": "بعد أن تعلن شركة مدرجة للجمهور عن اندماج مزمع، هل تبقى المعلومات المتعلقة بالاندماج معلومات داخلية؟",
+   "options": {
+    "A": "نعم، لمدة 60 يومًا بعد الإعلان",
+    "B": "نعم، بالنسبة لكل من علم بها قبل الإعلان",
+    "C": "نعم، إلى أن يكتمل الاندماج",
+    "D": "لا، لأن المعلومات الداخلية هي التي لم تُتح للجمهور بعد"
+   },
+   "explanation": "المعلومات الداخلية هي المعلومات غير المتاحة لعامة الجمهور والتي لم يُفصح عنها بعد، فإذا أُعلن عن الاندماج للجمهور لم تعد تلك المعلومات داخلية."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-06-122",
+  "exam": "CME-1B",
+  "chapter": 6,
+  "topic": "6.2 Insiders and inside information",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 6.2",
+  "answer": "D",
+  "en": {
+   "stem": "An insider asks a friend to buy shares in the friend's own name, with profits to be shared, based on unannounced good news. How is the insider's conduct treated?",
+   "options": {
+    "A": "As allowed, because the insider did not trade in their own name",
+    "B": "As manipulation only, not as insider trading",
+    "C": "As allowed, provided the friend is not an employee of the company",
+    "D": "As prohibited, because insiders may not trade directly or indirectly"
+   },
+   "explanation": "Insiders may not trade, directly or indirectly, in the security to which the inside information relates. Trading through a friend's account is indirect trading and is prohibited."
+  },
+  "ar": {
+   "stem": "طلب شخص مطلع من صديقه شراء أسهم باسم الصديق، على أن يقتسما الأرباح، بناءً على أخبار إيجابية غير معلنة. كيف يُعامل تصرف الشخص المطلع؟",
+   "options": {
+    "A": "مسموحًا، لأن المطلع لم يتداول باسمه",
+    "B": "تلاعبًا فقط وليس تداولًا بناءً على معلومات داخلية",
+    "C": "مسموحًا، ما دام الصديق ليس موظفًا في الشركة",
+    "D": "محظورًا، لأنه لا يجوز للمطلع التداول بطريقة مباشرة أو غير مباشرة"
+   },
+   "explanation": "لا يجوز للأشخاص المطلعين التداول بطريقة مباشرة أو غير مباشرة في الورقة المالية التي تتعلق بها المعلومات الداخلية، والتداول عبر حساب صديق تداول غير مباشر محظور."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-06-123",
+  "exam": "CME-1B",
+  "chapter": 6,
+  "topic": "6.2 Insiders and inside information",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 6.2",
+  "answer": "A",
+  "en": {
+   "stem": "A bank officer negotiating a loan with a listed company learns of a serious, unannounced default. How is the bank officer classified?",
+   "options": {
+    "A": "As an insider, because the information came through a business relationship",
+    "B": "As an insider only if they personally own shares in the company",
+    "C": "As a member of the public, because they do not work for the company",
+    "D": "As outside the rules, because lenders are exempt from them"
+   },
+   "explanation": "An insider is anyone who obtains inside information through family, business or contractual relationships. A lender's officer who learns of an unannounced default during negotiations is an insider, whether or not they own shares."
+  },
+  "ar": {
+   "stem": "علم موظف في بنك يتفاوض على قرض مع شركة مدرجة بتعثر خطير غير معلن. كيف يُصنف موظف البنك؟",
+   "options": {
+    "A": "شخصًا مطلعًا، لأن المعلومات وصلته عبر علاقة عمل",
+    "B": "شخصًا مطلعًا فقط إذا كان يملك أسهمًا في الشركة",
+    "C": "فردًا من الجمهور، لأنه لا يعمل لدى الشركة",
+    "D": "خارج نطاق الأحكام، لأن المقرضين معفون منها"
+   },
+   "explanation": "الشخص المطلع هو كل من يحصل على معلومات داخلية عن طريق علاقة عائلية أو علاقة عمل أو علاقة تعاقدية، وموظف البنك الذي يعلم بتعثر غير معلن أثناء التفاوض شخص مطلع سواء أكان يملك أسهمًا أم لا."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-06-124",
+  "exam": "CME-1B",
+  "chapter": 6,
+  "topic": "6.2 Insiders and inside information",
+  "difficulty": 3,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 6.2",
+  "answer": "D",
+  "en": {
+   "stem": "Which of the following situations is insider trading rather than market manipulation?",
+   "options": {
+    "A": "A trader buys and sells between their own accounts to inflate volume",
+    "B": "A group trades heavily to create apparent active trading in a share",
+    "C": "A shareholder keeps buying to hold the price at a fixed level",
+    "D": "An auditor sells shares after learning of unannounced losses during the audit"
+   },
+   "explanation": "The auditor obtained non-public, price-sensitive information through a contractual relationship and traded on it, which is insider trading. The other three are types of manipulation: false impressions of volume, pegging, and creating apparent active trading."
+  },
+  "ar": {
+   "stem": "أي الحالات التالية تُعدّ تداولًا بناءً على معلومات داخلية وليس تلاعبًا بالسوق؟",
+   "options": {
+    "A": "متداول يشتري ويبيع بين حساباته لتضخيم حجم التداول",
+    "B": "مجموعة تتداول بكثافة لإيجاد تداول نشط ظاهري في سهم",
+    "C": "مساهم يواصل الشراء لإبقاء السعر عند مستوى ثابت",
+    "D": "مراجع حسابات يبيع أسهمًا بعد علمه أثناء المراجعة بخسائر غير معلنة"
+   },
+   "explanation": "حصل المراجع على معلومات غير معلنة مؤثرة في السعر عبر علاقة تعاقدية وتداول بناءً عليها، وهذا تداول بناءً على معلومات داخلية. أما الحالات الثلاث الأخرى فهي من أنواع التلاعب: الإيحاء الكاذب بحجم التداول، وتثبيت السعر، وإيجاد تداول نشط ظاهري."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-06-125",
+  "exam": "CME-1B",
+  "chapter": 6,
+  "topic": "6.2 Insiders and inside information",
+  "difficulty": 3,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 6.2",
+  "answer": "B",
+  "en": {
+   "stem": "Before a company announces a profit warning, the CFO's sibling learns of it from the CFO, sells their shares, and posts online that the company has just won a large contract, which is false. Which prohibitions are involved?",
+   "options": {
+    "A": "None, because the sibling is not a company employee",
+    "B": "Insider trading and making an untrue statement",
+    "C": "Carrying on brokerage without a licence only",
+    "D": "Market manipulation by pegging the price only"
+   },
+   "explanation": "The sibling obtained inside information through a family relationship and traded on it, which is insider trading. Posting a false claim about a contract to influence the price is an untrue statement. Not being an employee does not matter."
+  },
+  "ar": {
+   "stem": "قبل أن تعلن شركة عن تحذير من انخفاض أرباحها، علم شقيق المدير المالي بذلك منه، فباع أسهمه ونشر على الإنترنت أن الشركة فازت للتو بعقد كبير، وهو أمر غير صحيح. ما المحظورات التي ينطوي عليها ذلك؟",
+   "options": {
+    "A": "لا شيء، لأن الشقيق ليس موظفًا في الشركة",
+    "B": "التداول بناءً على معلومات داخلية والإدلاء بتصريح غير صحيح",
+    "C": "ممارسة الوساطة دون ترخيص فقط",
+    "D": "التلاعب بالسوق عن طريق تثبيت السعر فقط"
+   },
+   "explanation": "حصل الشقيق على معلومات داخلية عن طريق علاقة عائلية وتداول بناءً عليها، وهذا تداول بناءً على معلومات داخلية. كما أن نشر ادعاء كاذب عن عقد للتأثير في السعر تصريح غير صحيح، ولا أثر لكونه غير موظف في الشركة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-06-126",
+  "exam": "CME-1B",
+  "chapter": 6,
+  "topic": "6.3 CRSD sanctions",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 6.3.1",
+  "answer": "A",
+  "en": {
+   "stem": "Who brings legal action before the Committee for the Resolution of Securities Disputes when a person breaches the capital market rules?",
+   "options": {
+    "A": "The Capital Market Authority",
+    "B": "The Saudi Exchange",
+    "C": "The Securities Depository Center",
+    "D": "The Ministry of Commerce"
+   },
+   "explanation": "If the Authority believes a person is breaching, has breached or is about to breach the law or regulations, it may bring legal action before the Committee, which then decides on the sanction."
+  },
+  "ar": {
+   "stem": "من يرفع الدعوى أمام لجنة الفصل في منازعات الأوراق المالية عندما يخالف شخص أحكام السوق المالية؟",
+   "options": {
+    "A": "هيئة السوق المالية",
+    "B": "السوق المالية السعودية",
+    "C": "مركز إيداع الأوراق المالية",
+    "D": "وزارة التجارة"
+   },
+   "explanation": "إذا رأت الهيئة أن شخصًا يخالف أو خالف أو على وشك أن يخالف النظام أو اللوائح، جاز لها رفع دعوى أمام اللجنة التي تقرر العقوبة المناسبة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-06-127",
+  "exam": "CME-1B",
+  "chapter": 6,
+  "topic": "6.3 CRSD sanctions",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 6.3.1",
+  "answer": "B",
+  "en": {
+   "stem": "Can the Authority bring legal action against a person before a violation has actually taken place?",
+   "options": {
+    "A": "No, only after a final judgement has been issued",
+    "B": "Yes, if it believes the person is about to commit a violation",
+    "C": "No, only after investors have suffered losses",
+    "D": "Yes, but only against persons it has licensed"
+   },
+   "explanation": "The Authority can act where it believes a person is violating, has violated or is about to violate the law or regulations, so it does not have to wait for a breach to happen."
+  },
+  "ar": {
+   "stem": "هل يجوز للهيئة رفع دعوى ضد شخص قبل وقوع المخالفة فعلًا؟",
+   "options": {
+    "A": "لا، إلا بعد صدور حكم نهائي",
+    "B": "نعم، إذا رأت أن الشخص على وشك ارتكاب مخالفة",
+    "C": "لا، إلا بعد تكبد المستثمرين خسائر",
+    "D": "نعم، ولكن ضد الأشخاص المرخص لهم من قبلها فقط"
+   },
+   "explanation": "يجوز للهيئة التحرك إذا رأت أن شخصًا يخالف أو خالف أو على وشك أن يخالف النظام أو اللوائح، فلا يلزمها انتظار وقوع المخالفة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-06-128",
+  "exam": "CME-1B",
+  "chapter": 6,
+  "topic": "6.3 CRSD sanctions",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 6.3.1",
+  "answer": "C",
+  "en": {
+   "stem": "The Committee finds that a person broke the capital market rules. Which measure is available to it?",
+   "options": {
+    "A": "Extradition to another country",
+    "B": "A fine of SAR 50 million per violation",
+    "C": "A travel ban",
+    "D": "Closure of all the person's bank accounts"
+   },
+   "explanation": "A travel ban is one of the sanctions the Committee may impose. Fines are capped at SAR 25 million per violation, and extradition or closing bank accounts are not on the list."
+  },
+  "ar": {
+   "stem": "تبيّن للجنة أن شخصًا خالف أحكام السوق المالية. أي الإجراءات التالية متاح لها؟",
+   "options": {
+    "A": "التسليم إلى دولة أخرى",
+    "B": "غرامة قدرها 50 مليون ريال عن كل مخالفة",
+    "C": "المنع من السفر",
+    "D": "إغلاق جميع الحسابات المصرفية للشخص"
+   },
+   "explanation": "المنع من السفر من العقوبات التي يجوز للجنة فرضها، أما الغرامة فحدها الأعلى 25 مليون ريال عن كل مخالفة، ولا تتضمن القائمة التسليم أو إغلاق الحسابات المصرفية."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-06-129",
+  "exam": "CME-1B",
+  "chapter": 6,
+  "topic": "6.3 CRSD sanctions",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 6.3.1",
+  "answer": "D",
+  "en": {
+   "stem": "Which sanction allows the Committee to stop all dealing in a particular security?",
+   "options": {
+    "A": "Imposing a travel ban on investors",
+    "B": "Seizing and executing property",
+    "C": "Issuing a warning to the issuer",
+    "D": "Suspending trading in the security"
+   },
+   "explanation": "Suspending trading in the security is one of the Committee's sanctions and is the one that halts dealing in that security."
+  },
+  "ar": {
+   "stem": "ما العقوبة التي تتيح للجنة إيقاف جميع التعاملات في ورقة مالية معينة؟",
+   "options": {
+    "A": "فرض المنع من السفر على المستثمرين",
+    "B": "الحجز على الممتلكات والتنفيذ عليها",
+    "C": "توجيه إنذار إلى المُصدر",
+    "D": "تعليق التداول في الورقة المالية"
+   },
+   "explanation": "تعليق التداول في الورقة المالية إحدى العقوبات التي تملكها اللجنة، وهي التي توقف التعامل في تلك الورقة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-06-130",
+  "exam": "CME-1B",
+  "chapter": 6,
+  "topic": "6.3 CRSD sanctions",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 6.3.1",
+  "answer": "D",
+  "en": {
+   "stem": "The Committee may bar a violator from acting in which roles?",
+   "options": {
+    "A": "Company director, auditor or lawyer",
+    "B": "Member of the Exchange board only",
+    "C": "Bank cashier, insurer or notary",
+    "D": "Broker, portfolio manager or investment adviser"
+   },
+   "explanation": "One sanction is barring the violator from acting as a broker, portfolio manager or investment adviser for as long as is needed for market safety and investor protection."
+  },
+  "ar": {
+   "stem": "من أي الأدوار يجوز للجنة منع المخالف من مزاولتها؟",
+   "options": {
+    "A": "عضو مجلس إدارة شركة أو مراجع حسابات أو محامٍ",
+    "B": "عضو مجلس إدارة السوق المالية فقط",
+    "C": "صرّاف بنك أو مؤمِّن أو كاتب عدل",
+    "D": "وسيط أو مدير محافظ أو مستشار استثمار"
+   },
+   "explanation": "من العقوبات منع المخالف من العمل وسيطًا أو مدير محافظ أو مستشار استثمار للمدة اللازمة لسلامة السوق وحماية المستثمرين."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-06-131",
+  "exam": "CME-1B",
+  "chapter": 6,
+  "topic": "6.3 CRSD sanctions",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 6.3.1",
+  "answer": "B",
+  "en": {
+   "stem": "Which sanction lets the Committee recover value from a violator's assets?",
+   "options": {
+    "A": "Suspending trading in the security",
+    "B": "Seizing and executing property",
+    "C": "A travel ban",
+    "D": "A warning"
+   },
+   "explanation": "Seizing and executing property is a listed sanction that allows value to be taken from the violator's assets. A warning, a travel ban or a trading suspension does not do this."
+  },
+  "ar": {
+   "stem": "ما العقوبة التي تتيح للجنة استيفاء قيمة من أصول المخالف؟",
+   "options": {
+    "A": "تعليق التداول في الورقة المالية",
+    "B": "الحجز على الممتلكات والتنفيذ عليها",
+    "C": "المنع من السفر",
+    "D": "الإنذار"
+   },
+   "explanation": "الحجز على الممتلكات والتنفيذ عليها عقوبة منصوص عليها تتيح استيفاء قيمة من أصول المخالف، بخلاف الإنذار أو المنع من السفر أو تعليق التداول."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-06-132",
+  "exam": "CME-1B",
+  "chapter": 6,
+  "topic": "6.3 CRSD sanctions",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 6.3.1",
+  "answer": "C",
+  "en": {
+   "stem": "As well as barring someone from acting as a broker, from what else can the Committee bar a violator?",
+   "options": {
+    "A": "Opening bank accounts in the Kingdom",
+    "B": "Owning shares in any listed company",
+    "C": "Working with entities subject to the Authority's supervision",
+    "D": "Holding any government post in the Kingdom"
+   },
+   "explanation": "The Committee's sanctions include barring the violator from working with entities subject to the Authority's supervision. The other options are not on the list."
+  },
+  "ar": {
+   "stem": "إلى جانب منع الشخص من العمل وسيطًا، مما يجوز للجنة أيضًا منع المخالف؟",
+   "options": {
+    "A": "فتح حسابات مصرفية في المملكة",
+    "B": "تملك أسهم في أي شركة مدرجة",
+    "C": "العمل لدى الجهات الخاضعة لإشراف الهيئة",
+    "D": "شغل أي وظيفة حكومية في المملكة"
+   },
+   "explanation": "تشمل عقوبات اللجنة منع المخالف من العمل لدى الجهات الخاضعة لإشراف الهيئة، ولا تتضمن القائمة الخيارات الأخرى."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-06-133",
+  "exam": "CME-1B",
+  "chapter": 6,
+  "topic": "6.3 CRSD sanctions",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 6.3.1",
+  "answer": "B",
+  "en": {
+   "stem": "Which sanction requires a person to put right the effects of a violation?",
+   "options": {
+    "A": "A travel ban",
+    "B": "An order to take the necessary corrective steps",
+    "C": "Suspension of trading in the security",
+    "D": "A warning"
+   },
+   "explanation": "The Committee can force a person to take the steps needed to avert the violation or to take the necessary corrective steps."
+  },
+  "ar": {
+   "stem": "ما العقوبة التي تُلزم الشخص بتصحيح آثار المخالفة؟",
+   "options": {
+    "A": "المنع من السفر",
+    "B": "إلزامه باتخاذ الخطوات التصحيحية اللازمة",
+    "C": "تعليق التداول في الورقة المالية",
+    "D": "الإنذار"
+   },
+   "explanation": "يجوز للجنة إلزام الشخص باتخاذ الخطوات اللازمة لتفادي المخالفة أو اتخاذ الخطوات التصحيحية اللازمة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-06-134",
+  "exam": "CME-1B",
+  "chapter": 6,
+  "topic": "6.3 CRSD sanctions",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 6.3.1",
+  "answer": "C",
+  "en": {
+   "stem": "Which order can the Committee make to halt a violation that is still going on?",
+   "options": {
+    "A": "An order closing the Exchange for the day",
+    "B": "An order cancelling the person's national identity card",
+    "C": "An order forcing the person to stop the act concerned",
+    "D": "An order transferring the person's shares to the Authority"
+   },
+   "explanation": "One of the Committee's sanctions is forcing the person to stop the act that is the subject of the legal action."
+  },
+  "ar": {
+   "stem": "ما الأمر الذي يجوز للجنة إصداره لوقف مخالفة لا تزال مستمرة؟",
+   "options": {
+    "A": "إغلاق السوق المالية في ذلك اليوم",
+    "B": "إلغاء بطاقة الهوية الوطنية للشخص",
+    "C": "إلزام الشخص بالتوقف عن الفعل محل الدعوى",
+    "D": "نقل أسهم الشخص إلى الهيئة"
+   },
+   "explanation": "من العقوبات التي تملكها اللجنة إلزام الشخص بالتوقف عن الفعل محل الدعوى."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-06-135",
+  "exam": "CME-1B",
+  "chapter": 6,
+  "topic": "6.3 CRSD sanctions",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 6.3.1",
+  "answer": "B",
+  "en": {
+   "stem": "Apart from a penalty linked to gains, what may the Committee order a violator to pay?",
+   "options": {
+    "A": "A fixed sum to every shareholder in the market",
+    "B": "Damages resulting from the violation",
+    "C": "The Exchange's annual listing fees",
+    "D": "Its competitors' legal costs in all cases"
+   },
+   "explanation": "The Committee can force a person to pay damages resulting from the violation, or a penalty of up to three times any gains made or losses avoided."
+  },
+  "ar": {
+   "stem": "إلى جانب الغرامة المرتبطة بالمكاسب، ما الذي يجوز للجنة إلزام المخالف بدفعه؟",
+   "options": {
+    "A": "مبلغًا ثابتًا لكل مساهم في السوق",
+    "B": "التعويض عن الأضرار الناتجة عن المخالفة",
+    "C": "رسوم الإدراج السنوية للسوق المالية",
+    "D": "التكاليف القانونية لمنافسيه في جميع الحالات"
+   },
+   "explanation": "يجوز للجنة إلزام الشخص بدفع التعويض عن الأضرار الناتجة عن المخالفة، أو غرامة تصل إلى ثلاثة أضعاف المكاسب المحققة أو الخسائر المتجنبة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-06-136",
+  "exam": "CME-1B",
+  "chapter": 6,
+  "topic": "6.3 CRSD sanctions",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 6.3.1",
+  "answer": "B",
+  "en": {
+   "stem": "A person commits three separate violations and the Authority brings the case before the Committee. What is the maximum total fine that can be imposed?",
+   "options": {
+    "A": "SAR 50 million",
+    "B": "SAR 75 million",
+    "C": "SAR 15 million",
+    "D": "SAR 25 million"
+   },
+   "explanation": "When a case goes before the Committee, the fine is up to SAR 25 million per violation. Three violations give a maximum of 3 x 25 = SAR 75 million."
+  },
+  "ar": {
+   "stem": "ارتكب شخص ثلاث مخالفات مستقلة، ورفعت الهيئة الدعوى أمام اللجنة. ما الحد الأعلى لمجموع الغرامة التي يمكن فرضها؟",
+   "options": {
+    "A": "50 مليون ريال",
+    "B": "75 مليون ريال",
+    "C": "15 مليون ريال",
+    "D": "25 مليون ريال"
+   },
+   "explanation": "عند نظر الدعوى أمام اللجنة تصل الغرامة إلى 25 مليون ريال عن كل مخالفة، فيكون الحد الأعلى لثلاث مخالفات 3 × 25 = 75 مليون ريال."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-06-137",
+  "exam": "CME-1B",
+  "chapter": 6,
+  "topic": "6.3 Authority sanctions and licences",
+  "difficulty": 3,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 6.3.1",
+  "answer": "C",
+  "en": {
+   "stem": "The Authority decides to deal directly with two violations instead of bringing legal action before the Committee. What is the maximum total penalty it can impose?",
+   "options": {
+    "A": "SAR 5 million",
+    "B": "SAR 25 million",
+    "C": "SAR 10 million",
+    "D": "SAR 50 million"
+   },
+   "explanation": "Acting directly, the Authority may impose a penalty of up to SAR 5 million per violation, so two violations give a maximum of SAR 10 million. The SAR 25 million limit applies only when the Committee is involved."
+  },
+  "ar": {
+   "stem": "قررت الهيئة التعامل مباشرة مع مخالفتين بدلًا من رفع دعوى أمام اللجنة. ما الحد الأعلى لمجموع الغرامة التي يجوز لها فرضها؟",
+   "options": {
+    "A": "5 ملايين ريال",
+    "B": "25 مليون ريال",
+    "C": "10 ملايين ريال",
+    "D": "50 مليون ريال"
+   },
+   "explanation": "عندما تتصرف الهيئة مباشرة يجوز لها فرض غرامة تصل إلى 5 ملايين ريال عن كل مخالفة، فيكون الحد الأعلى لمخالفتين 10 ملايين ريال، أما حد 25 مليون ريال فيسري عند نظر اللجنة للدعوى."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-06-138",
+  "exam": "CME-1B",
+  "chapter": 6,
+  "topic": "6.3 Authority sanctions and licences",
+  "difficulty": 3,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 6.3.1",
+  "answer": "C",
+  "en": {
+   "stem": "When the Authority acts directly instead of bringing legal action before the Committee, which of these can it NOT do?",
+   "options": {
+    "A": "Require the person to take corrective steps",
+    "B": "Warn the person concerned",
+    "C": "Impose a travel ban on the person",
+    "D": "Impose a penalty of up to SAR 5 million per violation"
+   },
+   "explanation": "Without going to the Committee, the Authority may warn the person, require corrective steps and/or impose a penalty of up to SAR 5 million per violation. A travel ban is a sanction issued by the Committee."
+  },
+  "ar": {
+   "stem": "عندما تتصرف الهيئة مباشرة بدلًا من رفع دعوى أمام اللجنة، أي مما يلي لا يجوز لها القيام به؟",
+   "options": {
+    "A": "إلزام الشخص باتخاذ خطوات تصحيحية",
+    "B": "إنذار الشخص المعني",
+    "C": "فرض المنع من السفر على الشخص",
+    "D": "فرض غرامة تصل إلى 5 ملايين ريال عن كل مخالفة"
+   },
+   "explanation": "دون اللجوء إلى اللجنة، يجوز للهيئة إنذار الشخص أو إلزامه باتخاذ الخطوات التصحيحية أو فرض غرامة تصل إلى 5 ملايين ريال عن كل مخالفة أو الجمع بينها، أما المنع من السفر فعقوبة تصدرها اللجنة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-06-139",
+  "exam": "CME-1B",
+  "chapter": 6,
+  "topic": "6.3 Authority sanctions and licences",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 6.3.1",
+  "answer": "A",
+  "en": {
+   "stem": "Who is responsible for regulating the procedures for compensating those harmed by violations?",
+   "options": {
+    "A": "The Capital Market Authority",
+    "B": "The Securities Depository Center",
+    "C": "The Saudi Exchange",
+    "D": "Each Capital Market Institution"
+   },
+   "explanation": "The Authority regulates compensation procedures and may set up compensation funds financed by illegal gains collected in its accounts."
+  },
+  "ar": {
+   "stem": "من الجهة المسؤولة عن تنظيم إجراءات تعويض المتضررين من المخالفات؟",
+   "options": {
+    "A": "هيئة السوق المالية",
+    "B": "مركز إيداع الأوراق المالية",
+    "C": "السوق المالية السعودية",
+    "D": "كل مؤسسة سوق مالية"
+   },
+   "explanation": "تتولى الهيئة تنظيم إجراءات التعويض، ويجوز لها إنشاء صناديق تعويض تُموّل من المكاسب غير المشروعة المحصلة في حساباتها."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-06-140",
+  "exam": "CME-1B",
+  "chapter": 6,
+  "topic": "6.3 Authority sanctions and licences",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 6.3.1",
+  "answer": "D",
+  "en": {
+   "stem": "Besides the person who committed the violation, whom else may the Authority reprimand?",
+   "options": {
+    "A": "Any investor who traded on the same day",
+    "B": "The family members of the person who committed it",
+    "C": "Every shareholder of the person who committed it",
+    "D": "Any other authorised person involved in the violation"
+   },
+   "explanation": "The Authority may reprimand any other person granted authorisation who was involved in the violation, and the reprimand may come with restrictions, suspension or revocation of the licence."
+  },
+  "ar": {
+   "stem": "إلى جانب مرتكب المخالفة، من غيره يجوز للهيئة توجيه اللوم إليه؟",
+   "options": {
+    "A": "أي مستثمر تداول في اليوم نفسه",
+    "B": "أفراد أسرة مرتكب المخالفة",
+    "C": "جميع مساهمي مرتكب المخالفة",
+    "D": "أي شخص مرخص له آخر شارك في المخالفة"
+   },
+   "explanation": "يجوز للهيئة توجيه اللوم إلى أي شخص آخر حاصل على ترخيص شارك في المخالفة، وقد يقترن اللوم بقيود أو إيقاف أو إلغاء للترخيص."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-06-141",
+  "exam": "CME-1B",
+  "chapter": 6,
+  "topic": "6.3 Authority sanctions and licences",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 6.3.1",
+  "answer": "A",
+  "en": {
+   "stem": "Which of these may NOT accompany a reprimand to an authorised person involved in a violation?",
+   "options": {
+    "A": "Suspension of its activities for up to 24 months",
+    "B": "Restrictions on its licensed activities",
+    "C": "Restrictions on its functions or operations",
+    "D": "Revocation of its licence"
+   },
+   "explanation": "A reprimand may be accompanied by restrictions on licensed activities, restrictions on functions or operations, suspension for a maximum of 12 months, or revocation of the licence. A 24-month suspension exceeds the limit."
+  },
+  "ar": {
+   "stem": "أي مما يلي لا يجوز أن يقترن باللوم الموجه إلى شخص مرخص له شارك في مخالفة؟",
+   "options": {
+    "A": "إيقاف أنشطته مدة تصل إلى 24 شهرًا",
+    "B": "تقييد أنشطته المرخص بها",
+    "C": "تقييد مهامه أو عملياته",
+    "D": "إلغاء ترخيصه"
+   },
+   "explanation": "قد يقترن اللوم بتقييد الأنشطة المرخص بها، أو تقييد المهام أو العمليات، أو الإيقاف مدة أقصاها 12 شهرًا، أو إلغاء الترخيص، والإيقاف 24 شهرًا يتجاوز الحد الأقصى."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-06-142",
+  "exam": "CME-1B",
+  "chapter": 6,
+  "topic": "6.3 Authority sanctions and licences",
+  "difficulty": 3,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 6.3.1",
+  "answer": "C",
+  "en": {
+   "stem": "At the hearing held before a licence is restricted or revoked, what will be assessed?",
+   "options": {
+    "A": "Whether the person's profits have fallen over the last financial year",
+    "B": "Whether all the person's staff have passed the qualification exams",
+    "C": "Whether the person deliberately gave materially false statements or deliberately broke laws or judgements",
+    "D": "Whether the person has more than 100 active clients"
+   },
+   "explanation": "Before restricting or revoking a licence, the Authority gives notice and a hearing to assess whether the person deliberately gave a materially false or misleading statement, or deliberately broke laws or court judgements in the Kingdom or abroad."
+  },
+  "ar": {
+   "stem": "ما الذي يُنظر فيه خلال جلسة الاستماع التي تسبق تقييد الترخيص أو إلغاءه؟",
+   "options": {
+    "A": "ما إذا كانت أرباح الشخص قد انخفضت خلال السنة المالية الأخيرة",
+    "B": "ما إذا كان جميع موظفي الشخص قد اجتازوا اختبارات التأهيل",
+    "C": "ما إذا كان الشخص قد أدلى عمدًا بتصريحات كاذبة أو مضللة جوهريًا أو خالف عمدًا أنظمة أو أحكامًا قضائية",
+    "D": "ما إذا كان لدى الشخص أكثر من 100 عميل نشط"
+   },
+   "explanation": "قبل تقييد الترخيص أو إلغائه تمنح الهيئة الشخص إشعارًا وفرصة للاستماع إليه، لتقدير ما إذا كان قد أدلى عمدًا بتصريح كاذب أو مضلل جوهريًا، أو خالف عمدًا أنظمة أو أحكامًا قضائية داخل المملكة أو خارجها."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-06-143",
+  "exam": "CME-1B",
+  "chapter": 6,
+  "topic": "6.3 Authority sanctions and licences",
+  "difficulty": 3,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 6.3.1",
+  "answer": "B",
+  "en": {
+   "stem": "A licensed person deliberately ignored a court judgement issued outside the Kingdom. Can this be taken into account at the hearing on restricting their licence?",
+   "options": {
+    "A": "No, only judgements issued inside the Kingdom can be considered",
+    "B": "Yes, deliberate breaches of laws or judgements in the Kingdom or abroad count",
+    "C": "No, only breaches of the Authority's own rules can be considered",
+    "D": "Only if the judgement was issued by a court in a Gulf state"
+   },
+   "explanation": "The hearing considers whether the person deliberately broke any laws or court judgements, either in the Kingdom or abroad, so a foreign judgement is relevant."
+  },
+  "ar": {
+   "stem": "تجاهل شخص مرخص له عمدًا حكمًا قضائيًا صادرًا خارج المملكة. هل يجوز أخذ ذلك في الاعتبار في جلسة الاستماع الخاصة بتقييد ترخيصه؟",
+   "options": {
+    "A": "لا، فلا يُنظر إلا في الأحكام الصادرة داخل المملكة",
+    "B": "نعم، فالمخالفة العمدية للأنظمة أو الأحكام داخل المملكة أو خارجها معتبرة",
+    "C": "لا، فلا يُنظر إلا في مخالفات قواعد الهيئة نفسها",
+    "D": "فقط إذا صدر الحكم عن محكمة في إحدى دول الخليج"
+   },
+   "explanation": "تنظر جلسة الاستماع فيما إذا كان الشخص قد خالف عمدًا أي أنظمة أو أحكام قضائية داخل المملكة أو خارجها، ولذلك يُعتد بالحكم الأجنبي."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-06-144",
+  "exam": "CME-1B",
+  "chapter": 6,
+  "topic": "6.3 Misstatement damages",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 6.3.2",
+  "answer": "C",
+  "en": {
+   "stem": "Relying on a misleading statement, a client paid SAR 40 a share, below the SAR 50 public offer price. The Exchange price just before the claim is SAR 30. How much can be claimed per share?",
+   "options": {
+    "A": "SAR 20",
+    "B": "SAR 40",
+    "C": "SAR 10",
+    "D": "SAR 30"
+   },
+   "explanation": "Damages are the difference between the price paid (capped at the public offer price) and the Exchange price before the claim. The price paid of SAR 40 is below the SAR 50 cap, so damages are 40 - 30 = SAR 10."
+  },
+  "ar": {
+   "stem": "دفع عميل 40 ريالًا للسهم اعتمادًا على تصريح مضلل، وهو أقل من سعر الطرح العام البالغ 50 ريالًا، وكان سعر السوق قبيل المطالبة 30 ريالًا. ما المبلغ الذي يمكن المطالبة به عن كل سهم؟",
+   "options": {
+    "A": "20 ريالًا",
+    "B": "40 ريالًا",
+    "C": "10 ريالات",
+    "D": "30 ريالًا"
+   },
+   "explanation": "التعويض هو الفرق بين السعر المدفوع (بحد أقصى سعر الطرح العام) وسعر السوق قبل المطالبة. والسعر المدفوع 40 ريالًا أقل من حد 50 ريالًا، فيكون التعويض 40 - 30 = 10 ريالات."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-06-145",
+  "exam": "CME-1B",
+  "chapter": 6,
+  "topic": "6.3 Unlicensed brokerage",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 6.3.3",
+  "answer": "C",
+  "en": {
+   "stem": "How does the Capital Market Law treat carrying on brokerage activities without a licence?",
+   "options": {
+    "A": "As allowed if the client agrees in writing",
+    "B": "As a matter for the Exchange's own rules only",
+    "C": "As a violation of the law",
+    "D": "As allowed for small transactions"
+   },
+   "explanation": "Undertaking brokerage activities without a licence is a violation of the law, and contracts arranged in this way are void."
+  },
+  "ar": {
+   "stem": "كيف يتعامل نظام السوق المالية مع ممارسة أعمال الوساطة دون ترخيص؟",
+   "options": {
+    "A": "عملًا مسموحًا إذا وافق العميل كتابيًا",
+    "B": "مسألة تخضع لقواعد السوق المالية وحدها",
+    "C": "مخالفةً للنظام",
+    "D": "عملًا مسموحًا في الصفقات الصغيرة"
+   },
+   "explanation": "ممارسة أعمال الوساطة دون ترخيص مخالفة للنظام، والعقود التي تُبرم بهذه الطريقة باطلة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-06-146",
+  "exam": "CME-1B",
+  "chapter": 6,
+  "topic": "6.3 Unlicensed brokerage",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 6.3.3",
+  "answer": "A",
+  "en": {
+   "stem": "A client sold shares through an unlicensed broker and now regrets the sale. What can the client do?",
+   "options": {
+    "A": "Cancel the contract and get the securities back",
+    "B": "Nothing, because the sale has been completed",
+    "C": "Ask the Exchange to fine the buyer of the shares",
+    "D": "Only reclaim the commission paid to the broker"
+   },
+   "explanation": "A securities contract arranged by an unlicensed broker is void, and the other party may cancel it and get back either their money or their securities. A seller would recover the securities."
+  },
+  "ar": {
+   "stem": "باع عميل أسهمًا عن طريق وسيط غير مرخص، ثم ندم على البيع. ما الذي يمكن للعميل فعله؟",
+   "options": {
+    "A": "فسخ العقد واسترداد الأوراق المالية",
+    "B": "لا شيء، لأن البيع قد تم",
+    "C": "مطالبة السوق المالية بتغريم مشتري الأسهم",
+    "D": "استرداد العمولة المدفوعة للوسيط فقط"
+   },
+   "explanation": "عقد الأوراق المالية الذي يبرمه وسيط غير مرخص باطل، ويحق للطرف الآخر فسخه واسترداد أمواله أو أوراقه المالية، والبائع يسترد الأوراق المالية."
+  },
+  "status": "draft",
+  "origin": "new"
+ }
+]

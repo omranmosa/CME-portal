@@ -1,0 +1,1346 @@
+[
+ {
+  "id": "1B-03-001",
+  "exam": "CME-1B",
+  "chapter": 3,
+  "topic": "3.1 Application",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "Capital Market Institutions Regulations Part 3 Ch.1 Art.6",
+  "answer": "D",
+  "en": {
+   "stem": "Where must a company applying for a licence to carry on securities business be established?",
+   "options": {
+    "A": "Anywhere in the GCC",
+    "B": "Anywhere, if it has a Saudi branch",
+    "C": "In the Kingdom, but its head office may be abroad",
+    "D": "In the Kingdom, with its management and head office in the Kingdom"
+   },
+   "explanation": "Every company applying for a licence for any securities activity must be established in the Kingdom, with its management and head office in the Kingdom. This keeps the firm within the Authority's direct supervision."
+  },
+  "ar": {
+   "stem": "أين يجب أن تكون الشركة المتقدمة بطلب ترخيص لممارسة أعمال الأوراق المالية مؤسَّسة؟",
+   "options": {
+    "A": "في أي دولة خليجية",
+    "B": "في أي مكان إذا كان لها فرع في المملكة",
+    "C": "في المملكة، ويجوز أن يكون مركزها الرئيس في الخارج",
+    "D": "في المملكة، مع وجود إدارتها ومركزها الرئيس في المملكة"
+   },
+   "explanation": "يجب أن تكون كل شركة تتقدم بطلب ترخيص لأي نشاط أوراق مالية مؤسَّسة في المملكة، مع وجود إدارتها ومركزها الرئيس فيها، وذلك لإبقائها تحت الرقابة المباشرة للهيئة."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-03-002",
+  "exam": "CME-1B",
+  "chapter": 3,
+  "topic": "3.1 Application",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "Capital Market Institutions Regulations Part 3 Ch.1",
+  "answer": "B",
+  "en": {
+   "stem": "When must a person who intends to carry on securities business in the Kingdom apply for authorisation?",
+   "options": {
+    "A": "Only once it has 100 clients",
+    "B": "Before starting the activities",
+    "C": "Within 90 days of starting",
+    "D": "After its first full year of trading"
+   },
+   "explanation": "Anyone who intends to carry on securities business in the Kingdom must apply for and obtain authorisation before they start. Carrying on the activities first and applying later is not allowed."
+  },
+  "ar": {
+   "stem": "متى يجب على من يعتزم ممارسة أعمال الأوراق المالية في المملكة التقدم بطلب الترخيص؟",
+   "options": {
+    "A": "فقط عند بلوغ عدد عملائه 100 عميل",
+    "B": "قبل البدء في ممارسة الأنشطة",
+    "C": "خلال 90 يومًا من البدء",
+    "D": "بعد أول سنة كاملة من النشاط"
+   },
+   "explanation": "يجب على كل من يعتزم ممارسة أعمال الأوراق المالية في المملكة التقدم بطلب الترخيص والحصول عليه قبل البدء، ولا يجوز ممارسة الأنشطة أولًا ثم التقدم لاحقًا."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-03-003",
+  "exam": "CME-1B",
+  "chapter": 3,
+  "topic": "3.1 Legal form",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "Capital Market Institutions Regulations Part 3 Ch.1 Art.6",
+  "answer": "A",
+  "en": {
+   "stem": "A company wants a licence for arranging and advising only. What legal form must it take?",
+   "options": {
+    "A": "There is no restriction on its legal form",
+    "B": "It must be a joint stock company",
+    "C": "It must be a subsidiary of a foreign financial institution",
+    "D": "It must be a subsidiary of a local bank"
+   },
+   "explanation": "For arranging and advising there is no restriction on the legal form of incorporation. The restrictions on legal form only apply to firms that want to carry on dealing, custody or managing."
+  },
+  "ar": {
+   "stem": "ترغب شركة في الحصول على ترخيص لنشاطي الترتيب والمشورة فقط. ما الشكل النظامي الذي يجب أن تتخذه؟",
+   "options": {
+    "A": "لا يوجد قيد على شكلها النظامي",
+    "B": "يجب أن تكون شركة مساهمة",
+    "C": "يجب أن تكون تابعة لمؤسسة مالية أجنبية",
+    "D": "يجب أن تكون تابعة لبنك محلي"
+   },
+   "explanation": "لا يوجد قيد على الشكل النظامي للشركة لممارسة نشاطي الترتيب والمشورة، وتقتصر قيود الشكل النظامي على الشركات الراغبة في ممارسة التعامل أو الحفظ أو الإدارة."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-03-004",
+  "exam": "CME-1B",
+  "chapter": 3,
+  "topic": "3.1 Legal form",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "Capital Market Institutions Regulations Part 3 Ch.1 Art.6",
+  "answer": "A",
+  "en": {
+   "stem": "Which of the following can be licensed for dealing?",
+   "options": {
+    "A": "A joint stock company",
+    "B": "A general partnership",
+    "C": "A sole proprietorship",
+    "D": "A limited liability company owned by two individuals"
+   },
+   "explanation": "Firms carrying on dealing, custody or managing must be a subsidiary of a local bank, a joint stock company, a subsidiary of a Saudi joint stock company engaged in financial services, or a subsidiary of a foreign financial institution licensed under the Banking Control Law."
+  },
+  "ar": {
+   "stem": "أيٌّ مما يلي يمكن ترخيصه لممارسة نشاط التعامل؟",
+   "options": {
+    "A": "شركة مساهمة",
+    "B": "شركة تضامن",
+    "C": "مؤسسة فردية",
+    "D": "شركة ذات مسؤولية محدودة يملكها فردان"
+   },
+   "explanation": "يجب أن تكون الشركات التي تمارس التعامل أو الحفظ أو الإدارة إما تابعة لبنك محلي، أو شركة مساهمة، أو تابعة لشركة مساهمة سعودية تعمل في الخدمات المالية، أو تابعة لمؤسسة مالية أجنبية مرخّصة بموجب نظام مراقبة البنوك."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-03-005",
+  "exam": "CME-1B",
+  "chapter": 3,
+  "topic": "3.1 Legal form",
+  "difficulty": 3,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "Capital Market Institutions Regulations Part 3 Ch.1 Art.6",
+  "answer": "B",
+  "en": {
+   "stem": "A Saudi joint stock company that runs a chain of hotels wants to set up a subsidiary to carry on custody. Can the subsidiary be licensed on that basis?",
+   "options": {
+    "A": "Yes, any subsidiary of a Saudi joint stock company qualifies",
+    "B": "No, the parent must be a Saudi joint stock company engaged in financial services business",
+    "C": "Yes, if the parent is listed",
+    "D": "No, custody can only be done by banks"
+   },
+   "explanation": "A subsidiary qualifies only if its parent is a Saudi joint stock company engaged in financial services business. A hotel group does not meet this, although the subsidiary could still qualify by being a joint stock company itself."
+  },
+  "ar": {
+   "stem": "شركة مساهمة سعودية تدير سلسلة فنادق ترغب في تأسيس شركة تابعة لممارسة نشاط الحفظ. هل يمكن ترخيص الشركة التابعة على هذا الأساس؟",
+   "options": {
+    "A": "نعم، أي شركة تابعة لشركة مساهمة سعودية مؤهلة",
+    "B": "لا، يجب أن تكون الشركة الأم شركة مساهمة سعودية تعمل في الخدمات المالية",
+    "C": "نعم، إذا كانت الشركة الأم مدرجة",
+    "D": "لا، الحفظ مقصور على البنوك"
+   },
+   "explanation": "تكون الشركة التابعة مؤهلة فقط إذا كانت شركتها الأم شركة مساهمة سعودية تعمل في الخدمات المالية، ومجموعة الفنادق لا تستوفي ذلك، وإن كان بإمكان الشركة التابعة أن تتأهل بكونها شركة مساهمة بذاتها."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-03-006",
+  "exam": "CME-1B",
+  "chapter": 3,
+  "topic": "3.1 Legal form",
+  "difficulty": 3,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "Capital Market Institutions Regulations Part 3 Ch.1 Art.6",
+  "answer": "A",
+  "en": {
+   "stem": "A subsidiary of a foreign financial institution wants a managing licence. What condition must the foreign parent meet?",
+   "options": {
+    "A": "It must be licensed under the Banking Control Law",
+    "B": "It must be listed on a GCC exchange",
+    "C": "It must have operated for at least ten years",
+    "D": "It must have assets of more than SAR 1 billion"
+   },
+   "explanation": "For dealing, custody and managing, one permitted form is a subsidiary of a foreign financial institution that is licensed under the Banking Control Law. Listing, size and age are not conditions."
+  },
+  "ar": {
+   "stem": "ترغب شركة تابعة لمؤسسة مالية أجنبية في الحصول على ترخيص إدارة. ما الشرط الذي يجب أن تستوفيه الشركة الأم الأجنبية؟",
+   "options": {
+    "A": "أن تكون مرخّصة بموجب نظام مراقبة البنوك",
+    "B": "أن تكون مدرجة في سوق خليجية",
+    "C": "أن تكون قد عملت عشر سنوات على الأقل",
+    "D": "أن تتجاوز أصولها مليار ريال"
+   },
+   "explanation": "من الأشكال المسموح بها لممارسة التعامل والحفظ والإدارة أن تكون الشركة تابعة لمؤسسة مالية أجنبية مرخّصة بموجب نظام مراقبة البنوك، ولا يُشترط الإدراج أو الحجم أو مدة النشاط."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-03-007",
+  "exam": "CME-1B",
+  "chapter": 3,
+  "topic": "3.1 Close links",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "Capital Market Institutions Regulations Part 3 Ch.1",
+  "answer": "A",
+  "en": {
+   "stem": "An applicant has close links with another person. What must the Authority be satisfied about?",
+   "options": {
+    "A": "That person's integrity, systemic status, business record and financial soundness, and that the link will not hinder effective supervision",
+    "B": "Only that person's tax position",
+    "C": "Only that the other person is Saudi",
+    "D": "That the other person has no shareholding in any listed company"
+   },
+   "explanation": "Where an applicant has close links with other persons, the Authority must be satisfied about their integrity, systemic status, business record and financial soundness. It must also be sure the link will not get in the way of effective supervision of the applicant."
+  },
+  "ar": {
+   "stem": "لدى متقدم بطلب ترخيص روابط وثيقة مع شخص آخر. بماذا يجب أن تقتنع الهيئة؟",
+   "options": {
+    "A": "بنزاهة ذلك الشخص ووضعه النظامي وسجله التجاري وسلامته المالية، وأن العلاقة لن تعيق الرقابة الفعالة",
+    "B": "بوضعه الضريبي فقط",
+    "C": "أن الشخص الآخر سعودي فقط",
+    "D": "بألا يملك الشخص الآخر أسهمًا في أي شركة مدرجة"
+   },
+   "explanation": "إذا كانت للمتقدم روابط وثيقة مع أشخاص آخرين، يجب أن تقتنع الهيئة بنزاهتهم ووضعهم النظامي وسجلهم التجاري وسلامتهم المالية، وأن تتأكد من أن هذه الروابط لن تعيق الرقابة الفعالة على المتقدم."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-03-008",
+  "exam": "CME-1B",
+  "chapter": 3,
+  "topic": "3.1 Application",
+  "difficulty": 3,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "Capital Market Institutions Regulations Part 3 Ch.1",
+  "answer": "D",
+  "en": {
+   "stem": "From what point does an applicant become subject to the Capital Market Institutions Regulations?",
+   "options": {
+    "A": "When the licence is granted",
+    "B": "When it registers its first employee",
+    "C": "When it starts business",
+    "D": "As soon as the application is submitted"
+   },
+   "explanation": "Applicants become subject to the Capital Market Institutions Regulations as soon as the application is submitted. They do not have to wait until the licence is granted."
+  },
+  "ar": {
+   "stem": "متى يصبح المتقدم بطلب الترخيص خاضعًا للائحة مؤسسات السوق المالية؟",
+   "options": {
+    "A": "عند منح الترخيص",
+    "B": "عند تسجيل أول موظف لديه",
+    "C": "عند بدء النشاط",
+    "D": "بمجرد تقديم الطلب"
+   },
+   "explanation": "يخضع المتقدمون للائحة مؤسسات السوق المالية بمجرد تقديم الطلب، ولا يتوقف ذلك على منح الترخيص."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-03-009",
+  "exam": "CME-1B",
+  "chapter": 3,
+  "topic": "3.1 Application",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "Capital Market Institutions Regulations Annex 3.1",
+  "answer": "C",
+  "en": {
+   "stem": "Which of the following must a licence application contain detailed information about?",
+   "options": {
+    "A": "Only the expected number of clients",
+    "B": "The personal tax returns of all employees",
+    "C": "Controllers, third parties with close links, proposed operations and services, financial statements, and registered persons",
+    "D": "Only the proposed office location"
+   },
+   "explanation": "The application must give detailed information on controllers, third parties with close links, proposed operations and services, financial statements, and registered persons. This lets the Authority judge who will run and control the firm and how."
+  },
+  "ar": {
+   "stem": "أيٌّ مما يلي يجب أن يتضمن طلب الترخيص معلومات تفصيلية عنه؟",
+   "options": {
+    "A": "العدد المتوقع للعملاء فقط",
+    "B": "الإقرارات الضريبية الشخصية لجميع الموظفين",
+    "C": "الأشخاص المسيطرين، والأطراف ذات الروابط الوثيقة، والعمليات والخدمات المقترحة، والقوائم المالية، والأشخاص المسجلين",
+    "D": "موقع المكتب المقترح فقط"
+   },
+   "explanation": "يجب أن يتضمن الطلب معلومات تفصيلية عن الأشخاص المسيطرين، والأطراف ذات الروابط الوثيقة، والعمليات والخدمات المقترحة، والقوائم المالية، والأشخاص المسجلين، ليتسنى للهيئة تقييم من سيدير الشركة ويسيطر عليها وكيفية ذلك."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-03-010",
+  "exam": "CME-1B",
+  "chapter": 3,
+  "topic": "3.1 Minimum capital",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "Capital Market Institutions Regulations Part 3 Ch.1 Art.6",
+  "answer": "D",
+  "en": {
+   "stem": "What is the minimum paid-up capital for a firm authorised for dealing?",
+   "options": {
+    "A": "SAR 5 million",
+    "B": "SAR 100 million",
+    "C": "SAR 20 million",
+    "D": "SAR 50 million"
+   },
+   "explanation": "Dealing requires paid-up capital of at least SAR 50 million. Custody has the same SAR 50 million minimum."
+  },
+  "ar": {
+   "stem": "ما الحد الأدنى لرأس المال المدفوع لشركة مرخّصة في نشاط التعامل؟",
+   "options": {
+    "A": "5 ملايين ريال",
+    "B": "100 مليون ريال",
+    "C": "20 مليون ريال",
+    "D": "50 مليون ريال"
+   },
+   "explanation": "يتطلب نشاط التعامل رأس مال مدفوعًا لا يقل عن 50 مليون ريال، ونشاط الحفظ له الحد الأدنى نفسه."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-03-011",
+  "exam": "CME-1B",
+  "chapter": 3,
+  "topic": "3.1 Minimum capital",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "Capital Market Institutions Regulations Part 3 Ch.1 Art.6",
+  "answer": "D",
+  "en": {
+   "stem": "What is the minimum paid-up capital for a firm authorised for custody?",
+   "options": {
+    "A": "Enough to cover one year's expenses",
+    "B": "SAR 20 million",
+    "C": "SAR 2 million",
+    "D": "SAR 50 million"
+   },
+   "explanation": "Custody requires paid-up capital of at least SAR 50 million, the same as dealing. These two activities carry the highest requirement because the firm holds or handles client assets."
+  },
+  "ar": {
+   "stem": "ما الحد الأدنى لرأس المال المدفوع لشركة مرخّصة في نشاط الحفظ؟",
+   "options": {
+    "A": "ما يغطي مصروفات سنة واحدة",
+    "B": "20 مليون ريال",
+    "C": "2 مليون ريال",
+    "D": "50 مليون ريال"
+   },
+   "explanation": "يتطلب نشاط الحفظ رأس مال مدفوعًا لا يقل عن 50 مليون ريال مثل نشاط التعامل، وهذان النشاطان لهما أعلى متطلب لأن الشركة تحتفظ بأصول العملاء أو تتعامل بها."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-03-012",
+  "exam": "CME-1B",
+  "chapter": 3,
+  "topic": "3.1 Minimum capital",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "Capital Market Institutions Regulations Part 3 Ch.1 Art.6",
+  "answer": "A",
+  "en": {
+   "stem": "A firm wants to manage investments and operate investment funds. What is its minimum paid-up capital?",
+   "options": {
+    "A": "SAR 20 million",
+    "B": "Enough to cover one year's expected expenses",
+    "C": "SAR 50 million",
+    "D": "SAR 10 million"
+   },
+   "explanation": "Managing investments and operating funds requires SAR 20 million. Managing investments without operating funds only requires capital that covers one year's expected expenses."
+  },
+  "ar": {
+   "stem": "ترغب شركة في إدارة الاستثمارات وتشغيل صناديق الاستثمار. ما الحد الأدنى لرأس مالها المدفوع؟",
+   "options": {
+    "A": "20 مليون ريال",
+    "B": "ما يغطي المصروفات المتوقعة لسنة",
+    "C": "50 مليون ريال",
+    "D": "10 ملايين ريال"
+   },
+   "explanation": "يتطلب نشاط إدارة الاستثمارات وتشغيل الصناديق 20 مليون ريال، أما إدارة الاستثمارات دون تشغيل الصناديق فيكفي فيها رأس مال يغطي المصروفات المتوقعة لسنة."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-03-013",
+  "exam": "CME-1B",
+  "chapter": 3,
+  "topic": "3.1 Minimum capital",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "Capital Market Institutions Regulations Part 3 Ch.1 Art.6",
+  "answer": "B",
+  "en": {
+   "stem": "A firm wants to manage investments only, without operating any funds. What is its minimum capital requirement?",
+   "options": {
+    "A": "SAR 20 million",
+    "B": "Capital that covers one year's expected expenses",
+    "C": "SAR 50 million",
+    "D": "No capital requirement"
+   },
+   "explanation": "Managing investments without operating funds requires capital that covers the expected expenses for one year. The SAR 20 million minimum applies when the firm also operates funds."
+  },
+  "ar": {
+   "stem": "ترغب شركة في إدارة الاستثمارات فقط دون تشغيل أي صناديق. ما متطلب الحد الأدنى لرأس مالها؟",
+   "options": {
+    "A": "20 مليون ريال",
+    "B": "رأس مال يغطي المصروفات المتوقعة لسنة",
+    "C": "50 مليون ريال",
+    "D": "لا يوجد متطلب لرأس المال"
+   },
+   "explanation": "تتطلب إدارة الاستثمارات دون تشغيل الصناديق رأس مال يغطي المصروفات المتوقعة لسنة واحدة، ويُطبَّق حد 20 مليون ريال عندما تشغّل الشركة صناديق أيضًا."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-03-014",
+  "exam": "CME-1B",
+  "chapter": 3,
+  "topic": "3.1 Minimum capital",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "Capital Market Institutions Regulations Part 3 Ch.1 Art.6",
+  "answer": "B",
+  "en": {
+   "stem": "What is the minimum capital requirement for a firm that only carries on arranging and advising?",
+   "options": {
+    "A": "SAR 50 million",
+    "B": "Capital that covers its expenses for the year",
+    "C": "SAR 5 million",
+    "D": "SAR 20 million"
+   },
+   "explanation": "Arranging and advising only require capital that covers the firm's expenses for the year. They carry the lowest requirement because the firm does not hold client assets or trade."
+  },
+  "ar": {
+   "stem": "ما متطلب الحد الأدنى لرأس المال لشركة تمارس الترتيب والمشورة فقط؟",
+   "options": {
+    "A": "50 مليون ريال",
+    "B": "رأس مال يغطي مصروفاتها للسنة",
+    "C": "5 ملايين ريال",
+    "D": "20 مليون ريال"
+   },
+   "explanation": "لا يتطلب الترتيب والمشورة إلا رأس مال يغطي مصروفات الشركة للسنة، وهو أدنى متطلب لأن الشركة لا تحتفظ بأصول العملاء ولا تتداول."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-03-015",
+  "exam": "CME-1B",
+  "chapter": 3,
+  "topic": "3.1 Minimum capital",
+  "difficulty": 3,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "Capital Market Institutions Regulations Part 3 Ch.1 Art.6",
+  "answer": "C",
+  "en": {
+   "stem": "A firm applies for both a dealing licence and a licence to manage investments and operate funds. What is the highest single minimum capital requirement that applies to it?",
+   "options": {
+    "A": "Capital covering one year's expenses",
+    "B": "SAR 20 million",
+    "C": "SAR 50 million",
+    "D": "SAR 70 million"
+   },
+   "explanation": "Dealing requires SAR 50 million and managing investments with fund operation requires SAR 20 million, so the highest single requirement is SAR 50 million, for dealing. The exam tests the figure for each activity."
+  },
+  "ar": {
+   "stem": "تقدّمت شركة بطلب ترخيص في التعامل وفي إدارة الاستثمارات وتشغيل الصناديق. ما أعلى حد أدنى منفرد لرأس المال ينطبق عليها؟",
+   "options": {
+    "A": "رأس مال يغطي مصروفات سنة",
+    "B": "20 مليون ريال",
+    "C": "50 مليون ريال",
+    "D": "70 مليون ريال"
+   },
+   "explanation": "يتطلب التعامل 50 مليون ريال، وإدارة الاستثمارات مع تشغيل الصناديق 20 مليون ريال، فيكون أعلى متطلب منفرد هو 50 مليون ريال لنشاط التعامل. والاختبار يقيس معرفة الرقم الخاص بكل نشاط."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-03-016",
+  "exam": "CME-1B",
+  "chapter": 3,
+  "topic": "3.1 Minimum capital",
+  "difficulty": 3,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "Capital Market Institutions Regulations Part 3 Ch.1 Art.6",
+  "answer": "D",
+  "en": {
+   "stem": "Rank these activities from the highest to the lowest minimum capital requirement: (i) managing investments and operating funds, (ii) custody, (iii) advising.",
+   "options": {
+    "A": "(iii), (i), (ii)",
+    "B": "(ii), (iii), (i)",
+    "C": "(i), (ii), (iii)",
+    "D": "(ii), (i), (iii)"
+   },
+   "explanation": "Custody needs SAR 50 million, managing investments and operating funds needs SAR 20 million, and advising only needs capital covering the year's expenses. So the order is custody, then managing with funds, then advising."
+  },
+  "ar": {
+   "stem": "رتّب الأنشطة التالية من الأعلى إلى الأدنى في متطلب الحد الأدنى لرأس المال: (1) إدارة الاستثمارات وتشغيل الصناديق، (2) الحفظ، (3) المشورة.",
+   "options": {
+    "A": "(3)، (1)، (2)",
+    "B": "(2)، (3)، (1)",
+    "C": "(1)، (2)، (3)",
+    "D": "(2)، (1)، (3)"
+   },
+   "explanation": "يتطلب الحفظ 50 مليون ريال، وإدارة الاستثمارات وتشغيل الصناديق 20 مليون ريال، والمشورة رأس مال يغطي مصروفات السنة فقط، فيكون الترتيب: الحفظ ثم الإدارة مع تشغيل الصناديق ثم المشورة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-03-017",
+  "exam": "CME-1B",
+  "chapter": 3,
+  "topic": "3.2 Fit and proper",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "Capital Market Institutions Regulations Part 3 Ch.2 Art.9",
+  "answer": "C",
+  "en": {
+   "stem": "To keep its authorisation, how often must a Capital Market Institution be fit and proper?",
+   "options": {
+    "A": "Only when it adds a new activity",
+    "B": "Only at each annual review",
+    "C": "At all times",
+    "D": "Only when the licence is granted"
+   },
+   "explanation": "A Capital Market Institution must be fit and proper at all times to carry on the securities business it is authorised for. It is an ongoing requirement, not a one-off test at licensing."
+  },
+  "ar": {
+   "stem": "للمحافظة على ترخيصها، متى يجب أن تكون مؤسسة السوق المالية ملائمة ومناسبة؟",
+   "options": {
+    "A": "فقط عند إضافة نشاط جديد",
+    "B": "عند كل مراجعة سنوية فقط",
+    "C": "في جميع الأوقات",
+    "D": "عند منح الترخيص فقط"
+   },
+   "explanation": "يجب أن تكون مؤسسة السوق المالية ملائمة ومناسبة في جميع الأوقات لممارسة أعمال الأوراق المالية المرخّصة لها، فهو متطلب مستمر لا اختبار لمرة واحدة عند الترخيص."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-03-018",
+  "exam": "CME-1B",
+  "chapter": 3,
+  "topic": "3.2 Fit and proper",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "Capital Market Institutions Regulations Part 3 Ch.2 Art.9",
+  "answer": "A",
+  "en": {
+   "stem": "Which of the following is an important factor in assessing whether a Capital Market Institution is fit and proper?",
+   "options": {
+    "A": "The skills, experience, competence and integrity of its employees, officers and agents",
+    "B": "The number of branches it has",
+    "C": "Its share price performance",
+    "D": "Its marketing budget"
+   },
+   "explanation": "The skills, experience, competence and integrity of the firm's employees, officers and agents are an important factor. This includes adequate qualifications and professional experience, sound judgement and diligence."
+  },
+  "ar": {
+   "stem": "أيٌّ مما يلي عامل مهم في تقييم ما إذا كانت مؤسسة السوق المالية ملائمة ومناسبة؟",
+   "options": {
+    "A": "مهارات موظفيها ومسؤوليها ووكلائها وخبرتهم وكفاءتهم ونزاهتهم",
+    "B": "عدد فروعها",
+    "C": "أداء سعر سهمها",
+    "D": "ميزانيتها التسويقية"
+   },
+   "explanation": "مهارات موظفي المؤسسة ومسؤوليها ووكلائها وخبرتهم وكفاءتهم ونزاهتهم عامل مهم، ويشمل ذلك المؤهلات والخبرة المهنية الكافية والتقدير السليم والحرص."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-03-019",
+  "exam": "CME-1B",
+  "chapter": 3,
+  "topic": "3.2 Fit and proper",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "Capital Market Institutions Regulations Part 3 Ch.2 Art.9",
+  "answer": "C",
+  "en": {
+   "stem": "Which of the following would most likely cause a firm's officers to fail the fit and proper test?",
+   "options": {
+    "A": "Having worked at a competitor",
+    "B": "Holding a degree from a foreign university",
+    "C": "Having previously committed fraud",
+    "D": "Being under 30 years old"
+   },
+   "explanation": "To be fit and proper, employees, officers and agents should not have committed fraud or any other dishonest offence, or contravened any securities law. Where they studied, previous employers and age are not part of the test."
+  },
+  "ar": {
+   "stem": "أيٌّ مما يلي يُرجَّح أن يتسبب في عدم استيفاء مسؤولي الشركة لمعيار الملاءمة والمناسبة؟",
+   "options": {
+    "A": "العمل سابقًا لدى منافس",
+    "B": "الحصول على شهادة من جامعة أجنبية",
+    "C": "ارتكاب احتيال سابقًا",
+    "D": "أن يكون عمره أقل من 30 عامًا"
+   },
+   "explanation": "لكي يكون الموظفون والمسؤولون والوكلاء ملائمين ومناسبين، يجب ألا يكونوا قد ارتكبوا احتيالًا أو أي جريمة أخرى تنطوي على عدم الأمانة أو خالفوا أي نظام للأوراق المالية. أما مكان الدراسة وجهة العمل السابقة والعمر فليست من عناصر الاختبار."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-03-020",
+  "exam": "CME-1B",
+  "chapter": 3,
+  "topic": "3.2 Fit and proper",
+  "difficulty": 3,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "Capital Market Institutions Regulations Part 3 Ch.2 Art.9",
+  "answer": "A",
+  "en": {
+   "stem": "Two years after being licensed, a firm appoints a senior officer who was previously sanctioned for breaching securities law. What is the main concern?",
+   "options": {
+    "A": "The firm may no longer be fit and proper, because the requirement applies at all times and covers officers who contravened securities law",
+    "B": "Only the officer's salary must be disclosed to the Authority",
+    "C": "None, because fit and proper is only checked at licensing",
+    "D": "The officer must simply pass a new exam"
+   },
+   "explanation": "Fit and proper is a continuing requirement. An officer who has contravened securities law undermines the firm's fitness, whenever they are appointed."
+  },
+  "ar": {
+   "stem": "بعد عامين من ترخيصها، عيّنت شركة مسؤولًا كبيرًا سبق أن عوقب لمخالفته نظام الأوراق المالية. ما الإشكال الرئيس؟",
+   "options": {
+    "A": "قد لا تبقى الشركة ملائمة ومناسبة، لأن المتطلب مستمر في جميع الأوقات ويشمل المسؤولين الذين خالفوا نظام الأوراق المالية",
+    "B": "يكفي الإفصاح للهيئة عن راتب المسؤول",
+    "C": "لا إشكال، لأن الملاءمة تُفحص عند الترخيص فقط",
+    "D": "يكفي أن يجتاز المسؤول اختبارًا جديدًا"
+   },
+   "explanation": "الملاءمة والمناسبة متطلب مستمر، وتعيين مسؤول سبق أن خالف نظام الأوراق المالية يُضعف ملاءمة الشركة أيًّا كان وقت تعيينه."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-03-021",
+  "exam": "CME-1B",
+  "chapter": 3,
+  "topic": "3 Overview",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "Workbook ch.3, Introduction",
+  "answer": "B",
+  "en": {
+   "stem": "Which regulations set out the procedures and conditions for obtaining and keeping a licence, as well as conduct rules, systems and controls, and client money rules?",
+   "options": {
+    "A": "The Securities Business Regulations",
+    "B": "The Capital Market Institutions Regulations",
+    "C": "The Investment Funds Regulations",
+    "D": "The Market Conduct Regulations"
+   },
+   "explanation": "The Capital Market Institutions Regulations govern authorisation and apply to authorised and registered persons. They cover licensing procedures, maintaining the licence, conduct rules, systems and controls, and client money and assets."
+  },
+  "ar": {
+   "stem": "أي لائحة تحدد إجراءات وشروط الحصول على الترخيص والمحافظة عليه، إضافة إلى قواعد السلوك والأنظمة والضوابط وأحكام أموال العملاء؟",
+   "options": {
+    "A": "لائحة أعمال الأوراق المالية",
+    "B": "لائحة مؤسسات السوق المالية",
+    "C": "لائحة صناديق الاستثمار",
+    "D": "لائحة سلوكيات السوق"
+   },
+   "explanation": "تنظّم لائحة مؤسسات السوق المالية الترخيص وتنطبق على الأشخاص المرخّص لهم والمسجلين، وتشمل إجراءات الترخيص والمحافظة عليه وقواعد السلوك والأنظمة والضوابط وأموال العملاء وأصولهم."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-03-022",
+  "exam": "CME-1B",
+  "chapter": 3,
+  "topic": "3.1 Legal form",
+  "difficulty": 3,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "Capital Market Institutions Regulations Part 3 Ch.1 Art.6",
+  "answer": "A",
+  "en": {
+   "stem": "A limited liability company currently licensed only for advising wants to add dealing. What must change?",
+   "options": {
+    "A": "It must take one of the permitted legal forms for dealing and meet the SAR 50 million capital minimum",
+    "B": "It only needs to raise its capital to SAR 20 million",
+    "C": "Nothing, a licensed firm can add any activity",
+    "D": "It only needs to hire a compliance officer"
+   },
+   "explanation": "Dealing can only be carried on by a firm with one of the permitted legal forms, such as a joint stock company or a qualifying subsidiary, and it needs paid-up capital of at least SAR 50 million. A limited liability company owned by individuals does not meet the legal form requirement."
+  },
+  "ar": {
+   "stem": "شركة ذات مسؤولية محدودة مرخّصة حاليًا في المشورة فقط ترغب في إضافة نشاط التعامل. ما الذي يجب أن يتغير؟",
+   "options": {
+    "A": "يجب أن تتخذ أحد الأشكال النظامية المسموح بها للتعامل وتستوفي حد رأس المال البالغ 50 مليون ريال",
+    "B": "يكفي رفع رأس مالها إلى 20 مليون ريال",
+    "C": "لا شيء، يجوز للشركة المرخّصة إضافة أي نشاط",
+    "D": "يكفي تعيين مسؤول مطابقة والتزام"
+   },
+   "explanation": "لا يجوز ممارسة التعامل إلا لشركة تتخذ أحد الأشكال النظامية المسموح بها كشركة المساهمة أو الشركة التابعة المؤهلة، مع رأس مال مدفوع لا يقل عن 50 مليون ريال. والشركة ذات المسؤولية المحدودة المملوكة لأفراد لا تستوفي شرط الشكل النظامي."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-03-101",
+  "exam": "CME-1B",
+  "chapter": 3,
+  "topic": "3 Overview",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 3",
+  "answer": "D",
+  "en": {
+   "stem": "To whom do the Capital Market Institutions Regulations apply?",
+   "options": {
+    "A": "Foreign stock exchanges",
+    "B": "Listed companies only",
+    "C": "Retail investors only",
+    "D": "Authorised and registered persons"
+   },
+   "explanation": "The authorisation process is governed by the Capital Market Institutions Regulations, which apply to authorised and registered persons and set out how to obtain and keep a licence or registration."
+  },
+  "ar": {
+   "stem": "على من تنطبق لائحة مؤسسات السوق المالية؟",
+   "options": {
+    "A": "البورصات الأجنبية",
+    "B": "الشركات المدرجة فقط",
+    "C": "المستثمرين الأفراد فقط",
+    "D": "الأشخاص المرخص لهم والأشخاص المسجلون"
+   },
+   "explanation": "تنظم لائحة مؤسسات السوق المالية إجراءات الترخيص، وتنطبق على الأشخاص المرخص لهم والأشخاص المسجلين، وتحدد كيفية الحصول على الترخيص أو التسجيل والمحافظة عليه."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-03-102",
+  "exam": "CME-1B",
+  "chapter": 3,
+  "topic": "3.1 Legal form",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 3.1",
+  "answer": "B",
+  "en": {
+   "stem": "Which of the following legal forms may be used by a company that wants to be licensed for dealing?",
+   "options": {
+    "A": "A sole proprietorship",
+    "B": "A subsidiary of a local bank",
+    "C": "A general partnership",
+    "D": "A branch of a foreign trading company"
+   },
+   "explanation": "Dealing, custody and managing can only be carried on by a subsidiary of a local bank, a joint stock company, a subsidiary of a Saudi joint stock company engaged in financial services, or a subsidiary of a foreign financial institution licensed under the Banking Control Law."
+  },
+  "ar": {
+   "stem": "أيٌّ من الأشكال النظامية التالية يجوز أن تتخذه شركة ترغب في الترخيص لها بممارسة نشاط التعامل؟",
+   "options": {
+    "A": "مؤسسة فردية",
+    "B": "شركة تابعة لبنك محلي",
+    "C": "شركة تضامن",
+    "D": "فرع لشركة تجارية أجنبية"
+   },
+   "explanation": "لا يجوز ممارسة التعامل والحفظ والإدارة إلا من خلال شركة تابعة لبنك محلي، أو شركة مساهمة، أو شركة تابعة لشركة مساهمة سعودية تعمل في مجال الخدمات المالية، أو شركة تابعة لمؤسسة مالية أجنبية مرخصة وفق نظام مراقبة البنوك."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-03-103",
+  "exam": "CME-1B",
+  "chapter": 3,
+  "topic": "3.1 Legal form",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 3.1",
+  "answer": "A",
+  "en": {
+   "stem": "For which securities activities do the regulations restrict the legal form in which an applicant may be incorporated?",
+   "options": {
+    "A": "Dealing, custody and managing",
+    "B": "Advising and custody only",
+    "C": "All five activities equally",
+    "D": "Arranging and advising only"
+   },
+   "explanation": "Dealing, custody and managing may only be carried on by one of four permitted legal forms. There is no restriction on legal form for arranging or advising."
+  },
+  "ar": {
+   "stem": "ما أنشطة الأوراق المالية التي تقيّد اللوائح الشكل النظامي لتأسيس المتقدم بطلب ممارستها؟",
+   "options": {
+    "A": "التعامل والحفظ والإدارة",
+    "B": "المشورة والحفظ فقط",
+    "C": "الأنشطة الخمسة جميعها بالقدر نفسه",
+    "D": "الترتيب والمشورة فقط"
+   },
+   "explanation": "لا يجوز ممارسة التعامل والحفظ والإدارة إلا بأحد أربعة أشكال نظامية محددة، بينما لا يوجد قيد على الشكل النظامي لممارسة الترتيب أو المشورة."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-03-104",
+  "exam": "CME-1B",
+  "chapter": 3,
+  "topic": "3.1 Legal form",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 3.1",
+  "answer": "A",
+  "en": {
+   "stem": "Which of the following is NOT one of the permitted legal forms for a company seeking a custody licence?",
+   "options": {
+    "A": "A limited liability partnership registered abroad",
+    "B": "A joint stock company",
+    "C": "A subsidiary of a local bank",
+    "D": "A subsidiary of a Saudi joint stock company engaged in financial services business"
+   },
+   "explanation": "Custody can only be carried on by one of the four permitted forms: a subsidiary of a local bank, a joint stock company, a subsidiary of a Saudi joint stock company engaged in financial services, or a subsidiary of a foreign financial institution licensed under the Banking Control Law. A partnership registered abroad is not one of them, and every applicant must in any case be established in the Kingdom."
+  },
+  "ar": {
+   "stem": "أيٌّ مما يلي ليس من الأشكال النظامية المسموح بها لشركة تطلب ترخيصًا لممارسة الحفظ؟",
+   "options": {
+    "A": "شركة تضامن ذات مسؤولية محدودة مسجلة في الخارج",
+    "B": "شركة مساهمة",
+    "C": "شركة تابعة لبنك محلي",
+    "D": "شركة تابعة لشركة مساهمة سعودية تعمل في مجال الخدمات المالية"
+   },
+   "explanation": "لا يجوز ممارسة الحفظ إلا بأحد الأشكال الأربعة المسموح بها: شركة تابعة لبنك محلي، أو شركة مساهمة، أو شركة تابعة لشركة مساهمة سعودية تعمل في الخدمات المالية، أو شركة تابعة لمؤسسة مالية أجنبية مرخصة وفق نظام مراقبة البنوك. والشركة المسجلة في الخارج ليست منها، فضلًا عن وجوب أن يكون كل متقدم مؤسَّسًا في المملكة."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-03-105",
+  "exam": "CME-1B",
+  "chapter": 3,
+  "topic": "3.1 Legal form",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 3.1",
+  "answer": "B",
+  "en": {
+   "stem": "How many legal forms of incorporation are permitted for a company that wants to carry on dealing, custody or managing?",
+   "options": {
+    "A": "Three",
+    "B": "Four",
+    "C": "Five",
+    "D": "Two"
+   },
+   "explanation": "There are four permitted forms: a subsidiary of a local bank, a joint stock company, a subsidiary of a Saudi joint stock company engaged in financial services business, and a subsidiary of a foreign financial institution licensed under the Banking Control Law."
+  },
+  "ar": {
+   "stem": "كم عدد الأشكال النظامية للتأسيس المسموح بها لشركة ترغب في ممارسة التعامل أو الحفظ أو الإدارة؟",
+   "options": {
+    "A": "ثلاثة",
+    "B": "أربعة",
+    "C": "خمسة",
+    "D": "اثنان"
+   },
+   "explanation": "الأشكال المسموح بها أربعة: شركة تابعة لبنك محلي، وشركة مساهمة، وشركة تابعة لشركة مساهمة سعودية تعمل في مجال الخدمات المالية، وشركة تابعة لمؤسسة مالية أجنبية مرخصة وفق نظام مراقبة البنوك."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-03-106",
+  "exam": "CME-1B",
+  "chapter": 3,
+  "topic": "3.1 Close links",
+  "difficulty": 3,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 3.1",
+  "answer": "B",
+  "en": {
+   "stem": "An applicant is controlled by a group whose structure would make it very difficult for the Authority to supervise the applicant effectively. The group itself has a sound record and finances. What is the likely outcome?",
+   "options": {
+    "A": "The licence must be granted, because the group's record and finances are sound",
+    "B": "The Authority is unlikely to be satisfied, because close links must not impede effective supervision of the applicant",
+    "C": "The matter is decided by the Saudi Central Bank instead",
+    "D": "The licence is granted, but the group must be listed on the Exchange"
+   },
+   "explanation": "Where an applicant has close links with other persons, the Authority must be satisfied about their integrity, systemic status, business record and financial soundness, and must also be sure that the link does not affect effective supervision of the applicant. Meeting the first set of criteria is not enough on its own."
+  },
+  "ar": {
+   "stem": "يخضع متقدم بطلب ترخيص لسيطرة مجموعة يجعل هيكلها الرقابة الفعالة على المتقدم صعبة جدًا على الهيئة، مع أن المجموعة نفسها ذات سجل سليم وملاءة مالية جيدة. ما النتيجة المرجحة؟",
+   "options": {
+    "A": "يجب منح الترخيص، لأن سجل المجموعة ووضعها المالي سليمان",
+    "B": "يُرجَّح ألا تقتنع الهيئة، لأن الروابط الوثيقة يجب ألا تعيق الرقابة الفعالة على المتقدم",
+    "C": "يُحال الأمر إلى البنك المركزي السعودي ليبت فيه",
+    "D": "يُمنح الترخيص بشرط إدراج المجموعة في السوق"
+   },
+   "explanation": "إذا كانت للمتقدم روابط وثيقة مع أشخاص آخرين، فيجب أن تقتنع الهيئة بنزاهتهم ووضعهم النظامي وسجلهم التجاري وسلامتهم المالية، وأن تتأكد كذلك من أن هذه الروابط لا تؤثر في الرقابة الفعالة على المتقدم. ولا يكفي استيفاء المعايير الأولى وحدها."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-03-107",
+  "exam": "CME-1B",
+  "chapter": 3,
+  "topic": "3.1 Application",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 3.1",
+  "answer": "D",
+  "en": {
+   "stem": "Which of the following is NOT among the information that a licence application must set out in detail?",
+   "options": {
+    "A": "Its financial statements",
+    "B": "Its proposed operations and services",
+    "C": "Information about its controllers",
+    "D": "The firm's advertising budget for the next five years"
+   },
+   "explanation": "The application must contain detailed information on controllers, third parties with close links, proposed operations and services, financial statements, and registered persons. An advertising budget is not on this list."
+  },
+  "ar": {
+   "stem": "أيٌّ مما يلي ليس من المعلومات التي يجب أن يتضمنها طلب الترخيص بالتفصيل؟",
+   "options": {
+    "A": "قوائمها المالية",
+    "B": "العمليات والخدمات التي تعتزم تقديمها",
+    "C": "معلومات عن الأشخاص المسيطرين عليها",
+    "D": "ميزانية الإعلان للشركة للسنوات الخمس القادمة"
+   },
+   "explanation": "يجب أن يتضمن الطلب معلومات مفصلة عن الأشخاص المسيطرين، والأطراف الثالثة ذات الروابط الوثيقة، والعمليات والخدمات المقترحة، والقوائم المالية، والأشخاص المسجلين، وليست ميزانية الإعلان من بينها."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-03-108",
+  "exam": "CME-1B",
+  "chapter": 3,
+  "topic": "3.1 Minimum capital",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 3.1",
+  "answer": "B",
+  "en": {
+   "stem": "Which two activities share the same and highest minimum paid-up capital requirement?",
+   "options": {
+    "A": "Managing and advising",
+    "B": "Dealing and custody",
+    "C": "Custody and arranging",
+    "D": "Dealing and managing"
+   },
+   "explanation": "Dealing and custody each require minimum paid-up capital of SAR 50 million, the highest in the table. Managing investments and operating funds requires SAR 20 million."
+  },
+  "ar": {
+   "stem": "أيُّ نشاطين يشتركان في أعلى حد أدنى لرأس المال المدفوع ويتساويان فيه؟",
+   "options": {
+    "A": "الإدارة والمشورة",
+    "B": "التعامل والحفظ",
+    "C": "الحفظ والترتيب",
+    "D": "التعامل والإدارة"
+   },
+   "explanation": "يتطلب كل من التعامل والحفظ حدًا أدنى لرأس المال المدفوع قدره 50 مليون ريال، وهو الأعلى في الجدول، بينما تتطلب إدارة الاستثمارات وتشغيل الصناديق 20 مليون ريال."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-03-109",
+  "exam": "CME-1B",
+  "chapter": 3,
+  "topic": "3.1 Minimum capital",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 3.1",
+  "answer": "A",
+  "en": {
+   "stem": "The minimum capital requirements for authorisation are expressed in terms of what kind of capital?",
+   "options": {
+    "A": "Paid-up capital",
+    "B": "Borrowed capital",
+    "C": "Authorised but unissued capital",
+    "D": "Market capitalisation"
+   },
+   "explanation": "The rules set a minimum for the applicant's paid-up capital, for example SAR 50 million for dealing or custody."
+  },
+  "ar": {
+   "stem": "بأي نوع من رأس المال يُعبَّر عن متطلبات الحد الأدنى لرأس المال للترخيص؟",
+   "options": {
+    "A": "رأس المال المدفوع",
+    "B": "رأس المال المقترض",
+    "C": "رأس المال المصرح به غير المصدر",
+    "D": "القيمة السوقية"
+   },
+   "explanation": "تحدد القواعد حدًا أدنى لرأس المال المدفوع للمتقدم، مثل 50 مليون ريال للتعامل أو الحفظ."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-03-110",
+  "exam": "CME-1B",
+  "chapter": 3,
+  "topic": "3.1 Minimum capital",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 3.1",
+  "answer": "B",
+  "en": {
+   "stem": "For which of the following activities is the minimum capital NOT set as a fixed riyal amount?",
+   "options": {
+    "A": "Managing investments and operating funds",
+    "B": "Arranging",
+    "C": "Dealing",
+    "D": "Custody"
+   },
+   "explanation": "Arranging and advising require capital that covers the expenses for the year, rather than a fixed sum. Dealing and custody require SAR 50 million, and managing investments and operating funds requires SAR 20 million."
+  },
+  "ar": {
+   "stem": "لأي من الأنشطة التالية لا يُحدَّد الحد الأدنى لرأس المال بمبلغ ثابت بالريال؟",
+   "options": {
+    "A": "إدارة الاستثمارات وتشغيل الصناديق",
+    "B": "الترتيب",
+    "C": "التعامل",
+    "D": "الحفظ"
+   },
+   "explanation": "يتطلب الترتيب والمشورة رأس مال يغطي مصروفات السنة بدلًا من مبلغ ثابت، بينما يتطلب التعامل والحفظ 50 مليون ريال، وتتطلب إدارة الاستثمارات وتشغيل الصناديق 20 مليون ريال."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-03-111",
+  "exam": "CME-1B",
+  "chapter": 3,
+  "topic": "3.1 Minimum capital",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 3.1",
+  "answer": "A",
+  "en": {
+   "stem": "A firm licensed to manage investments only, holding capital that covers a year's expected expenses, now wants to start operating investment funds as well. What is the minimum paid-up capital it will need?",
+   "options": {
+    "A": "SAR 20 million",
+    "B": "SAR 50 million",
+    "C": "SAR 5 million",
+    "D": "SAR 10 million"
+   },
+   "explanation": "Managing investments only requires capital covering the expected expenses for a year, but managing investments and operating funds requires minimum paid-up capital of SAR 20 million."
+  },
+  "ar": {
+   "stem": "شركة مرخص لها بإدارة الاستثمارات فقط، ولديها رأس مال يغطي المصروفات المتوقعة لسنة، وترغب الآن في تشغيل صناديق استثمار أيضًا. ما الحد الأدنى لرأس المال المدفوع الذي ستحتاجه؟",
+   "options": {
+    "A": "20 مليون ريال",
+    "B": "50 مليون ريال",
+    "C": "5 ملايين ريال",
+    "D": "10 ملايين ريال"
+   },
+   "explanation": "تتطلب إدارة الاستثمارات فقط رأس مال يغطي المصروفات المتوقعة لسنة، أما إدارة الاستثمارات وتشغيل الصناديق فتتطلب حدًا أدنى لرأس المال المدفوع قدره 20 مليون ريال."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-03-112",
+  "exam": "CME-1B",
+  "chapter": 3,
+  "topic": "3.1 Legal form",
+  "difficulty": 3,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 3.1",
+  "answer": "A",
+  "en": {
+   "stem": "A local bank wants to set up a subsidiary to carry on dealing and custody. Which statement is correct?",
+   "options": {
+    "A": "A subsidiary of a local bank is a permitted form, and it needs paid-up capital of at least SAR 50 million",
+    "B": "The subsidiary needs only capital covering a year's expenses, because it is bank-owned",
+    "C": "Bank subsidiaries are exempt from the minimum capital requirements",
+    "D": "A bank subsidiary cannot be licensed for custody, only for dealing"
+   },
+   "explanation": "A subsidiary of a local bank is one of the four permitted forms for dealing, custody and managing. Dealing and custody each carry a minimum paid-up capital of SAR 50 million, and being owned by a bank does not reduce this."
+  },
+  "ar": {
+   "stem": "يرغب بنك محلي في تأسيس شركة تابعة لممارسة التعامل والحفظ. أيُّ العبارات التالية صحيحة؟",
+   "options": {
+    "A": "الشركة التابعة لبنك محلي شكل نظامي مسموح به، ويلزمها رأس مال مدفوع لا يقل عن 50 مليون ريال",
+    "B": "تكفي الشركة التابعة رأس مال يغطي مصروفات سنة، لأنها مملوكة لبنك",
+    "C": "الشركات التابعة للبنوك معفاة من متطلبات الحد الأدنى لرأس المال",
+    "D": "لا يجوز ترخيص الشركة التابعة لبنك لممارسة الحفظ، بل التعامل فقط"
+   },
+   "explanation": "الشركة التابعة لبنك محلي أحد الأشكال الأربعة المسموح بها للتعامل والحفظ والإدارة، ويبلغ الحد الأدنى لرأس المال المدفوع لكل من التعامل والحفظ 50 مليون ريال، ولا يخفض كونها مملوكة لبنك هذا المتطلب."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-03-113",
+  "exam": "CME-1B",
+  "chapter": 3,
+  "topic": "3.1 Legal form",
+  "difficulty": 3,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 3.1",
+  "answer": "D",
+  "en": {
+   "stem": "A firm wants a licence for both advising and custody. Which statement about its legal form is correct?",
+   "options": {
+    "A": "It may take any legal form, because advising has no restriction",
+    "B": "It must be a subsidiary of a local bank, because it combines two activities",
+    "C": "Its legal form does not matter if its capital exceeds SAR 50 million",
+    "D": "It must take one of the four permitted forms, because custody is a restricted activity"
+   },
+   "explanation": "Advising on its own has no legal-form restriction, but custody may only be carried on by one of the four permitted forms. A firm that wants to carry on custody must therefore meet that restriction."
+  },
+  "ar": {
+   "stem": "ترغب شركة في الحصول على ترخيص لممارسة المشورة والحفظ معًا. أيُّ العبارات التالية صحيحة بشأن شكلها النظامي؟",
+   "options": {
+    "A": "يجوز أن تتخذ أي شكل نظامي، لأن المشورة لا قيد عليها",
+    "B": "يجب أن تكون شركة تابعة لبنك محلي لأنها تجمع بين نشاطين",
+    "C": "لا أهمية لشكلها النظامي إذا تجاوز رأس مالها 50 مليون ريال",
+    "D": "يجب أن تتخذ أحد الأشكال الأربعة المسموح بها، لأن الحفظ نشاط مقيّد"
+   },
+   "explanation": "لا قيد على الشكل النظامي لممارسة المشورة منفردة، لكن الحفظ لا يجوز إلا بأحد الأشكال الأربعة المسموح بها، ولذلك يجب على الشركة التي ترغب في ممارسة الحفظ الالتزام بهذا القيد."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-03-114",
+  "exam": "CME-1B",
+  "chapter": 3,
+  "topic": "3.1 Legal form",
+  "difficulty": 3,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 3.1",
+  "answer": "A",
+  "en": {
+   "stem": "A Saudi subsidiary of a foreign financial institution wants a dealing licence, but the foreign parent is not licensed under the Banking Control Law. Which change would give the applicant a permitted legal form?",
+   "options": {
+    "A": "Converting the applicant into a joint stock company",
+    "B": "Converting the applicant into a limited liability company",
+    "C": "Limiting the licence to dealing as principal only",
+    "D": "Moving the applicant's head office outside the Kingdom"
+   },
+   "explanation": "A subsidiary of a foreign financial institution is a permitted form only if the parent is licensed under the Banking Control Law. A joint stock company is a permitted form in its own right. Moving the head office abroad is not allowed, because applicants must have their management and head office in the Kingdom."
+  },
+  "ar": {
+   "stem": "شركة سعودية تابعة لمؤسسة مالية أجنبية ترغب في الحصول على ترخيص للتعامل، لكن الشركة الأم الأجنبية غير مرخصة وفق نظام مراقبة البنوك. أي تغيير يجعل للمتقدم شكلًا نظاميًا مسموحًا به؟",
+   "options": {
+    "A": "تحويل المتقدم إلى شركة مساهمة",
+    "B": "تحويل المتقدم إلى شركة ذات مسؤولية محدودة",
+    "C": "قصر الترخيص على التعامل بصفة أصيل فقط",
+    "D": "نقل المركز الرئيس للمتقدم إلى خارج المملكة"
+   },
+   "explanation": "لا تُعد الشركة التابعة لمؤسسة مالية أجنبية شكلًا مسموحًا به إلا إذا كانت الشركة الأم مرخصة وفق نظام مراقبة البنوك، أما الشركة المساهمة فشكل مسموح به بذاتها. ولا يجوز نقل المركز الرئيس إلى الخارج، لأنه يجب أن تكون إدارة المتقدم ومركزه الرئيس في المملكة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-03-115",
+  "exam": "CME-1B",
+  "chapter": 3,
+  "topic": "3.1 Close links",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 3.1",
+  "answer": "D",
+  "en": {
+   "stem": "When an applicant has close links with other persons, who must be satisfied about those persons' integrity and financial soundness?",
+   "options": {
+    "A": "The applicant's external auditor",
+    "B": "The applicant's shareholders",
+    "C": "The Exchange",
+    "D": "The Capital Market Authority"
+   },
+   "explanation": "It is the Authority that must be satisfied about the integrity, systemic status, business record and financial soundness of persons with close links to the applicant."
+  },
+  "ar": {
+   "stem": "إذا كانت للمتقدم روابط وثيقة مع أشخاص آخرين، فمن الذي يجب أن يقتنع بنزاهتهم وسلامتهم المالية؟",
+   "options": {
+    "A": "المراجع الخارجي للمتقدم",
+    "B": "مساهمو المتقدم",
+    "C": "السوق المالية السعودية",
+    "D": "هيئة السوق المالية"
+   },
+   "explanation": "الهيئة هي التي يجب أن تقتنع بنزاهة الأشخاص ذوي الروابط الوثيقة بالمتقدم ووضعهم النظامي وسجلهم التجاري وسلامتهم المالية."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-03-116",
+  "exam": "CME-1B",
+  "chapter": 3,
+  "topic": "3.2 Fit and proper",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 3.2",
+  "answer": "D",
+  "en": {
+   "stem": "Which qualities are expected of a Capital Market Institution's employees, officers and agents under the fit and proper requirement?",
+   "options": {
+    "A": "Fluency in several foreign languages",
+    "B": "Ownership of shares in the institution",
+    "C": "At least ten years of service with a bank",
+    "D": "Adequate qualifications and professional experience, sound judgment and diligence"
+   },
+   "explanation": "Fit and proper includes adequate qualifications and professional experience, sound judgment and diligence, alongside the skills, experience, competence and integrity of employees, officers and agents."
+  },
+  "ar": {
+   "stem": "ما الصفات المتوقعة من موظفي مؤسسة السوق المالية ومسؤوليها ووكلائها بموجب متطلب الملاءمة والمناسبة؟",
+   "options": {
+    "A": "إتقان عدة لغات أجنبية",
+    "B": "تملّك أسهم في المؤسسة",
+    "C": "عشر سنوات خدمة على الأقل في بنك",
+    "D": "المؤهلات والخبرة المهنية الكافية، وسلامة التقدير، والعناية الواجبة"
+   },
+   "explanation": "تشمل الملاءمة والمناسبة المؤهلات والخبرة المهنية الكافية وسلامة التقدير والعناية الواجبة، إلى جانب مهارات الموظفين والمسؤولين والوكلاء وخبرتهم وكفاءتهم ونزاهتهم."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-03-117",
+  "exam": "CME-1B",
+  "chapter": 3,
+  "topic": "3.2 Fit and proper",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 3.2",
+  "answer": "B",
+  "en": {
+   "stem": "Which of the following is NOT among the factors the workbook lists for assessing whether a Capital Market Institution is fit and proper?",
+   "options": {
+    "A": "The competence of its agents",
+    "B": "The personal wealth of its employees",
+    "C": "The integrity of its officers",
+    "D": "The sound judgment and diligence of its staff"
+   },
+   "explanation": "The factors listed are the skills, experience, competence and integrity of employees, officers and agents, adequate qualifications and experience, sound judgment and diligence, and the absence of fraud, dishonest offences or breaches of securities law. Personal wealth is not one of them."
+  },
+  "ar": {
+   "stem": "أيٌّ مما يلي ليس من العوامل التي يذكرها الكتاب لتقييم ملاءمة مؤسسة السوق المالية ومناسبتها؟",
+   "options": {
+    "A": "كفاءة وكلائها",
+    "B": "الثروة الشخصية لموظفيها",
+    "C": "نزاهة مسؤوليها",
+    "D": "سلامة تقدير موظفيها وعنايتهم الواجبة"
+   },
+   "explanation": "العوامل المذكورة هي مهارات الموظفين والمسؤولين والوكلاء وخبرتهم وكفاءتهم ونزاهتهم، والمؤهلات والخبرة الكافية، وسلامة التقدير والعناية الواجبة، وعدم ارتكاب احتيال أو جرائم مخلة بالأمانة أو مخالفة أنظمة الأوراق المالية. وليست الثروة الشخصية منها."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-03-118",
+  "exam": "CME-1B",
+  "chapter": 3,
+  "topic": "3.2 Fit and proper",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 3.2",
+  "answer": "B",
+  "en": {
+   "stem": "An officer of a Capital Market Institution was previously convicted of a dishonest offence other than fraud. How is this relevant to the institution's authorisation?",
+   "options": {
+    "A": "It matters only if the officer is also a shareholder",
+    "B": "It counts against the institution being fit and proper",
+    "C": "It is irrelevant, because only fraud is taken into account",
+    "D": "It matters only if the offence happened in the Kingdom"
+   },
+   "explanation": "The people concerned should not have committed fraud or any other dishonest offence, or contravened any securities law. A dishonest offence of any kind therefore counts against the institution's fitness and propriety."
+  },
+  "ar": {
+   "stem": "سبق أن أُدين أحد مسؤولي مؤسسة سوق مالية بجريمة مخلة بالأمانة غير الاحتيال. ما صلة ذلك بترخيص المؤسسة؟",
+   "options": {
+    "A": "لا يُعتد به إلا إذا كان المسؤول مساهمًا أيضًا",
+    "B": "يُحتسب ضد ملاءمة المؤسسة ومناسبتها",
+    "C": "لا أهمية له، لأن الاحتيال وحده هو المعتبر",
+    "D": "لا يُعتد به إلا إذا وقعت الجريمة في المملكة"
+   },
+   "explanation": "يُشترط ألا يكون الأشخاص المعنيون قد ارتكبوا احتيالًا أو أي جريمة أخرى مخلة بالأمانة، أو خالفوا أي نظام للأوراق المالية، ولذلك تُحتسب أي جريمة مخلة بالأمانة ضد ملاءمة المؤسسة ومناسبتها."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-03-119",
+  "exam": "CME-1B",
+  "chapter": 3,
+  "topic": "3.2 Fit and proper",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 3.2",
+  "answer": "A",
+  "en": {
+   "stem": "A Capital Market Institution must be fit and proper in relation to what?",
+   "options": {
+    "A": "The securities business it is authorised to carry out",
+    "B": "Any business that its parent company carries out",
+    "C": "The business of its largest client",
+    "D": "Only the activities it carries out outside the Kingdom"
+   },
+   "explanation": "To keep its authorisation, a Capital Market Institution must at all times be fit and proper to carry out the securities business that it is authorised to carry out."
+  },
+  "ar": {
+   "stem": "يجب أن تكون مؤسسة السوق المالية ملائمة ومناسبة فيما يتعلق بماذا؟",
+   "options": {
+    "A": "أعمال الأوراق المالية المرخص لها بممارستها",
+    "B": "أي نشاط تمارسه شركتها الأم",
+    "C": "نشاط أكبر عملائها",
+    "D": "الأنشطة التي تمارسها خارج المملكة فقط"
+   },
+   "explanation": "للمحافظة على ترخيصها، يجب أن تكون مؤسسة السوق المالية في جميع الأوقات ملائمة ومناسبة لممارسة أعمال الأوراق المالية المرخص لها بممارستها."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-03-120",
+  "exam": "CME-1B",
+  "chapter": 3,
+  "topic": "3.2 Fit and proper",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 3.2",
+  "answer": "A",
+  "en": {
+   "stem": "A Capital Market Institution uses agents to deal with some clients. Is the integrity of those agents relevant to whether the institution is fit and proper?",
+   "options": {
+    "A": "Yes, the skills, experience, competence and integrity of agents are an important factor",
+    "B": "Only if the agents are shareholders of the institution",
+    "C": "No, only the integrity of directors is considered",
+    "D": "No, agents are assessed only by the Exchange"
+   },
+   "explanation": "The skills, experience, competence and integrity of employees, officers or agents are an important factor in assessing whether a Capital Market Institution is fit and proper."
+  },
+  "ar": {
+   "stem": "تستعين مؤسسة سوق مالية بوكلاء للتعامل مع بعض عملائها. هل لنزاهة هؤلاء الوكلاء صلة بملاءمة المؤسسة ومناسبتها؟",
+   "options": {
+    "A": "نعم، تُعد مهارات الوكلاء وخبرتهم وكفاءتهم ونزاهتهم عاملًا مهمًا",
+    "B": "فقط إذا كان الوكلاء مساهمين في المؤسسة",
+    "C": "لا، تُراعى نزاهة أعضاء مجلس الإدارة فقط",
+    "D": "لا، تتولى السوق وحدها تقييم الوكلاء"
+   },
+   "explanation": "تُعد مهارات الموظفين أو المسؤولين أو الوكلاء وخبرتهم وكفاءتهم ونزاهتهم عاملًا مهمًا في تقييم ملاءمة مؤسسة السوق المالية ومناسبتها."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ }
+]

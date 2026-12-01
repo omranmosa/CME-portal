@@ -1,0 +1,2626 @@
+[
+ {
+  "id": "1A-02-001",
+  "exam": "CME-1A",
+  "chapter": 2,
+  "topic": "2.1 Economic systems",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 2.1.1",
+  "answer": "C",
+  "en": {
+   "stem": "In which type of economy does the government decide what is produced and how it is distributed?",
+   "options": {
+    "A": "Open economy",
+    "B": "Mixed economy",
+    "C": "State-controlled (planned) economy",
+    "D": "Market economy"
+   },
+   "explanation": "In a state-controlled economy, also called a planned or command economy, the state decides production and distribution in advance rather than leaving it to market forces."
+  },
+  "ar": {
+   "stem": "في أي أنواع الاقتصاد تقرر الحكومة ماذا يُنتج وكيف يُوزع؟",
+   "options": {
+    "A": "الاقتصاد المفتوح",
+    "B": "الاقتصاد المختلط",
+    "C": "الاقتصاد الموجه (المخطط)",
+    "D": "اقتصاد السوق"
+   },
+   "explanation": "في الاقتصاد الموجه، ويُسمى أيضًا الاقتصاد المخطط أو اقتصاد الأوامر، تقرر الدولة الإنتاج والتوزيع مسبقًا بدلًا من تركه لقوى السوق."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-02-002",
+  "exam": "CME-1A",
+  "chapter": 2,
+  "topic": "2.1 Economic systems",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 2.1.1",
+  "answer": "C",
+  "en": {
+   "stem": "Which is a commonly cited disadvantage of a planned economy?",
+   "options": {
+    "A": "Very high unemployment by design",
+    "B": "Too much individual choice",
+    "C": "Excessive bureaucracy and less individual choice",
+    "D": "No government role"
+   },
+   "explanation": "Planning and control tend to create layers of bureaucracy and remove much individual choice. These problems led many planned economies to reform towards mixed economies."
+  },
+  "ar": {
+   "stem": "أيٌّ مما يلي من العيوب الشائعة للاقتصاد المخطط؟",
+   "options": {
+    "A": "ارتفاع البطالة بشكل مقصود",
+    "B": "كثرة الخيارات الفردية",
+    "C": "البيروقراطية المفرطة وتقليص الخيارات الفردية",
+    "D": "غياب دور الحكومة"
+   },
+   "explanation": "يؤدي التخطيط والتحكم إلى طبقات من البيروقراطية ويقلص كثيرًا من الخيارات الفردية، وقد دفعت هذه المشكلات كثيرًا من الاقتصادات المخططة إلى الإصلاح نحو الاقتصاد المختلط."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-02-003",
+  "exam": "CME-1A",
+  "chapter": 2,
+  "topic": "2.1 Economic systems",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 2.1.1",
+  "answer": "D",
+  "en": {
+   "stem": "In a market economy, what determines how resources are allocated?",
+   "options": {
+    "A": "The central bank",
+    "B": "Government plans",
+    "C": "International treaties",
+    "D": "The forces of supply and demand"
+   },
+   "explanation": "In a market economy, supply and demand allocate resources, and their interaction sets the market-clearing price."
+  },
+  "ar": {
+   "stem": "في اقتصاد السوق، ما الذي يحدد كيفية تخصيص الموارد؟",
+   "options": {
+    "A": "البنك المركزي",
+    "B": "خطط الحكومة",
+    "C": "المعاهدات الدولية",
+    "D": "قوى العرض والطلب"
+   },
+   "explanation": "في اقتصاد السوق، تخصص قوى العرض والطلب الموارد، ويحدد تفاعلها سعر التوازن في السوق."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-02-004",
+  "exam": "CME-1A",
+  "chapter": 2,
+  "topic": "2.1 Economic systems",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 2.1.1",
+  "answer": "B",
+  "en": {
+   "stem": "In a market economy, what acts as the 'price' in the money market?",
+   "options": {
+    "A": "The wage level",
+    "B": "The interest rate",
+    "C": "The exchange rate",
+    "D": "The tax rate"
+   },
+   "explanation": "Markets exist for productive assets too. In the labour market the price is the wage level, and in the money market it is the interest rate."
+  },
+  "ar": {
+   "stem": "في اقتصاد السوق، ما الذي يمثل «السعر» في سوق النقد؟",
+   "options": {
+    "A": "مستوى الأجور",
+    "B": "سعر الفائدة",
+    "C": "سعر الصرف",
+    "D": "معدل الضريبة"
+   },
+   "explanation": "توجد أسواق للأصول الإنتاجية أيضًا، فالسعر في سوق العمل هو مستوى الأجور، وفي سوق النقد هو سعر الفائدة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-02-005",
+  "exam": "CME-1A",
+  "chapter": 2,
+  "topic": "2.1 Economic systems",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 2.1.1",
+  "answer": "C",
+  "en": {
+   "stem": "In a market economy, what usually happens when a product is in undersupply?",
+   "options": {
+    "A": "Prices fall and producers leave",
+    "B": "Demand disappears",
+    "C": "Prices rise and new producers are attracted",
+    "D": "The government sets a fixed price"
+   },
+   "explanation": "Undersupply pushes prices up, which attracts new producers. Oversupply pushes prices down and some producers leave."
+  },
+  "ar": {
+   "stem": "في اقتصاد السوق، ماذا يحدث عادة عندما يكون المعروض من منتج ما أقل من الطلب؟",
+   "options": {
+    "A": "تنخفض الأسعار ويخرج المنتجون",
+    "B": "يختفي الطلب",
+    "C": "ترتفع الأسعار وينجذب منتجون جدد",
+    "D": "تحدد الحكومة سعرًا ثابتًا"
+   },
+   "explanation": "يدفع نقص المعروض الأسعار إلى الارتفاع فينجذب منتجون جدد، بينما يدفع فائض المعروض الأسعار إلى الانخفاض فيخرج بعض المنتجين."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-02-006",
+  "exam": "CME-1A",
+  "chapter": 2,
+  "topic": "2.1 Economic systems",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 2.1.1",
+  "answer": "D",
+  "en": {
+   "stem": "What is a mixed economy?",
+   "options": {
+    "A": "A planned economy with no taxes",
+    "B": "An economy that trades only with neighbours",
+    "C": "An economy with two currencies",
+    "D": "A market economy combined with some element of state control"
+   },
+   "explanation": "A mixed economy combines market forces with some state control, such as welfare and public services. Most established economies are mixed to some degree."
+  },
+  "ar": {
+   "stem": "ما المقصود بالاقتصاد المختلط؟",
+   "options": {
+    "A": "اقتصاد مخطط بلا ضرائب",
+    "B": "اقتصاد يتاجر مع جيرانه فقط",
+    "C": "اقتصاد بعملتين",
+    "D": "اقتصاد سوق يقترن بقدر من سيطرة الدولة"
+   },
+   "explanation": "يجمع الاقتصاد المختلط بين قوى السوق وقدر من سيطرة الدولة، كالرعاية الاجتماعية والخدمات العامة، ومعظم الاقتصادات القائمة مختلطة بدرجة ما."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-02-007",
+  "exam": "CME-1A",
+  "chapter": 2,
+  "topic": "2.1 Economic systems",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 2.1.1",
+  "answer": "C",
+  "en": {
+   "stem": "How does a government in a mixed economy NOT usually raise money for public spending?",
+   "options": {
+    "A": "Borrowing in the capital markets",
+    "B": "Direct taxes on wages and companies",
+    "C": "Seizing private company profits",
+    "D": "Indirect taxes such as sales tax"
+   },
+   "explanation": "Governments fund public spending through direct taxes, indirect taxes and borrowing in the capital markets."
+  },
+  "ar": {
+   "stem": "أي الطرق التالية لا تستخدمها الحكومة عادة في الاقتصاد المختلط لتمويل الإنفاق العام؟",
+   "options": {
+    "A": "الاقتراض من أسواق رأس المال",
+    "B": "الضرائب المباشرة على الأجور والشركات",
+    "C": "مصادرة أرباح الشركات الخاصة",
+    "D": "الضرائب غير المباشرة كضريبة المبيعات"
+   },
+   "explanation": "تمول الحكومات الإنفاق العام من خلال الضرائب المباشرة والضرائب غير المباشرة والاقتراض من أسواق رأس المال."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-02-008",
+  "exam": "CME-1A",
+  "chapter": 2,
+  "topic": "2.1 Economic systems",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 2.1.1",
+  "answer": "D",
+  "en": {
+   "stem": "What is an open economy?",
+   "options": {
+    "A": "One that does not trade outside its borders",
+    "B": "One with no central bank",
+    "C": "One where the state owns all businesses",
+    "D": "One with few barriers to trade or controls on foreign exchange"
+   },
+   "explanation": "An open economy has few trade barriers or foreign exchange controls. A closed economy trades little or not at all with other countries. Market and mixed economies can both be open."
+  },
+  "ar": {
+   "stem": "ما المقصود بالاقتصاد المفتوح؟",
+   "options": {
+    "A": "اقتصاد لا يتاجر خارج حدوده",
+    "B": "اقتصاد بلا بنك مركزي",
+    "C": "اقتصاد تملك فيه الدولة جميع الشركات",
+    "D": "اقتصاد قليل الحواجز أمام التجارة والقيود على العملات الأجنبية"
+   },
+   "explanation": "الاقتصاد المفتوح قليل الحواجز التجارية وقيود الصرف، أما الاقتصاد المغلق فيتاجر قليلًا أو لا يتاجر مع الدول الأخرى، ويمكن أن يكون اقتصاد السوق والاقتصاد المختلط مفتوحين."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-02-009",
+  "exam": "CME-1A",
+  "chapter": 2,
+  "topic": "2.1 Economic systems",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 2.1.1",
+  "answer": "D",
+  "en": {
+   "stem": "Which organisation exists to promote free trade and may arbitrate in trade disputes?",
+   "options": {
+    "A": "The IMF",
+    "B": "The World Bank",
+    "C": "The Bank for International Settlements",
+    "D": "The World Trade Organization"
+   },
+   "explanation": "The World Trade Organization promotes free trade between economies and is sometimes called on to arbitrate when trade disputes arise."
+  },
+  "ar": {
+   "stem": "أي المنظمات تعمل على تعزيز حرية التجارة وقد تُدعى للتحكيم في النزاعات التجارية؟",
+   "options": {
+    "A": "صندوق النقد الدولي",
+    "B": "البنك الدولي",
+    "C": "بنك التسويات الدولية",
+    "D": "منظمة التجارة العالمية"
+   },
+   "explanation": "تعمل منظمة التجارة العالمية على تعزيز حرية التجارة بين الاقتصادات، وقد تُدعى للتحكيم عند نشوء النزاعات التجارية."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-02-010",
+  "exam": "CME-1A",
+  "chapter": 2,
+  "topic": "2.1 Economic systems",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 2.1.1",
+  "answer": "A",
+  "en": {
+   "stem": "A country puts tariffs on imports to shield its own industries. What is this practice called?",
+   "options": {
+    "A": "Protectionism",
+    "B": "Disinflation",
+    "C": "Quantitative easing",
+    "D": "Demutualisation"
+   },
+   "explanation": "Preventing other countries from trading freely in order to preserve the domestic market is called protectionism."
+  },
+  "ar": {
+   "stem": "فرضت دولة رسومًا جمركية على الواردات لحماية صناعاتها المحلية. ماذا تُسمى هذه الممارسة؟",
+   "options": {
+    "A": "الحمائية",
+    "B": "تباطؤ التضخم",
+    "C": "التيسير الكمي",
+    "D": "التحول من الملكية التعاونية"
+   },
+   "explanation": "تُسمى ممارسة منع الدول الأخرى من التجارة بحرية للحفاظ على السوق المحلية بالحمائية."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-02-011",
+  "exam": "CME-1A",
+  "chapter": 2,
+  "topic": "2.2 Economic cycle",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 2.1.2",
+  "answer": "D",
+  "en": {
+   "stem": "What are the four stages of the economic cycle, in order?",
+   "options": {
+    "A": "Growth, inflation, deflation, recovery",
+    "B": "Expansion, peak, inflation, recession",
+    "C": "Boom, bust, crash, recovery",
+    "D": "Peak, contraction, trough, expansion"
+   },
+   "explanation": "The typical cycle runs from peak (GDP at its highest) to contraction, to trough (GDP at its lowest), then back to expansion."
+  },
+  "ar": {
+   "stem": "ما المراحل الأربع للدورة الاقتصادية بالترتيب؟",
+   "options": {
+    "A": "النمو، التضخم، الانكماش السعري، التعافي",
+    "B": "التوسع، الذروة، التضخم، الركود",
+    "C": "الازدهار، الكساد، الانهيار، التعافي",
+    "D": "الذروة، الانكماش، القاع، التوسع"
+   },
+   "explanation": "تمر الدورة المعتادة من الذروة (أعلى ناتج محلي) إلى الانكماش، ثم القاع (أدنى ناتج محلي)، ثم التوسع من جديد."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-02-012",
+  "exam": "CME-1A",
+  "chapter": 2,
+  "topic": "2.2 Economic cycle",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 2.1.2",
+  "answer": "B",
+  "en": {
+   "stem": "How do economists usually define a recession?",
+   "options": {
+    "A": "Inflation above 5%",
+    "B": "Two consecutive quarters of declining GDP",
+    "C": "One month of falling share prices",
+    "D": "Any rise in unemployment"
+   },
+   "explanation": "A recession is two consecutive quarters of declining GDP, or negative growth."
+  },
+  "ar": {
+   "stem": "كيف يعرّف الاقتصاديون الركود عادة؟",
+   "options": {
+    "A": "تضخم يتجاوز 5%",
+    "B": "ربعان متتاليان من انخفاض الناتج المحلي الإجمالي",
+    "C": "شهر واحد من تراجع أسعار الأسهم",
+    "D": "أي ارتفاع في البطالة"
+   },
+   "explanation": "الركود ربعان متتاليان من انخفاض الناتج المحلي الإجمالي، أي نمو سالب."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-02-013",
+  "exam": "CME-1A",
+  "chapter": 2,
+  "topic": "2.2 Economic cycle",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 2.1.2",
+  "answer": "B",
+  "en": {
+   "stem": "At which stage of the cycle is GDP at its lowest point, with the contraction over?",
+   "options": {
+    "A": "Peak",
+    "B": "Trough",
+    "C": "Expansion",
+    "D": "Contraction"
+   },
+   "explanation": "At the trough GDP is at its lowest and the contraction phase has ended. Expansion follows as activity picks up."
+  },
+  "ar": {
+   "stem": "في أي مراحل الدورة يكون الناتج المحلي في أدنى مستوياته وينتهي الانكماش؟",
+   "options": {
+    "A": "الذروة",
+    "B": "القاع",
+    "C": "التوسع",
+    "D": "الانكماش"
+   },
+   "explanation": "في القاع يكون الناتج المحلي في أدنى مستوياته وتنتهي مرحلة الانكماش، ثم يليه التوسع مع انتعاش النشاط."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-02-014",
+  "exam": "CME-1A",
+  "chapter": 2,
+  "topic": "2.2 Economic cycle",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 2.1.2",
+  "answer": "B",
+  "en": {
+   "stem": "Which is NOT one of the four goals in the 'Magic Square' of economic policy?",
+   "options": {
+    "A": "Economic growth",
+    "B": "A rising stock market",
+    "C": "Full employment",
+    "D": "Price stability"
+   },
+   "explanation": "The Magic Square's four goals are economic growth, full employment, price stability (often around 2% inflation) and balance of payments equilibrium."
+  },
+  "ar": {
+   "stem": "أيٌّ مما يلي ليس من الأهداف الأربعة في «المربع السحري» للسياسة الاقتصادية؟",
+   "options": {
+    "A": "النمو الاقتصادي",
+    "B": "ارتفاع سوق الأسهم",
+    "C": "التوظيف الكامل",
+    "D": "استقرار الأسعار"
+   },
+   "explanation": "الأهداف الأربعة للمربع السحري هي النمو الاقتصادي، والتوظيف الكامل، واستقرار الأسعار (غالبًا بتضخم نحو 2%)، وتوازن ميزان المدفوعات."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-02-015",
+  "exam": "CME-1A",
+  "chapter": 2,
+  "topic": "2.2 Economic cycle",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 2.1.2",
+  "answer": "D",
+  "en": {
+   "stem": "Why is it hard to achieve growth and balance of payments equilibrium at the same time?",
+   "options": {
+    "A": "Central banks forbid both goals",
+    "B": "Growth always cuts exports to zero",
+    "C": "Balanced trade requires a recession by law",
+    "D": "Growth driven by higher demand tends to raise imports, worsening the balance of payments"
+   },
+   "explanation": "When growth comes from higher aggregate demand, consumers and firms buy more foreign goods, so imports rise and the balance of payments tends to deteriorate."
+  },
+  "ar": {
+   "stem": "لماذا يصعب تحقيق النمو وتوازن ميزان المدفوعات في الوقت نفسه؟",
+   "options": {
+    "A": "لأن البنوك المركزية تمنع الهدفين",
+    "B": "لأن النمو يخفض الصادرات إلى الصفر دائمًا",
+    "C": "لأن التوازن التجاري يتطلب الركود نظامًا",
+    "D": "لأن النمو الناتج عن زيادة الطلب يرفع الواردات عادة فيتدهور ميزان المدفوعات"
+   },
+   "explanation": "عندما يأتي النمو من زيادة الطلب الكلي، يشتري المستهلكون والشركات مزيدًا من السلع الأجنبية، فترتفع الواردات ويميل ميزان المدفوعات إلى التدهور."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-02-016",
+  "exam": "CME-1A",
+  "chapter": 2,
+  "topic": "2.2 Fiscal policy",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 2.1.2",
+  "answer": "A",
+  "en": {
+   "stem": "What is fiscal policy?",
+   "options": {
+    "A": "Government spending and taxation used to influence the economy",
+    "B": "Central bank changes to interest rates",
+    "C": "Control of exchange rates by the central bank",
+    "D": "Regulation of stock exchanges"
+   },
+   "explanation": "Fiscal policy uses government spending and taxation. Monetary policy uses interest rates and the money supply."
+  },
+  "ar": {
+   "stem": "ما المقصود بالسياسة المالية؟",
+   "options": {
+    "A": "استخدام الحكومة للإنفاق والضرائب للتأثير في الاقتصاد",
+    "B": "تعديل البنك المركزي لأسعار الفائدة",
+    "C": "تحكم البنك المركزي في أسعار الصرف",
+    "D": "تنظيم البورصات"
+   },
+   "explanation": "تستخدم السياسة المالية الإنفاق الحكومي والضرائب، أما السياسة النقدية فتستخدم أسعار الفائدة وعرض النقود."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-02-017",
+  "exam": "CME-1A",
+  "chapter": 2,
+  "topic": "2.2 Fiscal policy",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 2.1.2",
+  "answer": "C",
+  "en": {
+   "stem": "A government cuts taxes and raises spending to boost activity. What kind of policy is this?",
+   "options": {
+    "A": "Quantitative tightening",
+    "B": "Tight monetary policy",
+    "C": "Expansionary (loose) fiscal policy",
+    "D": "Tight fiscal policy"
+   },
+   "explanation": "Expansionary or loose fiscal policy raises government spending and/or cuts taxes to stimulate the economy. Tight fiscal policy does the opposite."
+  },
+  "ar": {
+   "stem": "خفضت حكومة الضرائب ورفعت الإنفاق لتحفيز النشاط. ما نوع هذه السياسة؟",
+   "options": {
+    "A": "التشديد الكمي",
+    "B": "سياسة نقدية انكماشية",
+    "C": "سياسة مالية توسعية",
+    "D": "سياسة مالية انكماشية"
+   },
+   "explanation": "تزيد السياسة المالية التوسعية الإنفاق الحكومي و/أو تخفض الضرائب لتحفيز الاقتصاد، وتفعل السياسة الانكماشية العكس."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-02-018",
+  "exam": "CME-1A",
+  "chapter": 2,
+  "topic": "2.2 Fiscal policy",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 2.1.2",
+  "answer": "A",
+  "en": {
+   "stem": "A government's spending exceeds its income for the year. What must it do?",
+   "options": {
+    "A": "Borrow to cover the deficit",
+    "B": "Nothing",
+    "C": "Print a balanced budget",
+    "D": "Cut interest rates"
+   },
+   "explanation": "When public spending exceeds public income there is a budget deficit, and the government must borrow to cover the difference."
+  },
+  "ar": {
+   "stem": "تجاوز إنفاق حكومة دخلها خلال السنة. ماذا يجب عليها أن تفعل؟",
+   "options": {
+    "A": "الاقتراض لتغطية العجز",
+    "B": "لا شيء",
+    "C": "إعلان ميزانية متوازنة",
+    "D": "خفض أسعار الفائدة"
+   },
+   "explanation": "عندما يتجاوز الإنفاق العام الدخل العام يحدث عجز في الميزانية، ويجب على الحكومة الاقتراض لتغطية الفرق."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-02-019",
+  "exam": "CME-1A",
+  "chapter": 2,
+  "topic": "2.2 Fiscal policy",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 2.1.2",
+  "answer": "B",
+  "en": {
+   "stem": "Which of these is an indirect tax?",
+   "options": {
+    "A": "Tax on wages",
+    "B": "Value-added tax",
+    "C": "Corporate profits tax",
+    "D": "Income tax"
+   },
+   "explanation": "Direct taxes are levied on income. Indirect taxes, such as VAT or sales tax, are charged on goods and services."
+  },
+  "ar": {
+   "stem": "أيٌّ مما يلي ضريبة غير مباشرة؟",
+   "options": {
+    "A": "ضريبة الأجور",
+    "B": "ضريبة القيمة المضافة",
+    "C": "ضريبة أرباح الشركات",
+    "D": "ضريبة الدخل"
+   },
+   "explanation": "تُفرض الضرائب المباشرة على الدخل، أما الضرائب غير المباشرة كضريبة القيمة المضافة أو المبيعات فتُفرض على السلع والخدمات."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-02-020",
+  "exam": "CME-1A",
+  "chapter": 2,
+  "topic": "2.2 Fiscal policy",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 2.1.2",
+  "answer": "D",
+  "en": {
+   "stem": "How can a rise in VAT affect a business?",
+   "options": {
+    "A": "It has no effect on prices",
+    "B": "It always increases profits",
+    "C": "It lowers labour costs",
+    "D": "The firm must absorb the cost or pass it on to customers"
+   },
+   "explanation": "If indirect taxes rise, the extra cost must either be absorbed by the firm or passed on to customers through higher prices."
+  },
+  "ar": {
+   "stem": "كيف يمكن أن يؤثر رفع ضريبة القيمة المضافة في الشركات؟",
+   "options": {
+    "A": "لا يؤثر في الأسعار",
+    "B": "يزيد الأرباح دائمًا",
+    "C": "يخفض تكاليف العمالة",
+    "D": "تتحمل الشركة التكلفة أو تنقلها إلى العملاء"
+   },
+   "explanation": "إذا ارتفعت الضرائب غير المباشرة، فإما أن تتحمل الشركة التكلفة الإضافية أو تنقلها إلى العملاء برفع الأسعار."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-02-021",
+  "exam": "CME-1A",
+  "chapter": 2,
+  "topic": "2.2 Monetary policy",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 2.1.2",
+  "answer": "C",
+  "en": {
+   "stem": "Which tools does monetary policy use?",
+   "options": {
+    "A": "Minimum wages",
+    "B": "Tariffs and quotas",
+    "C": "Interest rates, the money supply and credit conditions",
+    "D": "Government spending and taxes"
+   },
+   "explanation": "Monetary policy works through the money supply, interest rates and the conditions for credit. It is concerned with the volume and the price of money."
+  },
+  "ar": {
+   "stem": "ما الأدوات التي تستخدمها السياسة النقدية؟",
+   "options": {
+    "A": "الحد الأدنى للأجور",
+    "B": "الرسوم الجمركية والحصص",
+    "C": "أسعار الفائدة وعرض النقود وشروط الائتمان",
+    "D": "الإنفاق الحكومي والضرائب"
+   },
+   "explanation": "تعمل السياسة النقدية من خلال عرض النقود وأسعار الفائدة وشروط الائتمان، وتهتم بحجم النقود وسعرها."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-02-022",
+  "exam": "CME-1A",
+  "chapter": 2,
+  "topic": "2.2 Monetary policy",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 2.1.2",
+  "answer": "A",
+  "en": {
+   "stem": "Which is the broadest measure of the money supply?",
+   "options": {
+    "A": "M4",
+    "B": "M3",
+    "C": "M2",
+    "D": "M1"
+   },
+   "explanation": "M1 is currency and demand deposits, M2 adds savings and short-term deposits, M3 adds large time deposits and institutional money funds, and M4 is the broadest, adding other savings and long-term deposits."
+  },
+  "ar": {
+   "stem": "ما أوسع مقياس لعرض النقود؟",
+   "options": {
+    "A": "M4",
+    "B": "M3",
+    "C": "M2",
+    "D": "M1"
+   },
+   "explanation": "يشمل M1 العملة والودائع تحت الطلب، ويضيف M2 الادخار والودائع قصيرة الأجل، ويضيف M3 الودائع لأجل الكبيرة وصناديق النقد المؤسسية، وM4 هو الأوسع إذ يضيف المدخرات الأخرى والودائع طويلة الأجل."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-02-023",
+  "exam": "CME-1A",
+  "chapter": 2,
+  "topic": "2.2 Monetary policy",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 2.1.2",
+  "answer": "D",
+  "en": {
+   "stem": "Which is the usual expected effect of a rise in interest rates?",
+   "options": {
+    "A": "More borrowing and spending",
+    "B": "A weaker currency",
+    "C": "Higher mortgage affordability",
+    "D": "Less spending, more saving and lower corporate investment"
+   },
+   "explanation": "Higher rates make borrowing dearer and saving more attractive, raise mortgage payments, and reduce corporate investment, so overall spending tends to fall."
+  },
+  "ar": {
+   "stem": "ما الأثر المتوقع عادة لرفع أسعار الفائدة؟",
+   "options": {
+    "A": "مزيد من الاقتراض والإنفاق",
+    "B": "عملة أضعف",
+    "C": "سهولة أكبر في سداد الرهن العقاري",
+    "D": "إنفاق أقل وادخار أكثر واستثمار أقل من الشركات"
+   },
+   "explanation": "يجعل رفع الفائدة الاقتراض أغلى والادخار أكثر جاذبية، ويرفع أقساط الرهن العقاري، ويقلل استثمار الشركات، فيميل الإنفاق الكلي إلى الانخفاض."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-02-024",
+  "exam": "CME-1A",
+  "chapter": 2,
+  "topic": "2.2 Monetary policy",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 2.1.2",
+  "answer": "C",
+  "en": {
+   "stem": "Why might higher interest rates worsen a country's balance of payments?",
+   "options": {
+    "A": "They reduce capital inflows",
+    "B": "They weaken the currency and make exports dearer",
+    "C": "They attract capital inflows, which strengthen the currency and make imports cheaper",
+    "D": "They stop all trade"
+   },
+   "explanation": "Higher rates attract foreign capital, so the currency appreciates. Imports become cheaper and more attractive, which adds to a balance of payments deficit."
+  },
+  "ar": {
+   "stem": "لماذا قد يؤدي رفع أسعار الفائدة إلى تدهور ميزان مدفوعات الدولة؟",
+   "options": {
+    "A": "لأنها تقلل تدفقات رأس المال الداخلة",
+    "B": "لأنها تضعف العملة وتجعل الصادرات أغلى",
+    "C": "لأنها تجذب تدفقات رأس المال فتقوى العملة وتصبح الواردات أرخص",
+    "D": "لأنها توقف التجارة كليًا"
+   },
+   "explanation": "يجذب رفع الفائدة رؤوس الأموال الأجنبية فترتفع قيمة العملة، وتصبح الواردات أرخص وأكثر جاذبية، مما يزيد عجز ميزان المدفوعات."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-02-025",
+  "exam": "CME-1A",
+  "chapter": 2,
+  "topic": "2.2 Monetary policy",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 2.1.2",
+  "answer": "B",
+  "en": {
+   "stem": "A central bank raises interest rates and bank reserve requirements to cool an overheating economy. What is this?",
+   "options": {
+    "A": "Quantitative easing",
+    "B": "Tight monetary policy",
+    "C": "Expansionary fiscal policy",
+    "D": "Loose monetary policy"
+   },
+   "explanation": "Tight monetary policy raises interest rates and/or reserve requirements to slow growth and control inflation. Loose policy does the reverse."
+  },
+  "ar": {
+   "stem": "رفع بنك مركزي أسعار الفائدة ومتطلبات الاحتياطي للبنوك لتهدئة اقتصاد محموم. ما هذا؟",
+   "options": {
+    "A": "التيسير الكمي",
+    "B": "سياسة نقدية انكماشية",
+    "C": "سياسة مالية توسعية",
+    "D": "سياسة نقدية توسعية"
+   },
+   "explanation": "ترفع السياسة النقدية الانكماشية أسعار الفائدة و/أو متطلبات الاحتياطي لإبطاء النمو والسيطرة على التضخم، وتفعل السياسة التوسعية العكس."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-02-026",
+  "exam": "CME-1A",
+  "chapter": 2,
+  "topic": "2.3 Central banks",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 2.1.3",
+  "answer": "D",
+  "en": {
+   "stem": "What is the mission of the Bank for International Settlements (BIS)?",
+   "options": {
+    "A": "To lend to retail customers",
+    "B": "To regulate stock exchanges",
+    "C": "To set tax rates worldwide",
+    "D": "To serve central banks in pursuing monetary and financial stability and act as a bank for central banks"
+   },
+   "explanation": "The BIS, founded in 1930, serves central banks in pursuing monetary and financial stability, fosters cooperation between them, and acts as a bank for central banks."
+  },
+  "ar": {
+   "stem": "ما مهمة بنك التسويات الدولية؟",
+   "options": {
+    "A": "إقراض الأفراد",
+    "B": "تنظيم البورصات",
+    "C": "تحديد معدلات الضرائب عالميًا",
+    "D": "خدمة البنوك المركزية في سعيها للاستقرار النقدي والمالي والعمل كبنك للبنوك المركزية"
+   },
+   "explanation": "يخدم بنك التسويات الدولية، الذي تأسس عام 1930، البنوك المركزية في سعيها للاستقرار النقدي والمالي، ويعزز التعاون بينها، ويعمل بنكًا للبنوك المركزية."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-02-027",
+  "exam": "CME-1A",
+  "chapter": 2,
+  "topic": "2.3 Central banks",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 2.1.3",
+  "answer": "C",
+  "en": {
+   "stem": "What is quantitative easing (QE)?",
+   "options": {
+    "A": "Raising interest rates sharply",
+    "B": "Cutting government spending",
+    "C": "A central bank buying financial assets such as government bonds to increase the money supply and lower long-term rates",
+    "D": "Printing new banknote designs"
+   },
+   "explanation": "In extraordinary circumstances, central banks may use QE, buying assets like government bonds to expand the money supply and push down long-term interest rates. The Fed used it after 2008."
+  },
+  "ar": {
+   "stem": "ما المقصود بالتيسير الكمي؟",
+   "options": {
+    "A": "رفع أسعار الفائدة بشدة",
+    "B": "خفض الإنفاق الحكومي",
+    "C": "شراء البنك المركزي أصولًا مالية كالسندات الحكومية لزيادة عرض النقود وخفض أسعار الفائدة طويلة الأجل",
+    "D": "طباعة تصاميم جديدة للأوراق النقدية"
+   },
+   "explanation": "في الظروف الاستثنائية، قد تلجأ البنوك المركزية إلى التيسير الكمي بشراء أصول كالسندات الحكومية لزيادة عرض النقود وخفض أسعار الفائدة طويلة الأجل، وقد استخدمه الاحتياطي الفيدرالي بعد 2008."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-02-028",
+  "exam": "CME-1A",
+  "chapter": 2,
+  "topic": "2.3 Central banks",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 2.1.3",
+  "answer": "D",
+  "en": {
+   "stem": "What does it mean for a central bank to act as 'lender of last resort'?",
+   "options": {
+    "A": "It lends only to governments",
+    "B": "It lends only at negative rates",
+    "C": "It lends to individuals refused by banks",
+    "D": "It provides liquidity to banks in a crisis to prevent the banking system collapsing"
+   },
+   "explanation": "As lender of last resort, the central bank provides liquidity to banks during crises, acting as a backstop that prevents systemic collapse."
+  },
+  "ar": {
+   "stem": "ماذا يعني أن يعمل البنك المركزي «مقرضًا أخيرًا»؟",
+   "options": {
+    "A": "يقرض الحكومات فقط",
+    "B": "يقرض بأسعار سالبة فقط",
+    "C": "يقرض الأفراد الذين رفضتهم البنوك",
+    "D": "يوفر السيولة للبنوك في الأزمات لمنع انهيار النظام المصرفي"
+   },
+   "explanation": "بصفته مقرضًا أخيرًا، يوفر البنك المركزي السيولة للبنوك في الأزمات، ويعمل خط دفاع أخيرًا يمنع الانهيار الشامل."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-02-029",
+  "exam": "CME-1A",
+  "chapter": 2,
+  "topic": "2.3 Central banks",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 2.1.3",
+  "answer": "B",
+  "en": {
+   "stem": "Which is a central bank's 'open market operations' tool?",
+   "options": {
+    "A": "Licensing stockbrokers",
+    "B": "Buying or selling government securities",
+    "C": "Setting income tax",
+    "D": "Opening new branches"
+   },
+   "explanation": "Open market operations are the buying and selling of government securities to influence liquidity and interest rates."
+  },
+  "ar": {
+   "stem": "ما المقصود بأداة «عمليات السوق المفتوحة» لدى البنك المركزي؟",
+   "options": {
+    "A": "ترخيص الوسطاء",
+    "B": "شراء الأوراق المالية الحكومية أو بيعها",
+    "C": "تحديد ضريبة الدخل",
+    "D": "فتح فروع جديدة"
+   },
+   "explanation": "عمليات السوق المفتوحة هي شراء الأوراق المالية الحكومية وبيعها للتأثير في السيولة وأسعار الفائدة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-02-030",
+  "exam": "CME-1A",
+  "chapter": 2,
+  "topic": "2.3 Central banks",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 2.1.3",
+  "answer": "A",
+  "en": {
+   "stem": "Which body sets US monetary policy and meets roughly every six weeks?",
+   "options": {
+    "A": "The Federal Open Market Committee",
+    "B": "The Monetary Policy Committee",
+    "C": "The ECB Governing Council",
+    "D": "The SEC"
+   },
+   "explanation": "The Federal Open Market Committee (FOMC) of the Federal Reserve meets about every six weeks to decide whether to change the Fed funds rate."
+  },
+  "ar": {
+   "stem": "أي جهة تضع السياسة النقدية الأمريكية وتجتمع كل ستة أسابيع تقريبًا؟",
+   "options": {
+    "A": "لجنة السوق المفتوحة الفيدرالية",
+    "B": "لجنة السياسة النقدية",
+    "C": "مجلس محافظي البنك المركزي الأوروبي",
+    "D": "هيئة الأوراق المالية والبورصات"
+   },
+   "explanation": "تجتمع لجنة السوق المفتوحة الفيدرالية التابعة للاحتياطي الفيدرالي كل ستة أسابيع تقريبًا لتقرر تعديل سعر الفائدة على الأموال الفيدرالية من عدمه."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-02-031",
+  "exam": "CME-1A",
+  "chapter": 2,
+  "topic": "2.3 Central banks",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 2.1.3",
+  "answer": "B",
+  "en": {
+   "stem": "How many regional Federal Reserve Banks make up the US Federal Reserve System?",
+   "options": {
+    "A": "50",
+    "B": "12",
+    "C": "10",
+    "D": "8"
+   },
+   "explanation": "The Federal Reserve System, dating from 1913, has 12 regional Federal Reserve Banks that monitor and supply liquidity to banks in their regions."
+  },
+  "ar": {
+   "stem": "كم عدد البنوك الإقليمية التي يتكون منها نظام الاحتياطي الفيدرالي الأمريكي؟",
+   "options": {
+    "A": "50",
+    "B": "12",
+    "C": "10",
+    "D": "8"
+   },
+   "explanation": "يضم نظام الاحتياطي الفيدرالي، الذي يعود إلى عام 1913، اثني عشر بنكًا إقليميًا تراقب البنوك في مناطقها وتزودها بالسيولة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-02-032",
+  "exam": "CME-1A",
+  "chapter": 2,
+  "topic": "2.3 Central banks",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 2.1.3",
+  "answer": "C",
+  "en": {
+   "stem": "What is the ECB's inflation objective?",
+   "options": {
+    "A": "Between 4% and 5%",
+    "B": "Zero inflation",
+    "C": "Close to, but below, 2% in the medium term",
+    "D": "Exactly 3%"
+   },
+   "explanation": "The ECB aims to keep HICP inflation close to, but below, 2% in the medium term."
+  },
+  "ar": {
+   "stem": "ما هدف البنك المركزي الأوروبي للتضخم؟",
+   "options": {
+    "A": "بين 4% و5%",
+    "B": "تضخم صفري",
+    "C": "قريب من 2% ودونه على المدى المتوسط",
+    "D": "3% بالضبط"
+   },
+   "explanation": "يهدف البنك المركزي الأوروبي إلى إبقاء التضخم وفق المؤشر المنسق لأسعار المستهلك قريبًا من 2% ودونه على المدى المتوسط."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-02-033",
+  "exam": "CME-1A",
+  "chapter": 2,
+  "topic": "2.3 Central banks",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 2.1.3",
+  "answer": "D",
+  "en": {
+   "stem": "When did the ECB take over central banking responsibilities for the eurozone?",
+   "options": {
+    "A": "2014",
+    "B": "1997",
+    "C": "1 January 2002",
+    "D": "1 January 1999"
+   },
+   "explanation": "The Frankfurt-based ECB took on its central banking role when the euro was created on 1 January 1999. In 2014 it gained a banking supervision role through the Single Supervisory Mechanism."
+  },
+  "ar": {
+   "stem": "متى تولى البنك المركزي الأوروبي مسؤوليات البنك المركزي لمنطقة اليورو؟",
+   "options": {
+    "A": "2014",
+    "B": "1997",
+    "C": "1 يناير 2002",
+    "D": "1 يناير 1999"
+   },
+   "explanation": "تولى البنك المركزي الأوروبي ومقره فرانكفورت دوره عند إنشاء اليورو في 1 يناير 1999، وفي 2014 حصل على دور رقابي على البنوك عبر آلية الرقابة الموحدة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-02-034",
+  "exam": "CME-1A",
+  "chapter": 2,
+  "topic": "2.3 Central banks",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 2.1.3",
+  "answer": "B",
+  "en": {
+   "stem": "When did the Bank of England gain operational independence in setting monetary policy?",
+   "options": {
+    "A": "2008",
+    "B": "1997",
+    "C": "1913",
+    "D": "1694"
+   },
+   "explanation": "The Bank of England was founded in 1694, but gained operational independence only in 1997, when its Monetary Policy Committee was set up."
+  },
+  "ar": {
+   "stem": "متى حصل بنك إنجلترا على الاستقلال التشغيلي في وضع السياسة النقدية؟",
+   "options": {
+    "A": "2008",
+    "B": "1997",
+    "C": "1913",
+    "D": "1694"
+   },
+   "explanation": "تأسس بنك إنجلترا عام 1694، لكنه لم يحصل على الاستقلال التشغيلي إلا عام 1997 عند إنشاء لجنة السياسة النقدية."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-02-035",
+  "exam": "CME-1A",
+  "chapter": 2,
+  "topic": "2.3 Central banks",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 2.1.3",
+  "answer": "D",
+  "en": {
+   "stem": "Which traditional central bank function does the Bank of England NOT perform?",
+   "options": {
+    "A": "Issuing banknotes",
+    "B": "Setting the base rate",
+    "C": "Acting as a regulator",
+    "D": "Managing the national debt"
+   },
+   "explanation": "The Bank of England performs the traditional central bank functions except managing the national debt and providing a depositors' protection scheme."
+  },
+  "ar": {
+   "stem": "أي الوظائف التقليدية للبنوك المركزية لا يؤديها بنك إنجلترا؟",
+   "options": {
+    "A": "إصدار الأوراق النقدية",
+    "B": "تحديد سعر الفائدة الأساسي",
+    "C": "العمل جهة تنظيمية",
+    "D": "إدارة الدين العام"
+   },
+   "explanation": "يؤدي بنك إنجلترا الوظائف التقليدية للبنوك المركزية باستثناء إدارة الدين العام وتوفير نظام حماية المودعين."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-02-036",
+  "exam": "CME-1A",
+  "chapter": 2,
+  "topic": "2.3 Central banks",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 2.1.3",
+  "answer": "B",
+  "en": {
+   "stem": "Which central banks are noted for having used negative interest rate policies?",
+   "options": {
+    "A": "The Reserve Bank of Australia and the Bank of Canada",
+    "B": "The ECB and the Bank of Japan",
+    "C": "SAMA and the Fed",
+    "D": "The Fed and the Bank of England"
+   },
+   "explanation": "In downturns, central banks may cut rates to near zero or below. The ECB and the Bank of Japan have used negative interest rate policies."
+  },
+  "ar": {
+   "stem": "أي البنوك المركزية عُرفت بتطبيق سياسات أسعار الفائدة السالبة؟",
+   "options": {
+    "A": "بنك الاحتياطي الأسترالي وبنك كندا",
+    "B": "البنك المركزي الأوروبي وبنك اليابان",
+    "C": "البنك المركزي السعودي والاحتياطي الفيدرالي",
+    "D": "الاحتياطي الفيدرالي وبنك إنجلترا"
+   },
+   "explanation": "في فترات التباطؤ، قد تخفض البنوك المركزية الفائدة إلى ما يقارب الصفر أو دونه، وقد طبق البنك المركزي الأوروبي وبنك اليابان سياسات الفائدة السالبة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-02-037",
+  "exam": "CME-1A",
+  "chapter": 2,
+  "topic": "2.4 Inflation",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 2.1.4",
+  "answer": "B",
+  "en": {
+   "stem": "What is inflation?",
+   "options": {
+    "A": "A rise in share prices",
+    "B": "A persistent increase in the general level of prices",
+    "C": "A one-off rise in one product's price",
+    "D": "A fall in interest rates"
+   },
+   "explanation": "Inflation is a persistent increase in the general level of prices. Many governments aim to keep it around 2 to 3% a year."
+  },
+  "ar": {
+   "stem": "ما المقصود بالتضخم؟",
+   "options": {
+    "A": "ارتفاع أسعار الأسهم",
+    "B": "ارتفاع مستمر في المستوى العام للأسعار",
+    "C": "ارتفاع لمرة واحدة في سعر منتج واحد",
+    "D": "انخفاض أسعار الفائدة"
+   },
+   "explanation": "التضخم ارتفاع مستمر في المستوى العام للأسعار، وتسعى حكومات كثيرة إلى إبقائه عند نحو 2 إلى 3% سنويًا."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-02-038",
+  "exam": "CME-1A",
+  "chapter": 2,
+  "topic": "2.4 Inflation",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 2.1.4",
+  "answer": "A",
+  "en": {
+   "stem": "Who tends to benefit from high inflation?",
+   "options": {
+    "A": "Borrowers, because the real value of their debt falls",
+    "B": "Pensioners on fixed incomes",
+    "C": "Savers holding cash",
+    "D": "Exporters"
+   },
+   "explanation": "Inflation erodes the real value of debt, so borrowers benefit. People on fixed incomes and savers lose, and exports may become less competitive."
+  },
+  "ar": {
+   "stem": "من يميل إلى الاستفادة من التضخم المرتفع؟",
+   "options": {
+    "A": "المقترضون، لأن القيمة الحقيقية لديونهم تنخفض",
+    "B": "المتقاعدون ذوو الدخل الثابت",
+    "C": "المدخرون الذين يحتفظون بالنقد",
+    "D": "المصدّرون"
+   },
+   "explanation": "يقلل التضخم القيمة الحقيقية للديون فيستفيد المقترضون، بينما يخسر أصحاب الدخل الثابت والمدخرون، وقد تفقد الصادرات قدرتها التنافسية."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-02-039",
+  "exam": "CME-1A",
+  "chapter": 2,
+  "topic": "2.4 Inflation",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 2.1.4",
+  "answer": "C",
+  "en": {
+   "stem": "What is the difference between deflation and disinflation?",
+   "options": {
+    "A": "Disinflation is falling prices; deflation is rising prices",
+    "B": "They are the same",
+    "C": "Deflation is a general fall in prices; disinflation is prices still rising but more slowly",
+    "D": "Deflation only affects exports"
+   },
+   "explanation": "Deflation is a general fall in price levels. Disinflation is a fall in the rate of inflation, so prices are still rising, only more slowly."
+  },
+  "ar": {
+   "stem": "ما الفرق بين الانكماش السعري وتباطؤ التضخم؟",
+   "options": {
+    "A": "تباطؤ التضخم انخفاض الأسعار والانكماش السعري ارتفاعها",
+    "B": "لا فرق بينهما",
+    "C": "الانكماش السعري انخفاض عام في الأسعار، وتباطؤ التضخم استمرار ارتفاع الأسعار ولكن بوتيرة أبطأ",
+    "D": "الانكماش السعري يؤثر في الصادرات فقط"
+   },
+   "explanation": "الانكماش السعري انخفاض عام في مستويات الأسعار، أما تباطؤ التضخم فهو انخفاض معدل التضخم، أي أن الأسعار لا تزال ترتفع ولكن بوتيرة أبطأ."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-02-040",
+  "exam": "CME-1A",
+  "chapter": 2,
+  "topic": "2.4 Inflation",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 2.1.4",
+  "answer": "C",
+  "en": {
+   "stem": "Why can deflation become self-reinforcing?",
+   "options": {
+    "A": "Because central banks must raise rates",
+    "B": "Because falling prices always raise wages",
+    "C": "Because falling prices reduce spending and raise the real burden of debt, so prices keep falling",
+    "D": "Because exports stop"
+   },
+   "explanation": "People delay spending and avoid borrowing as the real burden of debt grows, which pushes prices down further and can turn a recession into a depression."
+  },
+  "ar": {
+   "stem": "لماذا يمكن أن يصبح الانكماش السعري حلقة تغذي نفسها؟",
+   "options": {
+    "A": "لأن البنوك المركزية ملزمة برفع الفائدة",
+    "B": "لأن انخفاض الأسعار يرفع الأجور دائمًا",
+    "C": "لأن انخفاض الأسعار يقلل الإنفاق ويزيد العبء الحقيقي للديون فتستمر الأسعار في الانخفاض",
+    "D": "لأن الصادرات تتوقف"
+   },
+   "explanation": "يؤجل الناس الإنفاق ويتجنبون الاقتراض مع تزايد العبء الحقيقي للديون، فتنخفض الأسعار أكثر، وقد يتحول الركود إلى كساد."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-02-041",
+  "exam": "CME-1A",
+  "chapter": 2,
+  "topic": "2.4 Inflation",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 2.1.4",
+  "answer": "D",
+  "en": {
+   "stem": "How long can changes in a central bank's official rate take to have their full effect on inflation?",
+   "options": {
+    "A": "Three months",
+    "B": "One week",
+    "C": "Ten years",
+    "D": "Up to two years"
+   },
+   "explanation": "Rate changes can take up to two years to have their full impact on inflation, so central banks must look ahead when setting policy."
+  },
+  "ar": {
+   "stem": "كم من الوقت قد تستغرق تغييرات سعر الفائدة الرسمي للبنك المركزي ليظهر أثرها الكامل على التضخم؟",
+   "options": {
+    "A": "ثلاثة أشهر",
+    "B": "أسبوع واحد",
+    "C": "عشر سنوات",
+    "D": "حتى سنتين"
+   },
+   "explanation": "قد تستغرق تغييرات سعر الفائدة حتى سنتين ليظهر أثرها الكامل على التضخم، لذلك يجب على البنوك المركزية استشراف المستقبل عند وضع السياسة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-02-042",
+  "exam": "CME-1A",
+  "chapter": 2,
+  "topic": "2.4 Inflation",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 2.1.4",
+  "answer": "A",
+  "en": {
+   "stem": "What is the most common measure of inflation?",
+   "options": {
+    "A": "The consumer price index (CPI)",
+    "B": "GDP",
+    "C": "The balance of payments",
+    "D": "The unemployment rate"
+   },
+   "explanation": "The consumer price index tracks the price of a typical basket of household goods and services. The annual inflation rate compares the latest index with the value 12 months earlier."
+  },
+  "ar": {
+   "stem": "ما أكثر مقاييس التضخم شيوعًا؟",
+   "options": {
+    "A": "مؤشر أسعار المستهلك",
+    "B": "الناتج المحلي الإجمالي",
+    "C": "ميزان المدفوعات",
+    "D": "معدل البطالة"
+   },
+   "explanation": "يتتبع مؤشر أسعار المستهلك سعر سلة نموذجية من السلع والخدمات المنزلية، ويُحسب معدل التضخم السنوي بمقارنة أحدث قيمة للمؤشر بقيمته قبل 12 شهرًا."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-02-043",
+  "exam": "CME-1A",
+  "chapter": 2,
+  "topic": "2.4 Inflation",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 2.1.4",
+  "answer": "C",
+  "en": {
+   "stem": "A CPI stood at 108.0 a year ago and is 112.32 today. What is the annual inflation rate?",
+   "options": {
+    "A": "12.32%",
+    "B": "4.32%",
+    "C": "4.0%",
+    "D": "3.0%"
+   },
+   "explanation": "Annual inflation is the percentage change over 12 months: (112.32 − 108.0) ÷ 108.0 = 4.0%."
+  },
+  "ar": {
+   "stem": "كان مؤشر أسعار المستهلك 108.0 قبل سنة، وأصبح 112.32 اليوم. ما معدل التضخم السنوي؟",
+   "options": {
+    "A": "12.32%",
+    "B": "4.32%",
+    "C": "4.0%",
+    "D": "3.0%"
+   },
+   "explanation": "التضخم السنوي هو نسبة التغير خلال 12 شهرًا: (112.32 − 108.0) ÷ 108.0 = 4.0%."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-02-044",
+  "exam": "CME-1A",
+  "chapter": 2,
+  "topic": "2.4 Inflation",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 2.1.4",
+  "answer": "C",
+  "en": {
+   "stem": "Why might a person's own experience of inflation differ from the official CPI?",
+   "options": {
+    "A": "The CPI is only measured every five years",
+    "B": "The CPI ignores food",
+    "C": "The CPI is based on an average basket, which may not match the person's spending pattern",
+    "D": "The CPI includes share prices"
+   },
+   "explanation": "The CPI is based on samples and an average household basket, so it will not reflect the price changes of someone whose spending differs from the average."
+  },
+  "ar": {
+   "stem": "لماذا قد تختلف تجربة الفرد مع التضخم عن مؤشر أسعار المستهلك الرسمي؟",
+   "options": {
+    "A": "لأن المؤشر يُقاس كل خمس سنوات فقط",
+    "B": "لأن المؤشر يتجاهل الغذاء",
+    "C": "لأن المؤشر يقوم على سلة متوسطة قد لا تطابق نمط إنفاق الفرد",
+    "D": "لأن المؤشر يشمل أسعار الأسهم"
+   },
+   "explanation": "يقوم المؤشر على عينات وسلة متوسطة للأسر، فلا يعكس تغيرات الأسعار التي يواجهها من يختلف نمط إنفاقه عن المتوسط."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-02-045",
+  "exam": "CME-1A",
+  "chapter": 2,
+  "topic": "2.4 GDP and growth",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 2.1.4",
+  "answer": "A",
+  "en": {
+   "stem": "Which formula calculates GDP on an expenditure basis?",
+   "options": {
+    "A": "C + G + I + (X − M)",
+    "B": "C + G − I + X + M",
+    "C": "C − G + I − X",
+    "D": "G + I + M − X"
+   },
+   "explanation": "GDP = consumer spending + government spending + investment + (exports − imports)."
+  },
+  "ar": {
+   "stem": "أي المعادلات التالية تحسب الناتج المحلي الإجمالي على أساس الإنفاق؟",
+   "options": {
+    "A": "C + G + I + (X − M)",
+    "B": "C + G − I + X + M",
+    "C": "C − G + I − X",
+    "D": "G + I + M − X"
+   },
+   "explanation": "الناتج المحلي الإجمالي = الإنفاق الاستهلاكي + الإنفاق الحكومي + الاستثمار + (الصادرات − الواردات)."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-02-046",
+  "exam": "CME-1A",
+  "chapter": 2,
+  "topic": "2.4 GDP and growth",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 2.1.4",
+  "answer": "D",
+  "en": {
+   "stem": "An economy has consumer spending of 600, government spending 250, investment 150, exports 200 and imports 230 (in billions). What is GDP?",
+   "options": {
+    "A": "1,430",
+    "B": "1,200",
+    "C": "1,000",
+    "D": "970"
+   },
+   "explanation": "GDP = 600 + 250 + 150 + (200 − 230) = 1,000 − 30 = 970 billion."
+  },
+  "ar": {
+   "stem": "اقتصاد فيه إنفاق استهلاكي 600، وإنفاق حكومي 250، واستثمار 150، وصادرات 200، وواردات 230 (بالمليارات). كم الناتج المحلي الإجمالي؟",
+   "options": {
+    "A": "1,430",
+    "B": "1,200",
+    "C": "1,000",
+    "D": "970"
+   },
+   "explanation": "الناتج المحلي = 600 + 250 + 150 + (200 − 230) = 1,000 − 30 = 970 مليارًا."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-02-047",
+  "exam": "CME-1A",
+  "chapter": 2,
+  "topic": "2.4 GDP and growth",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 2.1.4",
+  "answer": "B",
+  "en": {
+   "stem": "In the long run, what does an economy's sustainable (trend) growth rate mainly depend on?",
+   "options": {
+    "A": "Short-term interest rates",
+    "B": "Labour force growth and productivity, investment in new technology, and infrastructure",
+    "C": "The stock market index",
+    "D": "The exchange rate regime"
+   },
+   "explanation": "Trend growth depends on the growth and productivity of the labour force, how well savings and capital are channelled into new technology, and how infrastructure is developed."
+  },
+  "ar": {
+   "stem": "على ماذا يعتمد معدل النمو المستدام (الاتجاهي) للاقتصاد على المدى الطويل بشكل رئيسي؟",
+   "options": {
+    "A": "أسعار الفائدة قصيرة الأجل",
+    "B": "نمو القوى العاملة وإنتاجيتها، والاستثمار في التقنية الجديدة، والبنية التحتية",
+    "C": "مؤشر سوق الأسهم",
+    "D": "نظام سعر الصرف"
+   },
+   "explanation": "يعتمد النمو الاتجاهي على نمو القوى العاملة وإنتاجيتها، ومدى توجيه المدخرات ورؤوس الأموال إلى التقنية الجديدة، وتطوير البنية التحتية."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-02-048",
+  "exam": "CME-1A",
+  "chapter": 2,
+  "topic": "2.4 GDP and growth",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 2.1.4",
+  "answer": "D",
+  "en": {
+   "stem": "What usually happens when an economy grows faster than its trend rate?",
+   "options": {
+    "A": "The currency always weakens",
+    "B": "Unemployment rises",
+    "C": "Prices fall",
+    "D": "Actual output exceeds potential output, often causing inflation"
+   },
+   "explanation": "Growth above trend means actual output exceeds potential output, which often leads to inflation."
+  },
+  "ar": {
+   "stem": "ماذا يحدث عادة عندما ينمو الاقتصاد بأسرع من معدله الاتجاهي؟",
+   "options": {
+    "A": "تضعف العملة دائمًا",
+    "B": "ترتفع البطالة",
+    "C": "تنخفض الأسعار",
+    "D": "يتجاوز الناتج الفعلي الناتج الممكن، مما يسبب التضخم غالبًا"
+   },
+   "explanation": "يعني النمو فوق المعدل الاتجاهي أن الناتج الفعلي يتجاوز الناتج الممكن، مما يؤدي غالبًا إلى التضخم."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-02-049",
+  "exam": "CME-1A",
+  "chapter": 2,
+  "topic": "2.4 Balance of payments",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 2.1.4",
+  "answer": "C",
+  "en": {
+   "stem": "What does the balance of payments summarise?",
+   "options": {
+    "A": "The central bank's reserves only",
+    "B": "A government's annual budget",
+    "C": "All transactions between a country and the rest of the world",
+    "D": "A company's cash flows"
+   },
+   "explanation": "The balance of payments is a summary of all transactions between a country and the rest of the world. Its main parts are the trade balance, the current account and the capital account."
+  },
+  "ar": {
+   "stem": "ماذا يلخص ميزان المدفوعات؟",
+   "options": {
+    "A": "احتياطيات البنك المركزي فقط",
+    "B": "الميزانية السنوية للحكومة",
+    "C": "جميع المعاملات بين الدولة وبقية العالم",
+    "D": "التدفقات النقدية لشركة"
+   },
+   "explanation": "ميزان المدفوعات ملخص لجميع المعاملات بين الدولة وبقية العالم، وأجزاؤه الرئيسية الميزان التجاري والحساب الجاري والحساب الرأسمالي."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-02-050",
+  "exam": "CME-1A",
+  "chapter": 2,
+  "topic": "2.4 Balance of payments",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 2.1.4",
+  "answer": "B",
+  "en": {
+   "stem": "Income from tourism and banking services sold abroad appears in which part of the trade balance?",
+   "options": {
+    "A": "The visible trade balance",
+    "B": "The invisible trade balance",
+    "C": "Central bank reserves",
+    "D": "The capital account"
+   },
+   "explanation": "The visible balance covers goods. The invisible balance covers services such as financial services and tourism."
+  },
+  "ar": {
+   "stem": "في أي جزء من الميزان التجاري تظهر إيرادات السياحة والخدمات المصرفية المقدمة للخارج؟",
+   "options": {
+    "A": "الميزان التجاري المنظور",
+    "B": "الميزان التجاري غير المنظور",
+    "C": "احتياطيات البنك المركزي",
+    "D": "الحساب الرأسمالي"
+   },
+   "explanation": "يغطي الميزان المنظور السلع، ويغطي الميزان غير المنظور الخدمات كالخدمات المالية والسياحة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-02-051",
+  "exam": "CME-1A",
+  "chapter": 2,
+  "topic": "2.4 Balance of payments",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 2.1.4",
+  "answer": "B",
+  "en": {
+   "stem": "A foreign company builds a new factory in the country. Where is this recorded?",
+   "options": {
+    "A": "The visible trade balance",
+    "B": "The capital account, as foreign direct investment",
+    "C": "The current account",
+    "D": "The budget deficit"
+   },
+   "explanation": "The capital account records investment in businesses, property, bonds and stocks. A foreign firm building or buying a plant is foreign direct investment."
+  },
+  "ar": {
+   "stem": "بنت شركة أجنبية مصنعًا جديدًا في الدولة. أين يُسجل ذلك؟",
+   "options": {
+    "A": "الميزان التجاري المنظور",
+    "B": "الحساب الرأسمالي كاستثمار أجنبي مباشر",
+    "C": "الحساب الجاري",
+    "D": "عجز الميزانية"
+   },
+   "explanation": "يسجل الحساب الرأسمالي الاستثمارات في الشركات والعقارات والسندات والأسهم، وبناء شركة أجنبية مصنعًا أو شراؤها يُعد استثمارًا أجنبيًا مباشرًا."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-02-052",
+  "exam": "CME-1A",
+  "chapter": 2,
+  "topic": "2.4 Balance of payments",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 2.1.4",
+  "answer": "D",
+  "en": {
+   "stem": "A country runs a current account deficit. How must this be financed?",
+   "options": {
+    "A": "It does not need financing",
+    "B": "By printing money",
+    "C": "By raising taxes only",
+    "D": "By a net inflow of capital from overseas"
+   },
+   "explanation": "A current account deficit, from being a net importer, must be met by a net inflow of capital from overseas, allowing for measurement errors and central bank intervention."
+  },
+  "ar": {
+   "stem": "لدى دولة عجز في الحساب الجاري. كيف يجب تمويله؟",
+   "options": {
+    "A": "لا يحتاج إلى تمويل",
+    "B": "بطباعة النقود",
+    "C": "برفع الضرائب فقط",
+    "D": "بصافي تدفق رأسمالي من الخارج"
+   },
+   "explanation": "يجب تغطية عجز الحساب الجاري الناتج عن صافي الاستيراد بصافي تدفق رأسمالي من الخارج، مع مراعاة أخطاء القياس وتدخل البنك المركزي."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-02-053",
+  "exam": "CME-1A",
+  "chapter": 2,
+  "topic": "2.4 Balance of payments",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 2.1.4",
+  "answer": "B",
+  "en": {
+   "stem": "What happens to a country's trade position if its currency rises in value?",
+   "options": {
+    "A": "Imports become dearer",
+    "B": "Exports become less competitive and imports cheaper, reducing a surplus or worsening a deficit",
+    "C": "Nothing changes",
+    "D": "Exports become more competitive"
+   },
+   "explanation": "A stronger currency makes exports dearer abroad and imports cheaper at home, which reduces a trade surplus or worsens a deficit."
+  },
+  "ar": {
+   "stem": "ماذا يحدث للوضع التجاري لدولة إذا ارتفعت قيمة عملتها؟",
+   "options": {
+    "A": "تصبح الواردات أغلى",
+    "B": "تصبح الصادرات أقل تنافسية والواردات أرخص، فيقل الفائض أو يتفاقم العجز",
+    "C": "لا يتغير شيء",
+    "D": "تصبح الصادرات أكثر تنافسية"
+   },
+   "explanation": "تجعل العملة الأقوى الصادرات أغلى في الخارج والواردات أرخص في الداخل، فيقل الفائض التجاري أو يتفاقم العجز."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-02-054",
+  "exam": "CME-1A",
+  "chapter": 2,
+  "topic": "2.4 Budget and unemployment",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 2.1.4",
+  "answer": "B",
+  "en": {
+   "stem": "What tends to happen to government finances in a slowing economy?",
+   "options": {
+    "A": "Tax revenue rises and borrowing falls",
+    "B": "Spending tends to exceed tax revenue, so borrowing rises",
+    "C": "The budget is always balanced",
+    "D": "Unemployment benefits fall"
+   },
+   "explanation": "In a slowing economy, spending tends to exceed tax revenue and the government issues more bonds. In a buoyant economy, strong tax revenue lets it borrow less."
+  },
+  "ar": {
+   "stem": "ماذا يحدث عادة للمالية العامة في اقتصاد متباطئ؟",
+   "options": {
+    "A": "ترتفع الإيرادات الضريبية وينخفض الاقتراض",
+    "B": "يميل الإنفاق إلى تجاوز الإيرادات الضريبية فيرتفع الاقتراض",
+    "C": "تكون الميزانية متوازنة دائمًا",
+    "D": "تنخفض إعانات البطالة"
+   },
+   "explanation": "في الاقتصاد المتباطئ، يميل الإنفاق إلى تجاوز الإيرادات الضريبية فتصدر الحكومة مزيدًا من السندات، أما في الاقتصاد المزدهر فتتيح الإيرادات القوية الاقتراض بدرجة أقل."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-02-055",
+  "exam": "CME-1A",
+  "chapter": 2,
+  "topic": "2.4 Budget and unemployment",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 2.1.4",
+  "answer": "C",
+  "en": {
+   "stem": "Why are debt measures usually shown as a percentage of GDP?",
+   "options": {
+    "A": "To make the numbers smaller",
+    "B": "Because GDP never changes",
+    "C": "To allow comparisons over time that account for effects such as inflation",
+    "D": "Because the law requires it"
+   },
+   "explanation": "Dividing debt by GDP is the conventional way to compare debt over time while allowing for effects such as inflation."
+  },
+  "ar": {
+   "stem": "لماذا تُعرض مقاييس الدين عادة كنسبة من الناتج المحلي الإجمالي؟",
+   "options": {
+    "A": "لتصغير الأرقام",
+    "B": "لأن الناتج المحلي لا يتغير",
+    "C": "لإتاحة المقارنة عبر الزمن مع مراعاة آثار مثل التضخم",
+    "D": "لأن النظام يشترط ذلك"
+   },
+   "explanation": "قسمة الدين على الناتج المحلي هي الطريقة المعتادة لمقارنة الدين عبر الزمن مع مراعاة آثار مثل التضخم."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-02-056",
+  "exam": "CME-1A",
+  "chapter": 2,
+  "topic": "2.4 Budget and unemployment",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 2.1.4",
+  "answer": "B",
+  "en": {
+   "stem": "What is meant by the 'natural rate of unemployment'?",
+   "options": {
+    "A": "Unemployment caused by recession",
+    "B": "The unemployment that always exists, for example from people changing jobs or lacking the right skills",
+    "C": "Unemployment among students only",
+    "D": "Zero unemployment"
+   },
+   "explanation": "There is always some unemployment, from people between jobs, returning to work, new immigrants, skills gaps or living where work is scarce. Economists call this the natural rate."
+  },
+  "ar": {
+   "stem": "ما المقصود بـ«معدل البطالة الطبيعي»؟",
+   "options": {
+    "A": "البطالة الناتجة عن الركود",
+    "B": "البطالة الموجودة دائمًا، كتنقل الأفراد بين الوظائف أو افتقارهم للمهارات المناسبة",
+    "C": "البطالة بين الطلاب فقط",
+    "D": "بطالة صفرية"
+   },
+   "explanation": "توجد دائمًا بطالة ما، بسبب التنقل بين الوظائف أو العودة إلى العمل أو الهجرة الجديدة أو نقص المهارات أو السكن في مناطق تقل فيها الوظائف، ويسميها الاقتصاديون المعدل الطبيعي."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-02-057",
+  "exam": "CME-1A",
+  "chapter": 2,
+  "topic": "2.4 Budget and unemployment",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 2.1.4",
+  "answer": "C",
+  "en": {
+   "stem": "How does high unemployment affect government finances?",
+   "options": {
+    "A": "Government spending falls",
+    "B": "There is no effect",
+    "C": "Welfare payments rise and tax revenue falls",
+    "D": "Tax revenue rises"
+   },
+   "explanation": "High unemployment raises welfare and social security spending while tax revenue from the unemployed is lost."
+  },
+  "ar": {
+   "stem": "كيف تؤثر البطالة المرتفعة في المالية العامة؟",
+   "options": {
+    "A": "ينخفض الإنفاق الحكومي",
+    "B": "لا يوجد أثر",
+    "C": "ترتفع مدفوعات الرعاية الاجتماعية وتنخفض الإيرادات الضريبية",
+    "D": "ترتفع الإيرادات الضريبية"
+   },
+   "explanation": "ترفع البطالة المرتفعة الإنفاق على الرعاية والضمان الاجتماعي، بينما تفقد الحكومة الإيرادات الضريبية من العاطلين."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-02-058",
+  "exam": "CME-1A",
+  "chapter": 2,
+  "topic": "2.4 Exchange rates",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 2.1.4",
+  "answer": "C",
+  "en": {
+   "stem": "USD 1 used to buy EUR 0.75 and now buys EUR 0.95. What has happened?",
+   "options": {
+    "A": "The exchange rate is fixed",
+    "B": "The dollar has depreciated against the euro",
+    "C": "The dollar has appreciated against the euro",
+    "D": "Both currencies have appreciated"
+   },
+   "explanation": "One dollar now buys more euros, so the dollar has appreciated and the euro has depreciated."
+  },
+  "ar": {
+   "stem": "كان الدولار الواحد يشتري 0.75 يورو، وأصبح يشتري 0.95 يورو. ماذا حدث؟",
+   "options": {
+    "A": "سعر الصرف ثابت",
+    "B": "انخفضت قيمة الدولار مقابل اليورو",
+    "C": "ارتفعت قيمة الدولار مقابل اليورو",
+    "D": "ارتفعت قيمة العملتين"
+   },
+   "explanation": "أصبح الدولار الواحد يشتري يورو أكثر، فارتفعت قيمة الدولار وانخفضت قيمة اليورو."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-02-059",
+  "exam": "CME-1A",
+  "chapter": 2,
+  "topic": "2.4 Exchange rates",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 2.1.4",
+  "answer": "B",
+  "en": {
+   "stem": "A Saudi investor owns a US property. Property prices in the US are unchanged, but the dollar falls against the riyal. What happens to the investment in riyal terms?",
+   "options": {
+    "A": "It doubles",
+    "B": "It falls",
+    "C": "It rises",
+    "D": "It is unchanged"
+   },
+   "explanation": "The asset is priced in dollars. If the dollar depreciates against the investor's home currency, the asset is worth less in that currency even though its dollar price has not changed."
+  },
+  "ar": {
+   "stem": "يملك مستثمر سعودي عقارًا في الولايات المتحدة. لم تتغير أسعار العقارات هناك، لكن الدولار انخفض مقابل الريال. ماذا يحدث لقيمة الاستثمار بالريال؟",
+   "options": {
+    "A": "تتضاعف",
+    "B": "تنخفض",
+    "C": "ترتفع",
+    "D": "لا تتغير"
+   },
+   "explanation": "الأصل مسعّر بالدولار، فإذا انخفضت قيمة الدولار مقابل عملة المستثمر المحلية، تنخفض قيمة الأصل بتلك العملة رغم ثبات سعره بالدولار."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-02-060",
+  "exam": "CME-1A",
+  "chapter": 2,
+  "topic": "2.4 Exchange rates",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 2.1.4",
+  "answer": "D",
+  "en": {
+   "stem": "Under which exchange rate regime does the central bank intervene only when the rate breaches upper or lower limits?",
+   "options": {
+    "A": "Managed float",
+    "B": "Fixed rate",
+    "C": "Free float",
+    "D": "Target zone"
+   },
+   "explanation": "In a target zone, the rate can move within a band, and the central bank intervenes only when the band's limits are breached."
+  },
+  "ar": {
+   "stem": "في أي أنظمة سعر الصرف يتدخل البنك المركزي فقط عند تجاوز السعر للحدود العليا أو الدنيا؟",
+   "options": {
+    "A": "التعويم المدار",
+    "B": "السعر الثابت",
+    "C": "التعويم الحر",
+    "D": "النطاق المستهدف"
+   },
+   "explanation": "في نظام النطاق المستهدف، يتحرك السعر داخل نطاق محدد، ولا يتدخل البنك المركزي إلا عند تجاوز حدوده."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-02-061",
+  "exam": "CME-1A",
+  "chapter": 2,
+  "topic": "2.4 Exchange rates",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 2.1.4",
+  "answer": "D",
+  "en": {
+   "stem": "What is a 'dirty' float?",
+   "options": {
+    "A": "A rate set by commercial banks",
+    "B": "A currency with no central bank",
+    "C": "A fixed peg to gold",
+    "D": "A managed float: mostly floating, with occasional central bank intervention"
+   },
+   "explanation": "A managed or 'dirty' float lets the rate largely float, with occasional central bank intervention to change its direction or speed."
+  },
+  "ar": {
+   "stem": "ما المقصود بالتعويم «غير النظيف»؟",
+   "options": {
+    "A": "سعر تحدده البنوك التجارية",
+    "B": "عملة بلا بنك مركزي",
+    "C": "ربط ثابت بالذهب",
+    "D": "تعويم مدار: سعر عائم في الغالب مع تدخل عرضي من البنك المركزي"
+   },
+   "explanation": "التعويم المدار أو «غير النظيف» يترك السعر عائمًا في الغالب، مع تدخل البنك المركزي أحيانًا لتغيير اتجاهه أو سرعة تغيره."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-02-062",
+  "exam": "CME-1A",
+  "chapter": 2,
+  "topic": "2.4 Exchange rates",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 2.1.4",
+  "answer": "A",
+  "en": {
+   "stem": "Which regime is generally used as a strategy for moving away from a fixed exchange rate?",
+   "options": {
+    "A": "Crawling peg",
+    "B": "Free float",
+    "C": "Target zone with no bands",
+    "D": "Currency board"
+   },
+   "explanation": "A crawling peg is like a target zone, but with bands that gradually widen. It is generally used to move away from a fixed rate system."
+  },
+  "ar": {
+   "stem": "أي أنظمة الصرف يُستخدم عادة كاستراتيجية للخروج من نظام السعر الثابت؟",
+   "options": {
+    "A": "الربط الزاحف",
+    "B": "التعويم الحر",
+    "C": "نطاق مستهدف بلا حدود",
+    "D": "مجلس العملة"
+   },
+   "explanation": "الربط الزاحف يشبه النطاق المستهدف لكن حدوده تتسع تدريجيًا، ويُستخدم عادة للخروج من نظام السعر الثابت."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-02-101",
+  "exam": "CME-1A",
+  "chapter": 2,
+  "topic": "2.1 Economic systems",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 2.1.1",
+  "answer": "A",
+  "en": {
+   "stem": "What is a closed economy?",
+   "options": {
+    "A": "One that does not trade outside its borders or has little relationship with other countries",
+    "B": "One in which the state owns all businesses",
+    "C": "One whose stock market is closed to foreign investors only",
+    "D": "One that has a fixed exchange rate"
+   },
+   "explanation": "A closed economy does not trade outside its borders or has little relationship with other countries. It is the opposite of an open economy, which has few barriers to trade or controls over foreign exchange."
+  },
+  "ar": {
+   "stem": "ما المقصود بالاقتصاد المغلق؟",
+   "options": {
+    "A": "اقتصاد لا يتاجر خارج حدوده أو تربطه علاقة محدودة بالدول الأخرى",
+    "B": "اقتصاد تملك فيه الدولة جميع الشركات",
+    "C": "اقتصاد سوقه المالية مغلقة أمام المستثمرين الأجانب فقط",
+    "D": "اقتصاد ذو سعر صرف ثابت"
+   },
+   "explanation": "الاقتصاد المغلق لا يتاجر خارج حدوده أو تربطه علاقة محدودة بالدول الأخرى، وهو عكس الاقتصاد المفتوح الذي تقل فيه الحواجز التجارية والقيود على الصرف الأجنبي."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-02-102",
+  "exam": "CME-1A",
+  "chapter": 2,
+  "topic": "2.1 Economic systems",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 2.1.1",
+  "answer": "C",
+  "en": {
+   "stem": "A state-controlled economy is also known by which other name?",
+   "options": {
+    "A": "An open economy",
+    "B": "A free-market economy",
+    "C": "A command economy",
+    "D": "A floating economy"
+   },
+   "explanation": "State-controlled economies are also called planned or command economies, because production and allocation are planned in advance rather than left to market forces. The Soviet Union is the best-known example."
+  },
+  "ar": {
+   "stem": "بأي اسم آخر يُعرف الاقتصاد الذي تسيطر عليه الدولة؟",
+   "options": {
+    "A": "الاقتصاد المفتوح",
+    "B": "اقتصاد السوق الحر",
+    "C": "الاقتصاد الموجَّه",
+    "D": "الاقتصاد العائم"
+   },
+   "explanation": "يُسمى الاقتصاد الذي تسيطر عليه الدولة أيضًا الاقتصاد المخطط أو الموجَّه، لأن الإنتاج وتوزيع الموارد يُخطط لهما مسبقًا بدلًا من تركهما لقوى السوق، وأشهر أمثلته الاتحاد السوفيتي."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1A-02-103",
+  "exam": "CME-1A",
+  "chapter": 2,
+  "topic": "2.2 Economic cycle",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 2.1.2",
+  "answer": "B",
+  "en": {
+   "stem": "Collectively, what are the fiscal and monetary measures a government uses to smooth fluctuations in economic activity called?",
+   "options": {
+    "A": "Privatisation policies",
+    "B": "Stabilisation policies",
+    "C": "Demutualisation policies",
+    "D": "Protectionist policies"
+   },
+   "explanation": "Measures used to reduce the impact of fluctuations in economic activity are known as stabilisation policies, grouped under fiscal policy (spending and taxation) and monetary policy (interest rates and money supply)."
+  },
+  "ar": {
+   "stem": "ما الاسم الجامع للإجراءات المالية والنقدية التي تستخدمها الحكومة للحد من تقلبات النشاط الاقتصادي؟",
+   "options": {
+    "A": "سياسات الخصخصة",
+    "B": "سياسات الاستقرار",
+    "C": "سياسات التحول من الملكية التعاونية",
+    "D": "السياسات الحمائية"
+   },
+   "explanation": "تُعرف الإجراءات المستخدمة للحد من أثر تقلبات النشاط الاقتصادي بسياسات الاستقرار، وتندرج تحت السياسة المالية (الإنفاق والضرائب) والسياسة النقدية (أسعار الفائدة وعرض النقود)."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-02-104",
+  "exam": "CME-1A",
+  "chapter": 2,
+  "topic": "2.2 Economic cycle",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 2.1.2",
+  "answer": "D",
+  "en": {
+   "stem": "At which stage of the economic cycle is GDP at its highest point, with growth in output stopping?",
+   "options": {
+    "A": "Trough",
+    "B": "Contraction",
+    "C": "Expansion",
+    "D": "Peak"
+   },
+   "explanation": "At the peak, GDP is at its highest point and growth in output stops; a contraction is expected to follow."
+  },
+  "ar": {
+   "stem": "في أي مرحلة من الدورة الاقتصادية يكون الناتج المحلي الإجمالي في أعلى مستوياته ويتوقف نمو الإنتاج؟",
+   "options": {
+    "A": "القاع",
+    "B": "الانكماش",
+    "C": "التوسع",
+    "D": "الذروة"
+   },
+   "explanation": "في مرحلة الذروة يكون الناتج المحلي الإجمالي في أعلى مستوياته ويتوقف نمو الإنتاج، ويُتوقع أن يليها الانكماش."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-02-105",
+  "exam": "CME-1A",
+  "chapter": 2,
+  "topic": "2.2 Economic cycle",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 2.1.2",
+  "answer": "A",
+  "en": {
+   "stem": "In the 'Magic Square' of economic policy, what inflation rate is typically targeted for price stability?",
+   "options": {
+    "A": "Around 2%",
+    "B": "Around 0%",
+    "C": "Around 5%",
+    "D": "Around 10%"
+   },
+   "explanation": "To achieve price stability, an inflation rate of around 2% is typically set as the target."
+  },
+  "ar": {
+   "stem": "في \"المربع السحري\" للسياسة الاقتصادية، ما معدل التضخم الذي يُستهدف عادة لتحقيق استقرار الأسعار؟",
+   "options": {
+    "A": "نحو 2%",
+    "B": "نحو 0%",
+    "C": "نحو 5%",
+    "D": "نحو 10%"
+   },
+   "explanation": "لتحقيق استقرار الأسعار، يُحدد عادة معدل تضخم مستهدف يبلغ نحو 2%."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-02-106",
+  "exam": "CME-1A",
+  "chapter": 2,
+  "topic": "2.2 Fiscal policy",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 2.1.2",
+  "answer": "D",
+  "en": {
+   "stem": "What is a budget surplus?",
+   "options": {
+    "A": "Government expenditure exceeds income",
+    "B": "Exports exceed imports",
+    "C": "The central bank holds more gold than currency",
+    "D": "Government income exceeds government expenditure for the year"
+   },
+   "explanation": "The budget is a statement of public income and expenditure over one year. It is in surplus when income exceeds expenditure, in deficit when expenditure exceeds income, and balanced when they are equal."
+  },
+  "ar": {
+   "stem": "ما المقصود بفائض الميزانية؟",
+   "options": {
+    "A": "زيادة نفقات الحكومة على إيراداتها",
+    "B": "زيادة الصادرات على الواردات",
+    "C": "احتفاظ البنك المركزي بذهب أكثر من العملات",
+    "D": "زيادة إيرادات الحكومة على نفقاتها خلال السنة"
+   },
+   "explanation": "الميزانية بيان بالإيرادات والنفقات العامة خلال سنة، وتكون في حالة فائض إذا زادت الإيرادات على النفقات، وعجز إذا زادت النفقات على الإيرادات، ومتوازنة إذا تساوتا."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-02-107",
+  "exam": "CME-1A",
+  "chapter": 2,
+  "topic": "2.2 Monetary policy",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 2.1.2",
+  "answer": "B",
+  "en": {
+   "stem": "What does a 'loose' monetary policy involve?",
+   "options": {
+    "A": "Raising interest rates and reserve requirements",
+    "B": "Lowering interest rates and/or bank reserve requirements",
+    "C": "Raising taxes and cutting public spending",
+    "D": "Fixing the exchange rate to another currency"
+   },
+   "explanation": "Loose monetary policy aims to expand the economy by lowering interest rates and/or lowering reserve requirements for banks. Raising taxes and cutting spending is tight fiscal policy, not monetary policy."
+  },
+  "ar": {
+   "stem": "ماذا تتضمن السياسة النقدية \"التيسيرية\"؟",
+   "options": {
+    "A": "رفع أسعار الفائدة ومتطلبات الاحتياطي",
+    "B": "خفض أسعار الفائدة و/أو متطلبات الاحتياطي لدى البنوك",
+    "C": "رفع الضرائب وخفض الإنفاق العام",
+    "D": "ربط سعر الصرف بعملة أخرى"
+   },
+   "explanation": "تهدف السياسة النقدية التيسيرية إلى توسيع الاقتصاد عبر خفض أسعار الفائدة و/أو خفض متطلبات الاحتياطي لدى البنوك، أما رفع الضرائب وخفض الإنفاق فهو سياسة مالية انكماشية وليس سياسة نقدية."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-02-108",
+  "exam": "CME-1A",
+  "chapter": 2,
+  "topic": "2.4 Exchange rates",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 2.1.4",
+  "answer": "A",
+  "en": {
+   "stem": "Under a free floating exchange rate system, what role does the central bank play in the currency market?",
+   "options": {
+    "A": "None: the rate is set by supply and demand with no intervention",
+    "B": "It intervenes only when upper or lower limits are breached",
+    "C": "It buys and sells currency daily to hold a fixed rate",
+    "D": "It widens the permitted band step by step"
+   },
+   "explanation": "In a floating (free floating) system, the exchange rate is set by the natural forces of supply and demand, with no intervention by the central bank. The other options describe a fixed rate, a target zone and a crawling peg."
+  },
+  "ar": {
+   "stem": "في نظام سعر الصرف المعوّم تعويمًا حرًا، ما دور البنك المركزي في سوق العملات؟",
+   "options": {
+    "A": "لا دور له: يتحدد السعر بالعرض والطلب دون تدخل",
+    "B": "يتدخل فقط عند تجاوز الحدين الأعلى أو الأدنى",
+    "C": "يشتري العملات ويبيعها يوميًا للمحافظة على سعر ثابت",
+    "D": "يوسّع النطاق المسموح به تدريجيًا"
+   },
+   "explanation": "في نظام التعويم الحر يتحدد سعر الصرف بقوى العرض والطلب الطبيعية دون تدخل من البنك المركزي، أما الخيارات الأخرى فتصف السعر الثابت ونظام النطاق المستهدف والربط الزاحف."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-02-109",
+  "exam": "CME-1A",
+  "chapter": 2,
+  "topic": "2.2 Economic cycle",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 2.1.2",
+  "answer": "C",
+  "en": {
+   "stem": "How does GDP growth in early expansion compare with late expansion?",
+   "options": {
+    "A": "Early expansion shows a high rate of increase; late expansion a moderate one",
+    "B": "The rate of increase is the same throughout expansion",
+    "C": "Early expansion shows a moderate increase; late expansion a higher rate of increase",
+    "D": "GDP falls in early expansion and rises only in late expansion"
+   },
+   "explanation": "Early expansion is usually marked by a moderate increase in GDP, whereas in late expansion the rate of increase is higher."
+  },
+  "ar": {
+   "stem": "كيف يقارن نمو الناتج المحلي الإجمالي في بداية التوسع بنموه في أواخر التوسع؟",
+   "options": {
+    "A": "يشهد بداية التوسع معدل زيادة مرتفعًا، وأواخره زيادة معتدلة",
+    "B": "يبقى معدل الزيادة ثابتًا طوال مرحلة التوسع",
+    "C": "يشهد بداية التوسع زيادة معتدلة، وأواخره معدل زيادة أعلى",
+    "D": "ينخفض الناتج في بداية التوسع ولا يرتفع إلا في أواخره"
+   },
+   "explanation": "تتسم بداية التوسع عادة بزيادة معتدلة في الناتج المحلي الإجمالي، بينما يكون معدل الزيادة أعلى في أواخر التوسع."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1A-02-110",
+  "exam": "CME-1A",
+  "chapter": 2,
+  "topic": "2.2 Economic cycle",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 2.1.2",
+  "answer": "B",
+  "en": {
+   "stem": "In the 'Magic Square', what does the goal of full employment require?",
+   "options": {
+    "A": "That wages are fixed by the government",
+    "B": "That land, labour, capital and enterprise are fully used as far as possible",
+    "C": "That every adult works in the public sector",
+    "D": "That unemployment benefits are abolished"
+   },
+   "explanation": "Full employment means that, as far as possible, all factors of production (land, labour, capital and enterprise) should be fully utilised."
+  },
+  "ar": {
+   "stem": "في \"المربع السحري\"، ماذا يتطلب هدف التوظيف الكامل؟",
+   "options": {
+    "A": "أن تحدد الحكومة الأجور",
+    "B": "الاستخدام الكامل قدر الإمكان للأرض والعمل ورأس المال والتنظيم",
+    "C": "أن يعمل كل البالغين في القطاع العام",
+    "D": "إلغاء إعانات البطالة"
+   },
+   "explanation": "يعني التوظيف الكامل الاستخدام الكامل قدر الإمكان لجميع عوامل الإنتاج، وهي الأرض والعمل ورأس المال والتنظيم."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-02-111",
+  "exam": "CME-1A",
+  "chapter": 2,
+  "topic": "2.2 Fiscal policy",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 2.1.2",
+  "answer": "A",
+  "en": {
+   "stem": "A government expects income of 900 billion and plans spending of 950 billion for the year. What is the budget position and how is the gap covered?",
+   "options": {
+    "A": "A deficit of 50 billion, covered by borrowing",
+    "B": "A surplus of 50 billion, used to repay debt",
+    "C": "A deficit of 950 billion, covered by printing money",
+    "D": "A balanced budget, so no action is needed"
+   },
+   "explanation": "Expenditure (950) exceeds income (900), giving a budget deficit of 950 - 900 = 50 billion. With a deficit, the government must borrow to make up the difference."
+  },
+  "ar": {
+   "stem": "تتوقع حكومة إيرادات قدرها 900 مليار وتخطط لإنفاق 950 مليارًا خلال السنة. ما وضع الميزانية وكيف تُغطى الفجوة؟",
+   "options": {
+    "A": "عجز قدره 50 مليارًا يُغطى بالاقتراض",
+    "B": "فائض قدره 50 مليارًا يُستخدم لسداد الدين",
+    "C": "عجز قدره 950 مليارًا يُغطى بطباعة النقود",
+    "D": "ميزانية متوازنة فلا حاجة لأي إجراء"
+   },
+   "explanation": "تزيد النفقات (950) على الإيرادات (900)، فيكون العجز 950 - 900 = 50 مليارًا، وفي حالة العجز يجب على الحكومة الاقتراض لتغطية الفرق."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-02-112",
+  "exam": "CME-1A",
+  "chapter": 2,
+  "topic": "2.2 Monetary policy",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 2.1.2",
+  "answer": "D",
+  "en": {
+   "stem": "Which measure of money supply adds savings accounts and certificates of deposit (CDs) to cash and current account balances?",
+   "options": {
+    "A": "M4",
+    "B": "M1",
+    "C": "M3",
+    "D": "M2"
+   },
+   "explanation": "M2 includes all physical cash in circulation plus money in checking (current) accounts, savings accounts and other short-term savings such as CDs. M3 adds large time deposits and institutional money market funds, and M4 is the broadest."
+  },
+  "ar": {
+   "stem": "أي مقياس لعرض النقود يضيف حسابات الادخار وشهادات الإيداع إلى النقد وأرصدة الحسابات الجارية؟",
+   "options": {
+    "A": "M4",
+    "B": "M1",
+    "C": "M3",
+    "D": "M2"
+   },
+   "explanation": "يشمل M2 كل النقد المتداول إضافة إلى الأموال في الحسابات الجارية وحسابات الادخار وأدوات الادخار قصيرة الأجل مثل شهادات الإيداع، ويضيف M3 الودائع لأجل الكبيرة وصناديق أسواق النقد المؤسسية، أما M4 فهو الأوسع."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-02-113",
+  "exam": "CME-1A",
+  "chapter": 2,
+  "topic": "2.3 Central banks",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 2.1.3",
+  "answer": "B",
+  "en": {
+   "stem": "A central bank announces it intends to keep interest rates low for an extended period to support activity. What is this practice called?",
+   "options": {
+    "A": "A crawling peg",
+    "B": "Forward guidance",
+    "C": "Lender of last resort",
+    "D": "Open market operations"
+   },
+   "explanation": "Forward guidance means communicating future policy intentions to guide expectations, such as signalling that rates will stay low for an extended period to stimulate the economy."
+  },
+  "ar": {
+   "stem": "أعلن بنك مركزي أنه يعتزم إبقاء أسعار الفائدة منخفضة لفترة طويلة لدعم النشاط الاقتصادي. ماذا تُسمى هذه الممارسة؟",
+   "options": {
+    "A": "الربط الزاحف",
+    "B": "التوجيه المستقبلي",
+    "C": "المقرض الأخير",
+    "D": "عمليات السوق المفتوحة"
+   },
+   "explanation": "التوجيه المستقبلي هو إعلان البنك المركزي عن نواياه المستقبلية في السياسة لتوجيه التوقعات، مثل الإشارة إلى إبقاء أسعار الفائدة منخفضة لفترة طويلة لتحفيز الاقتصاد."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-02-114",
+  "exam": "CME-1A",
+  "chapter": 2,
+  "topic": "2.3 Central banks",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 2.1.3",
+  "answer": "B",
+  "en": {
+   "stem": "In 2014, what role was the European Central Bank (ECB) given?",
+   "options": {
+    "A": "Issuing the euro for the first time",
+    "B": "Supervising the financial stability of eurozone banks through the Single Supervisory Mechanism",
+    "C": "Managing the national debt of each member state",
+    "D": "Setting fiscal policy for all eurozone governments"
+   },
+   "explanation": "In 2014 the ECB was given a supervisory role over the financial stability of banks in eurozone states through its Single Supervisory Mechanism (SSM), a milestone towards a banking union in the EU."
+  },
+  "ar": {
+   "stem": "ما الدور الذي أُسند إلى البنك المركزي الأوروبي في عام 2014؟",
+   "options": {
+    "A": "إصدار اليورو لأول مرة",
+    "B": "الإشراف على الاستقرار المالي لبنوك منطقة اليورو عبر آلية الإشراف الموحدة",
+    "C": "إدارة الدين العام لكل دولة عضو",
+    "D": "تحديد السياسة المالية لجميع حكومات منطقة اليورو"
+   },
+   "explanation": "في عام 2014 أُسند إلى البنك المركزي الأوروبي دور إشرافي على الاستقرار المالي لبنوك دول منطقة اليورو عبر آلية الإشراف الموحدة، وهي خطوة مهمة نحو الاتحاد المصرفي في الاتحاد الأوروبي."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-02-115",
+  "exam": "CME-1A",
+  "chapter": 2,
+  "topic": "2.4 Balance of payments",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 2.1.4",
+  "answer": "D",
+  "en": {
+   "stem": "Besides the visible and invisible trade balances, which items are added to the current account?",
+   "options": {
+    "A": "Purchases and sales of foreign bonds and shares",
+    "B": "Changes in bank deposits held abroad",
+    "C": "Foreign direct investment in new factories",
+    "D": "Dividends from overseas assets and remittances from nationals working abroad"
+   },
+   "explanation": "The current account is the trade balance for visibles and invisibles, plus other receipts such as dividends from overseas assets and remittances from nationals working abroad. FDI, portfolio investment and bank deposits belong to the capital account."
+  },
+  "ar": {
+   "stem": "إلى جانب الميزان التجاري المنظور وغير المنظور، ما البنود التي تُضاف إلى الحساب الجاري؟",
+   "options": {
+    "A": "شراء وبيع السندات والأسهم الأجنبية",
+    "B": "التغيرات في الودائع المصرفية المحتفظ بها في الخارج",
+    "C": "الاستثمار الأجنبي المباشر في مصانع جديدة",
+    "D": "توزيعات الأرباح من الأصول في الخارج وتحويلات المواطنين العاملين في الخارج"
+   },
+   "explanation": "يتكون الحساب الجاري من الميزان التجاري للمنظورات وغير المنظورات، مضافًا إليه إيرادات أخرى مثل توزيعات الأرباح من الأصول في الخارج وتحويلات المواطنين العاملين في الخارج، أما الاستثمار المباشر والاستثمار في المحافظ والودائع المصرفية فتندرج في حساب رأس المال."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-02-116",
+  "exam": "CME-1A",
+  "chapter": 2,
+  "topic": "2.4 Budget and unemployment",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 2.1.4",
+  "answer": "D",
+  "en": {
+   "stem": "Why should official unemployment figures be read with care?",
+   "options": {
+    "A": "They always include people who have retired",
+    "B": "They count only unemployed people in the public sector",
+    "C": "They are published only once every ten years",
+    "D": "Fixed-hour contracts in the gig economy can hide higher underlying unemployment"
+   },
+   "explanation": "Recent trends such as fixed-hour contracts of employment in the gig economy can distort unemployment statistics and disguise higher underlying unemployment."
+  },
+  "ar": {
+   "stem": "لماذا ينبغي قراءة أرقام البطالة الرسمية بحذر؟",
+   "options": {
+    "A": "لأنها تشمل دائمًا المتقاعدين",
+    "B": "لأنها لا تحتسب إلا العاطلين في القطاع العام",
+    "C": "لأنها تُنشر مرة واحدة كل عشر سنوات فقط",
+    "D": "لأن عقود الساعات المحددة في اقتصاد العمل الحر قد تخفي بطالة فعلية أعلى"
+   },
+   "explanation": "قد تؤدي الاتجاهات الحديثة، مثل عقود العمل بساعات محددة في اقتصاد العمل الحر، إلى تشويه إحصاءات البطالة وإخفاء معدلات بطالة فعلية أعلى."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-02-117",
+  "exam": "CME-1A",
+  "chapter": 2,
+  "topic": "2.2 Monetary policy",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 2.1.2",
+  "answer": "A",
+  "en": {
+   "stem": "A central bank raises interest rates to cut spending. Which possible effect could work AGAINST this aim?",
+   "options": {
+    "A": "Savers earn more interest income and may spend more",
+    "B": "Higher borrowing costs deter borrowing",
+    "C": "Mortgage payments rise, reducing disposable income",
+    "D": "Corporate investment falls"
+   },
+   "explanation": "Higher rates usually reduce spending through higher mortgage costs, dearer credit and lower investment. But savers receive more interest income and may increase their spending, which works against the policy aim."
+  },
+  "ar": {
+   "stem": "رفع بنك مركزي أسعار الفائدة لخفض الإنفاق. أي الآثار المحتملة التالية قد يعمل عكس هذا الهدف؟",
+   "options": {
+    "A": "يحصل المدخرون على دخل فوائد أعلى وقد يزيدون إنفاقهم",
+    "B": "تثبط تكاليف الاقتراض الأعلى الاقتراض",
+    "C": "ترتفع أقساط الرهن العقاري فيقل الدخل المتاح",
+    "D": "ينخفض استثمار الشركات"
+   },
+   "explanation": "يؤدي رفع الفائدة عادة إلى خفض الإنفاق عبر ارتفاع أقساط الرهن وغلاء الائتمان وتراجع الاستثمار، لكن المدخرين يحصلون على دخل فوائد أعلى وقد يزيدون إنفاقهم، وهو ما يعمل عكس هدف السياسة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-02-118",
+  "exam": "CME-1A",
+  "chapter": 2,
+  "topic": "2.4 Inflation",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 2.1.4",
+  "answer": "D",
+  "en": {
+   "stem": "A price index stood at 250 twelve months ago and is 245 today. What is the annual rate, and what does it show?",
+   "options": {
+    "A": "-0.5%, disinflation",
+    "B": "+5.0%, inflation",
+    "C": "+2.0%, inflation",
+    "D": "-2.0%, deflation"
+   },
+   "explanation": "The annual rate is the percentage change against the index 12 months earlier: (245 - 250) / 250 = -2.0%. A fall in the general price level is deflation; disinflation would mean prices still rising, only more slowly."
+  },
+  "ar": {
+   "stem": "كان مؤشر الأسعار 250 قبل اثني عشر شهرًا وأصبح اليوم 245. ما المعدل السنوي وماذا يدل عليه؟",
+   "options": {
+    "A": "-0.5%، تباطؤ في التضخم",
+    "B": "+5.0%، تضخم",
+    "C": "+2.0%، تضخم",
+    "D": "-2.0%، انكماش في الأسعار"
+   },
+   "explanation": "المعدل السنوي هو نسبة التغير مقارنة بالمؤشر قبل 12 شهرًا: (245 - 250) ÷ 250 = -2.0%، وانخفاض المستوى العام للأسعار انكماش، أما تباطؤ التضخم فيعني أن الأسعار ما زالت ترتفع ولكن بوتيرة أبطأ."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-02-119",
+  "exam": "CME-1A",
+  "chapter": 2,
+  "topic": "2.4 GDP and growth",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 2.1.4",
+  "answer": "C",
+  "en": {
+   "stem": "An economy's GDP is 1,000 billion. Consumer spending is 600, government spending 200, investment 150 and exports 250 (all in billions). What are imports?",
+   "options": {
+    "A": "50 billion",
+    "B": "150 billion",
+    "C": "200 billion",
+    "D": "250 billion"
+   },
+   "explanation": "Using C + G + I + (X - M) = GDP: 600 + 200 + 150 + (250 - M) = 1,000, so 250 - M = 50 and M = 200 billion. The figure 50 billion is net exports, not imports."
+  },
+  "ar": {
+   "stem": "يبلغ الناتج المحلي الإجمالي لاقتصاد ما 1,000 مليار، والإنفاق الاستهلاكي 600، والإنفاق الحكومي 200، والاستثمار 150، والصادرات 250 (جميعها بالمليارات). كم تبلغ الواردات؟",
+   "options": {
+    "A": "50 مليار",
+    "B": "150 مليار",
+    "C": "200 مليار",
+    "D": "250 مليار"
+   },
+   "explanation": "باستخدام المعادلة: الاستهلاك + الإنفاق الحكومي + الاستثمار + (الصادرات - الواردات) = الناتج: 600 + 200 + 150 + (250 - الواردات) = 1,000، أي 250 - الواردات = 50، فتكون الواردات 200 مليار، والرقم 50 مليارًا هو صافي الصادرات وليس الواردات."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-02-120",
+  "exam": "CME-1A",
+  "chapter": 2,
+  "topic": "2.4 Exchange rates",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 2.1.4",
+  "answer": "B",
+  "en": {
+   "stem": "A Saudi investor holds a US asset worth USD 100,000. Its dollar value does not change, but the rate moves from SAR 3.75 to SAR 3.60 per dollar. What happens to the asset's value in riyals?",
+   "options": {
+    "A": "It falls by SAR 3,600",
+    "B": "It falls by SAR 15,000",
+    "C": "It rises by SAR 15,000",
+    "D": "It does not change"
+   },
+   "explanation": "In riyals the asset was worth 100,000 x 3.75 = SAR 375,000 and is now 100,000 x 3.60 = SAR 360,000, a fall of SAR 15,000. The dollar has depreciated against the riyal, so the investor loses value even though the asset's own price is unchanged."
+  },
+  "ar": {
+   "stem": "يملك مستثمر سعودي أصلًا في الولايات المتحدة قيمته 100,000 دولار، ولم تتغير قيمته بالدولار، لكن السعر تغير من 3.75 إلى 3.60 ريال للدولار. ماذا يحدث لقيمة الأصل بالريال؟",
+   "options": {
+    "A": "تنخفض بمقدار 3,600 ريال",
+    "B": "تنخفض بمقدار 15,000 ريال",
+    "C": "ترتفع بمقدار 15,000 ريال",
+    "D": "لا تتغير"
+   },
+   "explanation": "كانت قيمة الأصل بالريال 100,000 × 3.75 = 375,000 ريال وأصبحت 100,000 × 3.60 = 360,000 ريال، أي بانخفاض 15,000 ريال؛ فقد انخفض الدولار مقابل الريال، فخسر المستثمر جزءًا من القيمة رغم ثبات سعر الأصل نفسه."
+  },
+  "status": "draft",
+  "origin": "new"
+ }
+]

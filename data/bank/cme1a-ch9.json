@@ -1,0 +1,2626 @@
+[
+ {
+  "id": "1A-09-001",
+  "exam": "CME-1A",
+  "chapter": 9,
+  "topic": "9.1 Pensions",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 9.1.1",
+  "answer": "B",
+  "en": {
+   "stem": "What is a pension?",
+   "options": {
+    "A": "A life policy paid on death",
+    "B": "An investment fund built from contributions over a working life to provide a lump sum and income in retirement",
+    "C": "A loan secured on a home",
+    "D": "A short-term savings account"
+   },
+   "explanation": "A pension is an investment fund where contributions are made, usually through the working life, to provide a lump sum on retirement plus an annual pension afterwards."
+  },
+  "ar": {
+   "stem": "ما المعاش التقاعدي؟",
+   "options": {
+    "A": "وثيقة تأمين على الحياة تُدفع عند الوفاة",
+    "B": "صندوق استثماري يُبنى من اشتراكات طوال الحياة العملية لتوفير مبلغ مقطوع ودخل عند التقاعد",
+    "C": "قرض مضمون بالمنزل",
+    "D": "حساب ادخار قصير الأجل"
+   },
+   "explanation": "المعاش التقاعدي صندوق استثماري تُدفع فيه اشتراكات، عادة طوال الحياة العملية، لتوفير مبلغ مقطوع عند التقاعد ومعاش سنوي بعده."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-09-002",
+  "exam": "CME-1A",
+  "chapter": 9,
+  "topic": "9.1 Pensions",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 9.1.1",
+  "answer": "B",
+  "en": {
+   "stem": "Why do many governments give pension contributions tax advantages?",
+   "options": {
+    "A": "To raise more tax revenue now",
+    "B": "To encourage people to provide for their old age",
+    "C": "To fund state pensions directly",
+    "D": "To discourage saving"
+   },
+   "explanation": "Contributions usually reduce taxable income, a benefit governments provide to encourage people to provide for their old age. The pensions themselves tend to be taxed as income when received."
+  },
+  "ar": {
+   "stem": "لماذا تمنح كثير من الحكومات اشتراكات التقاعد مزايا ضريبية؟",
+   "options": {
+    "A": "لزيادة الإيرادات الضريبية الآن",
+    "B": "لتشجيع الناس على الادخار لشيخوختهم",
+    "C": "لتمويل المعاشات الحكومية مباشرة",
+    "D": "لتثبيط الادخار"
+   },
+   "explanation": "تخفض الاشتراكات عادة الدخل الخاضع للضريبة، وهي ميزة تمنحها الحكومات لتشجيع الناس على الادخار لشيخوختهم، بينما تخضع المعاشات نفسها عادة لضريبة الدخل عند استلامها."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-09-003",
+  "exam": "CME-1A",
+  "chapter": 9,
+  "topic": "9.1 Pensions",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 9.1.2",
+  "answer": "C",
+  "en": {
+   "stem": "How are state pensions commonly funded in many countries?",
+   "options": {
+    "A": "From life assurance premiums",
+    "B": "From a large invested fund built over decades",
+    "C": "Out of the government's current year income, with no investment for future needs",
+    "D": "From employer contributions only"
+   },
+   "explanation": "A common feature is that state pensions are paid from the government's current income, with no investment set aside for future needs."
+  },
+  "ar": {
+   "stem": "كيف تُموّل المعاشات الحكومية عادة في كثير من الدول؟",
+   "options": {
+    "A": "من أقساط التأمين على الحياة",
+    "B": "من صندوق استثماري كبير بُني على مدى عقود",
+    "C": "من إيرادات الحكومة في السنة الحالية دون استثمار للاحتياجات المستقبلية",
+    "D": "من اشتراكات أصحاب العمل فقط"
+   },
+   "explanation": "من السمات الشائعة أن المعاشات الحكومية تُدفع من إيرادات الحكومة الحالية دون استثمار مخصص للاحتياجات المستقبلية."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-09-004",
+  "exam": "CME-1A",
+  "chapter": 9,
+  "topic": "9.1 Pensions",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 9.1.2",
+  "answer": "B",
+  "en": {
+   "stem": "What is the biggest challenge facing state pensions in many countries?",
+   "options": {
+    "A": "Excess government savings",
+    "B": "People living longer, so fewer workers support each retired person",
+    "C": "Too many young workers",
+    "D": "Falling life expectancy"
+   },
+   "explanation": "People are living longer in retirement, so the dependency ratio of workers to retired people falls. Each worker must support more retirees, or support per head must fall."
+  },
+  "ar": {
+   "stem": "ما أكبر تحدٍّ يواجه المعاشات الحكومية في كثير من الدول؟",
+   "options": {
+    "A": "فائض مدخرات الحكومة",
+    "B": "طول أعمار الناس، فيدعم كل متقاعد عدد أقل من العاملين",
+    "C": "كثرة العمال الشباب",
+    "D": "انخفاض متوسط العمر المتوقع"
+   },
+   "explanation": "يعيش الناس مدة أطول بعد التقاعد، فتنخفض نسبة العاملين إلى المتقاعدين، وعلى كل عامل دعم متقاعدين أكثر أو يقل الدعم لكل فرد."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-09-005",
+  "exam": "CME-1A",
+  "chapter": 9,
+  "topic": "9.1 Pensions",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 9.1.2",
+  "answer": "D",
+  "en": {
+   "stem": "What is the dependency ratio in the pensions context?",
+   "options": {
+    "A": "The ratio of pension assets to liabilities",
+    "B": "The ratio of men to women in retirement",
+    "C": "The share of income paid into a pension",
+    "D": "The proportion of working people compared with those not in the labour force, such as retirees"
+   },
+   "explanation": "The dependency ratio compares working people with those not in the labour force, such as retired people. In the UK it is forecast to fall to 2.5:1 by 2050."
+  },
+  "ar": {
+   "stem": "ما نسبة الإعالة في سياق المعاشات؟",
+   "options": {
+    "A": "نسبة أصول المعاشات إلى التزاماتها",
+    "B": "نسبة الرجال إلى النساء بين المتقاعدين",
+    "C": "حصة الدخل المدفوعة للمعاش",
+    "D": "نسبة العاملين مقارنة بغير المشاركين في القوى العاملة كالمتقاعدين"
+   },
+   "explanation": "تقارن نسبة الإعالة بين العاملين وغير المشاركين في القوى العاملة كالمتقاعدين، ومن المتوقع في بريطانيا أن تنخفض إلى 2.5:1 بحلول 2050."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-09-006",
+  "exam": "CME-1A",
+  "chapter": 9,
+  "topic": "9.1 Pensions",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 9.1.2",
+  "answer": "D",
+  "en": {
+   "stem": "Why do developing economies such as India face a different pension challenge from the UK?",
+   "options": {
+    "A": "They have already fully funded their pensions",
+    "B": "Their dependency ratios are much higher",
+    "C": "They have no retirees",
+    "D": "Young populations mean low dependency ratios; the challenge is building an inclusive, affordable system"
+   },
+   "explanation": "Relatively young populations give developing economies low dependency ratios. Their challenge is creating an inclusive, affordable and fair pension system as living standards rise."
+  },
+  "ar": {
+   "stem": "لماذا تواجه الاقتصادات النامية مثل الهند تحديًا مختلفًا في المعاشات عن بريطانيا؟",
+   "options": {
+    "A": "موّلت معاشاتها بالكامل بالفعل",
+    "B": "نسب الإعالة فيها أعلى بكثير",
+    "C": "ليس لديها متقاعدون",
+    "D": "شعوبها الشابة تعني نسب إعالة منخفضة، والتحدي هو بناء نظام شامل وميسور"
+   },
+   "explanation": "تمنح الشعوب الشابة نسبيًا الاقتصادات النامية نسب إعالة منخفضة، والتحدي لديها هو إنشاء نظام معاشات شامل وميسور وعادل مع ارتفاع مستويات المعيشة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-09-007",
+  "exam": "CME-1A",
+  "chapter": 9,
+  "topic": "9.1 Corporate pension schemes",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 9.1.2",
+  "answer": "D",
+  "en": {
+   "stem": "What is a non-contributory pension scheme?",
+   "options": {
+    "A": "One that pays no pension",
+    "B": "One funded by the state",
+    "C": "One where the employer makes no contributions",
+    "D": "One where the employee makes no contributions"
+   },
+   "explanation": "In a non-contributory occupational scheme, the employer contributes but the employee does not."
+  },
+  "ar": {
+   "stem": "ما خطة المعاش غير القائمة على اشتراك الموظف؟",
+   "options": {
+    "A": "خطة لا تدفع معاشًا",
+    "B": "خطة تمولها الدولة",
+    "C": "خطة لا يدفع فيها صاحب العمل أي اشتراكات",
+    "D": "خطة لا يدفع فيها الموظف أي اشتراكات"
+   },
+   "explanation": "في الخطة المهنية غير القائمة على اشتراك الموظف يدفع صاحب العمل ولا يدفع الموظف."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-09-008",
+  "exam": "CME-1A",
+  "chapter": 9,
+  "topic": "9.1 Corporate pension schemes",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 9.1.2",
+  "answer": "D",
+  "en": {
+   "stem": "Which is an advantage of an occupational (corporate) pension scheme for employees?",
+   "options": {
+    "A": "The employee chooses every investment",
+    "B": "The pension is paid by the government",
+    "C": "There are never any costs",
+    "D": "The employer contributes and running costs are often lower and met by the employer"
+   },
+   "explanation": "Employers contribute, running costs are often lower than for personal schemes and often met by the employer, and the employer must ensure the fund is well run."
+  },
+  "ar": {
+   "stem": "ما ميزة خطة المعاش المهنية (لدى الشركة) للموظفين؟",
+   "options": {
+    "A": "يختار الموظف كل استثمار",
+    "B": "تدفع الحكومة المعاش",
+    "C": "لا توجد تكاليف أبدًا",
+    "D": "يساهم صاحب العمل وتكون تكاليف التشغيل غالبًا أقل ويتحملها صاحب العمل"
+   },
+   "explanation": "يساهم صاحب العمل، وتكون تكاليف التشغيل غالبًا أقل من الخطط الشخصية ويتحملها صاحب العمل، كما يجب عليه ضمان حسن إدارة الصندوق."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-09-009",
+  "exam": "CME-1A",
+  "chapter": 9,
+  "topic": "9.1 Corporate pension schemes",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 9.1.2",
+  "answer": "B",
+  "en": {
+   "stem": "In a defined benefit (final salary) scheme, what determines the pension?",
+   "options": {
+    "A": "Only the investment performance of the fund",
+    "B": "Years of service and salary, for example 1/60th of final salary per year",
+    "C": "The state pension age",
+    "D": "Only the contributions paid"
+   },
+   "explanation": "A DB scheme pays a pension linked to years of service and salary, for example 1/40th or 1/60th of final salary for every year worked."
+  },
+  "ar": {
+   "stem": "في خطة المنافع المحددة (الراتب الأخير)، ما الذي يحدد المعاش؟",
+   "options": {
+    "A": "أداء استثمارات الصندوق فقط",
+    "B": "سنوات الخدمة والراتب، مثل 1/60 من الراتب الأخير عن كل سنة",
+    "C": "سن التقاعد الحكومي",
+    "D": "الاشتراكات المدفوعة فقط"
+   },
+   "explanation": "تدفع خطة المنافع المحددة معاشًا مرتبطًا بسنوات الخدمة والراتب، مثل 1/40 أو 1/60 من الراتب الأخير عن كل سنة عمل."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-09-010",
+  "exam": "CME-1A",
+  "chapter": 9,
+  "topic": "9.1 Corporate pension schemes",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 9.1.2",
+  "answer": "A",
+  "en": {
+   "stem": "In a defined contribution scheme, what determines the size of the pension?",
+   "options": {
+    "A": "The contributions paid and the investment performance of the fund",
+    "B": "A fixed amount set by the employer",
+    "C": "The final salary and years of service",
+    "D": "The state pension rate"
+   },
+   "explanation": "In a DC scheme a fund is built up from contributions and investment returns, and the pension depends on the value of that fund at retirement."
+  },
+  "ar": {
+   "stem": "في خطة الاشتراكات المحددة، ما الذي يحدد حجم المعاش؟",
+   "options": {
+    "A": "الاشتراكات المدفوعة وأداء استثمارات الصندوق",
+    "B": "مبلغ ثابت يحدده صاحب العمل",
+    "C": "الراتب الأخير وسنوات الخدمة",
+    "D": "معدل المعاش الحكومي"
+   },
+   "explanation": "في خطة الاشتراكات المحددة يُبنى صندوق من الاشتراكات وعوائد الاستثمار، ويعتمد المعاش على قيمة الصندوق عند التقاعد."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-09-011",
+  "exam": "CME-1A",
+  "chapter": 9,
+  "topic": "9.1 Corporate pension schemes",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 9.1.2",
+  "answer": "B",
+  "en": {
+   "stem": "In a defined benefit scheme, who must make up any funding shortfall?",
+   "options": {
+    "A": "The government",
+    "B": "The employer",
+    "C": "The employee",
+    "D": "The fund manager"
+   },
+   "explanation": "For DB schemes the employer must make up any shortfall in funding, which is why many employers have closed them to new joiners."
+  },
+  "ar": {
+   "stem": "في خطة المنافع المحددة، من يجب أن يغطي أي عجز في التمويل؟",
+   "options": {
+    "A": "الحكومة",
+    "B": "صاحب العمل",
+    "C": "الموظف",
+    "D": "مدير الصندوق"
+   },
+   "explanation": "في خطط المنافع المحددة يجب على صاحب العمل تغطية أي عجز في التمويل، ولهذا أغلق كثير من أصحاب العمل هذه الخطط أمام الموظفين الجدد."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-09-012",
+  "exam": "CME-1A",
+  "chapter": 9,
+  "topic": "9.1 Corporate pension schemes",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 9.1.2",
+  "answer": "A",
+  "en": {
+   "stem": "Why have many private employers closed defined benefit schemes to new employees?",
+   "options": {
+    "A": "Rising life expectancy and volatile returns make DB costly and risky for the employer",
+    "B": "DB schemes have no tax benefits",
+    "C": "DB schemes are illegal",
+    "D": "Employees prefer lower pensions"
+   },
+   "explanation": "Rising life expectancy and volatile investment returns raise the cost and risk of DB promises. With DC schemes, any shortfall falls on the employee, not the employer's balance sheet."
+  },
+  "ar": {
+   "stem": "لماذا أغلق كثير من أصحاب العمل في القطاع الخاص خطط المنافع المحددة أمام الموظفين الجدد؟",
+   "options": {
+    "A": "لأن ارتفاع متوسط العمر وتقلب العوائد يجعلان هذه الخطط مكلفة وخطرة على صاحب العمل",
+    "B": "لأنه ليس لهذه الخطط مزايا ضريبية",
+    "C": "لأن هذه الخطط غير قانونية",
+    "D": "لأن الموظفين يفضلون معاشات أقل"
+   },
+   "explanation": "يرفع ارتفاع متوسط العمر وتقلب عوائد الاستثمار تكلفة ومخاطر وعود خطط المنافع المحددة، أما في خطط الاشتراكات المحددة فيقع أي عجز على الموظف لا على ميزانية صاحب العمل."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-09-013",
+  "exam": "CME-1A",
+  "chapter": 9,
+  "topic": "9.1 Corporate pension schemes",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 9.1.2",
+  "answer": "C",
+  "en": {
+   "stem": "In a defined contribution scheme, who bears the risk of poor investment returns?",
+   "options": {
+    "A": "The employer",
+    "B": "The insurance company",
+    "C": "The employee, who ends up with a smaller pension",
+    "D": "The government"
+   },
+   "explanation": "In a DC scheme the pension depends on the fund's value, so poor returns mean a smaller pension for the employee. The liability does not sit on the employer's balance sheet."
+  },
+  "ar": {
+   "stem": "في خطة الاشتراكات المحددة، من يتحمل خطر ضعف عوائد الاستثمار؟",
+   "options": {
+    "A": "صاحب العمل",
+    "B": "شركة التأمين",
+    "C": "الموظف الذي سيحصل على معاش أصغر",
+    "D": "الحكومة"
+   },
+   "explanation": "في خطة الاشتراكات المحددة يعتمد المعاش على قيمة الصندوق، فضعف العوائد يعني معاشًا أصغر للموظف، ولا يظهر الالتزام في ميزانية صاحب العمل."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-09-014",
+  "exam": "CME-1A",
+  "chapter": 9,
+  "topic": "9.1 Personal pensions",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 9.1.2",
+  "answer": "A",
+  "en": {
+   "stem": "What kind of scheme is a personal pension?",
+   "options": {
+    "A": "A defined contribution scheme",
+    "B": "A defined benefit scheme",
+    "C": "A state scheme",
+    "D": "A final salary scheme"
+   },
+   "explanation": "Personal pensions are DC schemes used by employees without a company scheme, as a top-up to an existing scheme, and by the self-employed."
+  },
+  "ar": {
+   "stem": "ما نوع خطة المعاش الشخصي؟",
+   "options": {
+    "A": "خطة اشتراكات محددة",
+    "B": "خطة منافع محددة",
+    "C": "خطة حكومية",
+    "D": "خطة الراتب الأخير"
+   },
+   "explanation": "المعاشات الشخصية خطط اشتراكات محددة يستخدمها الموظفون الذين ليس لدى شركاتهم خطة، أو كإضافة لخطة قائمة، والعاملون لحسابهم."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-09-015",
+  "exam": "CME-1A",
+  "chapter": 9,
+  "topic": "9.1 Personal pensions",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 9.1.2",
+  "answer": "A",
+  "en": {
+   "stem": "In a personal pension, what is the key responsibility of the individual?",
+   "options": {
+    "A": "Choosing the investments and monitoring whether they will be enough for retirement",
+    "B": "Making up any shortfall of the employer",
+    "C": "Setting the state pension age",
+    "D": "Guaranteeing the pension amount"
+   },
+   "explanation": "The individual chooses the funds or holdings and must monitor performance to judge whether it will be sufficient for retirement needs."
+  },
+  "ar": {
+   "stem": "في المعاش الشخصي، ما المسؤولية الرئيسية للفرد؟",
+   "options": {
+    "A": "اختيار الاستثمارات ومتابعة ما إذا كانت كافية للتقاعد",
+    "B": "تغطية أي عجز لدى صاحب العمل",
+    "C": "تحديد سن التقاعد الحكومي",
+    "D": "ضمان مبلغ المعاش"
+   },
+   "explanation": "يختار الفرد الصناديق أو الاستثمارات ويجب أن يتابع أداءها ليحكم هل ستكفي احتياجات تقاعده."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-09-016",
+  "exam": "CME-1A",
+  "chapter": 9,
+  "topic": "9.1 Personal pensions",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 9.1.2",
+  "answer": "C",
+  "en": {
+   "stem": "What is an individual retirement account (IRA)?",
+   "options": {
+    "A": "An Islamic savings account",
+    "B": "A UK state pension",
+    "C": "A US personal pension set up by individual taxpayers, with contributions that may be tax-deductible",
+    "D": "A corporate defined benefit plan"
+   },
+   "explanation": "IRAs are a US form of personal pension. Contributions up to a maximum can qualify for tax deduction, depending on income, filing status and coverage by an employer plan."
+  },
+  "ar": {
+   "stem": "ما حساب التقاعد الفردي (IRA)؟",
+   "options": {
+    "A": "حساب ادخار إسلامي",
+    "B": "معاش حكومي بريطاني",
+    "C": "معاش شخصي أمريكي ينشئه دافعو الضرائب الأفراد، وقد تكون اشتراكاته قابلة للخصم الضريبي",
+    "D": "خطة منافع محددة لشركة"
+   },
+   "explanation": "حسابات IRA شكل أمريكي من المعاشات الشخصية، وقد تكون الاشتراكات حتى حد أقصى قابلة للخصم الضريبي بحسب الدخل وحالة الإقرار ووجود خطة لدى صاحب العمل."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-09-017",
+  "exam": "CME-1A",
+  "chapter": 9,
+  "topic": "9.2 Types of borrowing",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 9.2.1",
+  "answer": "D",
+  "en": {
+   "stem": "An account holder withdraws more than they hold, beyond any agreed limit. What is this?",
+   "options": {
+    "A": "A credit card balance transfer",
+    "B": "An authorised overdraft",
+    "C": "A secured loan",
+    "D": "An unauthorised overdraft"
+   },
+   "explanation": "An overdraft within a limit agreed in advance is authorised. One not agreed, or beyond the agreed limit, is unauthorised and very expensive."
+  },
+  "ar": {
+   "stem": "سحب صاحب حساب أكثر من رصيده متجاوزًا أي حد متفق عليه. ما هذا؟",
+   "options": {
+    "A": "تحويل رصيد بطاقة ائتمان",
+    "B": "سحب على المكشوف مصرح به",
+    "C": "قرض مضمون",
+    "D": "سحب على المكشوف غير مصرح به"
+   },
+   "explanation": "السحب على المكشوف ضمن حد متفق عليه مسبقًا مصرح به، أما غير المتفق عليه أو المتجاوز للحد فغير مصرح به ومكلف جدًا."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-09-018",
+  "exam": "CME-1A",
+  "chapter": 9,
+  "topic": "9.2 Types of borrowing",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 9.2.1",
+  "answer": "C",
+  "en": {
+   "stem": "How do unauthorised overdrafts compare in cost with authorised ones?",
+   "options": {
+    "A": "The same cost",
+    "B": "Free for the first month",
+    "C": "Much more expensive, usually with high interest and a fee",
+    "D": "Cheaper, as there is no agreement"
+   },
+   "explanation": "Unauthorised overdrafts usually incur a high interest rate and a fee, and the bank may refuse to honour cheques. Authorised overdrafts are charged at a lower rate."
+  },
+  "ar": {
+   "stem": "كيف تقارن تكلفة السحب على المكشوف غير المصرح به بالمصرح به؟",
+   "options": {
+    "A": "التكلفة نفسها",
+    "B": "مجاني في الشهر الأول",
+    "C": "أعلى تكلفة بكثير، عادة بفائدة مرتفعة ورسم",
+    "D": "أرخص لعدم وجود اتفاق"
+   },
+   "explanation": "تترتب على السحب غير المصرح به عادة فائدة مرتفعة ورسم، وقد يرفض البنك صرف الشيكات، أما السحب المصرح به فبفائدة أقل."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-09-019",
+  "exam": "CME-1A",
+  "chapter": 9,
+  "topic": "9.2 Types of borrowing",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 9.2.1",
+  "answer": "B",
+  "en": {
+   "stem": "A credit card holder pays the full balance every month. How much interest do they pay?",
+   "options": {
+    "A": "A fixed monthly fee instead",
+    "B": "None, they are borrowing interest-free",
+    "C": "The full card rate on purchases",
+    "D": "A reduced overdraft rate"
+   },
+   "explanation": "Interest is charged on the balance owed. A customer who pays the full balance each month is effectively borrowing interest-free."
+  },
+  "ar": {
+   "stem": "يسدد حامل بطاقة ائتمان الرصيد كاملًا كل شهر. كم يدفع من الفائدة؟",
+   "options": {
+    "A": "رسمًا شهريًا ثابتًا بدلًا من الفائدة",
+    "B": "لا شيء، فهو يقترض دون فائدة",
+    "C": "معدل البطاقة الكامل على المشتريات",
+    "D": "معدل سحب على المكشوف مخفض"
+   },
+   "explanation": "تُفرض الفائدة على الرصيد المستحق، والعميل الذي يسدد الرصيد كاملًا كل شهر يقترض فعليًا دون فائدة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-09-020",
+  "exam": "CME-1A",
+  "chapter": 9,
+  "topic": "9.2 Types of borrowing",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 9.2.1",
+  "answer": "A",
+  "en": {
+   "stem": "How does the interest rate on credit cards generally compare with other borrowing?",
+   "options": {
+    "A": "Relatively high, including compared with overdrafts",
+    "B": "The same as secured loans",
+    "C": "Always zero",
+    "D": "Lower than mortgages"
+   },
+   "explanation": "Credit card interest is relatively high compared with other forms of borrowing, including overdrafts, although introductory 0% offers are common."
+  },
+  "ar": {
+   "stem": "كيف يقارن سعر فائدة بطاقات الائتمان عمومًا بأشكال الاقتراض الأخرى؟",
+   "options": {
+    "A": "مرتفع نسبيًا، حتى مقارنة بالسحب على المكشوف",
+    "B": "مساوٍ للقروض المضمونة",
+    "C": "صفر دائمًا",
+    "D": "أقل من القروض العقارية"
+   },
+   "explanation": "فائدة بطاقات الائتمان مرتفعة نسبيًا مقارنة بأشكال الاقتراض الأخرى بما فيها السحب على المكشوف، رغم شيوع العروض الترويجية بفائدة 0%."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-09-021",
+  "exam": "CME-1A",
+  "chapter": 9,
+  "topic": "9.2 Types of borrowing",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 9.2.1",
+  "answer": "D",
+  "en": {
+   "stem": "How does a retailer benefit from accepting credit cards?",
+   "options": {
+    "A": "It is guaranteed against theft",
+    "B": "It receives interest from the customer",
+    "C": "It pays no fees at all",
+    "D": "It can sell to customers without them needing cash, avoiding large cash balances in store, in return for a small fee"
+   },
+   "explanation": "The card company pays the retailer and charges a small fee. In return the retailer can sell to card users without holding large cash balances in store."
+  },
+  "ar": {
+   "stem": "كيف يستفيد بائع التجزئة من قبول بطاقات الائتمان؟",
+   "options": {
+    "A": "يكون مضمونًا ضد السرقة",
+    "B": "يحصل على فائدة من العميل",
+    "C": "لا يدفع أي رسوم",
+    "D": "يبيع للعملاء دون حاجتهم للنقد ويتجنب الأرصدة النقدية الكبيرة في المتجر، مقابل رسم صغير"
+   },
+   "explanation": "تدفع شركة البطاقة للبائع وتتقاضى رسمًا صغيرًا، وفي المقابل يبيع البائع لحاملي البطاقات دون الاحتفاظ بأرصدة نقدية كبيرة في المتجر."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-09-022",
+  "exam": "CME-1A",
+  "chapter": 9,
+  "topic": "9.2 Secured and unsecured loans",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 9.2.4",
+  "answer": "A",
+  "en": {
+   "stem": "An unsecured loan borrower defaults. What can the lender usually do?",
+   "options": {
+    "A": "Negotiate new repayments or start legal proceedings",
+    "B": "Nothing at all",
+    "C": "Seize the item bought with the loan",
+    "D": "Repossess the borrower's home automatically"
+   },
+   "explanation": "An unsecured loan is not linked to the item bought, so the lender cannot simply take it. It can reschedule repayments or start legal proceedings."
+  },
+  "ar": {
+   "stem": "تعثر مقترض بقرض غير مضمون. ماذا يستطيع المقرض عادة أن يفعل؟",
+   "options": {
+    "A": "التفاوض على سداد جديد أو رفع دعوى قضائية",
+    "B": "لا شيء إطلاقًا",
+    "C": "الاستيلاء على ما اشتُري بالقرض",
+    "D": "استرداد منزل المقترض تلقائيًا"
+   },
+   "explanation": "القرض غير المضمون غير مرتبط بما اشتُري به، فلا يستطيع المقرض أخذه ببساطة، بل يعيد جدولة السداد أو يرفع دعوى قضائية."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-09-023",
+  "exam": "CME-1A",
+  "chapter": 9,
+  "topic": "9.2 Secured and unsecured loans",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 9.2.4",
+  "answer": "D",
+  "en": {
+   "stem": "Why is a mortgage usually cheaper than an unsecured loan?",
+   "options": {
+    "A": "It is guaranteed by the government",
+    "B": "Mortgage lenders are not allowed to make a profit",
+    "C": "It has a shorter term",
+    "D": "It is secured on the property, which the lender can repossess if not repaid"
+   },
+   "explanation": "The security means the lender can repossess the property if the loan is not repaid, lowering its risk, so the interest rate is likely to be lower than on overdrafts and unsecured loans."
+  },
+  "ar": {
+   "stem": "لماذا يكون القرض العقاري عادة أرخص من القرض غير المضمون؟",
+   "options": {
+    "A": "لأن الحكومة تضمنه",
+    "B": "لأن المقرضين العقاريين ممنوعون من الربح",
+    "C": "لأن مدته أقصر",
+    "D": "لأنه مضمون بالعقار الذي يستطيع المقرض استرداده إذا لم يُسدد"
+   },
+   "explanation": "يعني الضمان أن المقرض يستطيع استرداد العقار إذا لم يُسدد القرض، فتقل مخاطره ويكون سعر الفائدة غالبًا أقل من السحب على المكشوف والقروض غير المضمونة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-09-024",
+  "exam": "CME-1A",
+  "chapter": 9,
+  "topic": "9.2 Secured and unsecured loans",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 9.2.4",
+  "answer": "C",
+  "en": {
+   "stem": "A lender repossesses and sells a house that secured a mortgage. What happens to any money left after the debt is paid?",
+   "options": {
+    "A": "The lender keeps it as a penalty",
+    "B": "It is held until the borrower buys another home",
+    "C": "It is given to the borrower",
+    "D": "It goes to the government"
+   },
+   "explanation": "The lender sells the property, takes the amount owed and gives the rest, if any, to the borrower."
+  },
+  "ar": {
+   "stem": "استرد مقرض منزلًا كان ضمانًا لقرض عقاري وباعه. ماذا يحدث لأي مبلغ متبقٍ بعد سداد الدين؟",
+   "options": {
+    "A": "يحتفظ به المقرض كغرامة",
+    "B": "يُحتجز حتى يشتري المقترض منزلًا آخر",
+    "C": "يُعطى للمقترض",
+    "D": "يذهب للحكومة"
+   },
+   "explanation": "يبيع المقرض العقار ويأخذ المبلغ المستحق ويعطي الباقي، إن وُجد، للمقترض."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-09-025",
+  "exam": "CME-1A",
+  "chapter": 9,
+  "topic": "9.2 Effective annual rate",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 9.2.2",
+  "answer": "B",
+  "en": {
+   "stem": "What is the effective annual rate (EAR)?",
+   "options": {
+    "A": "The headline flat rate a lender quotes",
+    "B": "The true annual rate, allowing for interest being charged more often than yearly",
+    "C": "The rate after deducting tax",
+    "D": "The central bank base rate"
+   },
+   "explanation": "When interest is charged quarterly or monthly, interest is charged on earlier interest. The EAR captures this compounding and is higher than the quoted rate."
+  },
+  "ar": {
+   "stem": "ما المعدل السنوي الفعلي؟",
+   "options": {
+    "A": "المعدل الثابت المعلن من المقرض",
+    "B": "المعدل السنوي الحقيقي مع مراعاة احتساب الفائدة أكثر من مرة في السنة",
+    "C": "المعدل بعد خصم الضريبة",
+    "D": "سعر الفائدة الأساسي للبنك المركزي"
+   },
+   "explanation": "عند احتساب الفائدة ربع سنويًا أو شهريًا تُحتسب فائدة على الفائدة السابقة، ويعكس المعدل السنوي الفعلي هذا التراكم فيكون أعلى من المعدل المعلن."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-09-026",
+  "exam": "CME-1A",
+  "chapter": 9,
+  "topic": "9.2 Effective annual rate",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 9.2.3",
+  "answer": "C",
+  "en": {
+   "stem": "Firm A charges 6% a year annually; Firm B charges 6% a year, charged quarterly. Which is more expensive?",
+   "options": {
+    "A": "It depends on the loan amount",
+    "B": "They cost the same",
+    "C": "Firm B, because quarterly charging compounds to a higher effective rate",
+    "D": "Firm A"
+   },
+   "explanation": "Quarterly charging means interest is charged on earlier interest: (1.015)^4 − 1 = 6.14%, versus 6% for annual charging."
+  },
+  "ar": {
+   "stem": "الشركة أ تتقاضى 6% سنويًا تُحتسب سنويًا، والشركة ب 6% سنويًا تُحتسب ربع سنويًا. أيهما أغلى؟",
+   "options": {
+    "A": "يعتمد على مبلغ القرض",
+    "B": "التكلفة نفسها",
+    "C": "الشركة ب، لأن الاحتساب الربعي يتراكم إلى معدل فعلي أعلى",
+    "D": "الشركة أ"
+   },
+   "explanation": "الاحتساب الربعي يعني فائدة على الفائدة السابقة: (1.015)^4 − 1 = 6.14% مقابل 6% للاحتساب السنوي."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-09-027",
+  "exam": "CME-1A",
+  "chapter": 9,
+  "topic": "9.2 Effective annual rate",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 9.2.2",
+  "answer": "D",
+  "en": {
+   "stem": "What does the annual percentage rate (APR) include beyond the EAR?",
+   "options": {
+    "A": "Only the base rate",
+    "B": "Tax relief on interest",
+    "C": "Inflation",
+    "D": "Any fees the borrower must pay, such as arrangement fees"
+   },
+   "explanation": "The APR is the true cost of borrowing: the EAR plus any fees the borrower must pay, such as loan arrangement fees. Lenders must tell customers the APR before agreements are signed."
+  },
+  "ar": {
+   "stem": "ماذا يشمل معدل النسبة السنوية (APR) أبعد من المعدل السنوي الفعلي؟",
+   "options": {
+    "A": "سعر الأساس فقط",
+    "B": "الإعفاء الضريبي على الفائدة",
+    "C": "التضخم",
+    "D": "أي رسوم يجب أن يدفعها المقترض، مثل رسوم الترتيب"
+   },
+   "explanation": "معدل النسبة السنوية هو التكلفة الحقيقية للاقتراض: المعدل الفعلي مضافًا إليه أي رسوم يدفعها المقترض مثل رسوم ترتيب القرض، ويجب على المقرضين إبلاغ العملاء به قبل توقيع الاتفاق."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-09-028",
+  "exam": "CME-1A",
+  "chapter": 9,
+  "topic": "9.2 Effective annual rate",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 9.2.2",
+  "answer": "A",
+  "en": {
+   "stem": "Why do flat rates traditionally quoted by loan companies understate the cost of borrowing?",
+   "options": {
+    "A": "They are lower than the true effective annual rate",
+    "B": "They include all fees",
+    "C": "They are always above the APR",
+    "D": "They ignore the loan amount"
+   },
+   "explanation": "Loan companies traditionally quote flat rates that are lower than the true or effective annual rate. That is why lenders must quote an APR for comparison."
+  },
+  "ar": {
+   "stem": "لماذا تقلل المعدلات الثابتة التي تعلنها شركات القروض تقليديًا من تكلفة الاقتراض؟",
+   "options": {
+    "A": "لأنها أقل من المعدل السنوي الفعلي الحقيقي",
+    "B": "لأنها تشمل كل الرسوم",
+    "C": "لأنها دائمًا أعلى من APR",
+    "D": "لأنها تتجاهل مبلغ القرض"
+   },
+   "explanation": "تعلن شركات القروض تقليديًا معدلات ثابتة أقل من المعدل السنوي الفعلي الحقيقي، ولهذا يجب على المقرضين إعلان APR للمقارنة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-09-029",
+  "exam": "CME-1A",
+  "chapter": 9,
+  "topic": "9.3 Mortgage market",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 9.3.1",
+  "answer": "C",
+  "en": {
+   "stem": "What is a mortgage?",
+   "options": {
+    "A": "A credit card limit",
+    "B": "An unsecured personal loan",
+    "C": "A loan secured on property",
+    "D": "A savings account for buying a home"
+   },
+   "explanation": "A mortgage is simply a secured loan, with the security being a property. Most run for 20 or 25 years."
+  },
+  "ar": {
+   "stem": "ما القرض العقاري؟",
+   "options": {
+    "A": "حد بطاقة ائتمان",
+    "B": "قرض شخصي غير مضمون",
+    "C": "قرض مضمون بعقار",
+    "D": "حساب ادخار لشراء منزل"
+   },
+   "explanation": "القرض العقاري قرض مضمون ضمانه عقار، ومعظمها لمدة 20 أو 25 سنة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-09-030",
+  "exam": "CME-1A",
+  "chapter": 9,
+  "topic": "9.3 Mortgage market",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 9.3.1",
+  "answer": "B",
+  "en": {
+   "stem": "What does a mortgage lender assess when considering an application?",
+   "options": {
+    "A": "Only the applicant's age",
+    "B": "Income and job security, existing outgoings, and loan-to-value or loan-to-earnings",
+    "C": "Only the applicant's savings",
+    "D": "Only the property's location"
+   },
+   "explanation": "Lenders assess credit risk using income and security of employment, existing outgoings, and the size of the loan relative to the property value and income."
+  },
+  "ar": {
+   "stem": "ماذا يقيّم المقرض العقاري عند دراسة طلب؟",
+   "options": {
+    "A": "عمر المتقدم فقط",
+    "B": "الدخل واستقرار الوظيفة والالتزامات القائمة ونسبة القرض إلى القيمة أو إلى الدخل",
+    "C": "مدخرات المتقدم فقط",
+    "D": "موقع العقار فقط"
+   },
+   "explanation": "يقيّم المقرضون مخاطر الائتمان بالنظر إلى الدخل واستقرار الوظيفة والالتزامات القائمة وحجم القرض مقارنة بقيمة العقار والدخل."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-09-031",
+  "exam": "CME-1A",
+  "chapter": 9,
+  "topic": "9.3 Mortgage market",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 9.3.1",
+  "answer": "C",
+  "en": {
+   "stem": "For a buy-to-let mortgage, what extra factor does the lender consider?",
+   "options": {
+    "A": "The tenant's credit rating only",
+    "B": "The age of the property's furniture",
+    "C": "The projected rental income from the property",
+    "D": "The borrower's pension"
+   },
+   "explanation": "For buy-to-let mortgages, the lender also considers the projected income from letting the property."
+  },
+  "ar": {
+   "stem": "في القرض العقاري للشراء بغرض التأجير، ما العامل الإضافي الذي يراعيه المقرض؟",
+   "options": {
+    "A": "التصنيف الائتماني للمستأجر فقط",
+    "B": "عمر أثاث العقار",
+    "C": "دخل الإيجار المتوقع من العقار",
+    "D": "معاش المقترض"
+   },
+   "explanation": "في قروض الشراء بغرض التأجير يراعي المقرض أيضًا الدخل المتوقع من تأجير العقار."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-09-032",
+  "exam": "CME-1A",
+  "chapter": 9,
+  "topic": "9.3 Mortgage market",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 9.3.1",
+  "answer": "A",
+  "en": {
+   "stem": "A borrower with a first and second mortgage on one property defaults. How are the lenders repaid?",
+   "options": {
+    "A": "The first mortgage ranks ahead of the second",
+    "B": "The more recent lender is repaid first",
+    "C": "They share equally",
+    "D": "The second mortgage is repaid first"
+   },
+   "explanation": "On default, the first mortgage ranks ahead of the second in being repaid from the sale proceeds."
+  },
+  "ar": {
+   "stem": "تعثر مقترض لديه قرضان عقاريان أول وثانٍ على عقار واحد. كيف يُسدد للمقرضين؟",
+   "options": {
+    "A": "القرض الأول مقدم على الثاني",
+    "B": "يُسدد للمقرض الأحدث أولًا",
+    "C": "يتقاسمان بالتساوي",
+    "D": "يُسدد القرض الثاني أولًا"
+   },
+   "explanation": "عند التعثر يتقدم القرض الأول على الثاني في السداد من حصيلة البيع."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-09-033",
+  "exam": "CME-1A",
+  "chapter": 9,
+  "topic": "9.3 Mortgage market",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 9.3.1",
+  "answer": "A",
+  "en": {
+   "stem": "Which is a common tax attraction of owning your own home?",
+   "options": {
+    "A": "Gains on a principal private residence are commonly free of capital gains tax",
+    "B": "Mortgage payments are always tax-free",
+    "C": "There is no tax on rental income",
+    "D": "Property purchases have no costs"
+   },
+   "explanation": "Capital gains on a home, often called the principal private residence, are commonly not subject to capital taxes such as CGT."
+  },
+  "ar": {
+   "stem": "ما الميزة الضريبية الشائعة لتملك المنزل؟",
+   "options": {
+    "A": "أرباح المسكن الرئيسي معفاة عادة من ضريبة الأرباح الرأسمالية",
+    "B": "أقساط القرض العقاري معفاة دائمًا من الضريبة",
+    "C": "لا ضريبة على دخل الإيجار",
+    "D": "لا توجد تكاليف لشراء العقار"
+   },
+   "explanation": "الأرباح الرأسمالية على المسكن، الذي يسمى غالبًا المسكن الرئيسي، لا تخضع عادة لضرائب رأس المال مثل ضريبة الأرباح الرأسمالية."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-09-034",
+  "exam": "CME-1A",
+  "chapter": 9,
+  "topic": "9.3 Types of mortgage",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 9.3.2",
+  "answer": "B",
+  "en": {
+   "stem": "In a repayment mortgage, what does each monthly payment cover?",
+   "options": {
+    "A": "Capital only",
+    "B": "Both interest and capital",
+    "C": "Interest only",
+    "D": "Insurance premiums only"
+   },
+   "explanation": "Each repayment mortgage payment includes both interest and capital. Early payments are mostly interest, and later payments mostly capital."
+  },
+  "ar": {
+   "stem": "في القرض العقاري بالسداد، ماذا يغطي كل قسط شهري؟",
+   "options": {
+    "A": "رأس المال فقط",
+    "B": "الفائدة ورأس المال معًا",
+    "C": "الفائدة فقط",
+    "D": "أقساط التأمين فقط"
+   },
+   "explanation": "يشمل كل قسط في القرض العقاري بالسداد الفائدة ورأس المال معًا، وتكون الأقساط الأولى غالبًا فائدة والأخيرة غالبًا رأس مال."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-09-035",
+  "exam": "CME-1A",
+  "chapter": 9,
+  "topic": "9.3 Types of mortgage",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 9.3.2",
+  "answer": "C",
+  "en": {
+   "stem": "What is the key advantage of a repayment mortgage?",
+   "options": {
+    "A": "The interest rate can never rise",
+    "B": "Payments are lower than interest-only",
+    "C": "If payments are kept up, the loan is guaranteed to be repaid by the end of the term",
+    "D": "The property cannot be repossessed"
+   },
+   "explanation": "As long as the borrower keeps up the monthly payments, a repayment mortgage is guaranteed to be paid off over its term."
+  },
+  "ar": {
+   "stem": "ما الميزة الرئيسية للقرض العقاري بالسداد؟",
+   "options": {
+    "A": "لا يمكن أن يرتفع سعر الفائدة أبدًا",
+    "B": "الأقساط أقل من القرض بالفائدة فقط",
+    "C": "إذا استمر السداد فإن القرض يُسدد بالتأكيد بنهاية المدة",
+    "D": "لا يمكن استرداد العقار"
+   },
+   "explanation": "طالما التزم المقترض بالأقساط الشهرية فإن القرض بالسداد يُسدد بالتأكيد خلال مدته."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-09-036",
+  "exam": "CME-1A",
+  "chapter": 9,
+  "topic": "9.3 Types of mortgage",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 9.3.2",
+  "answer": "B",
+  "en": {
+   "stem": "In the early years of a repayment mortgage, what do the payments mainly consist of?",
+   "options": {
+    "A": "Capital",
+    "B": "Interest",
+    "C": "Insurance",
+    "D": "Fees"
+   },
+   "explanation": "In the early years the payments are predominantly interest. The capital starts to fall significantly around the middle of the term, and final payments are mostly capital."
+  },
+  "ar": {
+   "stem": "في السنوات الأولى من القرض العقاري بالسداد، مما تتكون الأقساط أساسًا؟",
+   "options": {
+    "A": "رأس المال",
+    "B": "الفائدة",
+    "C": "التأمين",
+    "D": "الرسوم"
+   },
+   "explanation": "في السنوات الأولى تكون الأقساط غالبًا فائدة، ويبدأ رأس المال بالانخفاض بشكل ملحوظ في منتصف المدة، وتكون الأقساط الأخيرة غالبًا رأس مال."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-09-037",
+  "exam": "CME-1A",
+  "chapter": 9,
+  "topic": "9.3 Types of mortgage",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 9.3.2",
+  "answer": "C",
+  "en": {
+   "stem": "How does an interest-only mortgage borrower aim to repay the capital?",
+   "options": {
+    "A": "Through the final monthly payment only",
+    "B": "Through rising interest payments",
+    "C": "Through a separate investment built up over the term",
+    "D": "The lender writes off the capital"
+   },
+   "explanation": "The borrower pays only interest to the lender and puts money into an investment, hoping it grows enough to repay the capital at the end."
+  },
+  "ar": {
+   "stem": "كيف يسعى المقترض بقرض بالفائدة فقط إلى سداد رأس المال؟",
+   "options": {
+    "A": "عبر القسط الشهري الأخير فقط",
+    "B": "عبر زيادة أقساط الفائدة",
+    "C": "عبر استثمار منفصل يُبنى خلال المدة",
+    "D": "يشطب المقرض رأس المال"
+   },
+   "explanation": "يدفع المقترض الفائدة فقط للمقرض ويضع مالًا في استثمار، أملًا أن ينمو بما يكفي لسداد رأس المال في النهاية."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-09-038",
+  "exam": "CME-1A",
+  "chapter": 9,
+  "topic": "9.3 Types of mortgage",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 9.3.2",
+  "answer": "B",
+  "en": {
+   "stem": "What extra risk does an interest-only mortgage carry compared with a repayment mortgage?",
+   "options": {
+    "A": "Interest rates cannot change",
+    "B": "The investment may not grow enough to repay the loan",
+    "C": "The property cannot be repossessed",
+    "D": "The capital is repaid twice"
+   },
+   "explanation": "Interest-only borrowers face the same interest rate and repossession risks as repayment borrowers, plus the risk that the investment falls short of the amount owed."
+  },
+  "ar": {
+   "stem": "ما الخطر الإضافي في القرض بالفائدة فقط مقارنة بالقرض بالسداد؟",
+   "options": {
+    "A": "لا يمكن أن تتغير أسعار الفائدة",
+    "B": "قد لا ينمو الاستثمار بما يكفي لسداد القرض",
+    "C": "لا يمكن استرداد العقار",
+    "D": "يُسدد رأس المال مرتين"
+   },
+   "explanation": "يواجه المقترض بالفائدة فقط مخاطر سعر الفائدة والاسترداد نفسها التي يواجهها المقترض بالسداد، إضافة إلى خطر ألا يكفي الاستثمار المبلغ المستحق."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-09-039",
+  "exam": "CME-1A",
+  "chapter": 9,
+  "topic": "9.3 Types of mortgage",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 9.3.2",
+  "answer": "C",
+  "en": {
+   "stem": "How does an offset mortgage work?",
+   "options": {
+    "A": "The mortgage is repaid from a pension",
+    "B": "The lender pays interest on the mortgage",
+    "C": "Savings are offset against the mortgage, so interest is charged only on the difference",
+    "D": "Savings earn a higher rate than the mortgage costs"
+   },
+   "explanation": "Savings are set against the mortgage balance when calculating interest, so interest is paid only on the net balance. The savings themselves earn no interest."
+  },
+  "ar": {
+   "stem": "كيف يعمل القرض العقاري بالمقاصة؟",
+   "options": {
+    "A": "يُسدد القرض من المعاش",
+    "B": "يدفع المقرض الفائدة على القرض",
+    "C": "تُقاص المدخرات مقابل القرض فتُحتسب الفائدة على الفرق فقط",
+    "D": "تحقق المدخرات عائدًا أعلى من تكلفة القرض"
+   },
+   "explanation": "تُطرح المدخرات من رصيد القرض عند احتساب الفائدة، فتُدفع الفائدة على الرصيد الصافي فقط، ولا تحقق المدخرات نفسها فائدة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-09-040",
+  "exam": "CME-1A",
+  "chapter": 9,
+  "topic": "9.3 Types of mortgage",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 9.3.2",
+  "answer": "D",
+  "en": {
+   "stem": "Why might an offset mortgage appeal to a higher-rate taxpayer?",
+   "options": {
+    "A": "The savings are tax-free income",
+    "B": "It removes capital gains tax on the home",
+    "C": "Mortgage interest is fully tax-deductible",
+    "D": "Savings earn no taxable interest, as they reduce the mortgage interest instead"
+   },
+   "explanation": "Because the savings are offset against the mortgage rather than earning interest, a higher-rate taxpayer has no taxable savings interest. It also offers flexibility to repay sooner."
+  },
+  "ar": {
+   "stem": "لماذا قد يجذب القرض بالمقاصة دافع الضرائب بالشريحة العليا؟",
+   "options": {
+    "A": "لأن المدخرات دخل معفى",
+    "B": "لأنه يلغي ضريبة الأرباح الرأسمالية على المنزل",
+    "C": "لأن فائدة القرض قابلة للخصم الضريبي بالكامل",
+    "D": "لأن المدخرات لا تحقق فائدة خاضعة للضريبة إذ تخفض فائدة القرض بدلًا من ذلك"
+   },
+   "explanation": "لأن المدخرات تُقاص مقابل القرض بدل أن تحقق فائدة، لا تكون لدى دافع الضرائب بالشريحة العليا فائدة ادخار خاضعة للضريبة، كما يمنح مرونة للسداد أسرع."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-09-041",
+  "exam": "CME-1A",
+  "chapter": 9,
+  "topic": "9.3 Mortgage payment terms",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 9.3.1",
+  "answer": "B",
+  "en": {
+   "stem": "In a variable rate mortgage, what happens to the interest rate?",
+   "options": {
+    "A": "It can only fall",
+    "B": "It moves with prevailing interest rates",
+    "C": "It stays fixed for the whole term",
+    "D": "It is set by the borrower"
+   },
+   "explanation": "The borrower pays a rate that varies with prevailing rates, benefiting when rates fall and paying more when they rise."
+  },
+  "ar": {
+   "stem": "في القرض العقاري بسعر متغير، ماذا يحدث لسعر الفائدة؟",
+   "options": {
+    "A": "لا يمكن إلا أن ينخفض",
+    "B": "يتحرك مع أسعار الفائدة السائدة",
+    "C": "يبقى ثابتًا طوال المدة",
+    "D": "يحدده المقترض"
+   },
+   "explanation": "يدفع المقترض سعرًا يتغير مع الأسعار السائدة، فيستفيد عند انخفاضها ويدفع أكثر عند ارتفاعها."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-09-042",
+  "exam": "CME-1A",
+  "chapter": 9,
+  "topic": "9.3 Mortgage payment terms",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 9.3.1",
+  "answer": "B",
+  "en": {
+   "stem": "What is a 'tracker' mortgage?",
+   "options": {
+    "A": "A mortgage capped at a maximum rate",
+    "B": "A variable rate mortgage whose rate tracks the central bank's official base rate",
+    "C": "An Islamic home purchase plan",
+    "D": "A mortgage with a fixed rate for five years"
+   },
+   "explanation": "When a variable rate tracks movements in the central bank's official base rate, the mortgage is sometimes called a tracker."
+  },
+  "ar": {
+   "stem": "ما القرض العقاري 'المتتبع'؟",
+   "options": {
+    "A": "قرض بحد أقصى للسعر",
+    "B": "قرض بسعر متغير يتتبع سعر الأساس الرسمي للبنك المركزي",
+    "C": "خطة شراء منزل إسلامية",
+    "D": "قرض بسعر ثابت لخمس سنوات"
+   },
+   "explanation": "عندما يتتبع السعر المتغير تحركات سعر الأساس الرسمي للبنك المركزي يسمى القرض أحيانًا متتبعًا."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-09-043",
+  "exam": "CME-1A",
+  "chapter": 9,
+  "topic": "9.3 Mortgage payment terms",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 9.3.1",
+  "answer": "A",
+  "en": {
+   "stem": "A borrower on a fixed rate mortgage wants to switch after rates fall. What usually applies?",
+   "options": {
+    "A": "A redemption penalty to cover the lender's loss",
+    "B": "The lender must cut the fixed rate",
+    "C": "Nothing, switching is free",
+    "D": "The loan becomes interest-free"
+   },
+   "explanation": "A fixed rate loan can only be cancelled if a redemption penalty is paid, calculated to recoup the lender's loss from cancelling the fixed deal."
+  },
+  "ar": {
+   "stem": "يريد مقترض بسعر ثابت التحويل بعد انخفاض الأسعار. ماذا ينطبق عادة؟",
+   "options": {
+    "A": "غرامة سداد مبكر لتعويض خسارة المقرض",
+    "B": "يجب على المقرض خفض السعر الثابت",
+    "C": "لا شيء، التحويل مجاني",
+    "D": "يصبح القرض بلا فائدة"
+   },
+   "explanation": "لا يمكن إلغاء القرض بسعر ثابت إلا بدفع غرامة سداد مبكر تُحسب لتعويض خسارة المقرض من إلغاء الاتفاق الثابت."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-09-044",
+  "exam": "CME-1A",
+  "chapter": 9,
+  "topic": "9.3 Mortgage payment terms",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 9.3.1",
+  "answer": "B",
+  "en": {
+   "stem": "What is a 'lock-in' period after a fixed rate mortgage deal ends?",
+   "options": {
+    "A": "A period when the rate is frozen at zero",
+    "B": "A period when the borrower must stay with the lender paying its standard variable rate",
+    "C": "A period when no payments are due",
+    "D": "A period when the borrower cannot sell the house"
+   },
+   "explanation": "Fixed rate borrowers are commonly required to stay with the lender and pay its standard variable rate for a few years after the fixed deal ends."
+  },
+  "ar": {
+   "stem": "ما 'فترة الحجز' بعد انتهاء صفقة القرض بسعر ثابت؟",
+   "options": {
+    "A": "فترة يُجمد فيها السعر عند الصفر",
+    "B": "فترة يجب فيها على المقترض البقاء لدى المقرض ودفع سعره المتغير القياسي",
+    "C": "فترة لا تُستحق فيها أقساط",
+    "D": "فترة لا يستطيع فيها المقترض بيع المنزل"
+   },
+   "explanation": "يُشترط عادة على المقترضين بسعر ثابت البقاء لدى المقرض ودفع سعره المتغير القياسي لبضع سنوات بعد انتهاء الصفقة الثابتة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-09-045",
+  "exam": "CME-1A",
+  "chapter": 9,
+  "topic": "9.3 Mortgage payment terms",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 9.3.1",
+  "answer": "B",
+  "en": {
+   "stem": "Why might a discounted rate mortgage suit a first-time buyer?",
+   "options": {
+    "A": "It fixes the rate for life",
+    "B": "It lowers payments early on while their income is relatively low but growing",
+    "C": "It has no link to the lender's rate",
+    "D": "It removes the need for a deposit"
+   },
+   "explanation": "Discounted rates, such as 6% discounted to 5% for three years, ease the transition to home ownership for first-time buyers with low but growing incomes, and attract switchers."
+  },
+  "ar": {
+   "stem": "لماذا قد يناسب القرض بسعر مخفض المشتري لأول مرة؟",
+   "options": {
+    "A": "لأنه يثبت السعر مدى الحياة",
+    "B": "لأنه يخفض الأقساط في البداية بينما دخلهم منخفض نسبيًا لكنه متنامٍ",
+    "C": "لأنه غير مرتبط بسعر المقرض",
+    "D": "لأنه يلغي الحاجة إلى دفعة أولى"
+   },
+   "explanation": "الأسعار المخفضة، مثل 6% مخفضة إلى 5% لثلاث سنوات، تسهل انتقال المشترين لأول مرة إلى التملك عندما يكون دخلهم منخفضًا لكنه متنامٍ، وتجذب المحوّلين."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-09-046",
+  "exam": "CME-1A",
+  "chapter": 9,
+  "topic": "9.3 Islamic finance",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 9.3.3",
+  "answer": "B",
+  "en": {
+   "stem": "In Islamic finance, what does 'riba' refer to?",
+   "options": {
+    "A": "Uncertainty in a contract",
+    "B": "Interest or usury, which is prohibited",
+    "C": "Leasing a property",
+    "D": "Risk-sharing between partners"
+   },
+   "explanation": "Islamic finance avoids riba (usury). Charging or receiving interest is haram, meaning prohibited, as it is considered usurious and exploitative."
+  },
+  "ar": {
+   "stem": "في التمويل الإسلامي، إلامَ يشير 'الربا'؟",
+   "options": {
+    "A": "عدم اليقين في العقد",
+    "B": "الفائدة أو الربا وهو محرم",
+    "C": "تأجير عقار",
+    "D": "تقاسم المخاطر بين الشركاء"
+   },
+   "explanation": "يتجنب التمويل الإسلامي الربا، فتقاضي الفائدة أو دفعها حرام لأنه يُعد ربويًا واستغلاليًا."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-09-047",
+  "exam": "CME-1A",
+  "chapter": 9,
+  "topic": "9.3 Islamic finance",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 9.3.3",
+  "answer": "C",
+  "en": {
+   "stem": "In Islamic finance, what is 'gharar'?",
+   "options": {
+    "A": "A lease agreement",
+    "B": "A profit-sharing deposit",
+    "C": "Excessive risk or uncertainty in the terms of a contract",
+    "D": "A diminishing partnership"
+   },
+   "explanation": "Gharar means risk or uncertainty. Contracts where the conditions of sale are unknown or uncertain are generally prohibited, so terms must be clear to both parties."
+  },
+  "ar": {
+   "stem": "في التمويل الإسلامي، ما 'الغرر'؟",
+   "options": {
+    "A": "عقد إيجار",
+    "B": "وديعة بتقاسم الأرباح",
+    "C": "المخاطرة أو الجهالة المفرطة في شروط العقد",
+    "D": "مشاركة متناقصة"
+   },
+   "explanation": "الغرر يعني المخاطرة أو الجهالة، والعقود التي تكون شروط البيع فيها مجهولة أو غير مؤكدة محظورة عمومًا، لذا يجب أن تكون الشروط واضحة للطرفين."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-09-048",
+  "exam": "CME-1A",
+  "chapter": 9,
+  "topic": "9.3 Islamic finance",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 9.3.3",
+  "answer": "D",
+  "en": {
+   "stem": "What does it mean that Islamic banking is 'asset-backed'?",
+   "options": {
+    "A": "Deposits are backed by gold",
+    "B": "Loans are guaranteed by the state",
+    "C": "All assets are listed on an exchange",
+    "D": "The bank does business only when an asset is purchased to support the transaction"
+   },
+   "explanation": "An Islamic bank does not carry out business unless an asset is purchased so the transaction can be conducted according to Shariah law."
+  },
+  "ar": {
+   "stem": "ماذا يعني أن العمل المصرفي الإسلامي 'مدعوم بالأصول'؟",
+   "options": {
+    "A": "الودائع مغطاة بالذهب",
+    "B": "القروض مضمونة من الدولة",
+    "C": "كل الأصول مدرجة في البورصة",
+    "D": "لا يقوم البنك بالمعاملة إلا عند شراء أصل يدعمها"
+   },
+   "explanation": "لا يقوم البنك الإسلامي بمعاملة إلا إذا اشتُري أصل لتتم المعاملة وفق الشريعة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-09-049",
+  "exam": "CME-1A",
+  "chapter": 9,
+  "topic": "9.3 Islamic finance",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 9.3.3",
+  "answer": "B",
+  "en": {
+   "stem": "Who decides whether an Islamic bank's home purchase structures are Shariah compliant?",
+   "options": {
+    "A": "The bank's sales team",
+    "B": "An independent Shariah Supervisory Committee of Islamic scholars",
+    "C": "The property seller",
+    "D": "The central bank governor alone"
+   },
+   "explanation": "Structures are deemed Shariah compliant by a separate independent body, the Shariah Supervisory Committee, made up of Islamic scholars and experts in applying Islamic law to modern finance."
+  },
+  "ar": {
+   "stem": "من يقرر ما إذا كانت هياكل تمويل المنازل لدى البنك الإسلامي متوافقة مع الشريعة؟",
+   "options": {
+    "A": "فريق مبيعات البنك",
+    "B": "هيئة رقابة شرعية مستقلة من علماء الشريعة",
+    "C": "بائع العقار",
+    "D": "محافظ البنك المركزي وحده"
+   },
+   "explanation": "تُعتمد الهياكل كمتوافقة مع الشريعة من جهة مستقلة هي هيئة الرقابة الشرعية المكونة من علماء وخبراء في تطبيق الشريعة على التمويل الحديث."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-09-050",
+  "exam": "CME-1A",
+  "chapter": 9,
+  "topic": "9.3 Islamic finance",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 9.3.3",
+  "answer": "A",
+  "en": {
+   "stem": "Under Murabaha home finance, how does the arrangement work?",
+   "options": {
+    "A": "The bank buys the property and sells it to the customer at a higher price paid in instalments",
+    "B": "The customer pays interest on a loan",
+    "C": "The bank leases the property and transfers title at the end",
+    "D": "The bank and customer buy jointly and the customer buys out the bank's share"
+   },
+   "explanation": "In Murabaha the bank buys the property and sells it on at a higher price, repaid in instalments, typically over about 15 years. Only the agreed price is repaid, so there is no interest."
+  },
+  "ar": {
+   "stem": "كيف يعمل تمويل المنازل بالمرابحة؟",
+   "options": {
+    "A": "يشتري البنك العقار ويبيعه للعميل بسعر أعلى يُدفع على أقساط",
+    "B": "يدفع العميل فائدة على قرض",
+    "C": "يؤجر البنك العقار وينقل الملكية في النهاية",
+    "D": "يشتري البنك والعميل معًا ثم يشتري العميل حصة البنك"
+   },
+   "explanation": "في المرابحة يشتري البنك العقار ويبيعه بسعر أعلى يُسدد على أقساط، عادة على نحو 15 سنة، ولا يُسدد إلا السعر المتفق عليه فلا فائدة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-09-051",
+  "exam": "CME-1A",
+  "chapter": 9,
+  "topic": "9.3 Islamic finance",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 9.3.3",
+  "answer": "A",
+  "en": {
+   "stem": "Under Ijara home finance, what does the customer pay?",
+   "options": {
+    "A": "Rent to the bank, with title transferring at the end if all payments are made",
+    "B": "Interest on a loan",
+    "C": "Nothing until they sell the home",
+    "D": "A higher sale price in one lump sum"
+   },
+   "explanation": "In Ijara the bank leases the property for a rental over a set period and promises to transfer title at the end if all payments have been made."
+  },
+  "ar": {
+   "stem": "في تمويل المنازل بالإجارة، ماذا يدفع العميل؟",
+   "options": {
+    "A": "إيجارًا للبنك، وتنتقل الملكية في النهاية إذا اكتملت الدفعات",
+    "B": "فائدة على قرض",
+    "C": "لا شيء حتى يبيع المنزل",
+    "D": "سعر بيع أعلى دفعة واحدة"
+   },
+   "explanation": "في الإجارة يؤجر البنك العقار مقابل إيجار لمدة محددة ويتعهد بنقل الملكية في النهاية إذا اكتملت الدفعات."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-09-052",
+  "exam": "CME-1A",
+  "chapter": 9,
+  "topic": "9.3 Islamic finance",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 9.3.3",
+  "answer": "B",
+  "en": {
+   "stem": "A bank and customer buy a home jointly, and the customer gradually buys the bank's share while renting the rest. Which principles are used?",
+   "options": {
+    "A": "Mudaraba and Sukuk",
+    "B": "Diminishing Musharaka and Ijara",
+    "C": "Murabaha only",
+    "D": "Riba and gharar"
+   },
+   "explanation": "Joint ownership where the customer buys out the bank's share is diminishing Musharaka. Renting the portion still owned by the bank is Ijara."
+  },
+  "ar": {
+   "stem": "يشتري بنك وعميل منزلًا معًا، ويشتري العميل حصة البنك تدريجيًا ويستأجر الباقي. ما المبادئ المستخدمة؟",
+   "options": {
+    "A": "المضاربة والصكوك",
+    "B": "المشاركة المتناقصة والإجارة",
+    "C": "المرابحة فقط",
+    "D": "الربا والغرر"
+   },
+   "explanation": "الملكية المشتركة التي يشتري فيها العميل حصة البنك تدريجيًا هي المشاركة المتناقصة، واستئجار الجزء الذي لا يزال يملكه البنك هو الإجارة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-09-053",
+  "exam": "CME-1A",
+  "chapter": 9,
+  "topic": "9.3 Islamic finance",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 9.3.3",
+  "answer": "C",
+  "en": {
+   "stem": "Which of these would an Islamic bank not fund or invest in?",
+   "options": {
+    "A": "A food retailer",
+    "B": "A property developer",
+    "C": "A gambling business",
+    "D": "A logistics firm"
+   },
+   "explanation": "An Islamic bank's funding, profits and investments cannot come from businesses unlawful under Shariah, such as interest-based business, gambling, tobacco and speculation."
+  },
+  "ar": {
+   "stem": "أي مما يلي لا يموله البنك الإسلامي ولا يستثمر فيه؟",
+   "options": {
+    "A": "متجر أغذية",
+    "B": "مطور عقاري",
+    "C": "نشاط قمار",
+    "D": "شركة لوجستية"
+   },
+   "explanation": "لا يجوز أن يأتي تمويل البنك الإسلامي وأرباحه واستثماراته من أنشطة محرمة شرعًا مثل الأعمال الربوية والقمار والتبغ والمضاربة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-09-054",
+  "exam": "CME-1A",
+  "chapter": 9,
+  "topic": "9.4 Life assurance",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 9.4.1",
+  "answer": "D",
+  "en": {
+   "stem": "What is the insured event in a life policy?",
+   "options": {
+    "A": "Property damage",
+    "B": "Retirement",
+    "C": "Unemployment",
+    "D": "Death"
+   },
+   "explanation": "A life policy is an insurance policy where the event insured is death. Premiums are paid in exchange for a lump sum payable on death."
+  },
+  "ar": {
+   "stem": "ما الحدث المؤمن عليه في وثيقة التأمين على الحياة؟",
+   "options": {
+    "A": "تلف الممتلكات",
+    "B": "التقاعد",
+    "C": "البطالة",
+    "D": "الوفاة"
+   },
+   "explanation": "وثيقة التأمين على الحياة تؤمن على حدث الوفاة، وتُدفع أقساط مقابل مبلغ مقطوع يُدفع عند الوفاة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-09-055",
+  "exam": "CME-1A",
+  "chapter": 9,
+  "topic": "9.4 Life assurance",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 9.4.1",
+  "answer": "C",
+  "en": {
+   "stem": "How does whole-of-life assurance differ from term assurance?",
+   "options": {
+    "A": "Term assurance pays whenever death occurs",
+    "B": "They are the same",
+    "C": "Whole-of-life pays whenever death occurs, term pays only if death occurs within the set period",
+    "D": "Whole-of-life pays only on retirement"
+   },
+   "explanation": "Whole-of-life gives permanent cover and pays whenever death occurs. Term assurance pays only if death (or in some cases serious illness) occurs within the term."
+  },
+  "ar": {
+   "stem": "كيف يختلف التأمين مدى الحياة عن التأمين المؤقت؟",
+   "options": {
+    "A": "التأمين المؤقت يدفع متى حدثت الوفاة",
+    "B": "هما متماثلان",
+    "C": "التأمين مدى الحياة يدفع متى حدثت الوفاة، والمؤقت يدفع فقط إذا حدثت خلال المدة المحددة",
+    "D": "التأمين مدى الحياة يدفع عند التقاعد فقط"
+   },
+   "explanation": "يوفر التأمين مدى الحياة تغطية دائمة ويدفع متى حدثت الوفاة، أما المؤقت فيدفع فقط إذا حدثت الوفاة (أو المرض الخطير أحيانًا) خلال المدة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-09-056",
+  "exam": "CME-1A",
+  "chapter": 9,
+  "topic": "9.4 Life assurance",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 9.4.1",
+  "answer": "C",
+  "en": {
+   "stem": "Which whole-of-life policy pays only a guaranteed sum?",
+   "options": {
+    "A": "Unit-linked",
+    "B": "Term assurance",
+    "C": "Non-profit",
+    "D": "With-profits"
+   },
+   "explanation": "Non-profit policies pay a guaranteed sum only. With-profits add any profits made, and unit-linked returns depend on the performance of the units."
+  },
+  "ar": {
+   "stem": "أي وثيقة تأمين مدى الحياة تدفع مبلغًا مضمونًا فقط؟",
+   "options": {
+    "A": "المرتبطة بالوحدات",
+    "B": "التأمين المؤقت",
+    "C": "غير المشاركة في الأرباح",
+    "D": "المشاركة في الأرباح"
+   },
+   "explanation": "الوثائق غير المشاركة في الأرباح تدفع مبلغًا مضمونًا فقط، والمشاركة تضيف الأرباح المحققة، والمرتبطة بالوحدات يعتمد عائدها على أداء الوحدات."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-09-057",
+  "exam": "CME-1A",
+  "chapter": 9,
+  "topic": "9.4 Life assurance",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 9.4.1",
+  "answer": "A",
+  "en": {
+   "stem": "How is the payout of a with-profits whole-of-life policy made up?",
+   "options": {
+    "A": "A guaranteed amount plus any profits made during the policy",
+    "B": "Only the value of units in a fund",
+    "C": "The premiums paid without growth",
+    "D": "Only a fixed sum"
+   },
+   "explanation": "With-profits policies pay a guaranteed amount plus any profits made between taking out the policy and death."
+  },
+  "ar": {
+   "stem": "مما يتكون مبلغ وثيقة التأمين مدى الحياة المشاركة في الأرباح؟",
+   "options": {
+    "A": "مبلغ مضمون مضافًا إليه الأرباح المحققة خلال مدة الوثيقة",
+    "B": "قيمة الوحدات في الصندوق فقط",
+    "C": "الأقساط المدفوعة دون نمو",
+    "D": "مبلغ ثابت فقط"
+   },
+   "explanation": "تدفع الوثائق المشاركة في الأرباح مبلغًا مضمونًا مضافًا إليه الأرباح المحققة بين بدء الوثيقة والوفاة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-09-058",
+  "exam": "CME-1A",
+  "chapter": 9,
+  "topic": "9.4 Life assurance",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 9.4.1",
+  "answer": "D",
+  "en": {
+   "stem": "What determines the return on a unit-linked life policy?",
+   "options": {
+    "A": "The central bank rate",
+    "B": "A fixed guaranteed sum",
+    "C": "The policyholder's salary",
+    "D": "The investment performance of the units in the insurer's fund"
+   },
+   "explanation": "Unit-linked policies pay a return directly related to the investment performance of the units in the insurance company's fund."
+  },
+  "ar": {
+   "stem": "ما الذي يحدد عائد وثيقة التأمين المرتبطة بالوحدات؟",
+   "options": {
+    "A": "سعر البنك المركزي",
+    "B": "مبلغ مضمون ثابت",
+    "C": "راتب حامل الوثيقة",
+    "D": "أداء استثمار الوحدات في صندوق شركة التأمين"
+   },
+   "explanation": "تدفع الوثائق المرتبطة بالوحدات عائدًا يرتبط مباشرة بأداء استثمار الوحدات في صندوق شركة التأمين."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-09-059",
+  "exam": "CME-1A",
+  "chapter": 9,
+  "topic": "9.4 Life assurance",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 9.4.1",
+  "answer": "B",
+  "en": {
+   "stem": "With some term assurance policies, when might the lump sum be paid before death?",
+   "options": {
+    "A": "After paying premiums for ten years",
+    "B": "On diagnosis of a terminal illness expected to cause death within 12 months",
+    "C": "When the policyholder moves abroad",
+    "D": "On reaching retirement age"
+   },
+   "explanation": "Some term policies pay the lump sum if the person is diagnosed with a terminal illness expected to cause death within 12 months of diagnosis."
+  },
+  "ar": {
+   "stem": "في بعض وثائق التأمين المؤقت، متى قد يُدفع المبلغ قبل الوفاة؟",
+   "options": {
+    "A": "بعد دفع الأقساط عشر سنوات",
+    "B": "عند تشخيص مرض عضال يُتوقع أن يسبب الوفاة خلال 12 شهرًا",
+    "C": "عند انتقال حامل الوثيقة للخارج",
+    "D": "عند بلوغ سن التقاعد"
+   },
+   "explanation": "تدفع بعض الوثائق المؤقتة المبلغ إذا شُخص الشخص بمرض عضال يُتوقع أن يسبب الوفاة خلال 12 شهرًا من التشخيص."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-09-060",
+  "exam": "CME-1A",
+  "chapter": 9,
+  "topic": "9.4 Life assurance",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 9.4.1",
+  "answer": "C",
+  "en": {
+   "stem": "Which is a typical use of term assurance?",
+   "options": {
+    "A": "Paying for a holiday",
+    "B": "Building a retirement income",
+    "C": "Ensuring funds are available to repay a mortgage if the borrower dies",
+    "D": "Earning a high investment return"
+   },
+   "explanation": "Term assurance is used to ensure funds are there to repay a mortgage on death, to provide a lump sum to generate income for a surviving partner, or to pay tax due on death."
+  },
+  "ar": {
+   "stem": "ما الاستخدام المعتاد للتأمين المؤقت؟",
+   "options": {
+    "A": "تمويل عطلة",
+    "B": "بناء دخل تقاعدي",
+    "C": "ضمان توفر أموال لسداد القرض العقاري إذا توفي المقترض",
+    "D": "تحقيق عائد استثماري مرتفع"
+   },
+   "explanation": "يُستخدم التأمين المؤقت لضمان توفر أموال لسداد القرض العقاري عند الوفاة، أو لتوفير مبلغ يدر دخلًا للشريك الباقي، أو لدفع الضريبة المستحقة عند الوفاة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-09-061",
+  "exam": "CME-1A",
+  "chapter": 9,
+  "topic": "9.2 Effective annual rate",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 9.2.3",
+  "answer": "C",
+  "en": {
+   "stem": "A lender quotes 12% a year, charged quarterly. What is the effective annual rate (EAR)?",
+   "options": {
+    "A": "3.00%",
+    "B": "12.00%",
+    "C": "12.55%",
+    "D": "13.05%"
+   },
+   "explanation": "Divide the quoted rate by 4: 12% ÷ 4 = 3% = 0.03. Then EAR = (1 + 0.03)^4 − 1 = 12.55%."
+  },
+  "ar": {
+   "stem": "يعلن مقرض فائدة 12% سنويًا تُحتسب ربع سنويًا. ما المعدل السنوي الفعلي؟",
+   "options": {
+    "A": "3.00%",
+    "B": "12.00%",
+    "C": "12.55%",
+    "D": "13.05%"
+   },
+   "explanation": "اقسم المعدل المعلن على 4: 12% ÷ 4 = 3% = 0.03. ثم المعدل الفعلي = (1 + 0.03)^4 − 1 = 12.55%."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-09-062",
+  "exam": "CME-1A",
+  "chapter": 9,
+  "topic": "9.2 Effective annual rate",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 9.2.3",
+  "answer": "D",
+  "en": {
+   "stem": "A lender quotes 6% a year, charged quarterly. What is the effective annual rate (EAR)?",
+   "options": {
+    "A": "1.50%",
+    "B": "6.00%",
+    "C": "6.07%",
+    "D": "6.14%"
+   },
+   "explanation": "Divide the quoted rate by 4: 6% ÷ 4 = 1.5% = 0.015. Then EAR = (1 + 0.015)^4 − 1 = 6.14%."
+  },
+  "ar": {
+   "stem": "يعلن مقرض فائدة 6% سنويًا تُحتسب ربع سنويًا. ما المعدل السنوي الفعلي؟",
+   "options": {
+    "A": "1.50%",
+    "B": "6.00%",
+    "C": "6.07%",
+    "D": "6.14%"
+   },
+   "explanation": "اقسم المعدل المعلن على 4: 6% ÷ 4 = 1.5% = 0.015. ثم المعدل الفعلي = (1 + 0.015)^4 − 1 = 6.14%."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-09-063",
+  "exam": "CME-1A",
+  "chapter": 9,
+  "topic": "9.2 Effective annual rate",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 9.2.3",
+  "answer": "B",
+  "en": {
+   "stem": "A lender quotes 12% a year, charged monthly. What is the effective annual rate (EAR)?",
+   "options": {
+    "A": "13.18%",
+    "B": "12.68%",
+    "C": "12.00%",
+    "D": "1.00%"
+   },
+   "explanation": "Divide the quoted rate by 12: 12% ÷ 12 = 1% = 0.01. Then EAR = (1 + 0.01)^12 − 1 = 12.68%."
+  },
+  "ar": {
+   "stem": "يعلن مقرض فائدة 12% سنويًا تُحتسب شهريًا. ما المعدل السنوي الفعلي؟",
+   "options": {
+    "A": "13.18%",
+    "B": "12.68%",
+    "C": "12.00%",
+    "D": "1.00%"
+   },
+   "explanation": "اقسم المعدل المعلن على 12: 12% ÷ 12 = 1% = 0.01. ثم المعدل الفعلي = (1 + 0.01)^12 − 1 = 12.68%."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-09-064",
+  "exam": "CME-1A",
+  "chapter": 9,
+  "topic": "9.2 Effective annual rate",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 9.2.3",
+  "answer": "A",
+  "en": {
+   "stem": "A lender quotes 8% a year, charged half-yearly. What is the effective annual rate (EAR)?",
+   "options": {
+    "A": "8.16%",
+    "B": "8.08%",
+    "C": "8.00%",
+    "D": "4.00%"
+   },
+   "explanation": "Divide the quoted rate by 2: 8% ÷ 2 = 4% = 0.04. Then EAR = (1 + 0.04)^2 − 1 = 8.16%."
+  },
+  "ar": {
+   "stem": "يعلن مقرض فائدة 8% سنويًا تُحتسب نصف سنويًا. ما المعدل السنوي الفعلي؟",
+   "options": {
+    "A": "8.16%",
+    "B": "8.08%",
+    "C": "8.00%",
+    "D": "4.00%"
+   },
+   "explanation": "اقسم المعدل المعلن على 2: 8% ÷ 2 = 4% = 0.04. ثم المعدل الفعلي = (1 + 0.04)^2 − 1 = 8.16%."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-09-065",
+  "exam": "CME-1A",
+  "chapter": 9,
+  "topic": "9.2 Effective annual rate",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 9.2.3",
+  "answer": "B",
+  "en": {
+   "stem": "A lender quotes 10% a year, charged quarterly. What is the effective annual rate (EAR)?",
+   "options": {
+    "A": "10.88%",
+    "B": "10.38%",
+    "C": "10.00%",
+    "D": "2.50%"
+   },
+   "explanation": "Divide the quoted rate by 4: 10% ÷ 4 = 2.5% = 0.025. Then EAR = (1 + 0.025)^4 − 1 = 10.38%."
+  },
+  "ar": {
+   "stem": "يعلن مقرض فائدة 10% سنويًا تُحتسب ربع سنويًا. ما المعدل السنوي الفعلي؟",
+   "options": {
+    "A": "10.88%",
+    "B": "10.38%",
+    "C": "10.00%",
+    "D": "2.50%"
+   },
+   "explanation": "اقسم المعدل المعلن على 4: 10% ÷ 4 = 2.5% = 0.025. ثم المعدل الفعلي = (1 + 0.025)^4 − 1 = 10.38%."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-09-066",
+  "exam": "CME-1A",
+  "chapter": 9,
+  "topic": "9.2 Effective annual rate",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 9.2.3",
+  "answer": "D",
+  "en": {
+   "stem": "A lender quotes 18% a year, charged monthly. What is the effective annual rate (EAR)?",
+   "options": {
+    "A": "1.50%",
+    "B": "18.00%",
+    "C": "18.78%",
+    "D": "19.56%"
+   },
+   "explanation": "Divide the quoted rate by 12: 18% ÷ 12 = 1.5% = 0.015. Then EAR = (1 + 0.015)^12 − 1 = 19.56%."
+  },
+  "ar": {
+   "stem": "يعلن مقرض فائدة 18% سنويًا تُحتسب شهريًا. ما المعدل السنوي الفعلي؟",
+   "options": {
+    "A": "1.50%",
+    "B": "18.00%",
+    "C": "18.78%",
+    "D": "19.56%"
+   },
+   "explanation": "اقسم المعدل المعلن على 12: 18% ÷ 12 = 1.5% = 0.015. ثم المعدل الفعلي = (1 + 0.015)^12 − 1 = 19.56%."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-09-067",
+  "exam": "CME-1A",
+  "chapter": 9,
+  "topic": "9.3 Types of mortgage",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 9.3.2",
+  "answer": "B",
+  "en": {
+   "stem": "A borrower has an offset mortgage of £100,000 and savings of £10,000 held with the same lender. On what balance is mortgage interest charged?",
+   "options": {
+    "A": "£110,000",
+    "B": "£90,000",
+    "C": "£10,000",
+    "D": "£100,000"
+   },
+   "explanation": "With an offset mortgage, savings reduce the balance for interest purposes: £100,000 − £10,000 = £90,000. The savings themselves earn no interest."
+  },
+  "ar": {
+   "stem": "لدى مقترض قرض عقاري بالمقاصة قيمته 100,000 جنيه ومدخرات 10,000 جنيه لدى المقرض نفسه. على أي رصيد تُحتسب فائدة القرض؟",
+   "options": {
+    "A": "110,000 جنيه",
+    "B": "90,000 جنيه",
+    "C": "10,000 جنيه",
+    "D": "100,000 جنيه"
+   },
+   "explanation": "في القرض بالمقاصة تخفض المدخرات الرصيد لأغراض الفائدة: 100,000 − 10,000 = 90,000 جنيه، ولا تحقق المدخرات نفسها فائدة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-09-068",
+  "exam": "CME-1A",
+  "chapter": 9,
+  "topic": "9.3 Types of mortgage",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 9.3.2",
+  "answer": "A",
+  "en": {
+   "stem": "A borrower has an offset mortgage of £250,000 and savings of £40,000 held with the same lender. On what balance is mortgage interest charged?",
+   "options": {
+    "A": "£210,000",
+    "B": "£40,000",
+    "C": "£250,000",
+    "D": "£290,000"
+   },
+   "explanation": "With an offset mortgage, savings reduce the balance for interest purposes: £250,000 − £40,000 = £210,000. The savings themselves earn no interest."
+  },
+  "ar": {
+   "stem": "لدى مقترض قرض عقاري بالمقاصة قيمته 250,000 جنيه ومدخرات 40,000 جنيه لدى المقرض نفسه. على أي رصيد تُحتسب فائدة القرض؟",
+   "options": {
+    "A": "210,000 جنيه",
+    "B": "40,000 جنيه",
+    "C": "250,000 جنيه",
+    "D": "290,000 جنيه"
+   },
+   "explanation": "في القرض بالمقاصة تخفض المدخرات الرصيد لأغراض الفائدة: 250,000 − 40,000 = 210,000 جنيه، ولا تحقق المدخرات نفسها فائدة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-09-069",
+  "exam": "CME-1A",
+  "chapter": 9,
+  "topic": "9.3 Types of mortgage",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 9.3.2",
+  "answer": "D",
+  "en": {
+   "stem": "A borrower has an offset mortgage of £180,000 and savings of £25,000 held with the same lender. On what balance is mortgage interest charged?",
+   "options": {
+    "A": "£180,000",
+    "B": "£205,000",
+    "C": "£25,000",
+    "D": "£155,000"
+   },
+   "explanation": "With an offset mortgage, savings reduce the balance for interest purposes: £180,000 − £25,000 = £155,000. The savings themselves earn no interest."
+  },
+  "ar": {
+   "stem": "لدى مقترض قرض عقاري بالمقاصة قيمته 180,000 جنيه ومدخرات 25,000 جنيه لدى المقرض نفسه. على أي رصيد تُحتسب فائدة القرض؟",
+   "options": {
+    "A": "180,000 جنيه",
+    "B": "205,000 جنيه",
+    "C": "25,000 جنيه",
+    "D": "155,000 جنيه"
+   },
+   "explanation": "في القرض بالمقاصة تخفض المدخرات الرصيد لأغراض الفائدة: 180,000 − 25,000 = 155,000 جنيه، ولا تحقق المدخرات نفسها فائدة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-09-070",
+  "exam": "CME-1A",
+  "chapter": 9,
+  "topic": "9.3 Mortgage payment terms",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 9.3.1",
+  "answer": "C",
+  "en": {
+   "stem": "A mortgage is linked to the lender's variable rate with a cap of 7%. The variable rate moves to 8%. What rate does the borrower pay?",
+   "options": {
+    "A": "8.5%",
+    "B": "8%",
+    "C": "7%",
+    "D": "6.5%"
+   },
+   "explanation": "A capped mortgage cannot charge more than the cap. The variable rate of 8% is above the 7% cap, so the borrower pays 7%."
+  },
+  "ar": {
+   "stem": "قرض عقاري مرتبط بالسعر المتغير للمقرض بحد أقصى 7%. تحرك السعر المتغير إلى 8%. ما السعر الذي يدفعه المقترض؟",
+   "options": {
+    "A": "8.5%",
+    "B": "8%",
+    "C": "7%",
+    "D": "6.5%"
+   },
+   "explanation": "لا يتجاوز القرض ذو الحد الأقصى ذلك الحد. السعر المتغير 8% أعلى من الحد 7%، فيدفع المقترض 7%."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-09-071",
+  "exam": "CME-1A",
+  "chapter": 9,
+  "topic": "9.3 Mortgage payment terms",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 9.3.1",
+  "answer": "C",
+  "en": {
+   "stem": "A mortgage is linked to the lender's variable rate with a cap of 7%. The variable rate moves to 5%. What rate does the borrower pay?",
+   "options": {
+    "A": "4%",
+    "B": "4.5%",
+    "C": "5%",
+    "D": "7%"
+   },
+   "explanation": "Below the cap the borrower pays the variable rate. 5% is under the 7% cap, so the borrower pays 5%."
+  },
+  "ar": {
+   "stem": "قرض عقاري مرتبط بالسعر المتغير للمقرض بحد أقصى 7%. تحرك السعر المتغير إلى 5%. ما السعر الذي يدفعه المقترض؟",
+   "options": {
+    "A": "4%",
+    "B": "4.5%",
+    "C": "5%",
+    "D": "7%"
+   },
+   "explanation": "تحت الحد الأقصى يدفع المقترض السعر المتغير. 5% أقل من الحد 7%، فيدفع المقترض 5%."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-09-072",
+  "exam": "CME-1A",
+  "chapter": 9,
+  "topic": "9.3 Mortgage payment terms",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 9.3.1",
+  "answer": "B",
+  "en": {
+   "stem": "A mortgage is linked to the lender's variable rate with a cap of 6.5%. The variable rate moves to 7.25%. What rate does the borrower pay?",
+   "options": {
+    "A": "7.25%",
+    "B": "6.5%",
+    "C": "6%",
+    "D": "5.5%"
+   },
+   "explanation": "A capped mortgage cannot charge more than the cap. The variable rate of 7.25% is above the 6.5% cap, so the borrower pays 6.5%."
+  },
+  "ar": {
+   "stem": "قرض عقاري مرتبط بالسعر المتغير للمقرض بحد أقصى 6.5%. تحرك السعر المتغير إلى 7.25%. ما السعر الذي يدفعه المقترض؟",
+   "options": {
+    "A": "7.25%",
+    "B": "6.5%",
+    "C": "6%",
+    "D": "5.5%"
+   },
+   "explanation": "لا يتجاوز القرض ذو الحد الأقصى ذلك الحد. السعر المتغير 7.25% أعلى من الحد 6.5%، فيدفع المقترض 6.5%."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-09-101",
+  "exam": "CME-1A",
+  "chapter": 9,
+  "topic": "9.1 Pensions",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 9.1.1",
+  "answer": "C",
+  "en": {
+   "stem": "How are pension payments generally treated for tax when the retiree receives them?",
+   "options": {
+    "A": "They are taxed only if paid abroad",
+    "B": "They are subject to capital gains tax",
+    "C": "They tend to be subject to income tax",
+    "D": "They are always completely tax-free"
+   },
+   "explanation": "Contributions usually reduce taxable income, but the pensions themselves tend to be subject to income tax when they are received."
+  },
+  "ar": {
+   "stem": "كيف تُعامَل مدفوعات المعاش التقاعدي ضريبيًا عادة عند حصول المتقاعد عليها؟",
+   "options": {
+    "A": "لا تُفرض عليها ضريبة إلا إذا دُفعت في الخارج",
+    "B": "تخضع لضريبة الأرباح الرأسمالية",
+    "C": "تميل إلى الخضوع لضريبة الدخل",
+    "D": "تُعفى دائمًا من الضرائب تمامًا"
+   },
+   "explanation": "تخفض الاشتراكات عادة الدخل الخاضع للضريبة، لكن المعاشات ذاتها تميل إلى الخضوع لضريبة الدخل عند استلامها."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1A-09-102",
+  "exam": "CME-1A",
+  "chapter": 9,
+  "topic": "9.1 Corporate pension schemes",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 9.1.2",
+  "answer": "B",
+  "en": {
+   "stem": "A defined benefit scheme pays 1/40th of final salary for each year of service. An employee retires after 25 years on a final salary of £48,000. What is their annual pension?",
+   "options": {
+    "A": "£1,200",
+    "B": "£30,000",
+    "C": "£20,000",
+    "D": "£24,000"
+   },
+   "explanation": "Pension = 25 × 1/40 × £48,000 = £30,000. In a DB scheme the pension depends on years of service and salary."
+  },
+  "ar": {
+   "stem": "يدفع نظام منافع محددة 1/40 من الراتب النهائي عن كل سنة خدمة. تقاعد موظف بعد 25 سنة براتب نهائي قدره 48,000 جنيه. كم يبلغ معاشه السنوي؟",
+   "options": {
+    "A": "1,200 جنيه",
+    "B": "30,000 جنيه",
+    "C": "20,000 جنيه",
+    "D": "24,000 جنيه"
+   },
+   "explanation": "المعاش = 25 × 1/40 × 48,000 = 30,000 جنيه. ففي نظام المنافع المحددة يعتمد المعاش على سنوات الخدمة والراتب."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-09-103",
+  "exam": "CME-1A",
+  "chapter": 9,
+  "topic": "9.1 Personal pensions",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 9.1.2",
+  "answer": "D",
+  "en": {
+   "stem": "Which group is a typical user of personal pensions?",
+   "options": {
+    "A": "Only people already retired",
+    "B": "Only employees in defined benefit schemes",
+    "C": "Only government employees",
+    "D": "The self-employed"
+   },
+   "explanation": "Personal pensions are DC schemes used by employees whose employer has no scheme, as a top-up to an existing scheme, and by the self-employed."
+  },
+  "ar": {
+   "stem": "أي الفئات التالية تستخدم المعاشات التقاعدية الشخصية عادة؟",
+   "options": {
+    "A": "المتقاعدون فعلًا فقط",
+    "B": "الموظفون في أنظمة المنافع المحددة فقط",
+    "C": "موظفو الحكومة فقط",
+    "D": "العاملون لحسابهم الخاص"
+   },
+   "explanation": "المعاشات الشخصية أنظمة اشتراكات محددة يستخدمها موظفو الشركات التي لا تدير نظامًا خاصًا بها، أو كإضافة لنظام قائم، والعاملون لحسابهم الخاص."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-09-104",
+  "exam": "CME-1A",
+  "chapter": 9,
+  "topic": "9.2 Types of borrowing",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 9.2.1",
+  "answer": "C",
+  "en": {
+   "stem": "To attract new customers, what do credit card companies commonly offer?",
+   "options": {
+    "A": "A guaranteed fixed rate for life",
+    "B": "Free authorised overdrafts",
+    "C": "0% interest on balance transfers and new purchases for a set period",
+    "D": "Interest paid on balances owed"
+   },
+   "explanation": "Card companies commonly offer new customers 0% interest on transferred balances and new purchases for a set period, often six months."
+  },
+  "ar": {
+   "stem": "ما الذي تقدمه شركات بطاقات الائتمان عادة لجذب عملاء جدد؟",
+   "options": {
+    "A": "سعر ثابت مضمون مدى الحياة",
+    "B": "سحب على المكشوف مصرح به مجانًا",
+    "C": "فائدة 0% على الأرصدة المحوَّلة والمشتريات الجديدة لفترة محددة",
+    "D": "فائدة تُدفع للعميل على الأرصدة المستحقة عليه"
+   },
+   "explanation": "تقدم شركات البطاقات عادة للعملاء الجدد فائدة 0% على الأرصدة المحوَّلة والمشتريات الجديدة لفترة محددة، غالبًا ستة أشهر."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-09-105",
+  "exam": "CME-1A",
+  "chapter": 9,
+  "topic": "9.2 Types of borrowing",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 9.2.1",
+  "answer": "B",
+  "en": {
+   "stem": "An account holder writes a cheque that takes their account into an unauthorised overdraft. What may the bank do?",
+   "options": {
+    "A": "Close the account and cancel the debt",
+    "B": "Refuse to honour the cheque",
+    "C": "Lower the interest rate charged",
+    "D": "Convert the overdraft into a mortgage"
+   },
+   "explanation": "The bank may refuse to honour cheques written on an unauthorised overdrawn account, commonly called bouncing cheques; in some countries this is a criminal offence."
+  },
+  "ar": {
+   "stem": "حرر صاحب حساب شيكًا أدى إلى سحب على المكشوف غير مصرح به. ماذا قد يفعل البنك؟",
+   "options": {
+    "A": "يغلق الحساب ويلغي الدين",
+    "B": "يرفض صرف الشيك",
+    "C": "يخفض سعر الفائدة المفروض",
+    "D": "يحول السحب على المكشوف إلى رهن عقاري"
+   },
+   "explanation": "قد يرفض البنك صرف الشيكات المسحوبة على حساب مكشوف دون تصريح، وهو ما يُعرف بارتداد الشيكات، ويُعد ذلك جريمة في بعض الدول."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-09-106",
+  "exam": "CME-1A",
+  "chapter": 9,
+  "topic": "9.2 Effective annual rate",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 9.2.3",
+  "answer": "B",
+  "en": {
+   "stem": "A savings account pays 4% a year, with interest credited quarterly. What is the effective annual rate on the deposit?",
+   "options": {
+    "A": "4.16%",
+    "B": "4.06%",
+    "C": "4.04%",
+    "D": "4.00%"
+   },
+   "explanation": "The EAR method also applies to deposits: 4% ÷ 4 = 1% per quarter; 1.01⁴ = 1.0406, so the EAR is 4.06%."
+  },
+  "ar": {
+   "stem": "يدفع حساب ادخار 4% سنويًا مع إضافة الفائدة كل ربع سنة. ما المعدل السنوي الفعلي على الوديعة؟",
+   "options": {
+    "A": "4.16%",
+    "B": "4.06%",
+    "C": "4.04%",
+    "D": "4.00%"
+   },
+   "explanation": "تنطبق طريقة المعدل السنوي الفعلي على الودائع أيضًا: 4% ÷ 4 = 1% لكل ربع؛ و1.01 أُس 4 = 1.0406، فيكون المعدل الفعلي 4.06%."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-09-107",
+  "exam": "CME-1A",
+  "chapter": 9,
+  "topic": "9.3 Mortgage payment terms",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 9.3.1",
+  "answer": "D",
+  "en": {
+   "stem": "A borrower expects interest rates to fall and stay low for several years. Which mortgage would be least attractive to take out now?",
+   "options": {
+    "A": "A capped rate mortgage",
+    "B": "A tracker mortgage",
+    "C": "A variable rate mortgage",
+    "D": "A fixed rate mortgage"
+   },
+   "explanation": "A fixed rate borrower does not benefit from falling rates and can only leave the deal by paying a redemption penalty; variable, tracker and capped borrowers would pay less as rates fall."
+  },
+  "ar": {
+   "stem": "يتوقع مقترض انخفاض أسعار الفائدة وبقاءها منخفضة لعدة سنوات. أي رهن عقاري سيكون الأقل جاذبية إذا اقترضه الآن؟",
+   "options": {
+    "A": "الرهن بسعر محدد السقف",
+    "B": "الرهن المرتبط بسعر الأساس (tracker)",
+    "C": "الرهن بسعر متغير",
+    "D": "الرهن بسعر ثابت"
+   },
+   "explanation": "لا يستفيد المقترض بسعر ثابت من انخفاض الأسعار، ولا يمكنه إنهاء الاتفاق إلا بدفع غرامة سداد مبكر، بينما يدفع أصحاب الرهن المتغير والمرتبط ومحدد السقف أقل عند انخفاض الأسعار."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1A-09-108",
+  "exam": "CME-1A",
+  "chapter": 9,
+  "topic": "9.4 Life assurance",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 9.4.1",
+  "answer": "A",
+  "en": {
+   "stem": "What two purposes can a whole-of-life policy serve?",
+   "options": {
+    "A": "Protection and investment",
+    "B": "Mortgage repayment and currency hedging",
+    "C": "Income tax relief and pension income",
+    "D": "Borrowing and saving"
+   },
+   "explanation": "Whole-of-life policies are bought as part of protection planning, for example to repay a mortgage or help with tax due on death, and investment-based versions also provide investment returns."
+  },
+  "ar": {
+   "stem": "ما الغرضان اللذان يمكن أن تحققهما وثيقة التأمين على الحياة مدى الحياة؟",
+   "options": {
+    "A": "الحماية والاستثمار",
+    "B": "سداد الرهن والتحوط من العملات",
+    "C": "الإعفاء من ضريبة الدخل ودخل التقاعد",
+    "D": "الاقتراض والادخار"
+   },
+   "explanation": "تُشترى وثائق التأمين مدى الحياة ضمن تخطيط الحماية، مثل سداد الرهن أو المساعدة في الضرائب المستحقة عند الوفاة، كما توفر الأنواع المرتبطة بالاستثمار عوائد استثمارية."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-09-109",
+  "exam": "CME-1A",
+  "chapter": 9,
+  "topic": "9.3 Islamic finance",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 9.3.3",
+  "answer": "A",
+  "en": {
+   "stem": "Under a Murabaha home finance arrangement, why is the customer not paying interest?",
+   "options": {
+    "A": "The bank sells the property at a higher agreed price, and only that capital sum is repaid in instalments",
+    "B": "The customer and bank share profits from renting the property out",
+    "C": "The bank rents the property and transfers title on the first payment",
+    "D": "The bank lends the price and waives all charges"
+   },
+   "explanation": "In Murabaha the bank buys the property and sells it to the customer at a higher price, repaid in instalments (typically over about 15 years); since only capital is repaid, there is no interest."
+  },
+  "ar": {
+   "stem": "في ترتيب تمويل المنزل بالمرابحة، لماذا لا يدفع العميل فائدة؟",
+   "options": {
+    "A": "لأن البنك يبيع العقار بسعر أعلى متفق عليه، ولا يُسدَّد إلا هذا المبلغ الرأسمالي على أقساط",
+    "B": "لأن العميل والبنك يتقاسمان أرباح تأجير العقار للغير",
+    "C": "لأن البنك يؤجر العقار وينقل الملكية مع أول دفعة",
+    "D": "لأن البنك يقرض الثمن ويتنازل عن جميع الرسوم"
+   },
+   "explanation": "في المرابحة يشتري البنك العقار ثم يبيعه للعميل بسعر أعلى يُسدَّد على أقساط (عادة على نحو 15 سنة)، ولأن السداد يقتصر على رأس المال فلا توجد فائدة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-09-110",
+  "exam": "CME-1A",
+  "chapter": 9,
+  "topic": "9.3 Types of mortgage",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 9.3.2",
+  "answer": "C",
+  "en": {
+   "stem": "A borrower takes a 20-year repayment mortgage of $150,000 and pays $900 a month throughout. How much interest do they pay over the term?",
+   "options": {
+    "A": "$216,000",
+    "B": "$108,000",
+    "C": "$66,000",
+    "D": "$18,000"
+   },
+   "explanation": "Total paid = $900 × 12 × 20 = $216,000. Less the $150,000 capital borrowed leaves $66,000 of interest, mostly paid in the early years."
+  },
+  "ar": {
+   "stem": "حصل مقترض على رهن عقاري بالسداد الكامل (repayment) بقيمة 150,000 دولار لمدة 20 سنة، ويدفع 900 دولار شهريًا طوال المدة. كم يبلغ إجمالي الفائدة المدفوعة خلال المدة؟",
+   "options": {
+    "A": "216,000 دولار",
+    "B": "108,000 دولار",
+    "C": "66,000 دولار",
+    "D": "18,000 دولار"
+   },
+   "explanation": "إجمالي المدفوع = 900 × 12 × 20 = 216,000 دولار، وبطرح رأس المال المقترض 150,000 دولار تبقى فائدة قدرها 66,000 دولار يُدفع معظمها في السنوات الأولى."
+  },
+  "status": "draft",
+  "origin": "new"
+ }
+]

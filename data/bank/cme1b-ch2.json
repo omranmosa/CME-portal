@@ -1,0 +1,1986 @@
+[
+ {
+  "id": "1B-02-001",
+  "exam": "CME-1B",
+  "chapter": 2,
+  "topic": "2.1 Securities activities",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "Securities Business Regulations Ch.1 Art.2; workbook ch.2 s.1",
+  "answer": "A",
+  "en": {
+   "stem": "How many securities activities are defined in the Securities Business Regulations?",
+   "options": {
+    "A": "Five",
+    "B": "Three",
+    "C": "Four",
+    "D": "Seven"
+   },
+   "explanation": "There are five securities activities: dealing, arranging, managing, advising and custody. Carrying on any of them is securities business and needs authorisation unless an exemption applies."
+  },
+  "ar": {
+   "stem": "كم عدد أنشطة الأوراق المالية المعرّفة في لائحة أعمال الأوراق المالية؟",
+   "options": {
+    "A": "خمسة",
+    "B": "ثلاثة",
+    "C": "أربعة",
+    "D": "سبعة"
+   },
+   "explanation": "أنشطة الأوراق المالية خمسة: التعامل، والترتيب، والإدارة، وتقديم المشورة، والحفظ. وممارسة أي منها تُعدّ من أعمال الأوراق المالية وتتطلب ترخيصًا ما لم ينطبق استثناء."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-02-002",
+  "exam": "CME-1B",
+  "chapter": 2,
+  "topic": "2.1 Securities activities",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "Securities Business Regulations Ch.1 Art.2",
+  "answer": "C",
+  "en": {
+   "stem": "Which of the following is NOT one of the defined securities activities?",
+   "options": {
+    "A": "Arranging",
+    "B": "Advising",
+    "C": "Deposit-taking",
+    "D": "Custody"
+   },
+   "explanation": "The five securities activities are dealing, arranging, managing, advising and custody. Taking deposits is a banking activity regulated by the Saudi Central Bank."
+  },
+  "ar": {
+   "stem": "أيٌّ مما يلي ليس من أنشطة الأوراق المالية المعرّفة؟",
+   "options": {
+    "A": "الترتيب",
+    "B": "تقديم المشورة",
+    "C": "قبول الودائع",
+    "D": "الحفظ"
+   },
+   "explanation": "أنشطة الأوراق المالية الخمسة هي التعامل والترتيب والإدارة وتقديم المشورة والحفظ، أما قبول الودائع فنشاط مصرفي يخضع لرقابة البنك المركزي السعودي."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-02-003",
+  "exam": "CME-1B",
+  "chapter": 2,
+  "topic": "2.1 Dealing",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "Securities Business Regulations Ch.1 Art.2",
+  "answer": "B",
+  "en": {
+   "stem": "Which of the following falls within the definition of dealing?",
+   "options": {
+    "A": "Advising a company on a merger",
+    "B": "Underwriting a new share issue",
+    "C": "Introducing an investor to an issuer",
+    "D": "Holding share certificates in safekeeping for a client"
+   },
+   "explanation": "Dealing means dealing in a security as principal or agent, and it includes selling, buying, managing the subscription and underwriting securities. Safekeeping is custody, and introductions and corporate finance advice are arranging."
+  },
+  "ar": {
+   "stem": "أيٌّ مما يلي يدخل في تعريف التعامل؟",
+   "options": {
+    "A": "تقديم المشورة لشركة بشأن اندماج",
+    "B": "التعهد بتغطية إصدار أسهم جديد",
+    "C": "تعريف مستثمر بجهة مُصدرة",
+    "D": "حفظ شهادات أسهم لصالح عميل"
+   },
+   "explanation": "التعامل هو التعامل في ورقة مالية بصفة أصيل أو وكيل، ويشمل البيع والشراء وإدارة الاكتتاب والتعهد بالتغطية. أما الحفظ فهو نشاط الحفظ، وتعريف الأطراف والمشورة في تمويل الشركات من نشاط الترتيب."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-02-004",
+  "exam": "CME-1B",
+  "chapter": 2,
+  "topic": "2.1 Principal and agent",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "Securities Business Regulations, Definitions",
+  "answer": "A",
+  "en": {
+   "stem": "A firm buys shares for its own account. In what capacity is it dealing?",
+   "options": {
+    "A": "As principal",
+    "B": "As agent",
+    "C": "As arranger",
+    "D": "As custodian"
+   },
+   "explanation": "Buying or selling for your own account is dealing as principal. Buying or selling on behalf of another person is dealing as agent."
+  },
+  "ar": {
+   "stem": "اشترت شركة أسهمًا لحسابها الخاص. بأي صفة تتعامل؟",
+   "options": {
+    "A": "بصفة أصيل",
+    "B": "بصفة وكيل",
+    "C": "بصفة مرتّب",
+    "D": "بصفة أمين حفظ"
+   },
+   "explanation": "الشراء أو البيع لحساب الشخص نفسه تعامل بصفة أصيل، أما الشراء أو البيع نيابةً عن شخص آخر فتعامل بصفة وكيل."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-02-005",
+  "exam": "CME-1B",
+  "chapter": 2,
+  "topic": "2.1 Principal and agent",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "Securities Business Regulations, Definitions",
+  "answer": "C",
+  "en": {
+   "stem": "A broker executes a sell order for a client's shares. In what capacity is the broker dealing?",
+   "options": {
+    "A": "As principal",
+    "B": "As custodian",
+    "C": "As agent",
+    "D": "As manager"
+   },
+   "explanation": "When a person buys or sells securities on behalf of someone else, they are dealing as agent. The broker is acting for the client, not for its own account."
+  },
+  "ar": {
+   "stem": "نفّذ وسيط أمر بيع لأسهم أحد عملائه. بأي صفة يتعامل الوسيط؟",
+   "options": {
+    "A": "بصفة أصيل",
+    "B": "بصفة أمين حفظ",
+    "C": "بصفة وكيل",
+    "D": "بصفة مدير"
+   },
+   "explanation": "عندما يشتري الشخص أو يبيع أوراقًا مالية نيابةً عن غيره فهو يتعامل بصفة وكيل، والوسيط هنا يعمل لحساب العميل لا لحسابه الخاص."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-02-006",
+  "exam": "CME-1B",
+  "chapter": 2,
+  "topic": "2.1 Arranging",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "Securities Business Regulations Ch.1 Art.2",
+  "answer": "D",
+  "en": {
+   "stem": "A consultant introduces a company that wants to raise capital to a potential underwriter. Which securities activity is this?",
+   "options": {
+    "A": "Custody",
+    "B": "Dealing",
+    "C": "Managing",
+    "D": "Arranging"
+   },
+   "explanation": "Arranging covers introducing parties in relation to an offering of securities or the arrangement of its underwriting, and advising on corporate finance business. The consultant is not buying or selling, so it is not dealing."
+  },
+  "ar": {
+   "stem": "عرّف مستشار شركةً ترغب في جمع رأس مال بجهة محتملة للتعهد بالتغطية. ما نشاط الأوراق المالية في هذه الحالة؟",
+   "options": {
+    "A": "الحفظ",
+    "B": "التعامل",
+    "C": "الإدارة",
+    "D": "الترتيب"
+   },
+   "explanation": "يشمل الترتيب تعريف الأطراف ببعضهم فيما يتعلق بطرح الأوراق المالية أو ترتيب تغطيتها، وتقديم المشورة في أعمال تمويل الشركات. والمستشار لا يشتري ولا يبيع، فلا يُعدّ ذلك تعاملًا."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-02-007",
+  "exam": "CME-1B",
+  "chapter": 2,
+  "topic": "2.1 Arranging",
+  "difficulty": 3,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "Securities Business Regulations Ch.1 Art.2",
+  "answer": "B",
+  "en": {
+   "stem": "A firm advises a family company on how to structure its initial public offering, but does not buy or sell any shares itself. Which activity is it carrying on?",
+   "options": {
+    "A": "Advising, because any advice on securities is advising",
+    "B": "Arranging, because advising on corporate finance business is part of arranging",
+    "C": "Dealing, because an IPO involves the sale of shares",
+    "D": "None, because no securities have been issued yet"
+   },
+   "explanation": "Advice on corporate finance business, such as structuring an offering, is part of the definition of arranging. Advising is about advising a person on the merits of dealing in a security, financial planning or wealth management."
+  },
+  "ar": {
+   "stem": "تقدّم شركة المشورة لشركة عائلية بشأن هيكلة طرحها العام الأولي، دون أن تشتري أو تبيع أي أسهم بنفسها. ما النشاط الذي تمارسه؟",
+   "options": {
+    "A": "تقديم المشورة، لأن أي مشورة تتعلق بالأوراق المالية تُعدّ مشورة",
+    "B": "الترتيب، لأن تقديم المشورة في أعمال تمويل الشركات جزء من الترتيب",
+    "C": "التعامل، لأن الطرح العام ينطوي على بيع أسهم",
+    "D": "لا نشاط، لأن الأسهم لم تُصدر بعد"
+   },
+   "explanation": "المشورة في أعمال تمويل الشركات، كهيكلة الطرح، جزء من تعريف الترتيب. أما نشاط تقديم المشورة فيتعلق بنصح شخص بشأن مزايا التعامل في ورقة مالية أو التخطيط المالي أو إدارة الثروات."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-02-008",
+  "exam": "CME-1B",
+  "chapter": 2,
+  "topic": "2.1 Managing",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "Securities Business Regulations Ch.1 Art.2",
+  "answer": "C",
+  "en": {
+   "stem": "A portfolio manager buys and sells shares in a client's portfolio using their own judgement, without asking the client first. Which activity is this?",
+   "options": {
+    "A": "Advising",
+    "B": "Arranging",
+    "C": "Managing",
+    "D": "Custody"
+   },
+   "explanation": "Managing means managing a security that belongs to another person in circumstances involving the exercise of discretion. Operating investment funds is also managing."
+  },
+  "ar": {
+   "stem": "يشتري مدير محافظ ويبيع أسهمًا في محفظة عميل بناءً على تقديره الخاص دون الرجوع إلى العميل. ما هذا النشاط؟",
+   "options": {
+    "A": "تقديم المشورة",
+    "B": "الترتيب",
+    "C": "الإدارة",
+    "D": "الحفظ"
+   },
+   "explanation": "الإدارة هي إدارة ورقة مالية مملوكة لشخص آخر في ظروف تتضمن ممارسة صلاحيات تقديرية، ويدخل في الإدارة أيضًا تشغيل صناديق الاستثمار."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-02-009",
+  "exam": "CME-1B",
+  "chapter": 2,
+  "topic": "2.1 Managing",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "Securities Business Regulations Ch.1 Art.2",
+  "answer": "C",
+  "en": {
+   "stem": "Which of the following is included in the definition of managing?",
+   "options": {
+    "A": "Safeguarding a client's securities",
+    "B": "Giving financial planning advice",
+    "C": "Operating an investment fund",
+    "D": "Underwriting a bond issue"
+   },
+   "explanation": "Managing covers discretionary management of another person's securities and the operation of investment funds. Underwriting is dealing, financial planning advice is advising, and safeguarding is custody."
+  },
+  "ar": {
+   "stem": "أيٌّ مما يلي يدخل في تعريف الإدارة؟",
+   "options": {
+    "A": "حفظ الأوراق المالية لعميل",
+    "B": "تقديم مشورة في التخطيط المالي",
+    "C": "تشغيل صندوق استثمار",
+    "D": "التعهد بتغطية إصدار سندات"
+   },
+   "explanation": "تشمل الإدارة الإدارة التقديرية لأوراق مالية مملوكة للغير وتشغيل صناديق الاستثمار. أما التعهد بالتغطية فتعامل، والمشورة في التخطيط المالي من تقديم المشورة، والحفظ نشاط مستقل."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-02-010",
+  "exam": "CME-1B",
+  "chapter": 2,
+  "topic": "2.1 Advising",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "Securities Business Regulations Ch.1 Art.2",
+  "answer": "D",
+  "en": {
+   "stem": "A relationship manager recommends that a client buy a particular listed share. Which activity is this?",
+   "options": {
+    "A": "Managing",
+    "B": "Dealing",
+    "C": "Arranging",
+    "D": "Advising"
+   },
+   "explanation": "Advising means advising a person about a security, including on the merits of dealing in it or exercising a right it gives. The client still makes the decision, so it is not managing."
+  },
+  "ar": {
+   "stem": "أوصى مدير علاقة عميلًا بشراء سهم مدرج معيّن. ما هذا النشاط؟",
+   "options": {
+    "A": "الإدارة",
+    "B": "التعامل",
+    "C": "الترتيب",
+    "D": "تقديم المشورة"
+   },
+   "explanation": "تقديم المشورة هو نصح شخص بشأن ورقة مالية، بما في ذلك مزايا التعامل فيها أو ممارسة حق تمنحه، ويبقى القرار للعميل فلا يُعدّ ذلك إدارة."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-02-011",
+  "exam": "CME-1B",
+  "chapter": 2,
+  "topic": "2.1 Advising",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "Securities Business Regulations Ch.1 Art.2",
+  "answer": "D",
+  "en": {
+   "stem": "A firm gives clients wealth management and financial planning advice that covers securities. Under the Regulations, this is:",
+   "options": {
+    "A": "Arranging",
+    "B": "Managing",
+    "C": "Not a securities activity",
+    "D": "Advising"
+   },
+   "explanation": "The definition of advising expressly includes financial planning and wealth management advice relating to securities. A firm doing this as a business needs to be authorised for advising."
+  },
+  "ar": {
+   "stem": "تقدّم شركة لعملائها مشورة في إدارة الثروات والتخطيط المالي تشمل أوراقًا مالية. وفق اللائحة، يُعدّ ذلك:",
+   "options": {
+    "A": "ترتيبًا",
+    "B": "إدارة",
+    "C": "ليس نشاطًا من أنشطة الأوراق المالية",
+    "D": "تقديم مشورة"
+   },
+   "explanation": "يشمل تعريف تقديم المشورة صراحةً المشورة في التخطيط المالي وإدارة الثروات المتعلقة بالأوراق المالية، والشركة التي تمارس ذلك تجاريًا تحتاج إلى ترخيص في نشاط المشورة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-02-012",
+  "exam": "CME-1B",
+  "chapter": 2,
+  "topic": "2.1 Custody",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "Securities Business Regulations Ch.1 Art.2",
+  "answer": "A",
+  "en": {
+   "stem": "A firm safeguards securities belonging to clients and handles the related administration. Which activity is this?",
+   "options": {
+    "A": "Custody",
+    "B": "Arranging",
+    "C": "Dealing",
+    "D": "Managing"
+   },
+   "explanation": "Custody means safeguarding assets belonging to another person, including securities, or arranging for someone else to do so. It includes taking the necessary administrative measures."
+  },
+  "ar": {
+   "stem": "تحفظ شركة أوراقًا مالية مملوكة لعملائها وتتولى الإجراءات الإدارية المرتبطة بها. ما هذا النشاط؟",
+   "options": {
+    "A": "الحفظ",
+    "B": "الترتيب",
+    "C": "التعامل",
+    "D": "الإدارة"
+   },
+   "explanation": "الحفظ هو حفظ أصول مملوكة لشخص آخر تشمل أوراقًا مالية، أو الترتيب لقيام شخص آخر بذلك، ويشمل اتخاذ الإجراءات الإدارية اللازمة."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-02-013",
+  "exam": "CME-1B",
+  "chapter": 2,
+  "topic": "2.1 Custody",
+  "difficulty": 3,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "Securities Business Regulations Ch.1 Art.2",
+  "answer": "C",
+  "en": {
+   "stem": "A firm does not hold any client securities itself, but arranges for a third-party bank to safeguard them. Is the firm carrying on custody?",
+   "options": {
+    "A": "Only if the bank is outside the Kingdom",
+    "B": "No, because this is arranging",
+    "C": "Yes, because arranging for another person to safeguard the assets is part of custody",
+    "D": "No, because only the entity physically holding the assets carries on custody"
+   },
+   "explanation": "The definition of custody covers both safeguarding another person's assets and arranging for another person to do so. A firm that arranges safekeeping is therefore carrying on custody, even if it never holds the assets itself."
+  },
+  "ar": {
+   "stem": "لا تحتفظ شركة بأي أوراق مالية لعملائها بنفسها، لكنها ترتّب لقيام بنك آخر بحفظها. هل تمارس الشركة نشاط الحفظ؟",
+   "options": {
+    "A": "فقط إذا كان البنك خارج المملكة",
+    "B": "لا، لأن ذلك ترتيب",
+    "C": "نعم، لأن الترتيب لقيام شخص آخر بحفظ الأصول جزء من نشاط الحفظ",
+    "D": "لا، لأن الحفظ يقتصر على الجهة الحائزة فعليًا للأصول"
+   },
+   "explanation": "يشمل تعريف الحفظ حفظ أصول الغير والترتيب لقيام شخص آخر بحفظها، لذا فالشركة التي ترتّب الحفظ تمارس نشاط الحفظ حتى لو لم تحتفظ بالأصول بنفسها."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-02-014",
+  "exam": "CME-1B",
+  "chapter": 2,
+  "topic": "2.2 Group and joint enterprise",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "Securities Business Regulations Ch.1 Art.8",
+  "answer": "A",
+  "en": {
+   "stem": "One subsidiary sells shares it owns to another subsidiary in the same group. Does this transaction need to be carried out by a licensed person?",
+   "options": {
+    "A": "No, a sale between members of the same group does not need to be licensed",
+    "B": "Yes, unless the Saudi Central Bank approves",
+    "C": "Only if the shares are listed",
+    "D": "Yes, every sale of securities requires a licence"
+   },
+   "explanation": "A security sold between two members of the same group does not need to be licensed. The same applies between participants in a joint enterprise when the transaction is for the purpose of that enterprise."
+  },
+  "ar": {
+   "stem": "باعت شركة تابعة أسهمًا تملكها إلى شركة تابعة أخرى ضمن المجموعة نفسها. هل يلزم أن يتم ذلك عبر شخص مرخّص؟",
+   "options": {
+    "A": "لا، البيع بين أعضاء المجموعة نفسها لا يتطلب ترخيصًا",
+    "B": "نعم، ما لم يوافق البنك المركزي السعودي",
+    "C": "فقط إذا كانت الأسهم مدرجة",
+    "D": "نعم، كل بيع للأوراق المالية يتطلب ترخيصًا"
+   },
+   "explanation": "لا يتطلب بيع ورقة مالية بين عضوين في المجموعة نفسها ترخيصًا، وينطبق ذلك أيضًا على المشاركين في مشروع مشترك إذا كانت الصفقة لغرض ذلك المشروع."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-02-015",
+  "exam": "CME-1B",
+  "chapter": 2,
+  "topic": "2.2 Group and joint enterprise",
+  "difficulty": 3,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "Securities Business Regulations Ch.1 Art.8",
+  "answer": "D",
+  "en": {
+   "stem": "Two unrelated companies are partners in a joint enterprise. One sells securities to the other to fund a separate personal investment of its chairman. Is the joint enterprise exclusion available?",
+   "options": {
+    "A": "Yes, if both companies are Saudi",
+    "B": "No, joint enterprises are never excluded",
+    "C": "Yes, any transaction between joint enterprise participants is excluded",
+    "D": "No, the exclusion only applies when the transaction is for the purpose of the joint enterprise"
+   },
+   "explanation": "Transactions between participants in a joint enterprise are excluded only when they are for the purpose of that enterprise. A sale to fund something unrelated falls outside the exclusion."
+  },
+  "ar": {
+   "stem": "شركتان غير مرتبطتين شريكتان في مشروع مشترك. باعت إحداهما أوراقًا مالية للأخرى لتمويل استثمار شخصي مستقل لرئيس مجلس إدارتها. هل ينطبق استثناء المشروع المشترك؟",
+   "options": {
+    "A": "نعم، إذا كانت الشركتان سعوديتين",
+    "B": "لا، المشاريع المشتركة غير مستثناة مطلقًا",
+    "C": "نعم، أي صفقة بين المشاركين في المشروع المشترك مستثناة",
+    "D": "لا، ينطبق الاستثناء فقط إذا كانت الصفقة لغرض المشروع المشترك"
+   },
+   "explanation": "تُستثنى الصفقات بين المشاركين في مشروع مشترك فقط إذا كانت لغرض ذلك المشروع، والبيع لتمويل أمر لا علاقة له بالمشروع يقع خارج الاستثناء."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-02-016",
+  "exam": "CME-1B",
+  "chapter": 2,
+  "topic": "2.2 Exempt persons",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "Securities Business Regulations Annex 1",
+  "answer": "C",
+  "en": {
+   "stem": "Which of the following is an exempt person that does not need authorisation to carry on securities activities?",
+   "options": {
+    "A": "A listed joint-stock company",
+    "B": "A financial technology startup",
+    "C": "The Saudi Central Bank",
+    "D": "A foreign commercial bank with branches in the Kingdom"
+   },
+   "explanation": "The exempt persons are the Government of the Kingdom, the Saudi Central Bank, the Exchange and any other stock exchange approved by the Authority, a clearing house, the Depository Center, and any supranational authority recognised by the Authority."
+  },
+  "ar": {
+   "stem": "أيٌّ مما يلي شخص معفى لا يحتاج إلى ترخيص لممارسة أنشطة الأوراق المالية؟",
+   "options": {
+    "A": "شركة مساهمة مدرجة",
+    "B": "شركة ناشئة في التقنية المالية",
+    "C": "البنك المركزي السعودي",
+    "D": "بنك تجاري أجنبي له فروع في المملكة"
+   },
+   "explanation": "الأشخاص المعفون هم حكومة المملكة، والبنك المركزي السعودي، والسوق المالية وأي سوق أخرى توافق عليها الهيئة، ومركز المقاصة، ومركز الإيداع، وأي هيئة فوق وطنية تعترف بها الهيئة."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-02-017",
+  "exam": "CME-1B",
+  "chapter": 2,
+  "topic": "2.2 Exempt persons",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "Securities Business Regulations Annex 1",
+  "answer": "A",
+  "en": {
+   "stem": "Which of the following is NOT on the list of exempt persons?",
+   "options": {
+    "A": "A licensed commercial bank",
+    "B": "A supranational authority recognised by the Authority",
+    "C": "The Depository Center",
+    "D": "A clearing house"
+   },
+   "explanation": "Commercial banks are not exempt persons, so a bank that wants to carry on securities activities needs authorisation from the Authority. The Depository Center, a clearing house and recognised supranational authorities are all on the list."
+  },
+  "ar": {
+   "stem": "أيٌّ مما يلي ليس ضمن قائمة الأشخاص المعفين؟",
+   "options": {
+    "A": "بنك تجاري مرخّص",
+    "B": "هيئة فوق وطنية تعترف بها الهيئة",
+    "C": "مركز الإيداع",
+    "D": "مركز المقاصة"
+   },
+   "explanation": "البنوك التجارية ليست من الأشخاص المعفين، فالبنك الذي يرغب في ممارسة أنشطة الأوراق المالية يحتاج إلى ترخيص من الهيئة. أما مركز الإيداع ومركز المقاصة والهيئات فوق الوطنية المعترف بها فكلها ضمن القائمة."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-02-018",
+  "exam": "CME-1B",
+  "chapter": 2,
+  "topic": "2.2 Exempt persons",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "Securities Business Regulations Annex 1",
+  "answer": "A",
+  "en": {
+   "stem": "A stock exchange other than the Saudi Exchange carries on securities activities in the Kingdom. When is it exempt from authorisation?",
+   "options": {
+    "A": "When it is approved by the Authority",
+    "B": "Always, because all stock exchanges are exempt",
+    "C": "Never, only the Saudi Exchange is exempt",
+    "D": "When it is a member of a GCC exchange network"
+   },
+   "explanation": "The exempt persons include the Exchange and any other stock exchange approved by the Authority. Without that approval, another exchange has no exemption."
+  },
+  "ar": {
+   "stem": "سوق أسهم غير السوق المالية السعودية تمارس أنشطة أوراق مالية في المملكة. متى تكون معفاة من الترخيص؟",
+   "options": {
+    "A": "عندما توافق عليها الهيئة",
+    "B": "دائمًا، لأن جميع أسواق الأسهم معفاة",
+    "C": "مطلقًا، الإعفاء خاص بالسوق المالية السعودية",
+    "D": "عندما تكون عضوًا في شبكة أسواق خليجية"
+   },
+   "explanation": "يشمل الأشخاص المعفون السوق المالية وأي سوق أسهم أخرى توافق عليها الهيئة، ودون هذه الموافقة لا يكون لأي سوق أخرى إعفاء."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-02-019",
+  "exam": "CME-1B",
+  "chapter": 2,
+  "topic": "2.2 Exempt persons",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "Securities Business Regulations Annex 1",
+  "answer": "C",
+  "en": {
+   "stem": "An insolvency practitioner sells a bankrupt company's shareholdings as part of the liquidation. Does the practitioner need authorisation?",
+   "options": {
+    "A": "Yes, every sale of securities needs authorisation",
+    "B": "No, insolvency practitioners are exempt for all their activities, including personal trading",
+    "C": "No, insolvency practitioners are exempt for activities they carry out in that capacity",
+    "D": "Only if the shares are listed"
+   },
+   "explanation": "An insolvency practitioner is exempt only for the activities they carry out in their capacity as an insolvency practitioner. The exemption does not cover their personal investment activity."
+  },
+  "ar": {
+   "stem": "يبيع أمين إفلاس حصص أسهم مملوكة لشركة مفلسة ضمن إجراءات التصفية. هل يحتاج إلى ترخيص؟",
+   "options": {
+    "A": "نعم، كل بيع للأوراق المالية يتطلب ترخيصًا",
+    "B": "لا، أمين الإفلاس معفى في جميع أنشطته بما فيها تداوله الشخصي",
+    "C": "لا، أمين الإفلاس معفى في الأنشطة التي يمارسها بهذه الصفة",
+    "D": "فقط إذا كانت الأسهم مدرجة"
+   },
+   "explanation": "يُعفى أمين الإفلاس فقط في الأنشطة التي يمارسها بصفته أمين إفلاس، ولا يشمل الإعفاء نشاطه الاستثماري الشخصي."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-02-020",
+  "exam": "CME-1B",
+  "chapter": 2,
+  "topic": "2.2 Exempt persons",
+  "difficulty": 3,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "Securities Business Regulations Annex 1",
+  "answer": "B",
+  "en": {
+   "stem": "An insurance company wants to offer discretionary equity portfolio management to its policyholders as a separate service. Is it exempt from authorisation for this?",
+   "options": {
+    "A": "Yes, insurance companies are exempt persons",
+    "B": "No, its exemption only covers insurance activities regulated by the Saudi Central Bank",
+    "C": "No, insurance companies may never carry on securities activities",
+    "D": "Yes, if the clients are existing policyholders"
+   },
+   "explanation": "An insurance company is exempt only for its insurance activities regulated by the Saudi Central Bank. Offering discretionary portfolio management as a separate service is managing, which needs authorisation from the Authority."
+  },
+  "ar": {
+   "stem": "ترغب شركة تأمين في تقديم خدمة إدارة تقديرية لمحافظ أسهم لحاملي وثائقها كخدمة مستقلة. هل هي معفاة من الترخيص في ذلك؟",
+   "options": {
+    "A": "نعم، شركات التأمين من الأشخاص المعفين",
+    "B": "لا، يقتصر إعفاؤها على أنشطة التأمين الخاضعة لرقابة البنك المركزي السعودي",
+    "C": "لا، لا يجوز لشركات التأمين ممارسة أنشطة الأوراق المالية مطلقًا",
+    "D": "نعم، إذا كان العملاء من حاملي الوثائق الحاليين"
+   },
+   "explanation": "تُعفى شركة التأمين فقط في أنشطتها التأمينية الخاضعة لرقابة البنك المركزي السعودي، أما تقديم الإدارة التقديرية للمحافظ كخدمة مستقلة فهو نشاط إدارة يتطلب ترخيصًا من الهيئة."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-02-021",
+  "exam": "CME-1B",
+  "chapter": 2,
+  "topic": "2.2 Non-securities business",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "Securities Business Regulations Ch.2 Art.9",
+  "answer": "B",
+  "en": {
+   "stem": "A law firm advises a client on a share purchase as part of a wider legal transaction. When is the firm exempt from authorisation?",
+   "options": {
+    "A": "When the transaction is below SAR 10 million",
+    "B": "When the advice is a necessary part of its legal business and it does not hold itself out as providing securities activities",
+    "C": "When the client is an institutional investor",
+    "D": "Law firms are never exempt"
+   },
+   "explanation": "A non-securities business that carries on a securities activity as a necessary part of its ordinary business is exempt, as long as the business does not otherwise amount to securities business. If the firm holds itself out as offering securities activities, it needs a licence."
+  },
+  "ar": {
+   "stem": "يقدّم مكتب محاماة مشورة لعميل بشأن شراء أسهم ضمن صفقة قانونية أوسع. متى يكون المكتب معفى من الترخيص؟",
+   "options": {
+    "A": "عندما تقل قيمة الصفقة عن 10 ملايين ريال",
+    "B": "عندما تكون المشورة جزءًا ضروريًا من عمله القانوني ولا يقدّم نفسه على أنه يمارس أنشطة الأوراق المالية",
+    "C": "عندما يكون العميل مستثمرًا مؤسسيًا",
+    "D": "مكاتب المحاماة غير معفاة مطلقًا"
+   },
+   "explanation": "يُعفى النشاط غير المتعلق بالأوراق المالية الذي يمارس نشاط أوراق مالية كجزء ضروري من عمله المعتاد، ما دام عمله لا يُعدّ في ذاته من أعمال الأوراق المالية. فإن قدّم المكتب نفسه على أنه يقدّم أنشطة أوراق مالية لزمه الترخيص."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-02-022",
+  "exam": "CME-1B",
+  "chapter": 2,
+  "topic": "2.2 Non-securities business",
+  "difficulty": 3,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "Securities Business Regulations Ch.2 Art.9",
+  "answer": "A",
+  "en": {
+   "stem": "An accountancy firm launches a website advertising its \"share-picking and investment advisory service\" to the public. What is the position?",
+   "options": {
+    "A": "It needs a licence, because it is now holding itself out as providing securities activities",
+    "B": "It stays exempt as long as it charges no separate fee",
+    "C": "It stays exempt, because accountancy firms are always exempt",
+    "D": "It needs approval from the Saudi Organization for Chartered and Professional Accountants only"
+   },
+   "explanation": "The exemption for non-securities businesses only covers securities activity that is a necessary part of their ordinary professional work. Once the firm holds itself out as providing securities activities, it needs authorisation."
+  },
+  "ar": {
+   "stem": "أطلق مكتب محاسبة موقعًا إلكترونيًا يروّج لـ«خدمة اختيار الأسهم والمشورة الاستثمارية» للجمهور. ما الحكم؟",
+   "options": {
+    "A": "يحتاج إلى ترخيص، لأنه أصبح يقدّم نفسه على أنه يمارس أنشطة أوراق مالية",
+    "B": "يبقى معفى ما دام لا يتقاضى رسومًا مستقلة",
+    "C": "يبقى معفى، لأن مكاتب المحاسبة معفاة دائمًا",
+    "D": "يحتاج إلى موافقة هيئة المحاسبين القانونيين فقط"
+   },
+   "explanation": "يقتصر إعفاء الأنشطة غير المتعلقة بالأوراق المالية على نشاط الأوراق المالية الذي يُعدّ جزءًا ضروريًا من عملها المهني المعتاد، وبمجرد أن يقدّم المكتب نفسه على أنه يمارس أنشطة أوراق مالية يلزمه الترخيص."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-02-023",
+  "exam": "CME-1B",
+  "chapter": 2,
+  "topic": "2.2 Executors",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "Securities Business Regulations Ch.2 Art.11",
+  "answer": "A",
+  "en": {
+   "stem": "The executor of a will sells the deceased's shares to distribute the estate. Does the executor need authorisation?",
+   "options": {
+    "A": "No, executors are exempt for securities activities they carry out in their capacity as executor",
+    "B": "Yes, unless a court appoints a licensed broker",
+    "C": "Yes, because selling shares is dealing",
+    "D": "Only if the estate is worth more than SAR 1 million"
+   },
+   "explanation": "Executors of a will are exempt for securities activities they carry out in their capacity as executor. The exemption does not extend to any other activity they carry on."
+  },
+  "ar": {
+   "stem": "باع منفّذ وصية أسهم المتوفى لتوزيع التركة. هل يحتاج إلى ترخيص؟",
+   "options": {
+    "A": "لا، يُعفى منفّذ الوصية في أنشطة الأوراق المالية التي يمارسها بصفته منفّذًا",
+    "B": "نعم، ما لم تعيّن المحكمة وسيطًا مرخّصًا",
+    "C": "نعم، لأن بيع الأسهم تعامل",
+    "D": "فقط إذا تجاوزت قيمة التركة مليون ريال"
+   },
+   "explanation": "يُعفى منفّذو الوصايا في أنشطة الأوراق المالية التي يمارسونها بصفتهم منفّذين، ولا يمتد الإعفاء إلى أي نشاط آخر يمارسونه."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-02-024",
+  "exam": "CME-1B",
+  "chapter": 2,
+  "topic": "2.2 Sale of goods and services",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "Securities Business Regulations Ch.2 Art.10",
+  "answer": "C",
+  "en": {
+   "stem": "As part of a contract to supply equipment, a supplier and its customer carry out a securities transaction that is ancillary to the supply. Is authorisation needed?",
+   "options": {
+    "A": "Only the supplier needs authorisation",
+    "B": "Only if the customer is a retail client",
+    "C": "No, a securities activity necessary or ancillary to the sale or supply of goods does not need authorisation",
+    "D": "Yes, both parties need a dealing licence"
+   },
+   "explanation": "A securities activity between a supplier and a customer that is necessary or ancillary to the sale or supply of goods or services does not require authorisation. The securities element is part of a wider commercial deal."
+  },
+  "ar": {
+   "stem": "ضمن عقد لتوريد معدات، أجرى المورد وعميله صفقة أوراق مالية تابعة لعملية التوريد. هل يلزم الترخيص؟",
+   "options": {
+    "A": "يحتاج المورد وحده إلى ترخيص",
+    "B": "فقط إذا كان العميل عميلًا فردًا",
+    "C": "لا، نشاط الأوراق المالية الضروري أو التابع لبيع السلع أو توريدها لا يتطلب ترخيصًا",
+    "D": "نعم، يحتاج الطرفان إلى ترخيص تعامل"
+   },
+   "explanation": "لا يتطلب نشاط الأوراق المالية بين مورد وعميل الترخيصَ إذا كان ضروريًا أو تابعًا لبيع السلع أو تقديم الخدمات، لأن عنصر الأوراق المالية جزء من صفقة تجارية أوسع."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-02-025",
+  "exam": "CME-1B",
+  "chapter": 2,
+  "topic": "2.2 Sale of a company",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "Securities Business Regulations Ch.2 Art.12",
+  "answer": "A",
+  "en": {
+   "stem": "A transaction is excluded from dealing if its purpose is to acquire or dispose of at least what percentage of the voting shares in an unlisted company?",
+   "options": {
+    "A": "50%",
+    "B": "30%",
+    "C": "25%",
+    "D": "10%"
+   },
+   "explanation": "Acquiring or disposing of 50% or more of the voting shares in a company whose shares are not listed on the Exchange is excluded from dealing. It is treated as the sale of a company rather than securities trading."
+  },
+  "ar": {
+   "stem": "تُستثنى الصفقة من التعامل إذا كان غرضها الاستحواذ على ما لا يقل عن أي نسبة من الأسهم ذات حق التصويت في شركة غير مدرجة أو التصرف فيها؟",
+   "options": {
+    "A": "50%",
+    "B": "30%",
+    "C": "25%",
+    "D": "10%"
+   },
+   "explanation": "يُستثنى من التعامل الاستحواذ على 50% أو أكثر من الأسهم ذات حق التصويت في شركة غير مدرجة في السوق أو التصرف فيها، لأنه يُعامل كبيع شركة لا كتداول أوراق مالية."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-02-026",
+  "exam": "CME-1B",
+  "chapter": 2,
+  "topic": "2.2 Sale of a company",
+  "difficulty": 3,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "Securities Business Regulations Ch.2 Art.12",
+  "answer": "C",
+  "en": {
+   "stem": "An investor buys 60% of the voting shares of a company listed on the Exchange. Does the sale-of-a-company exclusion from dealing apply?",
+   "options": {
+    "A": "No, because the threshold is 75%",
+    "B": "Yes, because the stake is above 50%",
+    "C": "No, because the exclusion only applies to companies whose shares are not listed on the Exchange",
+    "D": "Yes, if the purchase is made in a single transaction"
+   },
+   "explanation": "The exclusion has two conditions: the transaction must involve 50% or more of the voting shares, and the company's shares must not be listed on the Exchange. A listed company fails the second condition."
+  },
+  "ar": {
+   "stem": "اشترى مستثمر 60% من الأسهم ذات حق التصويت في شركة مدرجة في السوق. هل ينطبق استثناء بيع الشركة من التعامل؟",
+   "options": {
+    "A": "لا، لأن الحد 75%",
+    "B": "نعم، لأن الحصة تتجاوز 50%",
+    "C": "لا، لأن الاستثناء ينطبق فقط على الشركات غير المدرجة أسهمها في السوق",
+    "D": "نعم، إذا تم الشراء في صفقة واحدة"
+   },
+   "explanation": "للاستثناء شرطان: أن تتعلق الصفقة بـ50% أو أكثر من الأسهم ذات حق التصويت، وألا تكون أسهم الشركة مدرجة في السوق. والشركة المدرجة لا تستوفي الشرط الثاني."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-02-027",
+  "exam": "CME-1B",
+  "chapter": 2,
+  "topic": "2.3 Advertisements",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "Securities Business Regulations Ch.3 Art.16",
+  "answer": "D",
+  "en": {
+   "stem": "Which of the following media is covered by the rules on securities advertisements?",
+   "options": {
+    "A": "Written media only",
+    "B": "Radio and television only",
+    "C": "Email and websites only",
+    "D": "Written, verbal and electronic media"
+   },
+   "explanation": "Securities advertisements cover written material such as newspapers, verbal communication such as radio, television and conferences, and electronic communication such as email and websites, whenever the aim is to invite or induce someone to engage in securities activity."
+  },
+  "ar": {
+   "stem": "أيٌّ من الوسائل التالية تشمله قواعد إعلانات الأوراق المالية؟",
+   "options": {
+    "A": "الوسائل المكتوبة فقط",
+    "B": "الإذاعة والتلفزيون فقط",
+    "C": "البريد الإلكتروني والمواقع فقط",
+    "D": "الوسائل المكتوبة والشفهية والإلكترونية"
+   },
+   "explanation": "تشمل إعلانات الأوراق المالية المواد المكتوبة كالصحف، والاتصالات الشفهية كالإذاعة والتلفزيون والمؤتمرات، والاتصالات الإلكترونية كالبريد والمواقع، متى كان الهدف دعوة شخص أو حثّه على ممارسة نشاط أوراق مالية."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-02-028",
+  "exam": "CME-1B",
+  "chapter": 2,
+  "topic": "2.3 Advertisements",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "Securities Business Regulations Ch.3 Art.17",
+  "answer": "B",
+  "en": {
+   "stem": "Who may make a securities advertisement to people in the Kingdom?",
+   "options": {
+    "A": "Any bank licensed by the Saudi Central Bank",
+    "B": "A Capital Market Institution, or with content approved by a Capital Market Institution",
+    "C": "Any listed company",
+    "D": "Any financial journalist"
+   },
+   "explanation": "Securities advertisements may only be made by Capital Market Institutions, and their content must be approved by a Capital Market Institution. This makes a licensed and supervised firm responsible for what investors are told."
+  },
+  "ar": {
+   "stem": "من يجوز له نشر إعلان عن أوراق مالية لأشخاص داخل المملكة؟",
+   "options": {
+    "A": "أي بنك مرخّص من البنك المركزي السعودي",
+    "B": "مؤسسة سوق مالية، أو بمحتوى توافق عليه مؤسسة سوق مالية",
+    "C": "أي شركة مدرجة",
+    "D": "أي صحفي مالي"
+   },
+   "explanation": "لا يجوز نشر إعلانات الأوراق المالية إلا من قبل مؤسسات السوق المالية، ويجب أن توافق مؤسسة سوق مالية على محتواها، مما يجعل جهة مرخّصة وخاضعة للرقابة مسؤولة عما يُقدَّم للمستثمرين."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-02-029",
+  "exam": "CME-1B",
+  "chapter": 2,
+  "topic": "2.3 Advertisements",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "Securities Business Regulations Ch.3",
+  "answer": "C",
+  "en": {
+   "stem": "A foreign fund manager publishes an advertisement directed only at investors outside the Kingdom and does not communicate it to anyone in the Kingdom. Do the Saudi advertisement restrictions apply?",
+   "options": {
+    "A": "Yes, if the manager has Saudi clients",
+    "B": "Yes, all securities advertisements are covered",
+    "C": "No, advertisements not made or communicated to anyone in the Kingdom and directed only at people outside it are not covered",
+    "D": "Only if it is published in Arabic"
+   },
+   "explanation": "The advertisement rules do not apply to advertisements that are not made or communicated to anyone in the Kingdom and are directed only at people outside it. The rules protect investors in the Kingdom."
+  },
+  "ar": {
+   "stem": "نشر مدير صناديق أجنبي إعلانًا موجّهًا فقط لمستثمرين خارج المملكة ولم يوصله إلى أي شخص داخلها. هل تنطبق قيود الإعلان السعودية؟",
+   "options": {
+    "A": "نعم، إذا كان للمدير عملاء سعوديون",
+    "B": "نعم، تشمل القيود جميع إعلانات الأوراق المالية",
+    "C": "لا، الإعلانات غير الموجّهة لأي شخص في المملكة والمقتصرة على من هم خارجها غير مشمولة",
+    "D": "فقط إذا نُشر باللغة العربية"
+   },
+   "explanation": "لا تنطبق قواعد الإعلان على الإعلانات التي لا تُنشر ولا توصَّل لأي شخص في المملكة وتكون موجّهة فقط لمن هم خارجها، لأن القواعد تهدف لحماية المستثمرين داخل المملكة."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-02-030",
+  "exam": "CME-1B",
+  "chapter": 2,
+  "topic": "2.3 Advertisement exemptions",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "Securities Business Regulations Ch.3",
+  "answer": "B",
+  "en": {
+   "stem": "A listed company sends a communication about a new offering only to people who already own its securities. How do the advertisement restrictions apply?",
+   "options": {
+    "A": "They apply in full, so a Capital Market Institution must approve it",
+    "B": "It is exempt, because it is aimed at people who own securities issued by the advertiser",
+    "C": "It is exempt only if it is sent by post",
+    "D": "It is prohibited"
+   },
+   "explanation": "Advertisements aimed at people who own securities issued by the person making the advertisement are exempt from the restrictions. Journalistic pieces and reports required by law are also exempt."
+  },
+  "ar": {
+   "stem": "أرسلت شركة مدرجة رسالة عن طرح جديد فقط إلى من يملكون أوراقها المالية حاليًا. كيف تنطبق قيود الإعلان؟",
+   "options": {
+    "A": "تنطبق كاملة، فيجب أن توافق عليه مؤسسة سوق مالية",
+    "B": "هو مستثنى، لأنه موجّه لمن يملكون أوراقًا مالية أصدرها المعلن",
+    "C": "يُستثنى فقط إذا أُرسل بالبريد",
+    "D": "هو محظور"
+   },
+   "explanation": "الإعلانات الموجّهة لمن يملكون أوراقًا مالية أصدرها المعلن مستثناة من القيود، وكذلك المواد الصحفية والتقارير المطلوبة نظامًا."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-02-031",
+  "exam": "CME-1B",
+  "chapter": 2,
+  "topic": "2.3 Advertisement exemptions",
+  "difficulty": 3,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "Securities Business Regulations Ch.3",
+  "answer": "C",
+  "en": {
+   "stem": "Which of the following is exempt from the securities advertisement restrictions?",
+   "options": {
+    "A": "An email campaign by a listed company to the general public",
+    "B": "A text message from an unlicensed firm inviting the public to buy shares",
+    "C": "A newspaper article written by a financial journalist",
+    "D": "A social media post by an influencer recommending a fund"
+   },
+   "explanation": "Journalistic pieces are exempt, as are reports required under the Kingdom's laws, advertisements aimed at exempt persons or about exempt activities, and advertisements to existing holders of the advertiser's securities. Promotions aimed at the general public by anyone other than a Capital Market Institution are not exempt."
+  },
+  "ar": {
+   "stem": "أيٌّ مما يلي مستثنى من قيود إعلانات الأوراق المالية؟",
+   "options": {
+    "A": "حملة بريد إلكتروني من شركة مدرجة لعامة الجمهور",
+    "B": "رسالة نصية من جهة غير مرخّصة تدعو الجمهور لشراء أسهم",
+    "C": "مقال صحفي يكتبه صحفي مالي",
+    "D": "منشور على وسائل التواصل لمؤثر يوصي بصندوق"
+   },
+   "explanation": "المواد الصحفية مستثناة، وكذلك التقارير المطلوبة بموجب أنظمة المملكة، والإعلانات الموجّهة لأشخاص معفين أو المتعلقة بأنشطة معفاة، والإعلانات الموجّهة لحاملي أوراق المعلن الحاليين. أما الترويج لعامة الجمهور من غير مؤسسة سوق مالية فليس مستثنى."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-02-032",
+  "exam": "CME-1B",
+  "chapter": 2,
+  "topic": "2.3 Advertisement exemptions",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "Securities Business Regulations Ch.3",
+  "answer": "A",
+  "en": {
+   "stem": "A Capital Market Institution sends an advertisement about a bond offering only to the Saudi Central Bank and the Government of the Kingdom. How do the advertisement restrictions apply?",
+   "options": {
+    "A": "They do not apply, because advertisements aimed at exempt persons are outside the restrictions",
+    "B": "The advertisement is prohibited",
+    "C": "They apply in full",
+    "D": "They apply only to the part sent to the Government"
+   },
+   "explanation": "Advertisements related to activity that is exempt from authorisation, including advertisements aimed at exempt persons, are not subject to the advertisement restrictions. The Saudi Central Bank and the Government are both exempt persons."
+  },
+  "ar": {
+   "stem": "أرسلت مؤسسة سوق مالية إعلانًا عن طرح سندات إلى البنك المركزي السعودي وحكومة المملكة فقط. كيف تنطبق قيود الإعلان؟",
+   "options": {
+    "A": "لا تنطبق، لأن الإعلانات الموجّهة لأشخاص معفين خارج نطاق القيود",
+    "B": "الإعلان محظور",
+    "C": "تنطبق كاملة",
+    "D": "تنطبق فقط على الجزء المرسل للحكومة"
+   },
+   "explanation": "الإعلانات المتعلقة بنشاط معفى من الترخيص، ومنها الإعلانات الموجّهة لأشخاص معفين، لا تخضع لقيود الإعلان، والبنك المركزي السعودي والحكومة كلاهما من الأشخاص المعفين."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-02-101",
+  "exam": "CME-1B",
+  "chapter": 2,
+  "topic": "2.1 Securities activities",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 2.1",
+  "answer": "A",
+  "en": {
+   "stem": "A person who carries on any of the five securities activities (dealing, arranging, managing, advising or custody) is said to be carrying on what?",
+   "options": {
+    "A": "Securities business",
+    "B": "Insurance business",
+    "C": "Banking business",
+    "D": "Corporate governance"
+   },
+   "explanation": "The Securities Business Regulations define five securities activities. Carrying on any of them amounts to securities business, which is why the Regulations then set out who needs authorisation and who is excluded."
+  },
+  "ar": {
+   "stem": "الشخص الذي يمارس أيًّا من أنشطة الأوراق المالية الخمسة (التعامل، أو الترتيب، أو الإدارة، أو تقديم المشورة، أو الحفظ) يُعدّ ممارسًا لماذا؟",
+   "options": {
+    "A": "أعمال الأوراق المالية",
+    "B": "أعمال التأمين",
+    "C": "الأعمال المصرفية",
+    "D": "حوكمة الشركات"
+   },
+   "explanation": "تحدد لائحة أعمال الأوراق المالية خمسة أنشطة للأوراق المالية، وممارسة أي منها تُعدّ من أعمال الأوراق المالية، ولذلك تبيّن اللائحة بعد ذلك من يحتاج إلى ترخيص ومن يُستثنى منه."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-02-102",
+  "exam": "CME-1B",
+  "chapter": 2,
+  "topic": "2.1 Securities activities",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 2.1",
+  "answer": "C",
+  "en": {
+   "stem": "Which group contains ONLY securities activities as defined in the Securities Business Regulations?",
+   "options": {
+    "A": "Dealing, lending and custody",
+    "B": "Managing, insuring and advising",
+    "C": "Dealing, managing and custody",
+    "D": "Arranging, auditing and advising"
+   },
+   "explanation": "The five securities activities are dealing, arranging, managing, advising and custody. Lending, auditing and insuring are not among them."
+  },
+  "ar": {
+   "stem": "أيّ مجموعة مما يلي تتضمن أنشطة أوراق مالية فقط وفق تعريف لائحة أعمال الأوراق المالية؟",
+   "options": {
+    "A": "التعامل والإقراض والحفظ",
+    "B": "الإدارة والتأمين والمشورة",
+    "C": "التعامل والإدارة والحفظ",
+    "D": "الترتيب والمراجعة والمشورة"
+   },
+   "explanation": "أنشطة الأوراق المالية الخمسة هي التعامل والترتيب والإدارة وتقديم المشورة والحفظ، وليس من بينها الإقراض أو المراجعة أو التأمين."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-02-103",
+  "exam": "CME-1B",
+  "chapter": 2,
+  "topic": "2.1 Dealing",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 2.1",
+  "answer": "A",
+  "en": {
+   "stem": "During an initial public offering, a firm runs the subscription process by receiving and processing investors' applications for the new shares. Which securities activity does managing the subscription fall under?",
+   "options": {
+    "A": "Dealing",
+    "B": "Custody",
+    "C": "Managing",
+    "D": "Arranging"
+   },
+   "explanation": "Dealing covers buying and selling securities as principal or agent, and it expressly includes managing the subscription of securities and underwriting them. The word 'managing' here is a trap: the managing activity is about discretionary management of another person's securities or operating funds."
+  },
+  "ar": {
+   "stem": "خلال طرح عام أولي، تدير مؤسسة عملية الاكتتاب عبر استلام طلبات المستثمرين في الأسهم الجديدة ومعالجتها. تحت أي نشاط من أنشطة الأوراق المالية تندرج إدارة الاكتتاب؟",
+   "options": {
+    "A": "التعامل",
+    "B": "الحفظ",
+    "C": "الإدارة",
+    "D": "الترتيب"
+   },
+   "explanation": "يشمل التعامل بيع الأوراق المالية وشراءها بصفة أصيل أو وكيل، ويشمل صراحةً إدارة الاكتتاب في الأوراق المالية وتغطيتها. وكلمة \"إدارة\" هنا مضللة، لأن نشاط الإدارة يتعلق بإدارة أوراق مالية مملوكة للغير بسلطة تقديرية أو تشغيل صناديق الاستثمار."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-02-104",
+  "exam": "CME-1B",
+  "chapter": 2,
+  "topic": "2.1 Dealing",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 2.1",
+  "answer": "B",
+  "en": {
+   "stem": "Which of the following is included in the definition of dealing in securities?",
+   "options": {
+    "A": "Safeguarding a client's securities",
+    "B": "Selling securities as agent for a client",
+    "C": "Recommending a security to a client",
+    "D": "Introducing an issuer to an underwriter"
+   },
+   "explanation": "Dealing means buying, selling, managing the subscription of or underwriting securities, whether as principal or as agent. Safeguarding is custody, recommending is advising, and introducing an issuer to an underwriter is arranging."
+  },
+  "ar": {
+   "stem": "أيٌّ مما يلي مشمول في تعريف التعامل في الأوراق المالية؟",
+   "options": {
+    "A": "حفظ الأوراق المالية للعميل",
+    "B": "بيع أوراق مالية بصفة وكيل عن عميل",
+    "C": "التوصية بورقة مالية للعميل",
+    "D": "تعريف مُصدِر بمتعهد تغطية"
+   },
+   "explanation": "التعامل هو بيع الأوراق المالية أو شراؤها أو إدارة الاكتتاب فيها أو تغطيتها، سواء بصفة أصيل أو وكيل. أما الحفظ فهو نشاط الحفظ، والتوصية هي تقديم المشورة، وتعريف المُصدِر بمتعهد التغطية هو ترتيب."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-02-105",
+  "exam": "CME-1B",
+  "chapter": 2,
+  "topic": "2.1 Principal and agent",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 2.1",
+  "answer": "D",
+  "en": {
+   "stem": "A trader buys shares for the firm's own trading book in the morning, and in the afternoon buys the same shares for a client's account on the client's instructions. In what capacities has the trader dealt?",
+   "options": {
+    "A": "As agent in the morning and as principal in the afternoon",
+    "B": "As agent in both cases, because the trader acts for an employer",
+    "C": "As principal in both cases, because the firm placed both trades",
+    "D": "As principal in the morning and as agent in the afternoon"
+   },
+   "explanation": "Buying and selling for your own account is dealing as principal; doing so on behalf of another person is dealing as agent. The capacity depends on whose account the trade is for, not on who places it."
+  },
+  "ar": {
+   "stem": "اشترى متداول أسهمًا لحساب محفظة المؤسسة الخاصة صباحًا، ثم اشترى الأسهم نفسها بعد الظهر لحساب عميل بناءً على تعليماته. بأي صفة تعامل المتداول في كل حالة؟",
+   "options": {
+    "A": "بصفة وكيل صباحًا وبصفة أصيل بعد الظهر",
+    "B": "بصفة وكيل في الحالتين لأن المتداول يعمل لحساب صاحب العمل",
+    "C": "بصفة أصيل في الحالتين لأن المؤسسة نفذت الصفقتين",
+    "D": "بصفة أصيل صباحًا وبصفة وكيل بعد الظهر"
+   },
+   "explanation": "البيع والشراء للحساب الخاص تعامل بصفة أصيل، والقيام بذلك نيابةً عن شخص آخر تعامل بصفة وكيل. فالصفة تتحدد بالحساب الذي تُنفَّذ الصفقة لصالحه لا بمن ينفذها."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-02-106",
+  "exam": "CME-1B",
+  "chapter": 2,
+  "topic": "2.1 Arranging",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 2.1",
+  "answer": "A",
+  "en": {
+   "stem": "A firm introduces potential investors to a company that is planning a private placement of its shares. Which securities activity is the firm carrying on?",
+   "options": {
+    "A": "Arranging",
+    "B": "Custody",
+    "C": "Dealing",
+    "D": "Managing"
+   },
+   "explanation": "Arranging covers introducing parties in relation to the offering of securities, arranging their underwriting, and advising on corporate finance business."
+  },
+  "ar": {
+   "stem": "تقوم مؤسسة بتعريف مستثمرين محتملين بشركة تخطط لطرح خاص لأسهمها. ما نشاط الأوراق المالية الذي تمارسه المؤسسة؟",
+   "options": {
+    "A": "الترتيب",
+    "B": "الحفظ",
+    "C": "التعامل",
+    "D": "الإدارة"
+   },
+   "explanation": "يشمل الترتيب تعريف الأطراف بعضهم ببعض فيما يتعلق بطرح الأوراق المالية، وترتيب تغطيتها، وتقديم المشورة في أعمال تمويل الشركات."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-02-107",
+  "exam": "CME-1B",
+  "chapter": 2,
+  "topic": "2.1 Arranging",
+  "difficulty": 3,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 2.1",
+  "answer": "A",
+  "en": {
+   "stem": "Firm X finds banks willing to underwrite a company's bond issue, while Bank Y commits to buy any unsold bonds itself. Which activities are X and Y carrying on?",
+   "options": {
+    "A": "X is arranging; Y is dealing",
+    "B": "Both are arranging the underwriting",
+    "C": "X is dealing; Y is arranging",
+    "D": "Both are dealing, as both are part of the underwriting"
+   },
+   "explanation": "Arranging the underwriting of securities is part of arranging. Actually underwriting securities is part of dealing. So the firm that finds the underwriters is arranging, and the bank that commits to take up the bonds is dealing."
+  },
+  "ar": {
+   "stem": "تبحث المؤسسة (س) عن بنوك مستعدة لتغطية إصدار سندات لشركة، بينما يلتزم البنك (ص) بشراء أي سندات غير مبيعة بنفسه. ما النشاطان اللذان تمارسهما (س) و(ص)؟",
+   "options": {
+    "A": "(س) تمارس الترتيب، و(ص) يمارس التعامل",
+    "B": "كلاهما يمارس ترتيب التغطية",
+    "C": "(س) تمارس التعامل، و(ص) يمارس الترتيب",
+    "D": "كلاهما يمارس التعامل لأن كليهما جزء من التغطية"
+   },
+   "explanation": "ترتيب تغطية الأوراق المالية جزء من نشاط الترتيب، أما التغطية الفعلية للأوراق المالية فهي جزء من نشاط التعامل. لذا فالمؤسسة التي تبحث عن متعهدي التغطية تمارس الترتيب، والبنك الذي يلتزم بشراء السندات يمارس التعامل."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-02-108",
+  "exam": "CME-1B",
+  "chapter": 2,
+  "topic": "2.1 Managing",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 2.1",
+  "answer": "C",
+  "en": {
+   "stem": "What feature distinguishes managing a client's securities from simply dealing as agent for that client?",
+   "options": {
+    "A": "The manager holds the securities in its own name",
+    "B": "The manager charges a fee for each trade",
+    "C": "The manager exercises discretion over the investments",
+    "D": "The manager trades only in listed securities"
+   },
+   "explanation": "Managing means managing a security belonging to another person in circumstances involving the exercise of discretion, or operating investment funds. An agent who only carries out the client's own orders is dealing, not managing."
+  },
+  "ar": {
+   "stem": "ما السمة التي تميّز إدارة الأوراق المالية للعميل عن مجرد التعامل بصفة وكيل عنه؟",
+   "options": {
+    "A": "أن المدير يحتفظ بالأوراق المالية باسمه",
+    "B": "أن المدير يتقاضى رسمًا عن كل صفقة",
+    "C": "أن المدير يمارس سلطة تقديرية على الاستثمارات",
+    "D": "أن المدير يتداول في الأوراق المالية المدرجة فقط"
+   },
+   "explanation": "الإدارة هي إدارة ورقة مالية مملوكة لشخص آخر في ظروف تنطوي على ممارسة سلطة تقديرية، أو تشغيل صناديق الاستثمار. أما الوكيل الذي ينفذ أوامر العميل فقط فهو يمارس التعامل لا الإدارة."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-02-109",
+  "exam": "CME-1B",
+  "chapter": 2,
+  "topic": "2.1 Managing",
+  "difficulty": 3,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 2.1",
+  "answer": "D",
+  "en": {
+   "stem": "A firm executes every trade in a client's portfolio only after the client has chosen the security and the amount. Which statement best describes the firm's activity?",
+   "options": {
+    "A": "It is managing, because the securities belong to another person",
+    "B": "It is arranging, because it brings buyers and sellers together",
+    "C": "It is custody, because the portfolio belongs to the client",
+    "D": "It is dealing as agent, not managing, because it exercises no discretion"
+   },
+   "explanation": "Managing requires the exercise of discretion over another person's securities. When the client makes every investment decision and the firm only executes the orders on the client's behalf, the firm is dealing as agent."
+  },
+  "ar": {
+   "stem": "تنفذ مؤسسة كل صفقة في محفظة عميل فقط بعد أن يختار العميل الورقة المالية والكمية. أي العبارات التالية تصف نشاط المؤسسة بشكل أدق؟",
+   "options": {
+    "A": "تمارس الإدارة، لأن الأوراق المالية مملوكة لشخص آخر",
+    "B": "تمارس الترتيب، لأنها تجمع بين البائعين والمشترين",
+    "C": "تمارس الحفظ، لأن المحفظة مملوكة للعميل",
+    "D": "تمارس التعامل بصفة وكيل لا الإدارة، لأنها لا تمارس سلطة تقديرية"
+   },
+   "explanation": "تتطلب الإدارة ممارسة سلطة تقديرية على الأوراق المالية المملوكة للغير. وعندما يتخذ العميل كل قرارات الاستثمار وتقتصر المؤسسة على تنفيذ الأوامر نيابةً عنه، فإنها تمارس التعامل بصفة وكيل."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-02-110",
+  "exam": "CME-1B",
+  "chapter": 2,
+  "topic": "2.1 Advising",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 2.1",
+  "answer": "A",
+  "en": {
+   "stem": "A shareholder receives subscription rights in a rights issue, and a firm advises them on whether to take up those rights. Which activity is this?",
+   "options": {
+    "A": "Advising",
+    "B": "Dealing",
+    "C": "Managing",
+    "D": "Arranging"
+   },
+   "explanation": "Advising includes advising a person on the merits of dealing in a security and on exercising any right to deal conferred by a security, as well as financial planning and wealth management advice."
+  },
+  "ar": {
+   "stem": "حصل مساهم على حقوق اكتتاب في إصدار حقوق أولوية، وقدمت له مؤسسة توصية بشأن ممارسة تلك الحقوق أو عدمها. ما هذا النشاط؟",
+   "options": {
+    "A": "تقديم المشورة",
+    "B": "التعامل",
+    "C": "الإدارة",
+    "D": "الترتيب"
+   },
+   "explanation": "تشمل المشورة تقديم النصح لشخص بشأن مزايا التعامل في ورقة مالية، وبشأن ممارسة أي حق في التعامل تمنحه الورقة المالية، إضافةً إلى مشورة التخطيط المالي وإدارة الثروات."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-02-111",
+  "exam": "CME-1B",
+  "chapter": 2,
+  "topic": "2.1 Advising",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 2.1",
+  "answer": "D",
+  "en": {
+   "stem": "A firm recommends specific shares to a client, but the client decides alone whether to buy and places the orders through another broker. Which activity has the firm carried on?",
+   "options": {
+    "A": "Dealing as agent, because the client acted on its advice",
+    "B": "Managing, because it chose the shares",
+    "C": "Arranging, because it introduced the client to the shares",
+    "D": "Advising only"
+   },
+   "explanation": "Advising on the merits of dealing in a security is advising. The firm does not manage, because the client keeps the decision, and it does not deal, because it neither buys nor sells for the client."
+  },
+  "ar": {
+   "stem": "توصي مؤسسة عميلًا بأسهم محددة، لكن العميل يقرر وحده الشراء من عدمه وينفذ أوامره عبر وسيط آخر. ما النشاط الذي مارسته المؤسسة؟",
+   "options": {
+    "A": "التعامل بصفة وكيل، لأن العميل تصرف بناءً على توصيتها",
+    "B": "الإدارة، لأنها اختارت الأسهم",
+    "C": "الترتيب، لأنها عرّفت العميل بالأسهم",
+    "D": "تقديم المشورة فقط"
+   },
+   "explanation": "تقديم النصح بشأن مزايا التعامل في ورقة مالية هو نشاط تقديم المشورة. فالمؤسسة لا تمارس الإدارة لأن القرار بيد العميل، ولا تمارس التعامل لأنها لا تشتري ولا تبيع لحسابه."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-02-112",
+  "exam": "CME-1B",
+  "chapter": 2,
+  "topic": "2.1 Custody",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 2.1",
+  "answer": "B",
+  "en": {
+   "stem": "Besides safeguarding assets that include a security, what else does custody include?",
+   "options": {
+    "A": "Advising on corporate finance business",
+    "B": "Taking the necessary administrative measures",
+    "C": "Underwriting new issues of securities",
+    "D": "Exercising discretion over the investments"
+   },
+   "explanation": "Custody means safeguarding assets belonging to another person which include a security, or arranging for another person to do so, and it includes taking the necessary administrative measures."
+  },
+  "ar": {
+   "stem": "إلى جانب حفظ الأصول التي تشمل ورقة مالية، ماذا يشمل نشاط الحفظ أيضًا؟",
+   "options": {
+    "A": "تقديم المشورة في أعمال تمويل الشركات",
+    "B": "اتخاذ الإجراءات الإدارية اللازمة",
+    "C": "تغطية الإصدارات الجديدة من الأوراق المالية",
+    "D": "ممارسة سلطة تقديرية على الاستثمارات"
+   },
+   "explanation": "الحفظ هو حفظ أصول مملوكة لشخص آخر تشمل ورقة مالية، أو الترتيب لقيام شخص آخر بذلك، ويشمل اتخاذ الإجراءات الإدارية اللازمة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-02-113",
+  "exam": "CME-1B",
+  "chapter": 2,
+  "topic": "2.1 Securities activities",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 2.1",
+  "answer": "B",
+  "en": {
+   "stem": "Under the Securities Business Regulations, operating an investment fund is part of which securities activity?",
+   "options": {
+    "A": "Custody",
+    "B": "Managing",
+    "C": "Arranging",
+    "D": "Advising"
+   },
+   "explanation": "Managing covers managing another person's securities with discretion and also operating investment funds."
+  },
+  "ar": {
+   "stem": "وفق لائحة أعمال الأوراق المالية، يُعدّ تشغيل صندوق استثمار جزءًا من أي نشاط من أنشطة الأوراق المالية؟",
+   "options": {
+    "A": "الحفظ",
+    "B": "الإدارة",
+    "C": "الترتيب",
+    "D": "تقديم المشورة"
+   },
+   "explanation": "يشمل نشاط الإدارة إدارة الأوراق المالية المملوكة للغير بسلطة تقديرية، كما يشمل تشغيل صناديق الاستثمار."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-02-114",
+  "exam": "CME-1B",
+  "chapter": 2,
+  "topic": "2.2 Exempt persons",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 2.2",
+  "answer": "A",
+  "en": {
+   "stem": "A clearing house carries on securities activities in the Kingdom without a licence from the Authority. What is its position?",
+   "options": {
+    "A": "It is an exempt person, so no authorisation is needed",
+    "B": "It is in breach, because every person must be licensed",
+    "C": "It is exempt only if it deals with exempt persons",
+    "D": "It is exempt only for activities regulated by the Saudi Central Bank"
+   },
+   "explanation": "The exempt persons are the Government of the Kingdom, the Saudi Central Bank, the Exchange and any other stock exchange approved by the Authority, a clearing house, the Depository Center, and any supranational authority recognised by the Authority."
+  },
+  "ar": {
+   "stem": "يمارس مركز مقاصة أنشطة أوراق مالية في المملكة دون ترخيص من الهيئة. ما وضعه النظامي؟",
+   "options": {
+    "A": "هو من الأشخاص المعفيين، فلا يحتاج إلى ترخيص",
+    "B": "هو مخالف، لأن كل شخص يجب أن يكون مرخصًا",
+    "C": "هو معفى فقط إذا تعامل مع أشخاص معفيين",
+    "D": "هو معفى فقط في الأنشطة التي ينظمها البنك المركزي السعودي"
+   },
+   "explanation": "الأشخاص المعفيون هم حكومة المملكة، والبنك المركزي السعودي، والسوق وأي سوق أسهم أخرى توافق عليها الهيئة، ومركز المقاصة، ومركز الإيداع، وأي هيئة فوق وطنية تعترف بها الهيئة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-02-115",
+  "exam": "CME-1B",
+  "chapter": 2,
+  "topic": "2.2 Exempt persons",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 2.2",
+  "answer": "B",
+  "en": {
+   "stem": "Which of the following is NOT an exempt person under the Securities Business Regulations?",
+   "options": {
+    "A": "The Saudi Central Bank",
+    "B": "A company whose shares are listed on the Main Market",
+    "C": "The Depository Center",
+    "D": "The Government of the Kingdom"
+   },
+   "explanation": "The Government of the Kingdom, the Saudi Central Bank and the Depository Center are all exempt persons. Being a listed company does not make a company exempt from authorisation."
+  },
+  "ar": {
+   "stem": "أيٌّ مما يلي ليس من الأشخاص المعفيين وفق لائحة أعمال الأوراق المالية؟",
+   "options": {
+    "A": "البنك المركزي السعودي",
+    "B": "شركة مدرجة أسهمها في السوق الرئيسية",
+    "C": "مركز الإيداع",
+    "D": "حكومة المملكة"
+   },
+   "explanation": "حكومة المملكة والبنك المركزي السعودي ومركز الإيداع جميعهم من الأشخاص المعفيين، أما كون الشركة مدرجة فلا يعفيها من الحصول على الترخيص."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-02-116",
+  "exam": "CME-1B",
+  "chapter": 2,
+  "topic": "2.2 Exempt persons",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 2.2",
+  "answer": "A",
+  "en": {
+   "stem": "How many categories of exempt person are listed in the Securities Business Regulations (not counting insolvency practitioners and insurance companies, which are exempt only for particular activities)?",
+   "options": {
+    "A": "Six",
+    "B": "Five",
+    "C": "Eight",
+    "D": "Four"
+   },
+   "explanation": "There are six: the Government of the Kingdom, the Saudi Central Bank, the Exchange and other approved stock exchanges, a clearing house, the Depository Center, and supranational authorities recognised by the Authority."
+  },
+  "ar": {
+   "stem": "كم عدد فئات الأشخاص المعفيين المدرجة في لائحة أعمال الأوراق المالية (دون احتساب ممارسي الإعسار وشركات التأمين المعفاة في أنشطة محددة فقط)؟",
+   "options": {
+    "A": "ست",
+    "B": "خمس",
+    "C": "ثمانٍ",
+    "D": "أربع"
+   },
+   "explanation": "عددها ست فئات: حكومة المملكة، والبنك المركزي السعودي، والسوق وأسواق الأسهم الأخرى الموافق عليها، ومركز المقاصة، ومركز الإيداع، والهيئات فوق الوطنية التي تعترف بها الهيئة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-02-117",
+  "exam": "CME-1B",
+  "chapter": 2,
+  "topic": "2.2 Exempt persons",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 2.2",
+  "answer": "A",
+  "en": {
+   "stem": "A supranational authority wants to carry on securities activities in the Kingdom without a licence. What condition must it meet to be an exempt person?",
+   "options": {
+    "A": "It must be recognised by the Authority",
+    "B": "It must be approved by the Exchange",
+    "C": "It must have an office in the Kingdom",
+    "D": "It must deal only with the Government"
+   },
+   "explanation": "Only a supranational authority that is recognised by the Authority falls within the list of exempt persons."
+  },
+  "ar": {
+   "stem": "ترغب هيئة فوق وطنية في ممارسة أنشطة أوراق مالية في المملكة دون ترخيص. ما الشرط الذي يجب أن تستوفيه لتكون من الأشخاص المعفيين؟",
+   "options": {
+    "A": "أن تعترف بها الهيئة",
+    "B": "أن توافق عليها السوق",
+    "C": "أن يكون لها مكتب في المملكة",
+    "D": "أن تتعامل مع الحكومة فقط"
+   },
+   "explanation": "لا تدخل ضمن قائمة الأشخاص المعفيين إلا الهيئة فوق الوطنية التي تعترف بها هيئة السوق المالية."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-02-118",
+  "exam": "CME-1B",
+  "chapter": 2,
+  "topic": "2.2 Exempt persons",
+  "difficulty": 3,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 2.2",
+  "answer": "C",
+  "en": {
+   "stem": "A licensed insolvency practitioner, acting in a personal capacity, starts buying and selling shares for friends and charging them a fee. Is this covered by the insolvency practitioner exemption?",
+   "options": {
+    "A": "No, because insolvency practitioners are never exempt from authorisation",
+    "B": "Yes, as long as the clients are friends and not the public",
+    "C": "No, the exemption covers only activities carried out in their capacity as an insolvency practitioner",
+    "D": "Yes, insolvency practitioners are exempt for all securities activities"
+   },
+   "explanation": "An insolvency practitioner is exempt only in relation to activities they undertake in that capacity. Dealing for others in a personal capacity falls outside the exemption."
+  },
+  "ar": {
+   "stem": "بدأ ممارس إعسار مرخص، بصفته الشخصية، في شراء أسهم وبيعها لحساب أصدقائه مقابل رسوم. هل يشمل ذلك الإعفاءُ المقرر لممارسي الإعسار؟",
+   "options": {
+    "A": "لا، لأن ممارسي الإعسار لا يُعفَون من الترخيص مطلقًا",
+    "B": "نعم، ما دام العملاء أصدقاء وليسوا من عامة الناس",
+    "C": "لا، فالإعفاء يقتصر على الأنشطة التي يمارسها بصفته ممارس إعسار",
+    "D": "نعم، ممارسو الإعسار معفون في جميع أنشطة الأوراق المالية"
+   },
+   "explanation": "يُعفى ممارس الإعسار فقط فيما يتعلق بالأنشطة التي يمارسها بهذه الصفة، أما التعامل لحساب الغير بصفته الشخصية فيقع خارج نطاق الإعفاء."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-02-119",
+  "exam": "CME-1B",
+  "chapter": 2,
+  "topic": "2.2 Executors",
+  "difficulty": 3,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 2.2",
+  "answer": "B",
+  "en": {
+   "stem": "The executor of an estate sells the deceased's shares to settle the estate, and at the same time actively trades shares for their own personal account. Which statement is correct?",
+   "options": {
+    "A": "Neither activity is exempt, because selling shares is always dealing",
+    "B": "The executor exemption covers the estate sales only, because only those are done in the capacity of executor",
+    "C": "The personal trading is exempt but the estate sales need a licence",
+    "D": "The executor exemption covers both activities, because the same person carries them out"
+   },
+   "explanation": "Executors are exempt for securities activities they undertake in their capacity as executor of a will. The exemption is tied to that capacity, so it does not extend to the person's other activities."
+  },
+  "ar": {
+   "stem": "يبيع منفّذ وصية أسهم المتوفى لتسوية التركة، وفي الوقت نفسه يتداول الأسهم بنشاط لحسابه الشخصي. أي العبارات التالية صحيحة؟",
+   "options": {
+    "A": "لا يُعفى أي من النشاطين، لأن بيع الأسهم تعامل دائمًا",
+    "B": "إعفاء منفّذ الوصية يشمل مبيعات التركة فقط، لأنها وحدها تتم بصفته منفّذًا للوصية",
+    "C": "التداول الشخصي معفى أما مبيعات التركة فتحتاج إلى ترخيص",
+    "D": "إعفاء منفّذ الوصية يشمل النشاطين، لأن الشخص نفسه يمارسهما"
+   },
+   "explanation": "يُعفى منفّذو الوصايا من الترخيص في أنشطة الأوراق المالية التي يمارسونها بصفتهم منفّذين للوصية، والإعفاء مرتبط بهذه الصفة فلا يمتد إلى أنشطة الشخص الأخرى."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-02-120",
+  "exam": "CME-1B",
+  "chapter": 2,
+  "topic": "2.2 Group and joint enterprise",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 2.2",
+  "answer": "D",
+  "en": {
+   "stem": "A subsidiary sells shares it owns to an unrelated outside investor. Can it rely on the group exclusion from licensing?",
+   "options": {
+    "A": "Yes, because the seller is a member of a group",
+    "B": "Yes, as long as the parent company approves the sale",
+    "C": "No, because subsidiaries can never sell securities",
+    "D": "No, the exclusion applies only when both parties are members of the same group"
+   },
+   "explanation": "The exclusion covers a security sold between two parties that are members of the same group, or between participants in a joint enterprise for the purpose of that enterprise. A sale to an outsider is not covered."
+  },
+  "ar": {
+   "stem": "تبيع شركة تابعة أسهمًا تملكها لمستثمر خارجي لا تربطه بها علاقة. هل يمكنها الاعتماد على استثناء المجموعة من الترخيص؟",
+   "options": {
+    "A": "نعم، لأن البائع عضو في مجموعة",
+    "B": "نعم، ما دامت الشركة الأم توافق على البيع",
+    "C": "لا، لأن الشركات التابعة لا يجوز لها بيع الأوراق المالية مطلقًا",
+    "D": "لا، فالاستثناء يقتصر على الحالات التي يكون فيها الطرفان عضوين في المجموعة نفسها"
+   },
+   "explanation": "يشمل الاستثناء الورقة المالية المبيعة بين طرفين عضوين في المجموعة نفسها، أو بين مشاركين في مشروع مشترك لغرض ذلك المشروع، ولا يشمل البيع لطرف خارجي."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-02-121",
+  "exam": "CME-1B",
+  "chapter": 2,
+  "topic": "2.2 Sale of a company",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 2.2",
+  "answer": "B",
+  "en": {
+   "stem": "The sale-of-a-company exclusion removes a transaction from the definition of which securities activity?",
+   "options": {
+    "A": "Custody",
+    "B": "Dealing",
+    "C": "Managing",
+    "D": "Advising"
+   },
+   "explanation": "Entering into a transaction is excluded from dealing if its purpose is to acquire or dispose of 50% or more of the voting shares in a company whose shares are not listed on the Exchange."
+  },
+  "ar": {
+   "stem": "يُخرج استثناءُ بيع الشركة الصفقةَ من تعريف أي نشاط من أنشطة الأوراق المالية؟",
+   "options": {
+    "A": "الحفظ",
+    "B": "التعامل",
+    "C": "الإدارة",
+    "D": "تقديم المشورة"
+   },
+   "explanation": "يُستثنى الدخول في صفقة من نشاط التعامل إذا كان الغرض منها الاستحواذ على 50% أو أكثر من الأسهم ذات حق التصويت في شركة غير مدرجة أسهمها في السوق أو التصرف فيها."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-02-122",
+  "exam": "CME-1B",
+  "chapter": 2,
+  "topic": "2.2 Sale of a company",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 2.2",
+  "answer": "C",
+  "en": {
+   "stem": "An investor agrees to buy 30% of the voting shares of a private company whose shares are not listed. Does the sale-of-a-company exclusion from dealing apply?",
+   "options": {
+    "A": "Yes, because the company is not listed",
+    "B": "No, because the exclusion applies only to listed companies",
+    "C": "No, because the stake is below 50% of the voting shares",
+    "D": "Yes, because any purchase of private company shares is excluded"
+   },
+   "explanation": "Both conditions must be met: the company's shares must not be listed on the Exchange, and the purpose must be to acquire or dispose of 50% or more of its voting shares. A 30% stake does not meet the threshold."
+  },
+  "ar": {
+   "stem": "اتفق مستثمر على شراء 30% من الأسهم ذات حق التصويت في شركة خاصة غير مدرجة. هل ينطبق استثناء بيع الشركة من نشاط التعامل؟",
+   "options": {
+    "A": "نعم، لأن الشركة غير مدرجة",
+    "B": "لا، لأن الاستثناء يقتصر على الشركات المدرجة",
+    "C": "لا، لأن الحصة أقل من 50% من الأسهم ذات حق التصويت",
+    "D": "نعم، لأن أي شراء لأسهم شركة خاصة مستثنى"
+   },
+   "explanation": "يجب توافر الشرطين معًا: ألا تكون أسهم الشركة مدرجة في السوق، وأن يكون الغرض الاستحواذ على 50% أو أكثر من أسهمها ذات حق التصويت أو التصرف فيها. وحصة 30% لا تبلغ هذا الحد."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-02-123",
+  "exam": "CME-1B",
+  "chapter": 2,
+  "topic": "2.2 Sale of a company",
+  "difficulty": 3,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 2.2",
+  "answer": "C",
+  "en": {
+   "stem": "A founder sells exactly 50% of the voting shares of their unlisted company to a single buyer. How is the transaction treated?",
+   "options": {
+    "A": "It is excluded only if the buyer is an exempt person",
+    "B": "It is dealing, because the exclusion applies only to buyers",
+    "C": "It is excluded from dealing, because the threshold is 50% or more",
+    "D": "It is dealing, because the threshold is more than 50%"
+   },
+   "explanation": "The exclusion applies where the purpose is to acquire or dispose of 50% or more of the voting shares in an unlisted company. Exactly 50% meets the test, and the exclusion covers disposals as well as acquisitions."
+  },
+  "ar": {
+   "stem": "باع مؤسس شركة غير مدرجة 50% بالضبط من أسهمها ذات حق التصويت لمشترٍ واحد. كيف تُعامَل هذه الصفقة؟",
+   "options": {
+    "A": "لا تُستثنى إلا إذا كان المشتري من الأشخاص المعفيين",
+    "B": "تُعدّ تعاملًا، لأن الاستثناء يقتصر على المشترين",
+    "C": "تُستثنى من التعامل، لأن الحد هو 50% أو أكثر",
+    "D": "تُعدّ تعاملًا، لأن الحد هو أكثر من 50%"
+   },
+   "explanation": "ينطبق الاستثناء عندما يكون الغرض الاستحواذ على 50% أو أكثر من الأسهم ذات حق التصويت في شركة غير مدرجة أو التصرف فيها، فنسبة 50% بالضبط تحقق الشرط، والاستثناء يشمل البيع كما يشمل الشراء."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-02-124",
+  "exam": "CME-1B",
+  "chapter": 2,
+  "topic": "2.3 Advertisements",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 2.3",
+  "answer": "A",
+  "en": {
+   "stem": "What purpose makes marketing material a securities advertisement?",
+   "options": {
+    "A": "Inviting or inducing a person to engage in securities activity",
+    "B": "Recruiting staff for a Capital Market Institution",
+    "C": "Explaining the general role of the Authority",
+    "D": "Reporting a company's past financial results to regulators"
+   },
+   "explanation": "Securities advertisements cover written, verbal and electronic material made for the purpose of inviting or inducing a person to engage in securities activity."
+  },
+  "ar": {
+   "stem": "ما الغرض الذي يجعل المادة التسويقية إعلانًا عن أوراق مالية؟",
+   "options": {
+    "A": "دعوة شخص أو حثّه على ممارسة نشاط أوراق مالية",
+    "B": "توظيف موظفين لمؤسسة سوق مالية",
+    "C": "شرح الدور العام للهيئة",
+    "D": "إبلاغ الجهات الرقابية بالنتائج المالية السابقة للشركة"
+   },
+   "explanation": "تشمل إعلانات الأوراق المالية المواد المكتوبة والشفهية والإلكترونية التي تُعدّ بغرض دعوة شخص أو حثّه على ممارسة نشاط أوراق مالية."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-02-125",
+  "exam": "CME-1B",
+  "chapter": 2,
+  "topic": "2.3 Advertisements",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 2.3",
+  "answer": "A",
+  "en": {
+   "stem": "A speaker at an investment conference in Riyadh urges the audience to open accounts with their brokerage firm. How is this treated under the advertisement rules?",
+   "options": {
+    "A": "As a verbal securities advertisement",
+    "B": "As a journalistic piece",
+    "C": "As outside the rules, because nothing is written",
+    "D": "As outside the rules, because conferences are private"
+   },
+   "explanation": "Securities advertisements include verbal communications such as radio, television and conferences, not only written and electronic material."
+  },
+  "ar": {
+   "stem": "حثّ متحدث في مؤتمر استثماري في الرياض الحضورَ على فتح حسابات لدى شركة الوساطة التي يعمل بها. كيف يُعامَل ذلك وفق قواعد الإعلانات؟",
+   "options": {
+    "A": "إعلان شفهي عن أوراق مالية",
+    "B": "عمل صحفي",
+    "C": "خارج نطاق القواعد لأنه غير مكتوب",
+    "D": "خارج نطاق القواعد لأن المؤتمرات خاصة"
+   },
+   "explanation": "تشمل إعلانات الأوراق المالية الاتصالات الشفهية مثل الإذاعة والتلفزيون والمؤتمرات، ولا تقتصر على المواد المكتوبة والإلكترونية."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-02-126",
+  "exam": "CME-1B",
+  "chapter": 2,
+  "topic": "2.3 Advertisements",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 2.3",
+  "answer": "D",
+  "en": {
+   "stem": "Which of the following is an example of an electronic securities advertisement?",
+   "options": {
+    "A": "A conference talk promoting a fund",
+    "B": "A newspaper advertisement for a fund",
+    "C": "A radio interview promoting a fund",
+    "D": "A promotional email inviting people to invest in a fund"
+   },
+   "explanation": "Electronic advertisements include emails and websites. Newspapers are written media, while radio and conferences are verbal media."
+  },
+  "ar": {
+   "stem": "أيٌّ مما يلي مثال على إعلان إلكتروني عن أوراق مالية؟",
+   "options": {
+    "A": "كلمة في مؤتمر للترويج لصندوق",
+    "B": "إعلان في صحيفة عن صندوق",
+    "C": "مقابلة إذاعية للترويج لصندوق",
+    "D": "رسالة بريد إلكتروني ترويجية تدعو إلى الاستثمار في صندوق"
+   },
+   "explanation": "تشمل الإعلانات الإلكترونية البريد الإلكتروني والمواقع الإلكترونية، أما الصحف فوسائل مكتوبة، والإذاعة والمؤتمرات وسائل شفهية."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-02-127",
+  "exam": "CME-1B",
+  "chapter": 2,
+  "topic": "2.3 Advertisements",
+  "difficulty": 3,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 2.3",
+  "answer": "B",
+  "en": {
+   "stem": "An unlicensed investment company drafts a newspaper advertisement inviting Saudi residents to invest through it. What would make the advertisement compliant with the restrictions?",
+   "options": {
+    "A": "Limiting it to one weekly newspaper",
+    "B": "Having it made by, or its content approved by, a Capital Market Institution",
+    "C": "Publishing it in Arabic as well as English",
+    "D": "Adding a risk warning drafted by the company itself"
+   },
+   "explanation": "Securities advertisements may only be made by Capital Market Institutions, and their content must be approved by a Capital Market Institution. Language, frequency or self-drafted warnings do not change this."
+  },
+  "ar": {
+   "stem": "أعدّت شركة استثمار غير مرخصة إعلانًا صحفيًا يدعو المقيمين في المملكة إلى الاستثمار من خلالها. ما الذي يجعل الإعلان متوافقًا مع القيود؟",
+   "options": {
+    "A": "قصره على صحيفة أسبوعية واحدة",
+    "B": "أن تُصدره مؤسسة سوق مالية أو توافق مؤسسة سوق مالية على محتواه",
+    "C": "نشره باللغتين العربية والإنجليزية",
+    "D": "إضافة تحذير من المخاطر تصوغه الشركة بنفسها"
+   },
+   "explanation": "لا يجوز إصدار إعلانات الأوراق المالية إلا من مؤسسات السوق المالية، ويجب أن توافق مؤسسة سوق مالية على محتواها، ولا يغيّر من ذلك لغة الإعلان أو عدد مرات نشره أو إضافة تحذيرات تصوغها الشركة بنفسها."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-02-128",
+  "exam": "CME-1B",
+  "chapter": 2,
+  "topic": "2.3 Advertisement exemptions",
+  "difficulty": 3,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 2.3",
+  "answer": "A",
+  "en": {
+   "stem": "A foreign firm prepares an advertisement aimed at investors outside the Kingdom, but also emails it to a list of investors living in Jeddah. How do the Saudi advertisement restrictions apply?",
+   "options": {
+    "A": "They apply, because the advertisement was communicated to persons in the Kingdom",
+    "B": "They do not apply, because email is not covered by the rules",
+    "C": "They apply only if the investors in Jeddah actually invest",
+    "D": "They do not apply, because the advertisement was aimed mainly at foreign investors"
+   },
+   "explanation": "The overseas carve-out applies only where the advertisement is not made or communicated to a person in the Kingdom and is directed only at persons outside it. Emailing it to people in Jeddah takes it outside the carve-out."
+  },
+  "ar": {
+   "stem": "أعدّت مؤسسة أجنبية إعلانًا موجّهًا إلى مستثمرين خارج المملكة، لكنها أرسلته أيضًا بالبريد الإلكتروني إلى قائمة مستثمرين يقيمون في جدة. كيف تنطبق قيود الإعلانات في المملكة؟",
+   "options": {
+    "A": "تنطبق، لأن الإعلان أُبلغ إلى أشخاص داخل المملكة",
+    "B": "لا تنطبق، لأن البريد الإلكتروني غير مشمول بالقواعد",
+    "C": "لا تنطبق إلا إذا استثمر المقيمون في جدة فعلًا",
+    "D": "لا تنطبق، لأن الإعلان موجّه أساسًا إلى مستثمرين أجانب"
+   },
+   "explanation": "لا ينطبق استثناء الإعلانات الخارجية إلا إذا لم يُصدَر الإعلان أو يُبلَّغ إلى أي شخص داخل المملكة وكان موجّهًا فقط إلى أشخاص خارجها، وإرساله إلى أشخاص في جدة يُخرجه من نطاق الاستثناء."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-02-129",
+  "exam": "CME-1B",
+  "chapter": 2,
+  "topic": "2.3 Advertisement exemptions",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 2.3",
+  "answer": "D",
+  "en": {
+   "stem": "A listed company publishes a report that it is required to make under the laws of the Kingdom and their Implementing Regulations. How do the securities advertisement restrictions apply to it?",
+   "options": {
+    "A": "They apply, so a Capital Market Institution must approve it",
+    "B": "They do not apply only if the company is an exempt person",
+    "C": "They apply unless the report is sent only by email",
+    "D": "They do not apply, because reports required by law are exempt"
+   },
+   "explanation": "Journalistic pieces, reports required to be made under the Law of the Kingdom and the Implementing Regulations, and communications aimed at people who own the advertiser's securities are exempt from the advertisement restrictions."
+  },
+  "ar": {
+   "stem": "نشرت شركة مدرجة تقريرًا يلزمها نظام المملكة ولوائحه التنفيذية بإصداره. كيف تنطبق قيود إعلانات الأوراق المالية عليه؟",
+   "options": {
+    "A": "تنطبق، ولذلك يجب أن توافق عليه مؤسسة سوق مالية",
+    "B": "لا تنطبق إلا إذا كانت الشركة من الأشخاص المعفيين",
+    "C": "تنطبق ما لم يُرسَل التقرير بالبريد الإلكتروني فقط",
+    "D": "لا تنطبق، لأن التقارير المطلوبة نظامًا معفاة"
+   },
+   "explanation": "تُعفى من قيود الإعلانات الأعمال الصحفية، والتقارير المطلوب إصدارها بموجب نظام المملكة ولوائحه التنفيذية، والاتصالات الموجهة إلى مالكي الأوراق المالية التي أصدرها المعلن."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-02-130",
+  "exam": "CME-1B",
+  "chapter": 2,
+  "topic": "2.3 Advertisement exemptions",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 2.3",
+  "answer": "A",
+  "en": {
+   "stem": "An advertisement relates only to a securities activity that is itself exempt from authorisation. How do the advertisement restrictions apply?",
+   "options": {
+    "A": "They do not apply to it",
+    "B": "They apply unless it is published outside the Kingdom",
+    "C": "They apply in full",
+    "D": "They apply only to the electronic version"
+   },
+   "explanation": "Any advertisement related to a securities activity that is exempt from authorisation, such as one aimed at exempt persons or about exempt activities, is not subject to the advertisement restrictions."
+  },
+  "ar": {
+   "stem": "يتعلق إعلان فقط بنشاط أوراق مالية معفى هو نفسه من الترخيص. كيف تنطبق قيود الإعلانات؟",
+   "options": {
+    "A": "لا تنطبق عليه",
+    "B": "تنطبق ما لم يُنشر خارج المملكة",
+    "C": "تنطبق بالكامل",
+    "D": "تنطبق على النسخة الإلكترونية فقط"
+   },
+   "explanation": "أي إعلان يتعلق بنشاط أوراق مالية معفى من الترخيص، كالإعلان الموجّه إلى أشخاص معفيين أو المتعلق بأنشطة معفاة، لا يخضع لقيود الإعلانات."
+  },
+  "status": "draft",
+  "origin": "new"
+ }
+]

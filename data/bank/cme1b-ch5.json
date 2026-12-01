@@ -1,0 +1,3202 @@
+[
+ {
+  "id": "1B-05-001",
+  "exam": "CME-1B",
+  "chapter": 5,
+  "topic": "5.1 Money laundering offences",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "AML Law Art.2",
+  "answer": "B",
+  "en": {
+   "stem": "Under the Anti-Money Laundering Law, what is a 'predicate offence'?",
+   "options": {
+    "A": "An administrative breach of the AML Implementing Regulations",
+    "B": "The underlying crime that generated the proceeds being laundered",
+    "C": "A crime committed by a financial institution outside the Kingdom",
+    "D": "The act of failing to report a suspicious transaction"
+   },
+   "explanation": "The predicate offence is the original crime that produced the illegal proceeds. Money laundering is the separate act of disguising where those proceeds came from."
+  },
+  "ar": {
+   "stem": "ما المقصود بـ«الجريمة الأصلية» في نظام مكافحة غسل الأموال؟",
+   "options": {
+    "A": "مخالفة إدارية للائحة التنفيذية لنظام مكافحة غسل الأموال",
+    "B": "الجريمة التي نتجت عنها المتحصلات التي يجري غسلها",
+    "C": "جريمة ترتكبها مؤسسة مالية خارج المملكة",
+    "D": "الامتناع عن الإبلاغ عن عملية مشتبه بها"
+   },
+   "explanation": "الجريمة الأصلية هي الجريمة التي نتجت عنها الأموال غير المشروعة، أما غسل الأموال فهو فعل مستقل يقوم على إخفاء مصدر تلك المتحصلات."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-05-002",
+  "exam": "CME-1B",
+  "chapter": 5,
+  "topic": "5.1 Money laundering offences",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "AML Law Art.2",
+  "answer": "A",
+  "en": {
+   "stem": "Which acts can be a predicate offence for money laundering in the Kingdom?",
+   "options": {
+    "A": "Any act punishable under Shariah or statutory law",
+    "B": "Only crimes with a prison term of more than five years",
+    "C": "Only drug trafficking and terrorism",
+    "D": "Only financial crimes committed against a Capital Market Institution"
+   },
+   "explanation": "The Saudi AML Law takes a wide approach: any act that can be punished under Shariah or statutory law counts as a predicate offence. There is no list limited to particular crimes or minimum sentences."
+  },
+  "ar": {
+   "stem": "ما الأفعال التي يمكن أن تُعد جريمة أصلية لغسل الأموال في المملكة؟",
+   "options": {
+    "A": "أي فعل معاقب عليه شرعًا أو نظامًا",
+    "B": "الجرائم التي تزيد عقوبتها بالسجن على خمس سنوات فقط",
+    "C": "الاتجار بالمخدرات والإرهاب فقط",
+    "D": "الجرائم المالية المرتكبة ضد مؤسسة سوق مالية فقط"
+   },
+   "explanation": "يأخذ نظام مكافحة غسل الأموال السعودي بنهج واسع، إذ يُعد أي فعل معاقب عليه شرعًا أو نظامًا جريمة أصلية، ولا تقتصر الجرائم الأصلية على قائمة محددة أو حد أدنى للعقوبة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-05-003",
+  "exam": "CME-1B",
+  "chapter": 5,
+  "topic": "5.1 Money laundering offences",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "AML Law Art.2",
+  "answer": "B",
+  "en": {
+   "stem": "Which of the following is NOT listed as a money laundering act under the AML Law?",
+   "options": {
+    "A": "Possessing or using funds known to be crime proceeds",
+    "B": "Investing lawfully earned salary in a high-risk fund",
+    "C": "Advising or helping another person to conceal the source of illicit funds",
+    "D": "Transferring funds known to be crime proceeds to disguise their origin"
+   },
+   "explanation": "Money laundering always involves funds that come from crime or an illegitimate source. Investing lawfully earned money is not laundering, however risky the investment is."
+  },
+  "ar": {
+   "stem": "أيٌّ مما يلي لا يُعد من أفعال غسل الأموال الواردة في النظام؟",
+   "options": {
+    "A": "حيازة أموال يُعلم أنها متحصلات جريمة أو استخدامها",
+    "B": "استثمار راتب مكتسب بطريقة مشروعة في صندوق عالي المخاطر",
+    "C": "تقديم المشورة أو المساعدة لشخص آخر لإخفاء مصدر أموال غير مشروعة",
+    "D": "تحويل أموال يُعلم أنها متحصلات جريمة لإخفاء مصدرها"
+   },
+   "explanation": "يرتبط غسل الأموال دائمًا بأموال ناتجة عن جريمة أو مصدر غير مشروع، أما استثمار أموال مكتسبة بطريقة مشروعة فلا يُعد غسلًا للأموال مهما بلغت مخاطر الاستثمار."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-05-004",
+  "exam": "CME-1B",
+  "chapter": 5,
+  "topic": "5.1 Money laundering offences",
+  "difficulty": 3,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "AML Law Art.2",
+  "answer": "D",
+  "en": {
+   "stem": "A broker's employee knowingly helps a client move crime proceeds through several accounts, but never receives any of the money. How does the AML Law treat the employee?",
+   "options": {
+    "A": "As liable only if the amount exceeds SAR 1 million",
+    "B": "As liable only for a breach of the firm's internal policy",
+    "C": "As not liable, because the employee gained nothing",
+    "D": "As committing money laundering through complicity or assistance"
+   },
+   "explanation": "The law covers complicity by agreement, assistance, facilitation, counsel or covering up. Knowingly helping to move crime proceeds is a money laundering offence even if the helper gains nothing."
+  },
+  "ar": {
+   "stem": "ساعد موظف لدى وسيط أحد العملاء عن علم في نقل متحصلات جريمة عبر عدة حسابات، دون أن يحصل على أي جزء منها. كيف يعامل نظام مكافحة غسل الأموال هذا الموظف؟",
+   "options": {
+    "A": "تقع عليه المسؤولية فقط إذا تجاوز المبلغ مليون ريال",
+    "B": "يُعد مخالفًا للسياسة الداخلية للشركة فقط",
+    "C": "لا تقع عليه مسؤولية لأنه لم يستفد شيئًا",
+    "D": "يُعد مرتكبًا لغسل الأموال بالاشتراك أو المساعدة"
+   },
+   "explanation": "يشمل النظام الاشتراك بالاتفاق أو المساعدة أو التسهيل أو تقديم المشورة أو التستر، ولذلك فإن المساعدة عن علم في نقل متحصلات جريمة تُعد غسلًا للأموال حتى لو لم يستفد المساعد شيئًا."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-05-005",
+  "exam": "CME-1B",
+  "chapter": 5,
+  "topic": "5.2 Risk assessment",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "AML Law Art.5",
+  "answer": "D",
+  "en": {
+   "stem": "What does the 'risk-based approach' require a Capital Market Institution to do?",
+   "options": {
+    "A": "Refuse all clients rated high risk",
+    "B": "Apply the same controls to every client",
+    "C": "Leave AML risk decisions to the Authority",
+    "D": "Put more time and resources into higher-risk activities and clients"
+   },
+   "explanation": "Under a risk-based approach, controls are tailored to the money laundering risk the firm faces. More effort goes to higher-risk areas and less to lower-risk ones. High-risk clients are not automatically refused."
+  },
+  "ar": {
+   "stem": "ماذا يتطلب «النهج القائم على المخاطر» من مؤسسة السوق المالية؟",
+   "options": {
+    "A": "رفض جميع العملاء المصنفين عالي المخاطر",
+    "B": "تطبيق الضوابط نفسها على جميع العملاء",
+    "C": "ترك قرارات مخاطر غسل الأموال للهيئة",
+    "D": "تخصيص وقت وموارد أكبر للأنشطة والعملاء الأعلى مخاطر"
+   },
+   "explanation": "وفق النهج القائم على المخاطر، تُصمم الضوابط بحسب مخاطر غسل الأموال التي تواجهها المؤسسة، فتُخصص جهود أكبر للمجالات الأعلى مخاطر وجهود أقل للمجالات الأقل مخاطر، ولا يُرفض العملاء عالي المخاطر تلقائيًا."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-05-006",
+  "exam": "CME-1B",
+  "chapter": 5,
+  "topic": "5.2 Risk assessment",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "AML Law Art.5",
+  "answer": "B",
+  "en": {
+   "stem": "Which of these is NOT one of the factors a Capital Market Institution must consider in its money laundering risk assessment?",
+   "options": {
+    "A": "Delivery channels used to reach customers",
+    "B": "The firm's share price performance",
+    "C": "Countries or geographic areas the customer operates in",
+    "D": "Products and services offered"
+   },
+   "explanation": "The risk factors are customers and beneficial owners, countries or geographic areas, products and services, types of transactions, and delivery channels. The firm's own share price has nothing to do with money laundering risk."
+  },
+  "ar": {
+   "stem": "أيٌّ مما يلي ليس من العوامل التي يجب على مؤسسة السوق المالية مراعاتها عند تقييم مخاطر غسل الأموال؟",
+   "options": {
+    "A": "قنوات تقديم الخدمة المستخدمة للوصول إلى العملاء",
+    "B": "أداء سعر سهم المؤسسة",
+    "C": "الدول أو المناطق الجغرافية التي يعمل فيها العميل",
+    "D": "المنتجات والخدمات المقدمة"
+   },
+   "explanation": "تشمل عوامل المخاطر العملاء والمستفيدين الحقيقيين، والدول أو المناطق الجغرافية، والمنتجات والخدمات، وأنواع العمليات، وقنوات تقديم الخدمة، ولا علاقة لسعر سهم المؤسسة بمخاطر غسل الأموال."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-05-007",
+  "exam": "CME-1B",
+  "chapter": 5,
+  "topic": "5.2 Risk assessment",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "AML Law Art.5",
+  "answer": "B",
+  "en": {
+   "stem": "When must a Capital Market Institution assess the money laundering risk of a new product or new technology?",
+   "options": {
+    "A": "At the next annual review",
+    "B": "Before it is introduced",
+    "C": "Within 90 days of launch",
+    "D": "Only if the Authority asks"
+   },
+   "explanation": "The risk assessment must be kept up to date, and new products, business practices and technology enhancements must be assessed for money laundering risk before they are introduced."
+  },
+  "ar": {
+   "stem": "متى يجب على مؤسسة السوق المالية تقييم مخاطر غسل الأموال لمنتج جديد أو تقنية جديدة؟",
+   "options": {
+    "A": "في المراجعة السنوية التالية",
+    "B": "قبل طرحه",
+    "C": "خلال 90 يومًا من إطلاقه",
+    "D": "فقط إذا طلبت الهيئة ذلك"
+   },
+   "explanation": "يجب أن يظل تقييم المخاطر محدثًا، ويجب تقييم المنتجات والممارسات التجارية والتحسينات التقنية الجديدة من حيث مخاطر غسل الأموال قبل طرحها."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-05-008",
+  "exam": "CME-1B",
+  "chapter": 5,
+  "topic": "5.2 Risk assessment",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "AML Law Art.5",
+  "answer": "A",
+  "en": {
+   "stem": "Which variable may increase or decrease the money laundering risk of a particular customer relationship?",
+   "options": {
+    "A": "The size and frequency of the customer's transactions",
+    "B": "The customer's choice of mobile app",
+    "C": "The customer's preferred language",
+    "D": "The number of branches the firm operates"
+   },
+   "explanation": "Variables that raise or lower risk include the purpose of the account or relationship, the size of deposits or transactions, and their frequency or the length of the relationship."
+  },
+  "ar": {
+   "stem": "أي المتغيرات التالية قد يزيد أو يخفض مخاطر غسل الأموال في علاقة عمل مع عميل معين؟",
+   "options": {
+    "A": "حجم عمليات العميل وتكرارها",
+    "B": "التطبيق الذي يختاره العميل على هاتفه",
+    "C": "اللغة التي يفضلها العميل",
+    "D": "عدد فروع المؤسسة"
+   },
+   "explanation": "من المتغيرات التي ترفع المخاطر أو تخفضها: الغرض من الحساب أو العلاقة، وحجم الإيداعات أو العمليات، وتكرارها أو مدة العلاقة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-05-009",
+  "exam": "CME-1B",
+  "chapter": 5,
+  "topic": "5.2 Risk assessment",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "AML Law Art.5",
+  "answer": "D",
+  "en": {
+   "stem": "To whom must a Capital Market Institution provide its money laundering risk assessment?",
+   "options": {
+    "A": "It must be published on the firm's website",
+    "B": "To every client before account opening",
+    "C": "To the Saudi Exchange every quarter",
+    "D": "To the supervisory authorities when requested"
+   },
+   "explanation": "The risk assessment must be documented, kept up to date and provided to the supervisory authorities on request. It is an internal document, not a client disclosure."
+  },
+  "ar": {
+   "stem": "لمن يجب على مؤسسة السوق المالية تقديم تقييمها لمخاطر غسل الأموال؟",
+   "options": {
+    "A": "يجب نشره على الموقع الإلكتروني للمؤسسة",
+    "B": "لكل عميل قبل فتح الحساب",
+    "C": "للسوق المالية السعودية (تداول) كل ربع سنة",
+    "D": "للجهات الرقابية عند طلبها"
+   },
+   "explanation": "يجب توثيق تقييم المخاطر وتحديثه وتقديمه للجهات الرقابية عند الطلب، وهو وثيقة داخلية وليس إفصاحًا للعملاء."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-05-010",
+  "exam": "CME-1B",
+  "chapter": 5,
+  "topic": "5.2 Risk assessment",
+  "difficulty": 3,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "AML Law Art.5, 7",
+  "answer": "D",
+  "en": {
+   "stem": "A firm's overall AML risk profile is low, but one of its clients runs a business in a country identified as high risk. What should the firm do?",
+   "options": {
+    "A": "Apply simplified due diligence, as the firm is low risk overall",
+    "B": "Close the account immediately",
+    "C": "Ask the client to sign a declaration and take no further steps",
+    "D": "Apply measures that reflect the client's higher risk, including enhanced due diligence"
+   },
+   "explanation": "Due diligence must reflect the risk of the specific relationship, not only the firm's overall profile. Business with high-risk countries calls for enhanced due diligence. Refusing the client outright is not required."
+  },
+  "ar": {
+   "stem": "مستوى مخاطر غسل الأموال العام لدى مؤسسة منخفض، لكن أحد عملائها يمارس نشاطًا في دولة مصنفة عالية المخاطر. ماذا يجب على المؤسسة أن تفعل؟",
+   "options": {
+    "A": "تطبيق العناية الواجبة المبسطة لأن المؤسسة منخفضة المخاطر عمومًا",
+    "B": "إغلاق الحساب فورًا",
+    "C": "مطالبة العميل بتوقيع إقرار دون اتخاذ أي إجراء آخر",
+    "D": "تطبيق تدابير تعكس المخاطر الأعلى للعميل، بما فيها العناية الواجبة المعززة"
+   },
+   "explanation": "يجب أن تعكس العناية الواجبة مخاطر العلاقة المحددة لا المستوى العام للمؤسسة فقط، وتستلزم التعاملات المرتبطة بدول عالية المخاطر تطبيق العناية الواجبة المعززة، ولا يلزم رفض العميل مباشرة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-05-011",
+  "exam": "CME-1B",
+  "chapter": 5,
+  "topic": "5.2 Customer due diligence",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "AML Law Art.6",
+  "answer": "B",
+  "en": {
+   "stem": "Which type of account is prohibited under the AML Law?",
+   "options": {
+    "A": "Joint accounts held by spouses",
+    "B": "Anonymous, numbered or obviously fictitious-name accounts",
+    "C": "Accounts of charitable organisations",
+    "D": "Accounts of foreign companies"
+   },
+   "explanation": "Opening or keeping anonymous accounts, numbered accounts or accounts in obviously fictitious names is prohibited, because they prevent the firm from knowing who the customer is."
+  },
+  "ar": {
+   "stem": "أي أنواع الحسابات التالية محظور بموجب نظام مكافحة غسل الأموال؟",
+   "options": {
+    "A": "الحسابات المشتركة بين الزوجين",
+    "B": "الحسابات مجهولة الهوية أو المرقمة أو بأسماء وهمية بشكل واضح",
+    "C": "حسابات الجمعيات الخيرية",
+    "D": "حسابات الشركات الأجنبية"
+   },
+   "explanation": "يُحظر فتح أو الاحتفاظ بحسابات مجهولة الهوية أو مرقمة أو بأسماء وهمية بشكل واضح، لأنها تمنع المؤسسة من معرفة هوية العميل."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-05-012",
+  "exam": "CME-1B",
+  "chapter": 5,
+  "topic": "5.2 Customer due diligence",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "AML Law Art.7",
+  "answer": "C",
+  "en": {
+   "stem": "What is another common name for customer due diligence (CDD)?",
+   "options": {
+    "A": "Best execution",
+    "B": "Suitability assessment",
+    "C": "Know your customer (KYC)",
+    "D": "Market surveillance"
+   },
+   "explanation": "Customer due diligence is commonly known as know your customer (KYC). Its aim is to understand the client well enough to be confident the firm's services will not be used for financial crime."
+  },
+  "ar": {
+   "stem": "ما الاسم الشائع الآخر للعناية الواجبة تجاه العملاء؟",
+   "options": {
+    "A": "أفضل تنفيذ",
+    "B": "تقييم الملاءمة",
+    "C": "اعرف عميلك",
+    "D": "مراقبة السوق"
+   },
+   "explanation": "تُعرف العناية الواجبة تجاه العملاء عادةً باسم «اعرف عميلك»، وهدفها فهم العميل بما يكفي للتأكد من أن خدمات المؤسسة لن تُستخدم في جرائم مالية."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-05-013",
+  "exam": "CME-1B",
+  "chapter": 5,
+  "topic": "5.2 Customer due diligence",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "AML Implementing Regulations Art.7",
+  "answer": "A",
+  "en": {
+   "stem": "In which situation must a Capital Market Institution apply customer due diligence?",
+   "options": {
+    "A": "Before a wire transfer for a customer with no established relationship",
+    "B": "Only once a year for existing clients",
+    "C": "Only when the Authority instructs it",
+    "D": "Only for transactions above SAR 100,000"
+   },
+   "explanation": "CDD applies before opening an account or starting a relationship, before an occasional transaction or wire transfer for a customer with no established relationship, whenever money laundering is suspected, and whenever earlier customer data is in doubt."
+  },
+  "ar": {
+   "stem": "في أي الحالات التالية يجب على مؤسسة السوق المالية تطبيق إجراءات العناية الواجبة؟",
+   "options": {
+    "A": "قبل تنفيذ حوالة برقية لعميل لا تربطه بالمؤسسة علاقة عمل قائمة",
+    "B": "مرة واحدة سنويًا للعملاء الحاليين فقط",
+    "C": "فقط عندما تطلب الهيئة ذلك",
+    "D": "للعمليات التي تتجاوز 100,000 ريال فقط"
+   },
+   "explanation": "تُطبق العناية الواجبة قبل فتح الحساب أو بدء العلاقة، وقبل تنفيذ عملية عارضة أو حوالة برقية لعميل لا تربطه علاقة قائمة، وعند الاشتباه في غسل الأموال، وعند الشك في صحة بيانات العميل السابقة أو كفايتها."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-05-014",
+  "exam": "CME-1B",
+  "chapter": 5,
+  "topic": "5.2 Customer due diligence",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "AML Implementing Regulations Art.7",
+  "answer": "B",
+  "en": {
+   "stem": "A firm suspects money laundering on a very small transaction for an existing client. Must it apply due diligence measures?",
+   "options": {
+    "A": "Only if the amount exceeds SAR 60,000",
+    "B": "Yes, whenever money laundering is suspected, whatever the amount",
+    "C": "Only if the client is a foreign national",
+    "D": "No, small amounts are exempt"
+   },
+   "explanation": "Due diligence must be applied whenever there is a suspicion of money laundering, regardless of the amount involved. There is no minimum threshold."
+  },
+  "ar": {
+   "stem": "اشتبهت مؤسسة في غسل أموال في عملية صغيرة جدًا لعميل حالي. هل يجب عليها تطبيق إجراءات العناية الواجبة؟",
+   "options": {
+    "A": "فقط إذا تجاوز المبلغ 60,000 ريال",
+    "B": "نعم، عند الاشتباه في غسل الأموال بصرف النظر عن المبلغ",
+    "C": "فقط إذا كان العميل أجنبيًا",
+    "D": "لا، المبالغ الصغيرة مستثناة"
+   },
+   "explanation": "يجب تطبيق العناية الواجبة عند وجود اشتباه في غسل الأموال بصرف النظر عن المبلغ، ولا يوجد حد أدنى."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-05-015",
+  "exam": "CME-1B",
+  "chapter": 5,
+  "topic": "5.2 Customer due diligence",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "AML Implementing Regulations Art.7",
+  "answer": "A",
+  "en": {
+   "stem": "A long-standing client's address on file turns out to be doubtful. What should the firm do?",
+   "options": {
+    "A": "Apply due diligence again to verify the client's information",
+    "B": "Close the account without notice",
+    "C": "Nothing, as CDD is only needed at onboarding",
+    "D": "Report the client to the Saudi Exchange"
+   },
+   "explanation": "CDD is not a one-off step. It must be repeated whenever there are doubts about whether earlier customer information or identification data is true or adequate."
+  },
+  "ar": {
+   "stem": "تبيّن أن العنوان المسجل لعميل قديم لدى المؤسسة مشكوك في صحته. ماذا يجب على المؤسسة أن تفعل؟",
+   "options": {
+    "A": "إعادة تطبيق العناية الواجبة للتحقق من بيانات العميل",
+    "B": "إغلاق الحساب دون إشعار",
+    "C": "لا شيء، فالعناية الواجبة مطلوبة عند فتح الحساب فقط",
+    "D": "إبلاغ السوق المالية السعودية عن العميل"
+   },
+   "explanation": "العناية الواجبة ليست إجراءً لمرة واحدة، بل يجب تكرارها عند الشك في صحة بيانات العميل أو وثائق هويته السابقة أو كفايتها."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-05-016",
+  "exam": "CME-1B",
+  "chapter": 5,
+  "topic": "5.2 Customer due diligence",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "AML Implementing Regulations Art.7",
+  "answer": "A",
+  "en": {
+   "stem": "What is the minimum identification information a firm collects for an individual client?",
+   "options": {
+    "A": "Full name, residential or national address, date and place of birth, and nationality",
+    "B": "Name, marital status and number of dependants",
+    "C": "Name, credit score and bank account number",
+    "D": "Full name, salary certificate and employer address"
+   },
+   "explanation": "For a natural person, the firm identifies the full name as registered in official documents, residential or national address, date and place of birth, and nationality, and verifies them from reliable independent sources."
+  },
+  "ar": {
+   "stem": "ما الحد الأدنى من بيانات الهوية التي تجمعها المؤسسة عن العميل من الأفراد؟",
+   "options": {
+    "A": "الاسم الكامل والعنوان السكني أو الوطني وتاريخ ومكان الميلاد والجنسية",
+    "B": "الاسم والحالة الاجتماعية وعدد المعالين",
+    "C": "الاسم والتصنيف الائتماني ورقم الحساب البنكي",
+    "D": "الاسم الكامل وشهادة الراتب وعنوان جهة العمل"
+   },
+   "explanation": "بالنسبة للشخص الطبيعي، تحدد المؤسسة الاسم الكامل المسجل في الوثائق الرسمية، والعنوان السكني أو الوطني، وتاريخ ومكان الميلاد، والجنسية، وتتحقق منها من مصادر موثوقة ومستقلة."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-05-017",
+  "exam": "CME-1B",
+  "chapter": 5,
+  "topic": "5.2 Customer due diligence",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "AML Implementing Regulations Art.7",
+  "answer": "B",
+  "en": {
+   "stem": "Which item is part of the minimum information a firm must obtain for a corporate client?",
+   "options": {
+    "A": "A list of the company's suppliers",
+    "B": "Names of directors and senior managers",
+    "C": "Ten-year financial forecasts",
+    "D": "The salaries of all employees"
+   },
+   "explanation": "For a legal person, the firm obtains its name and legal form, proof of existence, names of directors, senior managers or trustees, registered office address and main place of business, and the powers that regulate and bind it."
+  },
+  "ar": {
+   "stem": "أيٌّ مما يلي من الحد الأدنى للبيانات التي يجب الحصول عليها عن العميل من الشركات؟",
+   "options": {
+    "A": "قائمة بموردي الشركة",
+    "B": "أسماء أعضاء مجلس الإدارة وكبار المديرين",
+    "C": "توقعات مالية لعشر سنوات",
+    "D": "رواتب جميع الموظفين"
+   },
+   "explanation": "بالنسبة للشخص الاعتباري، تحصل المؤسسة على اسمه وشكله النظامي، وإثبات وجوده، وأسماء أعضاء مجلس الإدارة أو كبار المديرين أو الأمناء، وعنوان المقر المسجل ومكان العمل الرئيسي، والصلاحيات التي تنظمه وتلزمه."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-05-018",
+  "exam": "CME-1B",
+  "chapter": 5,
+  "topic": "5.2 Customer due diligence",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "AML Implementing Regulations Art.7",
+  "answer": "B",
+  "en": {
+   "stem": "For a corporate client, a beneficial owner is any natural person who ultimately owns or controls at least what share of the entity?",
+   "options": {
+    "A": "50%",
+    "B": "25%",
+    "C": "10%",
+    "D": "5%"
+   },
+   "explanation": "A beneficial owner is any natural person who ultimately owns or controls 25% or more of the entity's shares, or anyone who otherwise exercises control over it."
+  },
+  "ar": {
+   "stem": "بالنسبة للعميل الاعتباري، المستفيد الحقيقي هو أي شخص طبيعي يملك أو يسيطر في النهاية على نسبة لا تقل عن كم من الكيان؟",
+   "options": {
+    "A": "50%",
+    "B": "25%",
+    "C": "10%",
+    "D": "5%"
+   },
+   "explanation": "المستفيد الحقيقي هو أي شخص طبيعي يملك أو يسيطر في النهاية على 25% أو أكثر من أسهم الكيان، أو أي شخص يمارس السيطرة عليه بطريقة أخرى."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-05-019",
+  "exam": "CME-1B",
+  "chapter": 5,
+  "topic": "5.2 Customer due diligence",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "AML Implementing Regulations Art.7",
+  "answer": "C",
+  "en": {
+   "stem": "If a firm cannot identify a corporate client's beneficial owners, whom must it identify and verify as a last resort?",
+   "options": {
+    "A": "The company's legal advisor",
+    "B": "The company's external auditor",
+    "C": "The natural person holding the position of senior managing official",
+    "D": "The smallest shareholder"
+   },
+   "explanation": "When ownership and control do not reveal the beneficial owner, the firm identifies and verifies the person who holds the senior managing official position as a last resort."
+  },
+  "ar": {
+   "stem": "إذا تعذر على المؤسسة تحديد المستفيدين الحقيقيين لعميل اعتباري، فمن يجب عليها تحديده والتحقق منه كملاذ أخير؟",
+   "options": {
+    "A": "المستشار القانوني للشركة",
+    "B": "المراجع الخارجي للشركة",
+    "C": "الشخص الطبيعي الذي يشغل منصب كبير المسؤولين الإداريين",
+    "D": "أصغر المساهمين"
+   },
+   "explanation": "إذا لم تكشف الملكية والسيطرة عن المستفيد الحقيقي، تحدد المؤسسة الشخص الذي يشغل منصب كبير المسؤولين الإداريين وتتحقق منه كملاذ أخير."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-05-020",
+  "exam": "CME-1B",
+  "chapter": 5,
+  "topic": "5.2 Customer due diligence",
+  "difficulty": 3,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "AML Implementing Regulations Art.7",
+  "answer": "A",
+  "en": {
+   "stem": "A company has four shareholders: A holds 30%, B 24%, C 24% and D 22%. D has no shares above 25% but appoints the whole board under an agreement. Who are the beneficial owners?",
+   "options": {
+    "A": "A and D",
+    "B": "All four shareholders",
+    "C": "A, B and C",
+    "D": "A only"
+   },
+   "explanation": "A is a beneficial owner by holding 25% or more. D falls below 25% but exercises control by appointing the board, which also makes D a beneficial owner. B and C fall below the threshold and have no control."
+  },
+  "ar": {
+   "stem": "شركة لها أربعة مساهمين: (أ) يملك 30%، و(ب) 24%، و(ج) 24%، و(د) 22%. لا يملك (د) أكثر من 25% لكنه يعين كامل مجلس الإدارة بموجب اتفاق. من هم المستفيدون الحقيقيون؟",
+   "options": {
+    "A": "(أ) و(د)",
+    "B": "المساهمون الأربعة جميعًا",
+    "C": "(أ) و(ب) و(ج)",
+    "D": "(أ) فقط"
+   },
+   "explanation": "يُعد (أ) مستفيدًا حقيقيًا لامتلاكه 25% أو أكثر، ويُعد (د) مستفيدًا حقيقيًا رغم أن ملكيته أقل من 25% لأنه يمارس السيطرة بتعيين مجلس الإدارة، أما (ب) و(ج) فملكيتهما دون الحد ولا يمارسان سيطرة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-05-021",
+  "exam": "CME-1B",
+  "chapter": 5,
+  "topic": "5.2 Customer due diligence",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "AML Implementing Regulations Art.7",
+  "answer": "A",
+  "en": {
+   "stem": "A person arrives to open an account on behalf of a client under a power of attorney. What must the firm do?",
+   "options": {
+    "A": "Verify that the agent is authorised, and identify and verify the agent too",
+    "B": "Accept the agent's verbal confirmation",
+    "C": "Refuse, as accounts cannot be opened by agents",
+    "D": "Identify only the client, as the agent is irrelevant"
+   },
+   "explanation": "The firm must verify that anyone acting on behalf of the customer is authorised to do so, and must identify and verify that person in the same way as the customer."
+  },
+  "ar": {
+   "stem": "حضر شخص لفتح حساب نيابة عن عميل بموجب وكالة. ماذا يجب على المؤسسة أن تفعل؟",
+   "options": {
+    "A": "التحقق من أن الوكيل مفوض، وتحديد هويته والتحقق منها أيضًا",
+    "B": "قبول التأكيد الشفهي من الوكيل",
+    "C": "الرفض، إذ لا يجوز فتح الحسابات عن طريق وكيل",
+    "D": "التحقق من هوية العميل فقط، فالوكيل لا يعني المؤسسة"
+   },
+   "explanation": "يجب على المؤسسة التحقق من أن أي شخص يتصرف نيابة عن العميل مفوض بذلك، وأن تحدد هويته وتتحقق منها بالطريقة نفسها المتبعة مع العميل."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-05-022",
+  "exam": "CME-1B",
+  "chapter": 5,
+  "topic": "5.2 Customer due diligence",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "AML Law Art.7",
+  "answer": "C",
+  "en": {
+   "stem": "What may a firm apply to a client assessed as low risk?",
+   "options": {
+    "A": "Enhanced due diligence only",
+    "B": "No due diligence at all",
+    "C": "Simplified due diligence",
+    "D": "Due diligence only after the first year"
+   },
+   "explanation": "For low-risk clients, simplified measures, such as asking for less detailed information, can be applied. Some due diligence is always required."
+  },
+  "ar": {
+   "stem": "ماذا يجوز للمؤسسة أن تطبق على عميل مصنف منخفض المخاطر؟",
+   "options": {
+    "A": "العناية الواجبة المعززة فقط",
+    "B": "لا شيء من العناية الواجبة",
+    "C": "العناية الواجبة المبسطة",
+    "D": "العناية الواجبة بعد السنة الأولى فقط"
+   },
+   "explanation": "يجوز تطبيق تدابير مبسطة للعملاء منخفضي المخاطر، كطلب معلومات أقل تفصيلًا، لكن لا بد دائمًا من قدر من العناية الواجبة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-05-023",
+  "exam": "CME-1B",
+  "chapter": 5,
+  "topic": "5.2 Customer due diligence",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "AML Law Art.7",
+  "answer": "C",
+  "en": {
+   "stem": "A firm cannot complete customer due diligence on a prospective client. What must it do?",
+   "options": {
+    "A": "Open the account and finish the checks within a year",
+    "B": "Ask the Authority for an exemption",
+    "C": "Not open the account, start the relationship or carry out the transaction",
+    "D": "Open the account but limit trading to SAR 50,000"
+   },
+   "explanation": "If the CDD requirements cannot be met, the firm may not open an account, establish a business relationship or carry out a transaction for that client. It should also consider whether a suspicious activity report is needed."
+  },
+  "ar": {
+   "stem": "لم تتمكن مؤسسة من استكمال العناية الواجبة لعميل محتمل. ماذا يجب عليها أن تفعل؟",
+   "options": {
+    "A": "فتح الحساب واستكمال التحقق خلال سنة",
+    "B": "طلب استثناء من الهيئة",
+    "C": "عدم فتح الحساب أو بدء العلاقة أو تنفيذ العملية",
+    "D": "فتح الحساب مع حصر التداول في 50,000 ريال"
+   },
+   "explanation": "إذا تعذر استيفاء متطلبات العناية الواجبة، لا يجوز للمؤسسة فتح الحساب أو إقامة علاقة العمل أو تنفيذ العملية، وعليها أيضًا النظر في الحاجة إلى رفع بلاغ اشتباه."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-05-024",
+  "exam": "CME-1B",
+  "chapter": 5,
+  "topic": "5.2 Customer due diligence",
+  "difficulty": 3,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "AML Law Art.7, 11",
+  "answer": "D",
+  "en": {
+   "stem": "Which statement about customer due diligence is correct?",
+   "options": {
+    "A": "It is done once, at onboarding",
+    "B": "It is only needed for corporate clients",
+    "C": "It is only needed when a client trades foreign securities",
+    "D": "It is done at onboarding and repeated regularly during the relationship"
+   },
+   "explanation": "CDD starts when a new client is taken on and is then repeated regularly throughout the relationship. It applies to individuals and legal persons alike."
+  },
+  "ar": {
+   "stem": "أي العبارات التالية عن العناية الواجبة تجاه العملاء صحيحة؟",
+   "options": {
+    "A": "تُنفذ مرة واحدة عند فتح الحساب",
+    "B": "مطلوبة للعملاء من الشركات فقط",
+    "C": "مطلوبة فقط عند تداول العميل أوراقًا مالية أجنبية",
+    "D": "تُنفذ عند فتح الحساب وتتكرر بانتظام طوال العلاقة"
+   },
+   "explanation": "تبدأ العناية الواجبة عند قبول العميل الجديد، ثم تتكرر بانتظام طوال العلاقة، وتنطبق على الأفراد والأشخاص الاعتباريين على حد سواء."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-05-025",
+  "exam": "CME-1B",
+  "chapter": 5,
+  "topic": "5.2 PEPs",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "AML Implementing Regulations Art.8",
+  "answer": "C",
+  "en": {
+   "stem": "Which person would NOT be treated as a politically exposed person (PEP)?",
+   "options": {
+    "A": "A board member of an international organisation",
+    "B": "A senior judicial official",
+    "C": "A junior clerk at a commercial bank with no decision-making power",
+    "D": "A senior executive of a state-owned company"
+   },
+   "explanation": "PEPs include heads of state or government, senior politicians, senior government, judicial or military officials, senior executives of state-owned companies, important party officials, and senior figures in international organisations. A junior bank clerk holds no prominent public function."
+  },
+  "ar": {
+   "stem": "أي الأشخاص التاليين لا يُعد شخصًا سياسيًا معرضًا للمخاطر؟",
+   "options": {
+    "A": "عضو مجلس إدارة منظمة دولية",
+    "B": "مسؤول قضائي رفيع",
+    "C": "موظف مبتدئ في بنك تجاري دون صلاحيات اتخاذ قرار",
+    "D": "مسؤول تنفيذي رفيع في شركة مملوكة للدولة"
+   },
+   "explanation": "يشمل الأشخاص السياسيون المعرضون للمخاطر رؤساء الدول أو الحكومات، وكبار السياسيين، وكبار المسؤولين الحكوميين أو القضائيين أو العسكريين، وكبار التنفيذيين في الشركات المملوكة للدولة، والمسؤولين البارزين في الأحزاب، وكبار المسؤولين في المنظمات الدولية، ولا يشغل الموظف المبتدئ في بنك وظيفة عامة بارزة."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-05-026",
+  "exam": "CME-1B",
+  "chapter": 5,
+  "topic": "5.2 PEPs",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "AML Implementing Regulations Art.8",
+  "answer": "A",
+  "en": {
+   "stem": "The PEP rules extend to family members related to the PEP by blood or marriage up to which degree?",
+   "options": {
+    "A": "Second degree",
+    "B": "First degree",
+    "C": "Third degree",
+    "D": "Fourth degree"
+   },
+   "explanation": "Family members of a PEP are those related by blood or marriage up to the second degree. Close associates, such as joint owners of an entity with the PEP, are also covered."
+  },
+  "ar": {
+   "stem": "تمتد قواعد الأشخاص السياسيين المعرضين للمخاطر إلى أفراد الأسرة المرتبطين بالشخص بالدم أو المصاهرة حتى أي درجة؟",
+   "options": {
+    "A": "الدرجة الثانية",
+    "B": "الدرجة الأولى",
+    "C": "الدرجة الثالثة",
+    "D": "الدرجة الرابعة"
+   },
+   "explanation": "أفراد أسرة الشخص السياسي المعرض للمخاطر هم المرتبطون به بالدم أو المصاهرة حتى الدرجة الثانية، كما تشمل القواعد المقربين منه كالشركاء معه في ملكية كيان ما."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-05-027",
+  "exam": "CME-1B",
+  "chapter": 5,
+  "topic": "5.2 PEPs",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "AML Implementing Regulations Art.8",
+  "answer": "B",
+  "en": {
+   "stem": "Which person counts as a close associate of a PEP?",
+   "options": {
+    "A": "Someone who attended the same university as the PEP",
+    "B": "Someone who is the beneficial owner of a company set up for the PEP's benefit",
+    "C": "A client of the same bank as the PEP",
+    "D": "A neighbour of the PEP"
+   },
+   "explanation": "Close associates are people with joint beneficial ownership of an entity with the PEP, people in a close business relationship with the PEP, and people who own an entity or arrangement set up for the PEP's de facto benefit."
+  },
+  "ar": {
+   "stem": "أي الأشخاص التاليين يُعد من المقربين من شخص سياسي معرض للمخاطر؟",
+   "options": {
+    "A": "شخص درس في الجامعة نفسها التي درس فيها",
+    "B": "شخص هو المستفيد الحقيقي من شركة أُنشئت فعليًا لمصلحة الشخص السياسي",
+    "C": "عميل لدى البنك نفسه الذي يتعامل معه",
+    "D": "جار للشخص السياسي"
+   },
+   "explanation": "المقربون هم من يشتركون مع الشخص السياسي في الملكية الحقيقية لكيان ما، أو تربطهم به علاقة عمل وثيقة، أو يملكون كيانًا أو ترتيبًا قانونيًا أُنشئ فعليًا لمصلحته."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-05-028",
+  "exam": "CME-1B",
+  "chapter": 5,
+  "topic": "5.2 PEPs",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "AML Implementing Regulations Art.8",
+  "answer": "B",
+  "en": {
+   "stem": "Before starting a business relationship with a foreign PEP, what must a Capital Market Institution do?",
+   "options": {
+    "A": "Refuse the relationship, as foreign PEPs are banned",
+    "B": "Get senior management approval, establish the source of wealth and funds, and apply enhanced ongoing monitoring",
+    "C": "Get approval from the Saudi Central Bank",
+    "D": "Treat the client like any other client"
+   },
+   "explanation": "Dealing with PEPs is not prohibited. For a foreign PEP, the firm must obtain senior management approval, take reasonable measures to establish the source of wealth and funds, and carry out enhanced ongoing monitoring."
+  },
+  "ar": {
+   "stem": "قبل بدء علاقة عمل مع شخص سياسي أجنبي معرض للمخاطر، ماذا يجب على مؤسسة السوق المالية أن تفعل؟",
+   "options": {
+    "A": "رفض العلاقة لأن التعامل مع الأشخاص السياسيين الأجانب محظور",
+    "B": "الحصول على موافقة الإدارة العليا وتحديد مصدر الثروة والأموال وتطبيق مراقبة مستمرة معززة",
+    "C": "الحصول على موافقة البنك المركزي السعودي",
+    "D": "معاملة العميل كأي عميل آخر"
+   },
+   "explanation": "التعامل مع الأشخاص السياسيين المعرضين للمخاطر غير محظور، لكن يجب في حالة الشخص الأجنبي الحصول على موافقة الإدارة العليا، واتخاذ تدابير معقولة لتحديد مصدر الثروة والأموال، وإجراء مراقبة مستمرة معززة."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-05-029",
+  "exam": "CME-1B",
+  "chapter": 5,
+  "topic": "5.2 PEPs",
+  "difficulty": 3,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "AML Implementing Regulations Art.8",
+  "answer": "C",
+  "en": {
+   "stem": "When do the foreign-PEP measures also apply to a PEP from the Kingdom?",
+   "options": {
+    "A": "Only when the domestic PEP holds foreign securities",
+    "B": "Never, as domestic PEPs are exempt",
+    "C": "When the domestic PEP is assessed as presenting a higher money laundering risk",
+    "D": "Always, with no exception"
+   },
+   "explanation": "For foreign PEPs the enhanced measures always apply. For PEPs from the Kingdom, the same measures apply when the person is assessed as presenting a higher money laundering risk."
+  },
+  "ar": {
+   "stem": "متى تنطبق التدابير الخاصة بالشخص السياسي الأجنبي على شخص سياسي من المملكة أيضًا؟",
+   "options": {
+    "A": "فقط عندما يملك الشخص السياسي المحلي أوراقًا مالية أجنبية",
+    "B": "أبدًا، فالأشخاص السياسيون المحليون مستثنون",
+    "C": "عندما يُقيّم الشخص السياسي المحلي بأنه يمثل مخاطر أعلى لغسل الأموال",
+    "D": "دائمًا ودون استثناء"
+   },
+   "explanation": "تنطبق التدابير المعززة دائمًا على الأشخاص السياسيين الأجانب، أما الأشخاص السياسيون من المملكة فتنطبق عليهم التدابير نفسها عندما يُقيّمون بأنهم يمثلون مخاطر أعلى لغسل الأموال."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-05-030",
+  "exam": "CME-1B",
+  "chapter": 5,
+  "topic": "5.2 PEPs",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "AML Implementing Regulations Art.8",
+  "answer": "D",
+  "en": {
+   "stem": "Why do PEPs call for enhanced due diligence?",
+   "options": {
+    "A": "Because the law prohibits them from investing",
+    "B": "Because they are presumed to be criminals",
+    "C": "Because they usually trade large volumes",
+    "D": "Because their public position raises the risk of bribery, corruption or misuse of state assets"
+   },
+   "explanation": "Most people in such positions do nothing wrong. Their public role simply increases the risk that they could be involved in bribery, corruption or embezzlement of state assets, so firms need more information to be confident their transactions are legitimate."
+  },
+  "ar": {
+   "stem": "لماذا تستلزم معاملة الأشخاص السياسيين المعرضين للمخاطر تطبيق العناية الواجبة المعززة؟",
+   "options": {
+    "A": "لأن النظام يمنعهم من الاستثمار",
+    "B": "لأنه يُفترض أنهم مجرمون",
+    "C": "لأنهم يتداولون عادة كميات كبيرة",
+    "D": "لأن مناصبهم العامة ترفع مخاطر الرشوة والفساد وإساءة استخدام أموال الدولة"
+   },
+   "explanation": "لا يرتكب معظم من يشغلون هذه المناصب أي مخالفة، لكن دورهم العام يرفع احتمال تورطهم في الرشوة أو الفساد أو اختلاس الأموال العامة، ولذلك تحتاج المؤسسات إلى معلومات أكثر للتأكد من مشروعية عملياتهم."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-05-031",
+  "exam": "CME-1B",
+  "chapter": 5,
+  "topic": "5.2 PEPs",
+  "difficulty": 3,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "AML Implementing Regulations Art.8",
+  "answer": "D",
+  "en": {
+   "stem": "A client's father-in-law is a serving minister in another country. How should the firm classify the client?",
+   "options": {
+    "A": "As an ordinary client, because the link is by marriage",
+    "B": "As a close associate, but only if they share a company",
+    "C": "As a PEP only if the client also works in government",
+    "D": "As a family member of a PEP, because the link is within the second degree"
+   },
+   "explanation": "A father-in-law is a first-degree relative by marriage, which falls within the second-degree limit. The client is therefore a family member of a foreign PEP and enhanced measures apply."
+  },
+  "ar": {
+   "stem": "والد زوجة أحد العملاء وزير في دولة أخرى. كيف يجب على المؤسسة تصنيف العميل؟",
+   "options": {
+    "A": "عميلًا عاديًا لأن الصلة بالمصاهرة",
+    "B": "مقربًا فقط إذا اشتركا في ملكية شركة",
+    "C": "شخصًا سياسيًا فقط إذا كان العميل يعمل في الحكومة أيضًا",
+    "D": "فردًا من أسرة شخص سياسي معرض للمخاطر لأن الصلة ضمن الدرجة الثانية"
+   },
+   "explanation": "والد الزوجة قريب من الدرجة الأولى بالمصاهرة، وهو ضمن حد الدرجة الثانية، ولذلك يُعد العميل من أفراد أسرة شخص سياسي أجنبي معرض للمخاطر وتنطبق عليه التدابير المعززة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-05-032",
+  "exam": "CME-1B",
+  "chapter": 5,
+  "topic": "5.2 Correspondent relationships",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "AML Law Art.9",
+  "answer": "C",
+  "en": {
+   "stem": "What is a shell bank?",
+   "options": {
+    "A": "A bank owned by the government",
+    "B": "A bank that only trades in digital currencies",
+    "C": "A bank legally registered in a country but with no physical presence there",
+    "D": "A bank that only serves corporate clients"
+   },
+   "explanation": "A shell bank is registered in a country but has no physical presence there. Such banks carry very high money laundering risk."
+  },
+  "ar": {
+   "stem": "ما المقصود بالبنك الصوري؟",
+   "options": {
+    "A": "بنك مملوك للحكومة",
+    "B": "بنك يتعامل في العملات الرقمية فقط",
+    "C": "بنك مسجل نظامًا في دولة ما دون أن يكون له وجود مادي فيها",
+    "D": "بنك يخدم الشركات فقط"
+   },
+   "explanation": "البنك الصوري مسجل في دولة ما دون أن يكون له وجود مادي فيها، وتنطوي هذه البنوك على مخاطر عالية جدًا لغسل الأموال."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-05-033",
+  "exam": "CME-1B",
+  "chapter": 5,
+  "topic": "5.2 Correspondent relationships",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "AML Law Art.9",
+  "answer": "D",
+  "en": {
+   "stem": "What is a Capital Market Institution's obligation regarding shell banks?",
+   "options": {
+    "A": "It may deal with them after enhanced due diligence",
+    "B": "It may deal with them for amounts below SAR 1 million",
+    "C": "It must report them to the Saudi Exchange",
+    "D": "It may not enter a correspondent relationship with a shell bank or with a respondent that allows shell banks to use its accounts"
+   },
+   "explanation": "The prohibition is absolute: no correspondent relationship with a shell bank, and none with a respondent bank that permits shell banks to use it. Enhanced due diligence does not lift the ban."
+  },
+  "ar": {
+   "stem": "ما التزام مؤسسة السوق المالية فيما يتعلق بالبنوك الصورية؟",
+   "options": {
+    "A": "يجوز لها التعامل معها بعد تطبيق العناية الواجبة المعززة",
+    "B": "يجوز لها التعامل معها في المبالغ التي تقل عن مليون ريال",
+    "C": "يجب عليها إبلاغ السوق المالية السعودية عنها",
+    "D": "لا يجوز لها إقامة علاقة مراسلة مع بنك صوري أو مع بنك مراسَل يسمح للبنوك الصورية باستخدام حساباته"
+   },
+   "explanation": "الحظر مطلق، فلا يجوز إقامة علاقة مراسلة مع بنك صوري، ولا مع بنك مراسَل يسمح للبنوك الصورية باستخدامه، ولا ترفع العناية الواجبة المعززة هذا الحظر."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-05-034",
+  "exam": "CME-1B",
+  "chapter": 5,
+  "topic": "5.2 Correspondent relationships",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "AML Law Art.9",
+  "answer": "C",
+  "en": {
+   "stem": "Why do correspondent relationships raise money laundering risk?",
+   "options": {
+    "A": "Because they are illegal in most countries",
+    "B": "Because they only involve cash",
+    "C": "Because the bank processing the transaction has no direct relationship with the respondent's underlying client",
+    "D": "Because they are never supervised"
+   },
+   "explanation": "Correspondent relationships are a normal part of cross-border banking. The risk is that the bank carrying out the transaction does not know the underlying client, so it must rely on the respondent's due diligence."
+  },
+  "ar": {
+   "stem": "لماذا ترفع علاقات المراسلة مخاطر غسل الأموال؟",
+   "options": {
+    "A": "لأنها غير نظامية في معظم الدول",
+    "B": "لأنها تقتصر على النقد",
+    "C": "لأن البنك المنفذ للعملية لا تربطه علاقة مباشرة بعميل البنك المراسَل",
+    "D": "لأنها لا تخضع لأي رقابة"
+   },
+   "explanation": "علاقات المراسلة جزء طبيعي من العمل المصرفي عبر الحدود، لكن الخطر يكمن في أن البنك المنفذ لا يعرف العميل الأصلي، فيعتمد على العناية الواجبة لدى البنك المراسَل."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-05-035",
+  "exam": "CME-1B",
+  "chapter": 5,
+  "topic": "5.2 Correspondent relationships",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "AML Law Art.9",
+  "answer": "B",
+  "en": {
+   "stem": "Which step is required before a firm enters a cross-border correspondent relationship?",
+   "options": {
+    "A": "A deposit of SAR 10 million with the respondent",
+    "B": "Senior management approval and an assessment of the respondent's AML controls",
+    "C": "Approval from the respondent's shareholders",
+    "D": "Publishing the relationship on Tadawul"
+   },
+   "explanation": "Before a correspondent relationship, the firm must understand the respondent's business, its reputation and supervision, any past AML investigations, and its AML controls. It must also get senior management approval and confirm the respondent does not allow shell banks."
+  },
+  "ar": {
+   "stem": "أي الخطوات التالية مطلوبة قبل أن تدخل مؤسسة في علاقة مراسلة عبر الحدود؟",
+   "options": {
+    "A": "إيداع 10 ملايين ريال لدى البنك المراسَل",
+    "B": "موافقة الإدارة العليا وتقييم ضوابط مكافحة غسل الأموال لدى البنك المراسَل",
+    "C": "موافقة مساهمي البنك المراسَل",
+    "D": "الإعلان عن العلاقة في تداول"
+   },
+   "explanation": "قبل إقامة علاقة المراسلة، يجب على المؤسسة فهم طبيعة أعمال البنك المراسَل وسمعته وجودة الرقابة عليه، وأي تحقيقات سابقة تتعلق بغسل الأموال، وضوابطه لمكافحة غسل الأموال، والحصول على موافقة الإدارة العليا، والتأكد من أنه لا يسمح بالتعامل مع البنوك الصورية."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-05-036",
+  "exam": "CME-1B",
+  "chapter": 5,
+  "topic": "5.3 Monitoring and reporting",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "AML Law Art.15",
+  "answer": "C",
+  "en": {
+   "stem": "To which body must a Capital Market Institution report a suspicion of money laundering?",
+   "options": {
+    "A": "The Saudi Central Bank",
+    "B": "The Saudi Exchange",
+    "C": "The General Directorate of Financial Intelligence",
+    "D": "The Ministry of Commerce"
+   },
+   "explanation": "Suspicions, or reasonable grounds to suspect, that funds are crime proceeds or linked to money laundering must be reported to the General Directorate of Financial Intelligence."
+  },
+  "ar": {
+   "stem": "إلى أي جهة يجب على مؤسسة السوق المالية الإبلاغ عن الاشتباه في غسل الأموال؟",
+   "options": {
+    "A": "البنك المركزي السعودي",
+    "B": "السوق المالية السعودية (تداول)",
+    "C": "الإدارة العامة للتحريات المالية",
+    "D": "وزارة التجارة"
+   },
+   "explanation": "يجب إبلاغ الإدارة العامة للتحريات المالية عن أي اشتباه أو أسباب معقولة للاشتباه في أن الأموال متحصلات جريمة أو مرتبطة بغسل الأموال."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-05-037",
+  "exam": "CME-1B",
+  "chapter": 5,
+  "topic": "5.3 Monitoring and reporting",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "AML Law Art.15",
+  "answer": "C",
+  "en": {
+   "stem": "A firm has a suspicion but no proof that a client's funds come from crime. What should it do?",
+   "options": {
+    "A": "Close the account and take no further action",
+    "B": "Ask the client to explain and report only if the answer is unsatisfactory to the board",
+    "C": "Report the suspicion even without proof",
+    "D": "Wait until it has clear proof"
+   },
+   "explanation": "Firms rarely have clear proof of laundering. The duty is to report any activity giving rise to suspicion, even without specific proof of a crime."
+  },
+  "ar": {
+   "stem": "لدى مؤسسة اشتباه دون دليل على أن أموال أحد العملاء متحصلة من جريمة. ماذا يجب عليها أن تفعل؟",
+   "options": {
+    "A": "إغلاق الحساب دون اتخاذ أي إجراء آخر",
+    "B": "سؤال العميل والإبلاغ فقط إذا لم يقتنع مجلس الإدارة بالإجابة",
+    "C": "الإبلاغ عن الاشتباه حتى دون دليل",
+    "D": "الانتظار حتى يتوفر دليل واضح"
+   },
+   "explanation": "نادرًا ما يتوفر للمؤسسات دليل واضح على غسل الأموال، والواجب هو الإبلاغ عن أي نشاط يثير الاشتباه حتى دون دليل محدد على وقوع جريمة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-05-038",
+  "exam": "CME-1B",
+  "chapter": 5,
+  "topic": "5.3 Monitoring and reporting",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "AML Law Art.13-14",
+  "answer": "C",
+  "en": {
+   "stem": "Which transactions must a firm examine closely as part of ongoing monitoring?",
+   "options": {
+    "A": "Only transactions by new clients",
+    "B": "Only transactions flagged by the Authority",
+    "C": "Complex, unusually large or unusual patterns of transactions with no clear economic or legal purpose",
+    "D": "Only transactions in foreign currency"
+   },
+   "explanation": "Ongoing monitoring means checking that transactions fit what the firm knows about the client, and reviewing complex, unusually large or unusual patterns of transactions with no clear economic or legal objective."
+  },
+  "ar": {
+   "stem": "ما العمليات التي يجب على المؤسسة فحصها عن كثب ضمن المراقبة المستمرة؟",
+   "options": {
+    "A": "عمليات العملاء الجدد فقط",
+    "B": "العمليات التي تحددها الهيئة فقط",
+    "C": "العمليات المعقدة أو الكبيرة بشكل غير عادي أو الأنماط غير المعتادة التي ليس لها غرض اقتصادي أو نظامي واضح",
+    "D": "العمليات بالعملات الأجنبية فقط"
+   },
+   "explanation": "تعني المراقبة المستمرة التحقق من اتساق العمليات مع ما تعرفه المؤسسة عن العميل، ومراجعة العمليات المعقدة أو الكبيرة بشكل غير عادي أو الأنماط غير المعتادة التي ليس لها غرض اقتصادي أو نظامي واضح."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-05-039",
+  "exam": "CME-1B",
+  "chapter": 5,
+  "topic": "5.3 Monitoring and reporting",
+  "difficulty": 3,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "AML Law Art.13",
+  "answer": "B",
+  "en": {
+   "stem": "Why does poor due diligence at onboarding weaken later transaction monitoring?",
+   "options": {
+    "A": "Because the law bans monitoring of clients with incomplete files",
+    "B": "Because without knowing the expected nature of the relationship, the firm cannot tell whether transactions are unusual",
+    "C": "Because monitoring systems only work for new clients",
+    "D": "Because monitoring is the auditor's job"
+   },
+   "explanation": "Monitoring compares actual activity with what the firm expects. If the firm never understood the purpose and intended nature of the relationship, it has no baseline to spot unusual activity."
+  },
+  "ar": {
+   "stem": "لماذا يُضعف قصور العناية الواجبة عند فتح الحساب مراقبة العمليات لاحقًا؟",
+   "options": {
+    "A": "لأن النظام يحظر مراقبة العملاء ذوي الملفات الناقصة",
+    "B": "لأن المؤسسة لا تستطيع تمييز العمليات غير المعتادة دون معرفة الطبيعة المتوقعة للعلاقة",
+    "C": "لأن أنظمة المراقبة تعمل للعملاء الجدد فقط",
+    "D": "لأن المراقبة من مهام المراجع الخارجي"
+   },
+   "explanation": "تقوم المراقبة على مقارنة النشاط الفعلي بما تتوقعه المؤسسة، فإذا لم تفهم المؤسسة الغرض من العلاقة وطبيعتها المتوقعة، فلن يكون لديها أساس لاكتشاف النشاط غير المعتاد."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-05-040",
+  "exam": "CME-1B",
+  "chapter": 5,
+  "topic": "5.3 Monitoring and reporting",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "AML Law Art.13",
+  "answer": "D",
+  "en": {
+   "stem": "A firm handles a high volume of small, low-risk transactions. Which monitoring method suits this best?",
+   "options": {
+    "A": "Monthly review by the external auditor",
+    "B": "Manual review of every transaction by the board",
+    "C": "No monitoring, as small transactions are exempt",
+    "D": "Automated systems that flag unusual transactions or patterns"
+   },
+   "explanation": "High-volume, low-value activity is usually monitored by automated systems that flag unusual items. Large or complex transactions may need review by specialist staff."
+  },
+  "ar": {
+   "stem": "تتعامل مؤسسة مع عدد كبير من العمليات الصغيرة منخفضة المخاطر. ما أنسب طريقة لمراقبتها؟",
+   "options": {
+    "A": "مراجعة شهرية من المراجع الخارجي",
+    "B": "مراجعة مجلس الإدارة لكل عملية يدويًا",
+    "C": "لا حاجة للمراقبة لأن العمليات الصغيرة مستثناة",
+    "D": "أنظمة آلية ترصد العمليات أو الأنماط غير المعتادة"
+   },
+   "explanation": "تُراقب العمليات الكثيرة منخفضة القيمة عادة بأنظمة آلية ترصد ما هو غير معتاد، أما العمليات الكبيرة أو المعقدة فقد تحتاج إلى مراجعة من موظفين متخصصين."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-05-041",
+  "exam": "CME-1B",
+  "chapter": 5,
+  "topic": "5.3 Monitoring and reporting",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "AML Law Art.15-16",
+  "answer": "A",
+  "en": {
+   "stem": "After filing a suspicious activity report, the General Directorate of Financial Intelligence asks the firm for more information. How should the firm respond?",
+   "options": {
+    "A": "Promptly and fully",
+    "B": "Within one year",
+    "C": "Only through its lawyer after a court order",
+    "D": "Only after the client consents"
+   },
+   "explanation": "A report should include all information on the transaction and the parties involved, and the firm must respond promptly and fully to any request for further information."
+  },
+  "ar": {
+   "stem": "بعد رفع بلاغ اشتباه، طلبت الإدارة العامة للتحريات المالية معلومات إضافية من المؤسسة. كيف يجب أن تستجيب؟",
+   "options": {
+    "A": "فورًا وبشكل كامل",
+    "B": "خلال سنة واحدة",
+    "C": "فقط عبر محاميها وبعد صدور أمر قضائي",
+    "D": "فقط بعد موافقة العميل"
+   },
+   "explanation": "يجب أن يتضمن البلاغ جميع المعلومات المتعلقة بالعملية والأطراف ذات الصلة، ويجب على المؤسسة الاستجابة فورًا وبشكل كامل لأي طلب معلومات إضافية."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-05-042",
+  "exam": "CME-1B",
+  "chapter": 5,
+  "topic": "5.4 AML penalties",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "AML Law Art.25",
+  "answer": "A",
+  "en": {
+   "stem": "What is the maximum administrative fine the Authority can impose on a Capital Market Institution for each violation of the AML Law?",
+   "options": {
+    "A": "SAR 5 million",
+    "B": "SAR 1 million",
+    "C": "SAR 50 million",
+    "D": "SAR 2 million"
+   },
+   "explanation": "Administrative sanctions for breaching the AML Law include a fine of up to SAR 5 million per violation, alongside warnings, orders, bans and licence action."
+  },
+  "ar": {
+   "stem": "ما الحد الأقصى للغرامة الإدارية التي يمكن للهيئة فرضها على مؤسسة السوق المالية عن كل مخالفة لنظام مكافحة غسل الأموال؟",
+   "options": {
+    "A": "5 ملايين ريال",
+    "B": "مليون ريال",
+    "C": "50 مليون ريال",
+    "D": "مليونا ريال"
+   },
+   "explanation": "تشمل الجزاءات الإدارية لمخالفة نظام مكافحة غسل الأموال غرامة تصل إلى 5 ملايين ريال عن كل مخالفة، إلى جانب الإنذارات والأوامر والمنع من العمل والإجراءات المتعلقة بالترخيص."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-05-043",
+  "exam": "CME-1B",
+  "chapter": 5,
+  "topic": "5.4 AML penalties",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "AML Law Art.25",
+  "answer": "C",
+  "en": {
+   "stem": "Which is NOT an administrative measure available against a Capital Market Institution that breaches the AML Law?",
+   "options": {
+    "A": "Appointing one or more temporary controllers",
+    "B": "Revoking the firm's licence",
+    "C": "Imprisoning the firm's shareholders",
+    "D": "Banning individuals from working in the sector"
+   },
+   "explanation": "Administrative measures include warnings, compliance orders, fines, restricting the powers of directors and controllers, appointing temporary controllers, bans, dismissals, and suspending or revoking the licence. Imprisonment is a criminal penalty imposed by a court on offenders, not an administrative measure."
+  },
+  "ar": {
+   "stem": "أيٌّ مما يلي ليس من التدابير الإدارية المتاحة ضد مؤسسة سوق مالية تخالف نظام مكافحة غسل الأموال؟",
+   "options": {
+    "A": "تعيين مراقب مؤقت أو أكثر",
+    "B": "إلغاء ترخيص المؤسسة",
+    "C": "سجن مساهمي المؤسسة",
+    "D": "منع أفراد من العمل في القطاع"
+   },
+   "explanation": "تشمل التدابير الإدارية الإنذارات وأوامر الالتزام والغرامات وتقييد صلاحيات أعضاء مجلس الإدارة والمسيطرين وتعيين مراقبين مؤقتين والمنع من العمل والعزل وتعليق الترخيص أو إلغاءه، أما السجن فعقوبة جزائية تفرضها المحكمة على مرتكب الجريمة وليس تدبيرًا إداريًا."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-05-044",
+  "exam": "CME-1B",
+  "chapter": 5,
+  "topic": "5.4 AML penalties",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "AML Law Art.26",
+  "answer": "B",
+  "en": {
+   "stem": "What is the standard criminal penalty for an individual who commits a money laundering offence?",
+   "options": {
+    "A": "1 to 5 years and a fine of SAR 1 million",
+    "B": "2 to 10 years and/or a fine of up to SAR 5 million",
+    "C": "3 to 15 years and/or a fine of up to SAR 7 million",
+    "D": "1 to 7 years and/or a fine of up to SAR 3 million"
+   },
+   "explanation": "The basic penalty is imprisonment of not less than two and up to ten years, a fine of up to SAR 5 million, or both. Heavier and lighter ranges apply where there are aggravating or mitigating circumstances."
+  },
+  "ar": {
+   "stem": "ما العقوبة الجزائية الأساسية للفرد الذي يرتكب جريمة غسل الأموال؟",
+   "options": {
+    "A": "من سنة إلى 5 سنوات وغرامة مليون ريال",
+    "B": "من سنتين إلى 10 سنوات و/أو غرامة تصل إلى 5 ملايين ريال",
+    "C": "من 3 إلى 15 سنة و/أو غرامة تصل إلى 7 ملايين ريال",
+    "D": "من سنة إلى 7 سنوات و/أو غرامة تصل إلى 3 ملايين ريال"
+   },
+   "explanation": "العقوبة الأساسية هي السجن مدة لا تقل عن سنتين ولا تزيد على عشر سنوات، أو غرامة تصل إلى 5 ملايين ريال، أو كلتاهما، وتنطبق نطاقات أشد أو أخف عند وجود ظروف مشددة أو مخففة."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-05-045",
+  "exam": "CME-1B",
+  "chapter": 5,
+  "topic": "5.4 AML penalties",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "AML Law Art.26",
+  "answer": "C",
+  "en": {
+   "stem": "What happens to a Saudi national after serving a prison term for money laundering?",
+   "options": {
+    "A": "Loss of nationality",
+    "B": "Nothing further",
+    "C": "A travel ban for a period equal to the prison term",
+    "D": "A permanent ban on owning shares"
+   },
+   "explanation": "A Saudi national who has served a prison term for money laundering is barred from travelling outside the Kingdom for a period equal to the prison term."
+  },
+  "ar": {
+   "stem": "ماذا يترتب على المواطن السعودي بعد قضاء عقوبة السجن في جريمة غسل أموال؟",
+   "options": {
+    "A": "سحب جنسيته",
+    "B": "لا شيء آخر",
+    "C": "منعه من السفر خارج المملكة مدة مماثلة لمدة السجن",
+    "D": "منعه نهائيًا من تملك الأسهم"
+   },
+   "explanation": "يُمنع المواطن السعودي الذي قضى عقوبة السجن في جريمة غسل أموال من السفر خارج المملكة مدة مماثلة لمدة السجن."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-05-046",
+  "exam": "CME-1B",
+  "chapter": 5,
+  "topic": "5.4 AML penalties",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "AML Law Art.26",
+  "answer": "A",
+  "en": {
+   "stem": "What happens to a non-Saudi national after serving a prison term for money laundering?",
+   "options": {
+    "A": "Deportation with no possibility of return to the Kingdom",
+    "B": "A fine equal to the laundered amount only",
+    "C": "A travel ban equal to the prison term",
+    "D": "A five-year residence restriction"
+   },
+   "explanation": "A non-Saudi national is deported from the Kingdom after serving the prison term, and may not return."
+  },
+  "ar": {
+   "stem": "ماذا يترتب على غير السعودي بعد قضاء عقوبة السجن في جريمة غسل أموال؟",
+   "options": {
+    "A": "إبعاده عن المملكة دون إمكانية العودة إليها",
+    "B": "غرامة تعادل المبلغ المغسول فقط",
+    "C": "منعه من السفر مدة مماثلة لمدة السجن",
+    "D": "تقييد إقامته خمس سنوات"
+   },
+   "explanation": "يُبعد غير السعودي عن المملكة بعد قضاء عقوبة السجن، ولا يجوز له العودة إليها."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-05-047",
+  "exam": "CME-1B",
+  "chapter": 5,
+  "topic": "5.4 AML penalties",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "AML Law Art.27",
+  "answer": "A",
+  "en": {
+   "stem": "Which of these is an aggravating circumstance that raises the penalty for money laundering?",
+   "options": {
+    "A": "Abusing the power of a public office",
+    "B": "Giving the authorities information about other offenders first",
+    "C": "Laundering a small amount",
+    "D": "Being a first-time offender"
+   },
+   "explanation": "Aggravating circumstances include organised crime, violence or weapons, abuse of public office, human trafficking, exploiting minors, using charitable or educational institutions, and prior convictions. Informing the authorities first is a mitigating circumstance."
+  },
+  "ar": {
+   "stem": "أيٌّ مما يلي ظرف مشدد يرفع عقوبة غسل الأموال؟",
+   "options": {
+    "A": "استغلال سلطة الوظيفة العامة",
+    "B": "إبلاغ السلطات بمعلومات عن الجناة الآخرين قبل علمها",
+    "C": "غسل مبلغ صغير",
+    "D": "ارتكاب الجريمة لأول مرة"
+   },
+   "explanation": "تشمل الظروف المشددة الجريمة المنظمة، واستخدام العنف أو السلاح، واستغلال الوظيفة العامة، والاتجار بالبشر، واستغلال القاصرين، واستخدام المؤسسات الخيرية أو التعليمية، والسوابق، أما إبلاغ السلطات أولًا فظرف مخفف."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-05-048",
+  "exam": "CME-1B",
+  "chapter": 5,
+  "topic": "5.4 AML penalties",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "AML Law Art.27",
+  "answer": "A",
+  "en": {
+   "stem": "What is the penalty range for money laundering with aggravating circumstances?",
+   "options": {
+    "A": "3 to 15 years and/or a fine of up to SAR 7 million",
+    "B": "2 to 10 years and/or a fine of up to SAR 5 million",
+    "C": "1 to 7 years and/or a fine of up to SAR 3 million",
+    "D": "5 to 20 years and/or a fine of up to SAR 10 million"
+   },
+   "explanation": "With aggravating circumstances, imprisonment is not less than three and up to fifteen years, and/or a fine of up to SAR 7 million."
+  },
+  "ar": {
+   "stem": "ما نطاق عقوبة غسل الأموال مع وجود ظروف مشددة؟",
+   "options": {
+    "A": "من 3 إلى 15 سنة و/أو غرامة تصل إلى 7 ملايين ريال",
+    "B": "من سنتين إلى 10 سنوات و/أو غرامة تصل إلى 5 ملايين ريال",
+    "C": "من سنة إلى 7 سنوات و/أو غرامة تصل إلى 3 ملايين ريال",
+    "D": "من 5 إلى 20 سنة و/أو غرامة تصل إلى 10 ملايين ريال"
+   },
+   "explanation": "عند وجود ظروف مشددة، يكون السجن مدة لا تقل عن ثلاث سنوات ولا تزيد على خمس عشرة سنة، و/أو غرامة تصل إلى 7 ملايين ريال."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-05-049",
+  "exam": "CME-1B",
+  "chapter": 5,
+  "topic": "5.4 AML penalties",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "AML Law Art.28",
+  "answer": "B",
+  "en": {
+   "stem": "An offender gives the authorities information about the other offenders before the authorities know of the crime. What penalty range applies?",
+   "options": {
+    "A": "Full exemption from any penalty",
+    "B": "1 to 7 years and/or a fine of up to SAR 3 million",
+    "C": "3 to 15 years and/or a fine of up to SAR 7 million",
+    "D": "2 to 10 years and/or a fine of up to SAR 5 million"
+   },
+   "explanation": "Helping the authorities before they know of the offence is a mitigating circumstance. The range drops to not less than one and up to seven years, and/or a fine of up to SAR 3 million."
+  },
+  "ar": {
+   "stem": "قدّم أحد الجناة للسلطات معلومات عن الجناة الآخرين قبل علمها بالجريمة. ما نطاق العقوبة الذي ينطبق؟",
+   "options": {
+    "A": "إعفاء كامل من أي عقوبة",
+    "B": "من سنة إلى 7 سنوات و/أو غرامة تصل إلى 3 ملايين ريال",
+    "C": "من 3 إلى 15 سنة و/أو غرامة تصل إلى 7 ملايين ريال",
+    "D": "من سنتين إلى 10 سنوات و/أو غرامة تصل إلى 5 ملايين ريال"
+   },
+   "explanation": "تُعد مساعدة السلطات قبل علمها بالجريمة ظرفًا مخففًا، فتنخفض العقوبة إلى السجن مدة لا تقل عن سنة ولا تزيد على سبع سنوات، و/أو غرامة تصل إلى 3 ملايين ريال."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-05-050",
+  "exam": "CME-1B",
+  "chapter": 5,
+  "topic": "5.4 AML penalties",
+  "difficulty": 3,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "AML Law Art.31",
+  "answer": "D",
+  "en": {
+   "stem": "A company is convicted of money laundering involving SAR 15 million. What is the maximum fine?",
+   "options": {
+    "A": "SAR 5 million",
+    "B": "SAR 15 million",
+    "C": "SAR 30 million",
+    "D": "SAR 50 million"
+   },
+   "explanation": "For a legal person, the fine is up to SAR 50 million and not less than double the value of the funds involved. Here the minimum is SAR 30 million and the maximum is SAR 50 million."
+  },
+  "ar": {
+   "stem": "أُدينت شركة بجريمة غسل أموال تتعلق بمبلغ 15 مليون ريال. ما الحد الأقصى للغرامة؟",
+   "options": {
+    "A": "5 ملايين ريال",
+    "B": "15 مليون ريال",
+    "C": "30 مليون ريال",
+    "D": "50 مليون ريال"
+   },
+   "explanation": "تكون غرامة الشخص الاعتباري بما لا يزيد على 50 مليون ريال ولا يقل عن ضعف قيمة الأموال محل الجريمة، فيكون الحد الأدنى هنا 30 مليون ريال والحد الأقصى 50 مليون ريال."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-05-051",
+  "exam": "CME-1B",
+  "chapter": 5,
+  "topic": "5.4 AML penalties",
+  "difficulty": 3,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "AML Law Art.31",
+  "answer": "A",
+  "en": {
+   "stem": "A company is convicted of laundering SAR 12 million. What is the lowest fine the court can impose?",
+   "options": {
+    "A": "SAR 24 million",
+    "B": "SAR 6 million",
+    "C": "SAR 12 million",
+    "D": "SAR 50 million"
+   },
+   "explanation": "A legal person's fine must be at least double the value of the funds involved, capped at SAR 50 million. Double SAR 12 million is SAR 24 million."
+  },
+  "ar": {
+   "stem": "أُدينت شركة بغسل 12 مليون ريال. ما أدنى غرامة يمكن للمحكمة فرضها؟",
+   "options": {
+    "A": "24 مليون ريال",
+    "B": "6 ملايين ريال",
+    "C": "12 مليون ريال",
+    "D": "50 مليون ريال"
+   },
+   "explanation": "يجب ألا تقل غرامة الشخص الاعتباري عن ضعف قيمة الأموال محل الجريمة، بحد أقصى 50 مليون ريال، وضعف 12 مليون ريال هو 24 مليون ريال."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-05-052",
+  "exam": "CME-1B",
+  "chapter": 5,
+  "topic": "5.4 AML penalties",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "AML Law Art.31",
+  "answer": "B",
+  "en": {
+   "stem": "Besides a fine, what else may a court order against a company convicted of money laundering?",
+   "options": {
+    "A": "Transfer of its shares to the government",
+    "B": "A temporary or permanent ban on carrying on its business",
+    "C": "Nothing beyond the fine",
+    "D": "Imprisonment of the company"
+   },
+   "explanation": "A legal person may also be banned, temporarily or permanently, from carrying on its business. The verdict may also include publishing a summary of the judgment."
+  },
+  "ar": {
+   "stem": "إضافة إلى الغرامة، ماذا يجوز للمحكمة أن تأمر به ضد شركة مدانة بغسل الأموال؟",
+   "options": {
+    "A": "نقل أسهمها إلى الحكومة",
+    "B": "منعها مؤقتًا أو نهائيًا من مزاولة نشاطها",
+    "C": "لا شيء غير الغرامة",
+    "D": "سجن الشركة"
+   },
+   "explanation": "يجوز أيضًا منع الشخص الاعتباري مؤقتًا أو نهائيًا من مزاولة نشاطه، كما يجوز أن يتضمن الحكم نشر ملخص له."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-05-053",
+  "exam": "CME-1B",
+  "chapter": 5,
+  "topic": "5.5 CFT Law",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "CFT Law Art.63",
+  "answer": "A",
+  "en": {
+   "stem": "Under the counter-terrorist financing law, which factors must a firm consider when assessing terrorist financing risk?",
+   "options": {
+    "A": "Customers, countries, products and services, transactions, and delivery channels",
+    "B": "Only transactions above SAR 1 million",
+    "C": "Only cash transactions",
+    "D": "Only the customer's nationality"
+   },
+   "explanation": "The risk factors for terrorist financing are the same as for money laundering: customers, countries or geographic areas, products and services, transactions, and delivery channels."
+  },
+  "ar": {
+   "stem": "وفق نظام مكافحة جرائم الإرهاب وتمويله، ما العوامل التي يجب على المؤسسة مراعاتها عند تقييم مخاطر تمويل الإرهاب؟",
+   "options": {
+    "A": "العملاء والدول والمنتجات والخدمات والعمليات وقنوات تقديم الخدمة",
+    "B": "العمليات التي تتجاوز مليون ريال فقط",
+    "C": "العمليات النقدية فقط",
+    "D": "جنسية العميل فقط"
+   },
+   "explanation": "عوامل مخاطر تمويل الإرهاب هي نفسها عوامل مخاطر غسل الأموال: العملاء، والدول أو المناطق الجغرافية، والمنتجات والخدمات، والعمليات، وقنوات تقديم الخدمة."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-05-054",
+  "exam": "CME-1B",
+  "chapter": 5,
+  "topic": "5.5 CFT Law",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "CFT Law Art.64, 66",
+  "answer": "D",
+  "en": {
+   "stem": "When does the counter-terrorist financing law specifically require enhanced due diligence?",
+   "options": {
+    "A": "Only when the client asks for it",
+    "B": "Only for clients who trade derivatives",
+    "C": "For all clients over 60 years old",
+    "D": "For business relationships and transactions with persons from high-risk countries"
+   },
+   "explanation": "Due diligence must match the risk profile, and the CFT Law specifically requires enhanced due diligence for relationships and transactions with persons from high-risk countries."
+  },
+  "ar": {
+   "stem": "متى يشترط نظام مكافحة الإرهاب وتمويله تحديدًا تطبيق العناية الواجبة المعززة؟",
+   "options": {
+    "A": "فقط عندما يطلب العميل ذلك",
+    "B": "فقط للعملاء الذين يتداولون المشتقات",
+    "C": "لجميع العملاء الذين تتجاوز أعمارهم 60 عامًا",
+    "D": "لعلاقات العمل والعمليات مع أشخاص من دول عالية المخاطر"
+   },
+   "explanation": "يجب أن تتناسب العناية الواجبة مع مستوى المخاطر، ويشترط نظام مكافحة الإرهاب وتمويله تحديدًا تطبيق العناية الواجبة المعززة على العلاقات والعمليات مع أشخاص من دول عالية المخاطر."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-05-055",
+  "exam": "CME-1B",
+  "chapter": 5,
+  "topic": "5.5 CFT Law",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "CFT Law Art.83",
+  "answer": "B",
+  "en": {
+   "stem": "What is the maximum fine the Authority can impose on a Capital Market Institution for each breach of the counter-terrorist financing law?",
+   "options": {
+    "A": "SAR 7 million",
+    "B": "SAR 5 million",
+    "C": "SAR 50 million",
+    "D": "SAR 1 million"
+   },
+   "explanation": "A breach of the CFT Law or its Implementing Regulations can lead to a fine of up to SAR 5 million per violation, plus bans, dismissals, and suspension or revocation of the licence."
+  },
+  "ar": {
+   "stem": "ما الحد الأقصى للغرامة التي يمكن للهيئة فرضها على مؤسسة السوق المالية عن كل مخالفة لنظام مكافحة الإرهاب وتمويله؟",
+   "options": {
+    "A": "7 ملايين ريال",
+    "B": "5 ملايين ريال",
+    "C": "50 مليون ريال",
+    "D": "مليون ريال"
+   },
+   "explanation": "قد تؤدي مخالفة نظام مكافحة الإرهاب وتمويله أو لائحته التنفيذية إلى غرامة تصل إلى 5 ملايين ريال عن كل مخالفة، إضافة إلى المنع من العمل والعزل وتعليق الترخيص أو إلغائه."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-05-056",
+  "exam": "CME-1B",
+  "chapter": 5,
+  "topic": "5.6 Record keeping",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "AML Law Art.12; CFT Law Art.65",
+  "answer": "B",
+  "en": {
+   "stem": "For how long must a Capital Market Institution keep transaction records under the AML and CFT laws?",
+   "options": {
+    "A": "15 years",
+    "B": "10 years",
+    "C": "5 years",
+    "D": "3 years"
+   },
+   "explanation": "Records must be kept for ten years from the date the transaction was concluded or the account was closed. Due diligence records are kept for at least ten years after the relationship ends."
+  },
+  "ar": {
+   "stem": "ما المدة التي يجب على مؤسسة السوق المالية الاحتفاظ فيها بسجلات العمليات وفق نظامي مكافحة غسل الأموال وتمويل الإرهاب؟",
+   "options": {
+    "A": "15 سنة",
+    "B": "10 سنوات",
+    "C": "5 سنوات",
+    "D": "3 سنوات"
+   },
+   "explanation": "يجب الاحتفاظ بالسجلات عشر سنوات من تاريخ انتهاء العملية أو إغلاق الحساب، ويُحتفظ بوثائق العناية الواجبة عشر سنوات على الأقل بعد انتهاء العلاقة."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-05-057",
+  "exam": "CME-1B",
+  "chapter": 5,
+  "topic": "5.6 Record keeping",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "AML Law Art.12",
+  "answer": "A",
+  "en": {
+   "stem": "A client relationship ended on 1 March 2026. Until when at the earliest may the firm destroy the client's due diligence records, if the authorities have asked for nothing more?",
+   "options": {
+    "A": "1 March 2036",
+    "B": "1 March 2031",
+    "C": "They must be kept permanently",
+    "D": "1 March 2029"
+   },
+   "explanation": "Due diligence records must be kept for at least ten years after the business relationship ends, so the earliest date here is 1 March 2036."
+  },
+  "ar": {
+   "stem": "انتهت العلاقة مع أحد العملاء في 1 مارس 2026. متى يجوز للمؤسسة على أقرب تقدير إتلاف وثائق العناية الواجبة الخاصة به، إذا لم تطلب السلطات مدة أطول؟",
+   "options": {
+    "A": "1 مارس 2036",
+    "B": "1 مارس 2031",
+    "C": "يجب الاحتفاظ بها بشكل دائم",
+    "D": "1 مارس 2029"
+   },
+   "explanation": "يجب الاحتفاظ بوثائق العناية الواجبة عشر سنوات على الأقل بعد انتهاء علاقة العمل، فيكون أقرب تاريخ هنا 1 مارس 2036."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-05-058",
+  "exam": "CME-1B",
+  "chapter": 5,
+  "topic": "5.6 Record keeping",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "AML Law Art.12",
+  "answer": "B",
+  "en": {
+   "stem": "Can the authorities require a firm to keep records for more than ten years?",
+   "options": {
+    "A": "Only for foreign clients",
+    "B": "Yes, for as long as needed for a criminal investigation or prosecution",
+    "C": "Only with the client's consent",
+    "D": "No, ten years is the absolute limit"
+   },
+   "explanation": "In specific cases the authorities can require records to be kept for as long as needed for a criminal investigation or prosecution."
+  },
+  "ar": {
+   "stem": "هل يجوز للسلطات أن تطلب من المؤسسة الاحتفاظ بالسجلات أكثر من عشر سنوات؟",
+   "options": {
+    "A": "فقط للعملاء الأجانب",
+    "B": "نعم، طوال المدة اللازمة لتحقيق أو ادعاء جنائي",
+    "C": "فقط بموافقة العميل",
+    "D": "لا، فعشر سنوات حد مطلق"
+   },
+   "explanation": "يجوز للسلطات في حالات معينة أن تطلب الاحتفاظ بالسجلات طوال المدة اللازمة لأغراض التحقيق أو الادعاء الجنائي."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-05-059",
+  "exam": "CME-1B",
+  "chapter": 5,
+  "topic": "5.6 Record keeping",
+  "difficulty": 3,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "AML Law Art.12",
+  "answer": "A",
+  "en": {
+   "stem": "Which requirement applies to how AML records are stored?",
+   "options": {
+    "A": "They must allow transactions to be reconstructed and be readily available to the authorities",
+    "B": "They may be summarised and the originals destroyed after one year",
+    "C": "They must be stored only on paper",
+    "D": "They must be stored outside the Kingdom"
+   },
+   "explanation": "Records must be kept in a way that allows individual transactions to be reconstructed and can be made available to the authorities quickly on request. The same rules apply to domestic and foreign transactions."
+  },
+  "ar": {
+   "stem": "أي المتطلبات التالية ينطبق على طريقة حفظ سجلات مكافحة غسل الأموال؟",
+   "options": {
+    "A": "يجب أن تتيح إعادة تركيب العمليات وأن تكون متاحة للسلطات بسهولة",
+    "B": "يجوز تلخيصها وإتلاف الأصول بعد سنة",
+    "C": "يجب حفظها ورقيًا فقط",
+    "D": "يجب حفظها خارج المملكة"
+   },
+   "explanation": "يجب حفظ السجلات بطريقة تتيح إعادة تركيب العمليات الفردية، وتسمح بتقديمها للسلطات بسرعة عند الطلب، وتنطبق القواعد نفسها على العمليات المحلية والأجنبية."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-05-101",
+  "exam": "CME-1B",
+  "chapter": 5,
+  "topic": "5.1 Money laundering offences",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 5.1",
+  "answer": "D",
+  "en": {
+   "stem": "A person converts funds they know are the proceeds of crime into another form in order to disguise where the funds came from. How is this treated under the Anti-Money Laundering Law?",
+   "options": {
+    "A": "As lawful if no one is harmed",
+    "B": "As a predicate offence only",
+    "C": "As an administrative breach only",
+    "D": "As a money laundering offence"
+   },
+   "explanation": "Converting or transferring funds that the person knows are proceeds of crime, for the purpose of disguising or concealing their illegitimate origin, is one of the money laundering offences listed in the AML Law."
+  },
+  "ar": {
+   "stem": "حوّل شخص أموالًا يعلم أنها متحصلات جريمة إلى شكل آخر بغرض إخفاء مصدرها. كيف يُعامَل ذلك وفق نظام مكافحة غسل الأموال؟",
+   "options": {
+    "A": "عمل مشروع ما دام لم يتضرر أحد",
+    "B": "جريمة أصلية فقط",
+    "C": "مخالفة إدارية فقط",
+    "D": "جريمة غسل أموال"
+   },
+   "explanation": "يُعدّ تحويل الأموال أو نقلها مع العلم بأنها من متحصلات جريمة، بغرض إخفاء مصدرها غير المشروع أو تمويهه، من جرائم غسل الأموال المنصوص عليها في نظام مكافحة غسل الأموال."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-05-102",
+  "exam": "CME-1B",
+  "chapter": 5,
+  "topic": "5.1 Money laundering offences",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 5.1",
+  "answer": "C",
+  "en": {
+   "stem": "A person buys shares with money they know came from fraud and registers the shares in a relative's name so that no one can see who really owns them. How is this treated under the AML Law?",
+   "options": {
+    "A": "As lawful, because shares are a lawful investment",
+    "B": "As money laundering only if the relative knew of the fraud",
+    "C": "As money laundering, by concealing the true ownership of criminal proceeds",
+    "D": "As a predicate offence only, not money laundering"
+   },
+   "explanation": "Concealing or disguising the true nature, source, movement, ownership, place or disposition of funds known to derive from a criminal activity or an unlawful source is a money laundering act. Buying a lawful asset does not clean the money, and the offence does not depend on what the relative knew."
+  },
+  "ar": {
+   "stem": "اشترى شخص أسهمًا بأموال يعلم أنها ناتجة عن احتيال، وسجّلها باسم أحد أقاربه حتى لا يُعرف مالكها الحقيقي. كيف يُعامَل ذلك وفق نظام مكافحة غسل الأموال؟",
+   "options": {
+    "A": "عمل مشروع، لأن الأسهم استثمار مشروع",
+    "B": "غسل أموال فقط إذا كان القريب يعلم بالاحتيال",
+    "C": "غسل أموال، لأنه إخفاء للملكية الحقيقية لمتحصلات جريمة",
+    "D": "جريمة أصلية فقط وليس غسل أموال"
+   },
+   "explanation": "إخفاء أو تمويه الطبيعة الحقيقية للأموال المعلوم أنها ناتجة عن نشاط إجرامي أو مصدر غير مشروع، أو مصدرها أو حركتها أو ملكيتها أو مكانها أو طريقة التصرف فيها، يُعدّ من أفعال غسل الأموال. وشراء أصل مشروع لا يُطهّر المال، ولا تتوقف الجريمة على علم القريب."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-05-103",
+  "exam": "CME-1B",
+  "chapter": 5,
+  "topic": "5.1 Money laundering offences",
+  "difficulty": 3,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 5.1",
+  "answer": "C",
+  "en": {
+   "stem": "Which element is common to all the money laundering acts listed in the AML Law, other than complicity?",
+   "options": {
+    "A": "The funds are moved across the borders of the Kingdom",
+    "B": "The funds exceed a minimum amount set by the Authority",
+    "C": "The person knows the funds are proceeds of crime or come from an unlawful source",
+    "D": "The person is an employee of a Capital Market Institution"
+   },
+   "explanation": "Each listed act (converting or transferring, acquiring or using, and concealing or disguising) refers to funds that the person knows are proceeds of crime or derive from an unlawful or illegitimate source. No minimum amount or cross-border element is required."
+  },
+  "ar": {
+   "stem": "ما العنصر المشترك بين جميع أفعال غسل الأموال المنصوص عليها في نظام مكافحة غسل الأموال، عدا الاشتراك؟",
+   "options": {
+    "A": "نقل الأموال عبر حدود المملكة",
+    "B": "تجاوز الأموال حدًا أدنى تحدده الهيئة",
+    "C": "علم الشخص بأن الأموال من متحصلات جريمة أو من مصدر غير مشروع",
+    "D": "كون الشخص موظفًا في مؤسسة سوق مالية"
+   },
+   "explanation": "تشير جميع الأفعال المنصوص عليها (التحويل أو النقل، والاكتساب أو الاستخدام، والإخفاء أو التمويه) إلى أموال يعلم الشخص أنها من متحصلات جريمة أو ناتجة عن مصدر غير مشروع، ولا يُشترط حد أدنى للمبلغ ولا انتقال الأموال عبر الحدود."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-05-104",
+  "exam": "CME-1B",
+  "chapter": 5,
+  "topic": "5.1 Money laundering offences",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 5.1",
+  "answer": "B",
+  "en": {
+   "stem": "Which of the following is listed in the AML Law as a form of complicity in a money laundering offence?",
+   "options": {
+    "A": "Delaying the transaction for review",
+    "B": "Covering up the offence",
+    "C": "Refusing to open the account",
+    "D": "Reporting the transaction to the authorities"
+   },
+   "explanation": "Complicity includes agreement, assistance, incitement, counsel, advice, facilitation, collusion or covering up any of the money laundering acts. Reporting, refusing or pausing a suspicious transaction are protective steps, not complicity."
+  },
+  "ar": {
+   "stem": "أيٌّ مما يلي منصوص عليه في نظام مكافحة غسل الأموال بوصفه صورة من صور الاشتراك في جريمة غسل الأموال؟",
+   "options": {
+    "A": "تأجيل تنفيذ العملية لمراجعتها",
+    "B": "التستر على الجريمة",
+    "C": "رفض فتح الحساب",
+    "D": "الإبلاغ عن العملية للجهات المختصة"
+   },
+   "explanation": "يشمل الاشتراك الاتفاق أو المساعدة أو التحريض أو تقديم المشورة أو النصح أو التسهيل أو التواطؤ أو التستر على أي من أفعال غسل الأموال. أما الإبلاغ عن العملية المشبوهة أو رفضها أو تأجيلها فهي إجراءات وقائية لا اشتراك."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-05-105",
+  "exam": "CME-1B",
+  "chapter": 5,
+  "topic": "5.1 Money laundering offences",
+  "difficulty": 3,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 5.1",
+  "answer": "B",
+  "en": {
+   "stem": "A person accepts a large sum from a relative, knowing it was obtained through fraud, and spends it on a car. They do not try to hide where the money came from. Have they committed a money laundering act?",
+   "options": {
+    "A": "No, because they did not commit the fraud themselves",
+    "B": "Yes, receiving and using funds known to be proceeds of crime is a money laundering act",
+    "C": "Only if the amount is transferred outside the Kingdom",
+    "D": "No, money laundering requires an attempt to disguise the source"
+   },
+   "explanation": "The AML Law lists acquiring, possessing, transporting, using, receiving or transferring funds known to be proceeds of crime as a money laundering act in its own right. No separate intention to disguise the source is required for this act."
+  },
+  "ar": {
+   "stem": "قبل شخص مبلغًا كبيرًا من أحد أقاربه وهو يعلم أنه تم الحصول عليه بالاحتيال، وأنفقه على شراء سيارة دون أن يحاول إخفاء مصدر المال. هل ارتكب فعلًا من أفعال غسل الأموال؟",
+   "options": {
+    "A": "لا، لأنه لم يرتكب الاحتيال بنفسه",
+    "B": "نعم، تسلّم أموال معلوم أنها من متحصلات جريمة واستخدامها فعل من أفعال غسل الأموال",
+    "C": "فقط إذا حُوِّل المبلغ إلى خارج المملكة",
+    "D": "لا، لأن غسل الأموال يتطلب محاولة إخفاء المصدر"
+   },
+   "explanation": "ينص نظام مكافحة غسل الأموال على أن اكتساب الأموال المعلوم أنها من متحصلات جريمة أو حيازتها أو نقلها أو استخدامها أو تسلّمها يُعدّ في حد ذاته فعلًا من أفعال غسل الأموال، ولا يُشترط لهذا الفعل قصد مستقل لإخفاء المصدر."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-05-106",
+  "exam": "CME-1B",
+  "chapter": 5,
+  "topic": "5.2 Risk assessment",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 5.2",
+  "answer": "C",
+  "en": {
+   "stem": "What is the starting point of the risk-based approach that a Capital Market Institution must adopt under the AML Law?",
+   "options": {
+    "A": "The annual external audit",
+    "B": "Filing the first suspicious activity report",
+    "C": "The firm's money laundering risk assessment",
+    "D": "Opening the first client account"
+   },
+   "explanation": "Under the risk-based approach a firm's AML controls must reflect the risks it faces, so the starting point is the risk assessment the firm is required to carry out under the AML Law."
+  },
+  "ar": {
+   "stem": "ما نقطة البداية للنهج القائم على المخاطر الذي يجب أن تتبناه مؤسسة السوق المالية وفق نظام مكافحة غسل الأموال؟",
+   "options": {
+    "A": "المراجعة الخارجية السنوية",
+    "B": "رفع أول بلاغ عن نشاط مشبوه",
+    "C": "تقييم المؤسسة لمخاطر غسل الأموال",
+    "D": "فتح أول حساب لعميل"
+   },
+   "explanation": "يتطلب النهج القائم على المخاطر أن تعكس ضوابط المؤسسة لمكافحة غسل الأموال المخاطر التي تتعرض لها، ولذلك فنقطة البداية هي تقييم المخاطر الذي يلزم النظامُ المؤسسةَ بإجرائه."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-05-107",
+  "exam": "CME-1B",
+  "chapter": 5,
+  "topic": "5.2 Risk assessment",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 5.2",
+  "answer": "C",
+  "en": {
+   "stem": "What must a Capital Market Institution do with its money laundering risks under the AML Law?",
+   "options": {
+    "A": "Transfer them to the Authority",
+    "B": "Disclose them in its advertisements",
+    "C": "Identify, assess and document them",
+    "D": "Insure against them with an insurance company"
+   },
+   "explanation": "Capital Market Institutions must identify, assess and document their money laundering risks, taking into account factors such as customers, countries, products and services, transactions and delivery channels."
+  },
+  "ar": {
+   "stem": "ماذا يجب على مؤسسة السوق المالية أن تفعل بمخاطر غسل الأموال التي تواجهها وفق نظام مكافحة غسل الأموال؟",
+   "options": {
+    "A": "نقلها إلى الهيئة",
+    "B": "الإفصاح عنها في إعلاناتها",
+    "C": "تحديدها وتقييمها وتوثيقها",
+    "D": "التأمين ضدها لدى شركة تأمين"
+   },
+   "explanation": "يجب على مؤسسات السوق المالية تحديد مخاطر غسل الأموال التي تواجهها وتقييمها وتوثيقها، مع مراعاة عوامل مثل العملاء والدول والمنتجات والخدمات والعمليات وقنوات تقديم الخدمة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-05-108",
+  "exam": "CME-1B",
+  "chapter": 5,
+  "topic": "5.2 Risk assessment",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 5.2",
+  "answer": "A",
+  "en": {
+   "stem": "What is the main purpose of the money laundering risk assessment process?",
+   "options": {
+    "A": "To give the firm a comprehensive understanding of the principal areas of money laundering risk it faces",
+    "B": "To calculate the fines the firm may face",
+    "C": "To decide which clients must be reported to the authorities",
+    "D": "To replace the need for customer due diligence"
+   },
+   "explanation": "The risk assessment is meant to ensure the firm has a comprehensive understanding of the principal areas of money laundering risk to which it is exposed, so that it can tailor its controls, including due diligence, to those risks."
+  },
+  "ar": {
+   "stem": "ما الغرض الرئيس من عملية تقييم مخاطر غسل الأموال؟",
+   "options": {
+    "A": "تمكين المؤسسة من فهم شامل للمجالات الرئيسة لمخاطر غسل الأموال التي تواجهها",
+    "B": "حساب الغرامات التي قد تتعرض لها المؤسسة",
+    "C": "تحديد العملاء الذين يجب الإبلاغ عنهم للجهات المختصة",
+    "D": "الاستغناء عن العناية الواجبة تجاه العملاء"
+   },
+   "explanation": "يهدف تقييم المخاطر إلى ضمان فهم المؤسسة فهمًا شاملًا للمجالات الرئيسة لمخاطر غسل الأموال التي تتعرض لها، حتى تتمكن من مواءمة ضوابطها، ومنها العناية الواجبة، مع تلك المخاطر."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-05-109",
+  "exam": "CME-1B",
+  "chapter": 5,
+  "topic": "5.2 Risk assessment",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 5.2",
+  "answer": "A",
+  "en": {
+   "stem": "Based on the outcome of its risk assessment, what must a Capital Market Institution develop and implement?",
+   "options": {
+    "A": "Internal policies, controls and procedures to mitigate the risks identified",
+    "B": "A request for exemption from the AML Law",
+    "C": "A marketing plan for low-risk products",
+    "D": "A list of clients to be closed immediately"
+   },
+   "explanation": "Firms must develop and implement internal policies, controls and procedures that are appropriate to manage and mitigate the risks identified, and must monitor and update them so they remain relevant."
+  },
+  "ar": {
+   "stem": "بناءً على نتائج تقييم المخاطر، ما الذي يجب على مؤسسة السوق المالية إعداده وتطبيقه؟",
+   "options": {
+    "A": "سياسات وضوابط وإجراءات داخلية للحد من المخاطر المحددة",
+    "B": "طلب إعفاء من نظام مكافحة غسل الأموال",
+    "C": "خطة تسويقية للمنتجات منخفضة المخاطر",
+    "D": "قائمة بالعملاء الذين يجب إغلاق حساباتهم فورًا"
+   },
+   "explanation": "يجب على المؤسسات إعداد سياسات وضوابط وإجراءات داخلية مناسبة لإدارة المخاطر المحددة والحد منها وتطبيقها، ومراقبتها وتحديثها لتبقى ملائمة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-05-110",
+  "exam": "CME-1B",
+  "chapter": 5,
+  "topic": "5.2 Risk assessment",
+  "difficulty": 3,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 5.2",
+  "answer": "C",
+  "en": {
+   "stem": "A Capital Market Institution's risk assessment shows a high level of money laundering risk. Besides robust due diligence, whose countermeasures on high-risk countries must it apply?",
+   "options": {
+    "A": "The Board of the Exchange",
+    "B": "The firm's external auditor",
+    "C": "The Anti-Money Laundering Permanent Committee",
+    "D": "The Securities Depository Center"
+   },
+   "explanation": "Firms with high levels of money laundering risk must implement extensive and robust due diligence procedures and apply the countermeasures prescribed by the Anti-Money Laundering Permanent Committee on high-risk countries."
+  },
+  "ar": {
+   "stem": "أظهر تقييم المخاطر لدى مؤسسة سوق مالية مستوى مرتفعًا من مخاطر غسل الأموال. إلى جانب العناية الواجبة الصارمة، ما الجهة التي يجب أن تطبق المؤسسة تدابيرها المضادة المتعلقة بالدول عالية المخاطر؟",
+   "options": {
+    "A": "مجلس إدارة السوق",
+    "B": "المراجع الخارجي للمؤسسة",
+    "C": "اللجنة الدائمة لمكافحة غسل الأموال",
+    "D": "مركز إيداع الأوراق المالية"
+   },
+   "explanation": "يجب على المؤسسات ذات المستوى المرتفع من مخاطر غسل الأموال تطبيق إجراءات عناية واجبة موسعة وصارمة، وتطبيق التدابير المضادة التي تحددها اللجنة الدائمة لمكافحة غسل الأموال بشأن الدول عالية المخاطر."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-05-111",
+  "exam": "CME-1B",
+  "chapter": 5,
+  "topic": "5.2 Customer due diligence",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 5.2",
+  "answer": "B",
+  "en": {
+   "stem": "At what point must a Capital Market Institution first apply customer due diligence to a new client?",
+   "options": {
+    "A": "Only if the client deposits a large amount",
+    "B": "Before opening the account or establishing the relationship",
+    "C": "Only after the client's first transaction",
+    "D": "Within 30 days after opening the account"
+   },
+   "explanation": "Due diligence must be applied before opening a new account or establishing a new business relationship. It is then repeated regularly during the relationship."
+  },
+  "ar": {
+   "stem": "متى يجب على مؤسسة السوق المالية أن تطبق العناية الواجبة لأول مرة على عميل جديد؟",
+   "options": {
+    "A": "فقط إذا أودع العميل مبلغًا كبيرًا",
+    "B": "قبل فتح الحساب أو إقامة العلاقة",
+    "C": "بعد أول عملية للعميل فقط",
+    "D": "خلال 30 يومًا من فتح الحساب"
+   },
+   "explanation": "يجب تطبيق العناية الواجبة قبل فتح حساب جديد أو إقامة علاقة عمل جديدة، ثم تُكرَّر بصفة دورية خلال العلاقة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-05-112",
+  "exam": "CME-1B",
+  "chapter": 5,
+  "topic": "5.2 Customer due diligence",
+  "difficulty": 3,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 5.2",
+  "answer": "D",
+  "en": {
+   "stem": "A person with no account at a firm asks it to carry out three small transactions on the same day that appear to be connected. What is the firm's due diligence obligation?",
+   "options": {
+    "A": "Apply due diligence after the third transaction is complete",
+    "B": "Apply due diligence only if any single transaction is large",
+    "C": "No due diligence is needed for occasional customers",
+    "D": "Apply due diligence before carrying out the transactions, as they appear to be linked"
+   },
+   "explanation": "Due diligence is required before carrying out a transaction for a customer with no established business relationship, whether it is a single transaction or a series of transactions that appear to be linked."
+  },
+  "ar": {
+   "stem": "طلب شخص ليس لديه حساب لدى مؤسسة تنفيذ ثلاث عمليات صغيرة في اليوم نفسه يبدو أنها مترابطة. ما التزام المؤسسة فيما يخص العناية الواجبة؟",
+   "options": {
+    "A": "تطبيق العناية الواجبة بعد إتمام العملية الثالثة",
+    "B": "تطبيق العناية الواجبة فقط إذا كانت إحدى العمليات كبيرة",
+    "C": "لا حاجة إلى العناية الواجبة مع العملاء العرضيين",
+    "D": "تطبيق العناية الواجبة قبل تنفيذ العمليات لأنها تبدو مترابطة"
+   },
+   "explanation": "يجب تطبيق العناية الواجبة قبل تنفيذ أي عملية لعميل لا تربطه بالمؤسسة علاقة عمل قائمة، سواء كانت عملية واحدة أو سلسلة عمليات يبدو أنها مترابطة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-05-113",
+  "exam": "CME-1B",
+  "chapter": 5,
+  "topic": "5.2 Customer due diligence",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 5.2",
+  "answer": "A",
+  "en": {
+   "stem": "Which of the following is an example of a legal person for customer due diligence purposes?",
+   "options": {
+    "A": "A foundation",
+    "B": "A self-employed consultant",
+    "C": "A minor child",
+    "D": "A retired teacher"
+   },
+   "explanation": "Due diligence differs for natural persons (individuals) and legal persons such as companies, trusts or foundations."
+  },
+  "ar": {
+   "stem": "أيٌّ مما يلي مثال على شخص اعتباري لأغراض العناية الواجبة تجاه العملاء؟",
+   "options": {
+    "A": "مؤسسة غير ربحية",
+    "B": "مستشار يعمل لحسابه الخاص",
+    "C": "طفل قاصر",
+    "D": "معلم متقاعد"
+   },
+   "explanation": "تختلف العناية الواجبة بين الأشخاص الطبيعيين (الأفراد) والأشخاص الاعتباريين مثل الشركات والصناديق الائتمانية والمؤسسات."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-05-114",
+  "exam": "CME-1B",
+  "chapter": 5,
+  "topic": "5.2 Customer due diligence",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 5.2",
+  "answer": "D",
+  "en": {
+   "stem": "What must a firm use to verify a customer's identity?",
+   "options": {
+    "A": "Information found on the customer's social media",
+    "B": "A reference from another client of the firm",
+    "C": "A signed statement from the customer only",
+    "D": "Reliable, independent source documents, data or information"
+   },
+   "explanation": "The minimum due diligence measures require the firm to identify the customer and verify their identity using reliable, independent source documents, data or information."
+  },
+  "ar": {
+   "stem": "ما الذي يجب أن تستخدمه المؤسسة للتحقق من هوية العميل؟",
+   "options": {
+    "A": "معلومات من حسابات العميل على وسائل التواصل الاجتماعي",
+    "B": "تزكية من عميل آخر للمؤسسة",
+    "C": "إقرار موقّع من العميل فقط",
+    "D": "مستندات أو بيانات أو معلومات موثوقة ومن مصادر مستقلة"
+   },
+   "explanation": "تتطلب الحدود الدنيا للعناية الواجبة أن تتعرف المؤسسة على هوية العميل وتتحقق منها باستخدام مستندات أو بيانات أو معلومات موثوقة ومن مصادر مستقلة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-05-115",
+  "exam": "CME-1B",
+  "chapter": 5,
+  "topic": "5.2 Customer due diligence",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 5.2",
+  "answer": "D",
+  "en": {
+   "stem": "When onboarding a company, which of the following is part of the minimum information the firm must obtain about it?",
+   "options": {
+    "A": "The personal addresses of all its employees",
+    "B": "The credit rating of each of its customers",
+    "C": "Its revenue forecasts for the next five years",
+    "D": "The powers that regulate and bind the company"
+   },
+   "explanation": "For legal entities the minimum is the name and legal form, proof of existence, names of directors, senior managers or trustees, the registered office address (and principal place of business if different), and the powers that regulate and bind the entity."
+  },
+  "ar": {
+   "stem": "عند قبول شركة عميلًا، أيٌّ مما يلي من الحد الأدنى للمعلومات التي يجب أن تحصل عليها المؤسسة عنها؟",
+   "options": {
+    "A": "العناوين الشخصية لجميع موظفيها",
+    "B": "التصنيف الائتماني لكل عميل من عملائها",
+    "C": "توقعات إيراداتها للسنوات الخمس القادمة",
+    "D": "الصلاحيات التي تنظم الشركة وتُلزمها"
+   },
+   "explanation": "الحد الأدنى للكيانات الاعتبارية هو الاسم والشكل النظامي، وإثبات الوجود، وأسماء أعضاء مجلس الإدارة أو كبار المديرين أو الأمناء، وعنوان المكتب المسجل (والمقر الرئيس لمزاولة النشاط إن كان مختلفًا)، والصلاحيات التي تنظم الكيان وتُلزمه."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-05-116",
+  "exam": "CME-1B",
+  "chapter": 5,
+  "topic": "5.2 Customer due diligence",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 5.2",
+  "answer": "A",
+  "en": {
+   "stem": "For a corporate client, which address must the firm obtain as part of the minimum identification information?",
+   "options": {
+    "A": "The registered office and, if different, the principal place of business",
+    "B": "The home address of every shareholder",
+    "C": "The address of the company's external auditor",
+    "D": "Only the address where the board meets"
+   },
+   "explanation": "For legal entities the minimum includes the name and legal form, proof of existence, names of directors, senior managers or trustees, the address of the registered office and, if different, the principal place of business, and the powers that regulate and bind the entity."
+  },
+  "ar": {
+   "stem": "بالنسبة للعميل من الشركات، ما العنوان الذي يجب أن تحصل عليه المؤسسة ضمن الحد الأدنى لمعلومات الهوية؟",
+   "options": {
+    "A": "المكتب المسجل، والمقر الرئيس لمزاولة النشاط إن كان مختلفًا",
+    "B": "عنوان سكن كل مساهم",
+    "C": "عنوان المراجع الخارجي للشركة",
+    "D": "عنوان مكان اجتماع مجلس الإدارة فقط"
+   },
+   "explanation": "يشمل الحد الأدنى للكيانات الاعتبارية الاسم والشكل النظامي، وإثبات الوجود، وأسماء أعضاء مجلس الإدارة أو كبار المديرين أو الأمناء، وعنوان المكتب المسجل والمقر الرئيس لمزاولة النشاط إن كان مختلفًا، والصلاحيات التي تنظم الكيان وتُلزمه."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-05-117",
+  "exam": "CME-1B",
+  "chapter": 5,
+  "topic": "5.2 Customer due diligence",
+  "difficulty": 3,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 5.2",
+  "answer": "A",
+  "en": {
+   "stem": "A firm takes on a client that is a legal arrangement, such as a trust or endowment. Whom must it identify and take reasonable measures to verify?",
+   "options": {
+    "A": "The settlor (endower), the trustee, the beneficiaries or classes of beneficiaries, and any natural person with ultimate effective control",
+    "B": "Only the trustee, as the person who signs the account documents",
+    "C": "Only the senior managing official of the trustee",
+    "D": "Only beneficiaries who hold 25% or more of the assets"
+   },
+   "explanation": "For a legal arrangement the firm must identify and take reasonable measures to verify the settlor or endower, the holder (trustee), the beneficiaries or classes of beneficiaries, and any other natural person exercising ultimate effective control. The 25% test and the senior managing official fallback apply to legal persons such as companies."
+  },
+  "ar": {
+   "stem": "قبلت مؤسسة عميلًا هو ترتيب قانوني، مثل صندوق ائتماني أو وقف. من الذي يجب عليها التعرف على هويته واتخاذ تدابير معقولة للتحقق منها؟",
+   "options": {
+    "A": "المُنشئ (الواقف)، والأمين، والمستفيدين أو فئات المستفيدين، وأي شخص طبيعي يمارس سيطرة فعلية نهائية",
+    "B": "الأمين فقط بصفته من يوقّع مستندات الحساب",
+    "C": "كبير المسؤولين الإداريين لدى الأمين فقط",
+    "D": "المستفيدين الذين يملكون 25% أو أكثر من الأصول فقط"
+   },
+   "explanation": "في حالة الترتيب القانوني يجب على المؤسسة التعرف على هوية المُنشئ أو الواقف، والأمين، والمستفيدين أو فئات المستفيدين، وأي شخص طبيعي آخر يمارس سيطرة فعلية نهائية، واتخاذ تدابير معقولة للتحقق منها. أما معيار 25% واللجوء إلى كبير المسؤولين الإداريين فيتعلقان بالأشخاص الاعتباريين كالشركات."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-05-118",
+  "exam": "CME-1B",
+  "chapter": 5,
+  "topic": "5.2 Customer due diligence",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 5.2",
+  "answer": "B",
+  "en": {
+   "stem": "As part of customer due diligence, what must a firm understand and obtain information on, in addition to the customer's identity?",
+   "options": {
+    "A": "The customer's views on the firm's fees",
+    "B": "The purpose and intended nature of the business relationship",
+    "C": "The customer's other investment advisers' names",
+    "D": "The customer's political opinions"
+   },
+   "explanation": "The minimum due diligence measures include understanding and obtaining information on the purpose and intended nature of the business relationship. Without this, the firm cannot judge whether later transactions are consistent with expectations."
+  },
+  "ar": {
+   "stem": "ضمن العناية الواجبة تجاه العملاء، ما الذي يجب أن تفهمه المؤسسة وتحصل على معلومات عنه إضافةً إلى هوية العميل؟",
+   "options": {
+    "A": "رأي العميل في رسوم المؤسسة",
+    "B": "الغرض من علاقة العمل وطبيعتها المتوقعة",
+    "C": "أسماء المستشارين الاستثماريين الآخرين للعميل",
+    "D": "الآراء السياسية للعميل"
+   },
+   "explanation": "تشمل الحدود الدنيا للعناية الواجبة فهم الغرض من علاقة العمل وطبيعتها المتوقعة والحصول على معلومات عنهما، ودون ذلك لا تستطيع المؤسسة الحكم على مدى اتساق العمليات اللاحقة مع المتوقع."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-05-119",
+  "exam": "CME-1B",
+  "chapter": 5,
+  "topic": "5.2 Customer due diligence",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 5.3",
+  "answer": "A",
+  "en": {
+   "stem": "What are the three levels of due diligence a firm can apply after assessing a customer's risk?",
+   "options": {
+    "A": "Simplified, standard and enhanced",
+    "B": "Initial, annual and final",
+    "C": "Retail, professional and institutional",
+    "D": "Basic, intermediate and advanced"
+   },
+   "explanation": "The risk assessment of a particular customer lets the firm decide on the appropriate level of due diligence: simplified, standard or enhanced."
+  },
+  "ar": {
+   "stem": "ما مستويات العناية الواجبة الثلاثة التي يمكن للمؤسسة تطبيقها بعد تقييم مخاطر العميل؟",
+   "options": {
+    "A": "المبسطة والعادية والمعززة",
+    "B": "الأولية والسنوية والنهائية",
+    "C": "الأفراد والمهنيون والمؤسسات",
+    "D": "الأساسية والمتوسطة والمتقدمة"
+   },
+   "explanation": "يتيح تقييم مخاطر العميل للمؤسسة تحديد المستوى المناسب من العناية الواجبة: المبسطة أو العادية أو المعززة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-05-120",
+  "exam": "CME-1B",
+  "chapter": 5,
+  "topic": "5.2 PEPs",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 5.2",
+  "answer": "A",
+  "en": {
+   "stem": "Which of the following is a politically exposed person (PEP) under the AML Implementing Regulations?",
+   "options": {
+    "A": "A deputy director of an international organisation",
+    "B": "A branch manager of a retail shop",
+    "C": "A newly qualified lawyer in private practice",
+    "D": "A university student working part time"
+   },
+   "explanation": "PEPs include heads of state or government, senior politicians, senior government, judicial or military officials, senior executives of state-owned corporations and important party officials, as well as directors, deputy directors and board members of international organisations."
+  },
+  "ar": {
+   "stem": "أيٌّ مما يلي يُعدّ من الأشخاص السياسيين المعرضين للمخاطر وفق اللائحة التنفيذية لنظام مكافحة غسل الأموال؟",
+   "options": {
+    "A": "نائب مدير منظمة دولية",
+    "B": "مدير فرع متجر تجزئة",
+    "C": "محامٍ حديث التخرج يعمل في مكتب خاص",
+    "D": "طالب جامعي يعمل بدوام جزئي"
+   },
+   "explanation": "يشمل الأشخاص السياسيون المعرضون للمخاطر رؤساء الدول أو الحكومات، وكبار السياسيين، وكبار المسؤولين الحكوميين أو القضائيين أو العسكريين، وكبار التنفيذيين في الشركات المملوكة للدولة، والمسؤولين المهمين في الأحزاب، وكذلك المديرين ونوابهم وأعضاء مجالس الإدارة في المنظمات الدولية."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-05-121",
+  "exam": "CME-1B",
+  "chapter": 5,
+  "topic": "5.2 PEPs",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 5.2",
+  "answer": "A",
+  "en": {
+   "stem": "A company applies to open an account with a firm. Whose status must the firm check to see whether a prominent public function is held?",
+   "options": {
+    "A": "The company's beneficial owners",
+    "B": "No one, as the PEP rules apply only to individual customers",
+    "C": "Only the employee who submits the application",
+    "D": "Only the company's external auditor"
+   },
+   "explanation": "Firms must determine whether a customer, or the beneficial owner in the case of a legal entity, holds a prominent public function in the Kingdom, in a foreign country or in an international organisation."
+  },
+  "ar": {
+   "stem": "تقدمت شركة بطلب فتح حساب لدى مؤسسة. من الذي يجب أن تتحقق المؤسسة من شغله وظيفة عامة عليا؟",
+   "options": {
+    "A": "المستفيدين الحقيقيين من الشركة",
+    "B": "لا أحد، لأن قواعد الأشخاص السياسيين تنطبق على العملاء الأفراد فقط",
+    "C": "الموظف الذي يقدم الطلب فقط",
+    "D": "المراجع الخارجي للشركة فقط"
+   },
+   "explanation": "يجب على المؤسسات التحقق مما إذا كان العميل، أو المستفيد الحقيقي في حالة الكيان الاعتباري، يشغل وظيفة عامة عليا في المملكة أو في دولة أجنبية أو في منظمة دولية."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-05-122",
+  "exam": "CME-1B",
+  "chapter": 5,
+  "topic": "5.2 PEPs",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 5.2",
+  "answer": "C",
+  "en": {
+   "stem": "Are Capital Market Institutions prohibited from doing business with politically exposed persons?",
+   "options": {
+    "A": "Yes, in all cases",
+    "B": "No, and no extra measures are needed",
+    "C": "No, but they must apply enhanced due diligence",
+    "D": "Yes, unless the Authority grants an exemption"
+   },
+   "explanation": "PEPs are recognised as higher-risk clients, but firms are not prohibited from doing business with them. Instead, enhanced due diligence is required so that the firm can be confident the related transactions are legitimate."
+  },
+  "ar": {
+   "stem": "هل يُحظر على مؤسسات السوق المالية التعامل مع الأشخاص السياسيين المعرضين للمخاطر؟",
+   "options": {
+    "A": "نعم، في جميع الحالات",
+    "B": "لا، ولا حاجة إلى أي تدابير إضافية",
+    "C": "لا، لكن يجب عليها تطبيق العناية الواجبة المعززة",
+    "D": "نعم، ما لم تمنح الهيئة إعفاءً"
+   },
+   "explanation": "يُعدّ الأشخاص السياسيون المعرضون للمخاطر عملاء أعلى مخاطرة، لكن التعامل معهم غير محظور، وإنما يجب تطبيق العناية الواجبة المعززة لتتأكد المؤسسة من مشروعية العمليات المرتبطة بهم."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-05-123",
+  "exam": "CME-1B",
+  "chapter": 5,
+  "topic": "5.2 PEPs",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 5.2",
+  "answer": "C",
+  "en": {
+   "stem": "A client co-owns a trading company with a serving minister of a foreign country. How should the firm classify the client?",
+   "options": {
+    "A": "As an ordinary client, because only the minister is a PEP",
+    "B": "As a PEP only if they also hold a public office",
+    "C": "As a close associate of a PEP, because of the joint beneficial ownership",
+    "D": "As a family member of a PEP"
+   },
+   "explanation": "Close associates include anyone with joint beneficial ownership of a legal entity with a PEP or a close business relationship with a PEP, and anyone who beneficially owns a legal entity or arrangement set up for the de facto benefit of a PEP."
+  },
+  "ar": {
+   "stem": "يشترك عميل في ملكية شركة تجارية مع وزير في منصبه في دولة أجنبية. كيف يجب أن تصنّف المؤسسة هذا العميل؟",
+   "options": {
+    "A": "عميل عادي، لأن الوزير وحده هو الشخص السياسي",
+    "B": "شخص سياسي فقط إذا كان يشغل وظيفة عامة أيضًا",
+    "C": "شريك مقرب من شخص سياسي معرض للمخاطر بسبب الملكية الحقيقية المشتركة",
+    "D": "فرد من عائلة شخص سياسي معرض للمخاطر"
+   },
+   "explanation": "يشمل الشركاء المقربون كل من يشترك مع الشخص السياسي في الملكية الحقيقية لكيان اعتباري أو تربطه به علاقة عمل وثيقة، وكل من يملك ملكية حقيقية لكيان اعتباري أو ترتيب قانوني أُنشئ لمصلحة الشخص السياسي فعليًا."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-05-124",
+  "exam": "CME-1B",
+  "chapter": 5,
+  "topic": "5.2 PEPs",
+  "difficulty": 3,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 5.2",
+  "answer": "A",
+  "en": {
+   "stem": "A long-standing client of a firm is appointed as a senior government official in a foreign country. What must the firm do to keep the relationship?",
+   "options": {
+    "A": "Obtain senior management approval to continue, establish the source of wealth and funds, and apply enhanced ongoing monitoring",
+    "B": "Close the account, because foreign PEPs cannot remain clients",
+    "C": "Nothing, because the measures apply only when a relationship is first established",
+    "D": "Notify the General Directorate of Financial Intelligence and wait for its approval"
+   },
+   "explanation": "For a foreign PEP, senior management approval is needed before establishing or continuing the relationship, together with reasonable measures to establish the source of wealth and funds and enhanced ongoing monitoring. Becoming a PEP mid-relationship therefore triggers these measures."
+  },
+  "ar": {
+   "stem": "عُيّن عميل قديم لدى مؤسسة في منصب حكومي رفيع في دولة أجنبية. ماذا يجب على المؤسسة أن تفعل للاستمرار في العلاقة؟",
+   "options": {
+    "A": "الحصول على موافقة الإدارة العليا على الاستمرار، وتحديد مصدر الثروة والأموال، وتطبيق مراقبة مستمرة معززة",
+    "B": "إغلاق الحساب، لأن الأشخاص السياسيين الأجانب لا يجوز أن يبقوا عملاء",
+    "C": "لا شيء، لأن التدابير تنطبق فقط عند إقامة العلاقة لأول مرة",
+    "D": "إخطار الإدارة العامة للتحريات المالية وانتظار موافقتها"
+   },
+   "explanation": "في حالة الشخص السياسي الأجنبي يلزم الحصول على موافقة الإدارة العليا قبل إقامة العلاقة أو الاستمرار فيها، مع اتخاذ تدابير معقولة لتحديد مصدر الثروة والأموال وإجراء مراقبة مستمرة معززة، ولذلك فإن تحوّل العميل إلى شخص سياسي أثناء العلاقة يستوجب تطبيق هذه التدابير."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-05-125",
+  "exam": "CME-1B",
+  "chapter": 5,
+  "topic": "5.2 Correspondent relationships",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 5.2",
+  "answer": "C",
+  "en": {
+   "stem": "What is a correspondent relationship?",
+   "options": {
+    "A": "A relationship between the Authority and the Exchange",
+    "B": "A relationship between a firm and its retail clients by post",
+    "C": "A relationship in which one bank provides services, such as wire transfers or deposits, to another bank",
+    "D": "An agreement between two listed companies to merge"
+   },
+   "explanation": "A correspondent relationship is one where a bank provides services to another bank (the respondent bank), such as wire transfers or accepting deposits, typically to facilitate cross-border transactions."
+  },
+  "ar": {
+   "stem": "ما المقصود بعلاقة المراسلة؟",
+   "options": {
+    "A": "العلاقة بين الهيئة والسوق",
+    "B": "علاقة بين مؤسسة وعملائها الأفراد عبر البريد",
+    "C": "علاقة يقدم فيها بنك خدمات، كالتحويلات البرقية أو قبول الودائع، لبنك آخر",
+    "D": "اتفاق بين شركتين مدرجتين على الاندماج"
+   },
+   "explanation": "علاقة المراسلة هي علاقة يقدم فيها بنك خدمات لبنك آخر (البنك المستجيب)، مثل التحويلات البرقية أو قبول الودائع، وذلك عادةً لتسهيل العمليات عبر الحدود."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-05-126",
+  "exam": "CME-1B",
+  "chapter": 5,
+  "topic": "5.2 Correspondent relationships",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 5.2",
+  "answer": "C",
+  "en": {
+   "stem": "Which statement about correspondent relationships is correct?",
+   "options": {
+    "A": "They are prohibited for Capital Market Institutions",
+    "B": "They carry no money laundering risk because both parties are banks",
+    "C": "They are a common and legitimate part of international banking but can increase money laundering risk",
+    "D": "They are allowed only with shell banks"
+   },
+   "explanation": "Correspondent arrangements are common and legitimate, but they can expose a bank to increased money laundering risk because it carries out transactions for the respondent's clients without a direct relationship with them."
+  },
+  "ar": {
+   "stem": "أي العبارات التالية عن علاقات المراسلة صحيحة؟",
+   "options": {
+    "A": "هي محظورة على مؤسسات السوق المالية",
+    "B": "لا تنطوي على مخاطر غسل أموال لأن الطرفين بنكان",
+    "C": "هي جزء شائع ومشروع من العمل المصرفي الدولي لكنها قد تزيد مخاطر غسل الأموال",
+    "D": "هي مسموحة مع البنوك الصورية فقط"
+   },
+   "explanation": "ترتيبات المراسلة شائعة ومشروعة، لكنها قد تعرّض البنك لمخاطر أعلى لغسل الأموال لأنه ينفذ عمليات لعملاء البنك المستجيب دون علاقة مباشرة معهم."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-05-127",
+  "exam": "CME-1B",
+  "chapter": 5,
+  "topic": "5.2 Correspondent relationships",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 5.2",
+  "answer": "B",
+  "en": {
+   "stem": "Which of the following is NOT one of the risk-mitigating measures a firm takes before entering a cross-border correspondent relationship?",
+   "options": {
+    "A": "Finding out whether the respondent has faced money laundering investigations or regulatory action",
+    "B": "Requiring the respondent bank to list its shares on the Exchange",
+    "C": "Clearly understanding each party's responsibilities for AML",
+    "D": "Determining the respondent bank's reputation and the quality of its supervision"
+   },
+   "explanation": "The measures include understanding the respondent's business, its reputation and quality of supervision, any money laundering investigations or regulatory action, its AML controls, each party's AML responsibilities, and confirming it does not allow shell banks to use its accounts. Listing on the Exchange is not one of them."
+  },
+  "ar": {
+   "stem": "أيٌّ مما يلي ليس من تدابير الحد من المخاطر التي تتخذها المؤسسة قبل الدخول في علاقة مراسلة عابرة للحدود؟",
+   "options": {
+    "A": "معرفة ما إذا كان البنك المستجيب قد خضع لتحقيقات في غسل الأموال أو لإجراءات رقابية",
+    "B": "إلزام البنك المستجيب بإدراج أسهمه في السوق",
+    "C": "الفهم الواضح لمسؤوليات كل طرف في مكافحة غسل الأموال",
+    "D": "تحديد سمعة البنك المستجيب وجودة الرقابة عليه"
+   },
+   "explanation": "تشمل التدابير فهم طبيعة عمل البنك المستجيب، وسمعته وجودة الرقابة عليه، وما إذا خضع لتحقيقات في غسل الأموال أو لإجراءات رقابية، وتقييم ضوابطه لمكافحة غسل الأموال، وفهم مسؤوليات كل طرف، والتأكد من أنه لا يسمح للبنوك الصورية باستخدام حساباته. وليس منها إدراج أسهمه في السوق."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-05-128",
+  "exam": "CME-1B",
+  "chapter": 5,
+  "topic": "5.3 Monitoring and reporting",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 5.3",
+  "answer": "A",
+  "en": {
+   "stem": "When monitoring a client's transactions on an ongoing basis, what should the firm check them against?",
+   "options": {
+    "A": "Its knowledge of the customer, their commercial activities and risk profile, and where necessary their source of funds",
+    "B": "The average transactions of all clients in the market",
+    "C": "The customer's credit rating only",
+    "D": "The firm's own sales targets for the year"
+   },
+   "explanation": "Firms must monitor and scrutinise transactions, documents and data on an ongoing basis to ensure they are consistent with their knowledge of the customer, the customer's commercial activities and risk profile, and where necessary the source of funds."
+  },
+  "ar": {
+   "stem": "عند المراقبة المستمرة لعمليات العميل، بماذا يجب أن تقارنها المؤسسة؟",
+   "options": {
+    "A": "معرفتها بالعميل ونشاطه التجاري وملف مخاطره، ومصدر أمواله عند الحاجة",
+    "B": "متوسط عمليات جميع العملاء في السوق",
+    "C": "التصنيف الائتماني للعميل فقط",
+    "D": "أهداف المبيعات السنوية للمؤسسة"
+   },
+   "explanation": "يجب على المؤسسات مراقبة العمليات والمستندات والبيانات وفحصها بصفة مستمرة للتأكد من اتساقها مع معرفتها بالعميل ونشاطه التجاري وملف مخاطره، ومع مصدر أمواله عند الحاجة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-05-129",
+  "exam": "CME-1B",
+  "chapter": 5,
+  "topic": "5.3 Monitoring and reporting",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 5.3",
+  "answer": "C",
+  "en": {
+   "stem": "A firm's monitoring identifies a large and complex transaction. Who is best placed to review it?",
+   "options": {
+    "A": "An automated system alone, with no human review",
+    "B": "Any front-office employee who is available",
+    "C": "Specialist staff with knowledge of money laundering methods and risks",
+    "D": "The client who placed the transaction"
+   },
+   "explanation": "High-volume, low-risk transactions can be monitored mainly through automated systems, but larger or more complex transactions may need review by specialist staff with particular knowledge of money laundering methods and risks."
+  },
+  "ar": {
+   "stem": "رصدت أنظمة المراقبة لدى مؤسسة عملية كبيرة ومعقدة. من الأنسب لمراجعتها؟",
+   "options": {
+    "A": "نظام آلي وحده دون مراجعة بشرية",
+    "B": "أي موظف متاح في المكتب الأمامي",
+    "C": "موظفون متخصصون لديهم معرفة بأساليب غسل الأموال ومخاطره",
+    "D": "العميل الذي طلب تنفيذ العملية"
+   },
+   "explanation": "يمكن مراقبة العمليات الكثيرة منخفضة المخاطر عبر الأنظمة الآلية بصورة رئيسة، أما العمليات الأكبر أو الأكثر تعقيدًا فقد تحتاج إلى مراجعة موظفين متخصصين لديهم معرفة خاصة بأساليب غسل الأموال ومخاطره."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-05-130",
+  "exam": "CME-1B",
+  "chapter": 5,
+  "topic": "5.3 Monitoring and reporting",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 5.3",
+  "answer": "A",
+  "en": {
+   "stem": "What should a suspicious activity report to the General Directorate of Financial Intelligence contain?",
+   "options": {
+    "A": "All information relating to the transaction and the parties involved",
+    "B": "The firm's opinion of the client's character",
+    "C": "Only the amount of the transaction",
+    "D": "Only the client's name"
+   },
+   "explanation": "The report should include all information relating to the transaction and the relevant parties, and the firm must then respond promptly and fully to any request for further information."
+  },
+  "ar": {
+   "stem": "ماذا يجب أن يتضمن البلاغ عن نشاط مشبوه المرفوع إلى الإدارة العامة للتحريات المالية؟",
+   "options": {
+    "A": "جميع المعلومات المتعلقة بالعملية والأطراف ذات العلاقة",
+    "B": "رأي المؤسسة في شخصية العميل",
+    "C": "مبلغ العملية فقط",
+    "D": "اسم العميل فقط"
+   },
+   "explanation": "يجب أن يتضمن البلاغ جميع المعلومات المتعلقة بالعملية والأطراف ذات العلاقة، ثم يجب على المؤسسة الاستجابة بسرعة وبشكل كامل لأي طلب لمعلومات إضافية."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-05-131",
+  "exam": "CME-1B",
+  "chapter": 5,
+  "topic": "5.3 Monitoring and reporting",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 5.3",
+  "answer": "B",
+  "en": {
+   "stem": "Why are Capital Market Institutions required to report on the basis of suspicion rather than waiting for proof of money laundering?",
+   "options": {
+    "A": "Because suspicion reports are only needed for very large amounts",
+    "B": "Because launderers usually disguise their activity, so firms rarely have clear proof",
+    "C": "Because firms are responsible for prosecuting offenders",
+    "D": "Because reports based on proof are sent to the Exchange instead"
+   },
+   "explanation": "It is rare for a firm to have clear proof, because criminals typically disguise their laundering. Firms must therefore report any activity giving rise to suspicion, or reasonable grounds to suspect, even without specific proof."
+  },
+  "ar": {
+   "stem": "لماذا يُلزَم مؤسسات السوق المالية بالإبلاغ بناءً على الاشتباه بدلًا من انتظار دليل على غسل الأموال؟",
+   "options": {
+    "A": "لأن بلاغات الاشتباه مطلوبة فقط للمبالغ الكبيرة جدًا",
+    "B": "لأن غاسلي الأموال عادةً ما يموّهون نشاطهم، فنادرًا ما يتوفر لدى المؤسسات دليل واضح",
+    "C": "لأن المؤسسات مسؤولة عن ملاحقة الجناة قضائيًا",
+    "D": "لأن البلاغات المبنية على دليل تُرسَل إلى السوق بدلًا من ذلك"
+   },
+   "explanation": "نادرًا ما يتوفر لدى المؤسسة دليل واضح لأن المجرمين عادةً ما يموّهون عمليات الغسل، ولذلك يجب عليها الإبلاغ عن أي نشاط يثير الاشتباه أو تتوفر أسباب معقولة للاشتباه فيه، حتى دون دليل محدد."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-05-132",
+  "exam": "CME-1B",
+  "chapter": 5,
+  "topic": "5.4 AML penalties",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 5.4",
+  "answer": "C",
+  "en": {
+   "stem": "Which of the following is a measure the Authority can take against a Capital Market Institution that breaches the AML Law?",
+   "options": {
+    "A": "Requiring it to list its shares on the Exchange",
+    "B": "Ordering it to pay compensation to every client",
+    "C": "Ordering it to report on the measures it is taking to address the violation",
+    "D": "Transferring its clients to the Saudi Central Bank"
+   },
+   "explanation": "Measures include a written warning, an order to comply with a specific action, an order to report on the measures taken to address the violation, fines of up to SAR 5 million, restrictions on directors' powers, employment bans, dismissal of directors or senior managers, and suspension or revocation of activities or the licence."
+  },
+  "ar": {
+   "stem": "أيٌّ مما يلي من التدابير التي يجوز للهيئة اتخاذها ضد مؤسسة سوق مالية تخالف نظام مكافحة غسل الأموال؟",
+   "options": {
+    "A": "إلزامها بإدراج أسهمها في السوق",
+    "B": "إلزامها بدفع تعويض لكل عميل",
+    "C": "إلزامها بتقديم تقرير عن التدابير المتخذة لمعالجة المخالفة",
+    "D": "نقل عملائها إلى البنك المركزي السعودي"
+   },
+   "explanation": "تشمل التدابير الإنذار الكتابي، والأمر بالالتزام بإجراء محدد، والأمر بتقديم تقرير عن التدابير المتخذة لمعالجة المخالفة، والغرامة حتى 5 ملايين ريال، وتقييد صلاحيات أعضاء مجلس الإدارة، والمنع من العمل، وعزل أعضاء مجلس الإدارة أو كبار المديرين، وتعليق الأنشطة أو الترخيص أو إلغاؤه."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-05-133",
+  "exam": "CME-1B",
+  "chapter": 5,
+  "topic": "5.4 AML penalties",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 5.4",
+  "answer": "C",
+  "en": {
+   "stem": "Which of the following is an aggravating circumstance that increases the penalty for a money laundering offence?",
+   "options": {
+    "A": "Providing information about other offenders before the authorities knew of the crime",
+    "B": "Laundering a relatively small amount",
+    "C": "Committing the offence through a charitable or educational institution",
+    "D": "Being a first-time offender"
+   },
+   "explanation": "Aggravating circumstances include organised crime, violence or weapons, abuse of public office, human trafficking, exploitation of persons or minors, using a correctional, charitable or educational institution or social service facility, and a prior conviction. Informing on other offenders is a mitigating circumstance."
+  },
+  "ar": {
+   "stem": "أيٌّ مما يلي يُعدّ ظرفًا مشددًا يرفع عقوبة جريمة غسل الأموال؟",
+   "options": {
+    "A": "تقديم معلومات عن الجناة الآخرين قبل علم السلطات بالجريمة",
+    "B": "غسل مبلغ صغير نسبيًا",
+    "C": "ارتكاب الجريمة من خلال مؤسسة خيرية أو تعليمية",
+    "D": "ارتكاب الجريمة لأول مرة"
+   },
+   "explanation": "تشمل الظروف المشددة الجريمة المنظمة، واستخدام العنف أو السلاح، واستغلال الوظيفة العامة، والاتجار بالبشر، واستغلال الأشخاص أو القُصّر، وارتكاب الجريمة من خلال مؤسسة إصلاحية أو خيرية أو تعليمية أو مرفق خدمة اجتماعية، ووجود حكم سابق بالإدانة. أما الإبلاغ عن الجناة الآخرين فظرف مخفف."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-05-134",
+  "exam": "CME-1B",
+  "chapter": 5,
+  "topic": "5.4 AML penalties",
+  "difficulty": 3,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 5.4",
+  "answer": "B",
+  "en": {
+   "stem": "An individual is convicted of money laundering and has a previous money laundering conviction abroad. What is the maximum prison term the court may impose?",
+   "options": {
+    "A": "20 years",
+    "B": "15 years",
+    "C": "10 years",
+    "D": "7 years"
+   },
+   "explanation": "A prior conviction in the Kingdom or abroad is an aggravating circumstance. With aggravating circumstances the penalty is imprisonment of 3 to 15 years and/or a fine of up to SAR 7 million, compared with 2 to 10 years in the standard case."
+  },
+  "ar": {
+   "stem": "أُدين شخص بجريمة غسل أموال وسبق أن صدر بحقه حكم بالإدانة في جريمة غسل أموال خارج المملكة. ما الحد الأقصى لعقوبة السجن التي يجوز للمحكمة الحكم بها؟",
+   "options": {
+    "A": "20 سنة",
+    "B": "15 سنة",
+    "C": "10 سنوات",
+    "D": "7 سنوات"
+   },
+   "explanation": "يُعدّ وجود حكم سابق بالإدانة داخل المملكة أو خارجها ظرفًا مشددًا، وعقوبة الجريمة مع الظروف المشددة السجن من 3 إلى 15 سنة و/أو غرامة لا تزيد على 7 ملايين ريال، مقارنةً بالسجن من سنتين إلى 10 سنوات في الحالة العادية."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-05-135",
+  "exam": "CME-1B",
+  "chapter": 5,
+  "topic": "5.4 AML penalties",
+  "difficulty": 3,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 5.4",
+  "answer": "A",
+  "en": {
+   "stem": "What are the minimum prison terms for a money laundering offence in the standard case, with aggravating circumstances, and with mitigating circumstances, in that order?",
+   "options": {
+    "A": "2 years, 3 years, 1 year",
+    "B": "1 year, 3 years, 2 years",
+    "C": "2 years, 5 years, 1 year",
+    "D": "3 years, 5 years, 2 years"
+   },
+   "explanation": "The standard range is 2 to 10 years, the aggravated range is 3 to 15 years, and the mitigated range is 1 to 7 years, in each case with or instead of a fine (up to SAR 5 million, 7 million and 3 million respectively)."
+  },
+  "ar": {
+   "stem": "ما الحد الأدنى لعقوبة السجن في جريمة غسل الأموال في الحالة العادية، ومع الظروف المشددة، ومع الظروف المخففة، على الترتيب؟",
+   "options": {
+    "A": "سنتان، 3 سنوات، سنة واحدة",
+    "B": "سنة واحدة، 3 سنوات، سنتان",
+    "C": "سنتان، 5 سنوات، سنة واحدة",
+    "D": "3 سنوات، 5 سنوات، سنتان"
+   },
+   "explanation": "النطاق في الحالة العادية من سنتين إلى 10 سنوات، ومع الظروف المشددة من 3 إلى 15 سنة، ومع الظروف المخففة من سنة إلى 7 سنوات، وفي كل حالة مع غرامة أو بدلًا منها (حتى 5 ملايين و7 ملايين و3 ملايين ريال على الترتيب)."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-05-136",
+  "exam": "CME-1B",
+  "chapter": 5,
+  "topic": "5.4 AML penalties",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 5.4",
+  "answer": "D",
+  "en": {
+   "stem": "Apart from imprisonment and fines, what else may a court's verdict in a money laundering case include?",
+   "options": {
+    "A": "Listing the offender's company on the Exchange",
+    "B": "Automatic closure of every account held by the offender's relatives",
+    "C": "A requirement for the offender to join the Authority's staff",
+    "D": "Publication of a summary of the verdict and its circumstances"
+   },
+   "explanation": "In each type of money laundering case, the verdict may include publication of a summary of the verdict and the related circumstances."
+  },
+  "ar": {
+   "stem": "إلى جانب السجن والغرامة، ماذا يجوز أن يتضمن حكم المحكمة في قضية غسل أموال؟",
+   "options": {
+    "A": "إدراج شركة الجاني في السوق",
+    "B": "إغلاق جميع حسابات أقارب الجاني تلقائيًا",
+    "C": "إلزام الجاني بالعمل لدى الهيئة",
+    "D": "نشر ملخص الحكم وظروفه"
+   },
+   "explanation": "يجوز في كل أنواع قضايا غسل الأموال أن يتضمن الحكم نشر ملخص له وللظروف المتعلقة به."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-05-137",
+  "exam": "CME-1B",
+  "chapter": 5,
+  "topic": "5.5 CFT Law",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 5.5",
+  "answer": "B",
+  "en": {
+   "stem": "Which law sets out the obligations of Capital Market Institutions to identify and prevent terrorist financing?",
+   "options": {
+    "A": "The Capital Market Law",
+    "B": "The Combating Terrorism Crimes and its Financing Law",
+    "C": "The Securities Business Regulations",
+    "D": "The Companies Law"
+   },
+   "explanation": "The Combating Terrorism Crimes and its Financing Law (the CFT Law) imposes specific obligations on Capital Market Institutions to identify and prevent terrorist financing, including risk assessment and due diligence."
+  },
+  "ar": {
+   "stem": "ما النظام الذي يحدد التزامات مؤسسات السوق المالية في كشف تمويل الإرهاب ومنعه؟",
+   "options": {
+    "A": "نظام السوق المالية",
+    "B": "نظام مكافحة جرائم الإرهاب وتمويله",
+    "C": "لائحة أعمال الأوراق المالية",
+    "D": "نظام الشركات"
+   },
+   "explanation": "يفرض نظام مكافحة جرائم الإرهاب وتمويله التزامات محددة على مؤسسات السوق المالية لكشف تمويل الإرهاب ومنعه، ومنها تقييم المخاطر والعناية الواجبة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-05-138",
+  "exam": "CME-1B",
+  "chapter": 5,
+  "topic": "5.5 CFT Law",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 5.5",
+  "answer": "B",
+  "en": {
+   "stem": "Under the CFT Law, what must a Capital Market Institution be able to do with its terrorist financing risks?",
+   "options": {
+    "A": "Report them to the Exchange every quarter",
+    "B": "Identify, assess, understand and document them",
+    "C": "Transfer them to its clients by contract",
+    "D": "Ignore them if its AML risk is low"
+   },
+   "explanation": "As with AML, the starting point is a comprehensive understanding of the CFT risks: the firm must identify, assess, understand and document its terrorist financing risks, considering customers, countries, products and services, transactions and delivery channels."
+  },
+  "ar": {
+   "stem": "وفق نظام مكافحة جرائم الإرهاب وتمويله، ماذا يجب أن تكون مؤسسة السوق المالية قادرة على فعله بمخاطر تمويل الإرهاب؟",
+   "options": {
+    "A": "إبلاغ السوق بها كل ربع سنة",
+    "B": "تحديدها وتقييمها وفهمها وتوثيقها",
+    "C": "نقلها إلى عملائها بموجب عقد",
+    "D": "تجاهلها إذا كانت مخاطر غسل الأموال لديها منخفضة"
+   },
+   "explanation": "كما في مكافحة غسل الأموال، نقطة البداية هي الفهم الشامل لمخاطر تمويل الإرهاب، إذ يجب على المؤسسة تحديدها وتقييمها وفهمها وتوثيقها، مع مراعاة العملاء والدول والمنتجات والخدمات والعمليات وقنوات تقديم الخدمة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-05-139",
+  "exam": "CME-1B",
+  "chapter": 5,
+  "topic": "5.7 CFT penalties",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 5.7",
+  "answer": "B",
+  "en": {
+   "stem": "Which of the following measures may be applied to a Capital Market Institution that breaches the CFT Law?",
+   "options": {
+    "A": "Transferring its licence to the Saudi Central Bank",
+    "B": "Dismissing its directors or senior managers",
+    "C": "Requiring it to merge with another firm",
+    "D": "Fining each of its clients"
+   },
+   "explanation": "Besides a fine of up to SAR 5 million per violation, measures include banning individuals from the sector, dismissing directors or senior managers, suspending or restricting business activities, and suspending, restricting or revoking the licence."
+  },
+  "ar": {
+   "stem": "أيٌّ من التدابير التالية يجوز تطبيقه على مؤسسة سوق مالية تخالف نظام مكافحة جرائم الإرهاب وتمويله؟",
+   "options": {
+    "A": "نقل ترخيصها إلى البنك المركزي السعودي",
+    "B": "عزل أعضاء مجلس إدارتها أو كبار مديريها",
+    "C": "إلزامها بالاندماج مع مؤسسة أخرى",
+    "D": "تغريم كل عميل من عملائها"
+   },
+   "explanation": "إلى جانب الغرامة التي تصل إلى 5 ملايين ريال عن كل مخالفة، تشمل التدابير منع أفراد من العمل في القطاع، وعزل أعضاء مجلس الإدارة أو كبار المديرين، وتعليق الأنشطة أو تقييدها، وتعليق الترخيص أو تقييده أو إلغاءه."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-05-140",
+  "exam": "CME-1B",
+  "chapter": 5,
+  "topic": "5.6 Record keeping",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 5.6",
+  "answer": "D",
+  "en": {
+   "stem": "Why are AML and CFT records important, beyond simply complying with the law?",
+   "options": {
+    "A": "They are used to set the firm's fees",
+    "B": "They allow the firm to market products to clients",
+    "C": "They replace the need for ongoing monitoring",
+    "D": "They evidence the firm's compliance and can provide crucial information for investigations"
+   },
+   "explanation": "Records provide evidence that the firm is meeting its legal and regulatory obligations, and may also provide crucial information in an investigation into a particular customer relationship or transaction."
+  },
+  "ar": {
+   "stem": "لماذا تُعدّ سجلات مكافحة غسل الأموال وتمويل الإرهاب مهمة، إلى جانب مجرد الالتزام بالنظام؟",
+   "options": {
+    "A": "فهي تُستخدم لتحديد رسوم المؤسسة",
+    "B": "فهي تتيح للمؤسسة تسويق المنتجات للعملاء",
+    "C": "فهي تغني عن المراقبة المستمرة",
+    "D": "فهي تثبت التزام المؤسسة ويمكن أن توفر معلومات حاسمة للتحقيقات"
+   },
+   "explanation": "توفر السجلات دليلًا على وفاء المؤسسة بالتزاماتها النظامية والرقابية، وقد توفر كذلك معلومات حاسمة عند التحقيق في علاقة عميل معين أو عملية معينة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-05-141",
+  "exam": "CME-1B",
+  "chapter": 5,
+  "topic": "5.6 Record keeping",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 5.6",
+  "answer": "B",
+  "en": {
+   "stem": "From when does the ten-year retention period for transaction records run?",
+   "options": {
+    "A": "From the date of the firm's last regulatory inspection",
+    "B": "From the date the transaction was concluded or the account was closed",
+    "C": "From the end of the firm's financial year",
+    "D": "From the date the client was first contacted"
+   },
+   "explanation": "Records and documents for both domestic and international clients must be kept for ten years from the date of concluding the transaction or closing the account. The same rules apply to domestic and foreign transactions."
+  },
+  "ar": {
+   "stem": "من متى تبدأ مدة الاحتفاظ بسجلات العمليات البالغة عشر سنوات؟",
+   "options": {
+    "A": "من تاريخ آخر تفتيش رقابي على المؤسسة",
+    "B": "من تاريخ إتمام العملية أو إغلاق الحساب",
+    "C": "من نهاية السنة المالية للمؤسسة",
+    "D": "من تاريخ أول تواصل مع العميل"
+   },
+   "explanation": "يجب الاحتفاظ بالسجلات والمستندات المتعلقة بالعملاء المحليين والدوليين مدة عشر سنوات من تاريخ إتمام العملية أو إغلاق الحساب، وتنطبق المتطلبات نفسها على العمليات المحلية والأجنبية."
+  },
+  "status": "draft",
+  "origin": "new"
+ }
+]

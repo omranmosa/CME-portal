@@ -1,0 +1,2562 @@
+[
+ {
+  "id": "1B-08-001",
+  "exam": "CME-1B",
+  "chapter": 8,
+  "topic": "8.1 Conflicts of interest",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "CMI Regulations Art.41",
+  "answer": "A",
+  "en": {
+   "stem": "How must a Capital Market Institution disclose an actual or potential conflict of interest to a client?",
+   "options": {
+    "A": "In writing",
+    "B": "It need not disclose it",
+    "C": "Verbally, at the next meeting",
+    "D": "Only in the annual report"
+   },
+   "explanation": "Actual or potential conflicts of interest must be disclosed to the client in writing, unless the conflict involves inside information."
+  },
+  "ar": {
+   "stem": "كيف يجب على مؤسسة السوق المالية الإفصاح للعميل عن تعارض مصالح فعلي أو محتمل؟",
+   "options": {
+    "A": "كتابيًا",
+    "B": "لا يلزمها الإفصاح عنه",
+    "C": "شفهيًا في الاجتماع التالي",
+    "D": "في التقرير السنوي فقط"
+   },
+   "explanation": "يجب الإفصاح للعميل كتابيًا عن تعارض المصالح الفعلي أو المحتمل، ما لم يتعلق التعارض بمعلومات داخلية."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-08-002",
+  "exam": "CME-1B",
+  "chapter": 8,
+  "topic": "8.1 Conflicts of interest",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "CMI Regulations Art.41",
+  "answer": "C",
+  "en": {
+   "stem": "A conflict of interest cannot be disclosed because it involves inside information. What must the firm do?",
+   "options": {
+    "A": "Stop dealing with all clients",
+    "B": "Disclose it anyway",
+    "C": "Take reasonable steps to ensure the client is treated fairly",
+    "D": "Ask the client to sign a waiver"
+   },
+   "explanation": "Where the conflict cannot be disclosed because it relates to inside information, the firm must take reasonable steps to make sure the client is treated fairly."
+  },
+  "ar": {
+   "stem": "تعذر الإفصاح عن تعارض مصالح لأنه يتعلق بمعلومات داخلية. ماذا يجب على المؤسسة أن تفعل؟",
+   "options": {
+    "A": "التوقف عن التعامل مع جميع العملاء",
+    "B": "الإفصاح عنه رغم ذلك",
+    "C": "اتخاذ خطوات معقولة لضمان معاملة العميل بعدل",
+    "D": "مطالبة العميل بالتوقيع على تنازل"
+   },
+   "explanation": "إذا تعذر الإفصاح عن التعارض لتعلقه بمعلومات داخلية، يجب على المؤسسة اتخاذ خطوات معقولة لضمان معاملة العميل بعدل."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-08-003",
+  "exam": "CME-1B",
+  "chapter": 8,
+  "topic": "8.1 Conflicts of interest",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "CMI Regulations Art.41",
+  "answer": "D",
+  "en": {
+   "stem": "A client is told in writing about a conflict and confirms in writing that they want to go ahead. Who bears losses arising from the conflict?",
+   "options": {
+    "A": "The Exchange",
+    "B": "The Authority",
+    "C": "The firm, in all cases",
+    "D": "The client, as the firm is not liable to compensate losses caused by the disclosed conflict"
+   },
+   "explanation": "After disclosure and the client's written confirmation, the firm is not responsible for compensating losses resulting from that conflict. Best execution rules still apply."
+  },
+  "ar": {
+   "stem": "أُبلغ عميل كتابيًا بوجود تعارض مصالح، فأكد كتابيًا رغبته في المضي في العملية. من يتحمل الخسائر الناتجة عن التعارض؟",
+   "options": {
+    "A": "السوق",
+    "B": "الهيئة",
+    "C": "المؤسسة في جميع الأحوال",
+    "D": "العميل، إذ لا تلتزم المؤسسة بالتعويض عن الخسائر الناتجة عن التعارض المفصح عنه"
+   },
+   "explanation": "بعد الإفصاح وتأكيد العميل كتابيًا، لا تكون المؤسسة مسؤولة عن تعويض الخسائر الناتجة عن ذلك التعارض، مع بقاء قواعد أفضل تنفيذ سارية."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-08-004",
+  "exam": "CME-1B",
+  "chapter": 8,
+  "topic": "8.1 Conflicts of interest",
+  "difficulty": 3,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "CMI Regulations Art.41",
+  "answer": "D",
+  "en": {
+   "stem": "After a client accepts a disclosed conflict in writing, the firm executes the trade at a poor price when a better one was available. Is the firm protected?",
+   "options": {
+    "A": "Yes, the client accepted the conflict",
+    "B": "Yes, if the price difference was under 1%",
+    "C": "Only if the compliance officer approved",
+    "D": "No, best execution rules still apply"
+   },
+   "explanation": "Accepting a disclosed conflict does not remove the firm's duty of best execution. Failing to get the best available price is a separate breach."
+  },
+  "ar": {
+   "stem": "بعد أن قبل العميل كتابيًا تعارض مصالح مفصحًا عنه، نفذت المؤسسة الصفقة بسعر سيئ رغم توفر سعر أفضل. هل المؤسسة محمية؟",
+   "options": {
+    "A": "نعم، فقد قبل العميل التعارض",
+    "B": "نعم، إذا كان فرق السعر أقل من 1%",
+    "C": "فقط إذا وافق مسؤول المطابقة",
+    "D": "لا، فقواعد أفضل تنفيذ تظل سارية"
+   },
+   "explanation": "لا يُسقط قبول التعارض المفصح عنه واجب المؤسسة في تحقيق أفضل تنفيذ، والإخفاق في الحصول على أفضل سعر متاح مخالفة مستقلة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-08-005",
+  "exam": "CME-1B",
+  "chapter": 8,
+  "topic": "8.1 Chinese walls",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "CMI Regulations Art.30",
+  "answer": "A",
+  "en": {
+   "stem": "What is a Chinese wall arrangement?",
+   "options": {
+    "A": "A written arrangement so that confidential or inside information is known only to employees who need it for their work",
+    "B": "A rule on foreign investment",
+    "C": "A limit on trading volume",
+    "D": "A physical security barrier at the office"
+   },
+   "explanation": "A Chinese wall is a written arrangement designed so that confidential or inside information obtained by the firm is known only to the staff who need it for their work."
+  },
+  "ar": {
+   "stem": "ما المقصود بترتيبات الحواجز الصينية؟",
+   "options": {
+    "A": "ترتيب مكتوب يضمن ألا يعرف المعلومات السرية أو الداخلية إلا الموظفون الذين يحتاجونها لعملهم",
+    "B": "قاعدة بشأن الاستثمار الأجنبي",
+    "C": "حد لحجم التداول",
+    "D": "حاجز أمني مادي في المكتب"
+   },
+   "explanation": "الحواجز الصينية ترتيب مكتوب يهدف إلى ألا يطلع على المعلومات السرية أو الداخلية التي تحصل عليها المؤسسة إلا الموظفون الذين يحتاجونها لأداء عملهم."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-08-006",
+  "exam": "CME-1B",
+  "chapter": 8,
+  "topic": "8.1 Chinese walls",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "CMI Regulations Art.30",
+  "answer": "C",
+  "en": {
+   "stem": "Which firms must have Chinese walls in place?",
+   "options": {
+    "A": "Only firms with more than 100 staff",
+    "B": "Only custodians",
+    "C": "Firms that provide corporate finance services together with dealing, advising or managing",
+    "D": "All companies listed on the Exchange"
+   },
+   "explanation": "Chinese walls are required in firms that provide corporate finance services as well as dealing, advising or managing services, because those businesses can hold inside information that the others must not use."
+  },
+  "ar": {
+   "stem": "أي المؤسسات يجب أن تطبق ترتيبات الحواجز الصينية؟",
+   "options": {
+    "A": "المؤسسات التي يزيد عدد موظفيها على 100 فقط",
+    "B": "أمناء الحفظ فقط",
+    "C": "المؤسسات التي تقدم خدمات تمويل الشركات إلى جانب التعامل أو المشورة أو الإدارة",
+    "D": "جميع الشركات المدرجة في السوق"
+   },
+   "explanation": "تُشترط الحواجز الصينية في المؤسسات التي تقدم خدمات تمويل الشركات إلى جانب خدمات التعامل أو المشورة أو الإدارة، لأن هذه الأعمال قد تملك معلومات داخلية يجب ألا تستخدمها الأقسام الأخرى."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-08-007",
+  "exam": "CME-1B",
+  "chapter": 8,
+  "topic": "8.1 Chinese walls",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "CMI Regulations Art.30",
+  "answer": "D",
+  "en": {
+   "stem": "A firm's corporate finance team holds inside information on Company X, while its dealing desk, behind an effective Chinese wall, buys Company X shares. Is the firm in breach of insider trading rules?",
+   "options": {
+    "A": "Yes, the firm as a whole holds the information",
+    "B": "Yes, unless the Authority approved the trade",
+    "C": "No, because corporate finance is exempt",
+    "D": "No, as long as the Chinese wall is effective and the dealers had no access to the information"
+   },
+   "explanation": "With effective Chinese walls in place, the firm and its staff do not breach insider trading rules when dealing in a security for which they had no access to inside information held elsewhere in the firm."
+  },
+  "ar": {
+   "stem": "يملك فريق تمويل الشركات في مؤسسة معلومات داخلية عن الشركة (س)، بينما اشترى مكتب التداول لديها، المفصول بحواجز صينية فعالة، أسهم الشركة (س). هل خالفت المؤسسة قواعد التداول بناءً على معلومات داخلية؟",
+   "options": {
+    "A": "نعم، فالمؤسسة ككل تملك المعلومات",
+    "B": "نعم، ما لم توافق الهيئة على الصفقة",
+    "C": "لا، لأن تمويل الشركات مستثنى",
+    "D": "لا، ما دامت الحواجز الصينية فعالة ولم يطلع المتداولون على المعلومات"
+   },
+   "explanation": "عند وجود حواجز صينية فعالة، لا تُعد المؤسسة وموظفوها مخالفين لقواعد التداول بناءً على معلومات داخلية عند التعامل في ورقة مالية لم يطلعوا على معلومات داخلية بشأنها يملكها قسم آخر في المؤسسة."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-08-008",
+  "exam": "CME-1B",
+  "chapter": 8,
+  "topic": "8.1 Chinese walls",
+  "difficulty": 3,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "CMI Regulations Art.30",
+  "answer": "C",
+  "en": {
+   "stem": "To rely on its Chinese wall as a defence, what must a firm be able to prove?",
+   "options": {
+    "A": "That the client asked for the trade",
+    "B": "That the trade was profitable",
+    "C": "That the arrangements suit its size and business, are implemented and maintained, and that the dealers neither had nor took advice from someone with the inside information",
+    "D": "Only that a policy document exists"
+   },
+   "explanation": "The firm must show that its Chinese walls are appropriate for the size and nature of its business, are implemented and maintained, and that no one involved in the dealing or advice had or took advice from an insider."
+  },
+  "ar": {
+   "stem": "للاحتجاج بالحواجز الصينية كدفاع، ماذا يجب أن تتمكن المؤسسة من إثباته؟",
+   "options": {
+    "A": "أن العميل طلب الصفقة",
+    "B": "أن الصفقة كانت مربحة",
+    "C": "أن الترتيبات تناسب حجمها وطبيعة أعمالها، وأنها مطبقة ومستمرة، وأن المتعاملين لم يطلعوا على المعلومات ولم يتلقوا مشورة ممن يملكها",
+    "D": "وجود وثيقة سياسة فقط"
+   },
+   "explanation": "يجب أن تثبت المؤسسة أن حواجزها الصينية مناسبة لحجم أعمالها وطبيعتها، وأنها مطبقة ومستمرة، وأن أحدًا من المشاركين في التعامل أو المشورة لم يطلع على المعلومات ولم يتلق مشورة من شخص مطلع."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-08-009",
+  "exam": "CME-1B",
+  "chapter": 8,
+  "topic": "8.1 Personal dealing",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "CMI Regulations Art.50",
+  "answer": "D",
+  "en": {
+   "stem": "What must an employee do before opening an investment account with another Capital Market Institution?",
+   "options": {
+    "A": "Nothing",
+    "B": "Get the client's consent",
+    "C": "Inform the Exchange",
+    "D": "Get prior consent from their employer"
+   },
+   "explanation": "An employee must obtain prior consent from the Capital Market Institution they work for before opening an investment account at another firm."
+  },
+  "ar": {
+   "stem": "ماذا يجب على الموظف فعله قبل فتح حساب استثماري لدى مؤسسة سوق مالية أخرى؟",
+   "options": {
+    "A": "لا شيء",
+    "B": "الحصول على موافقة العملاء",
+    "C": "إبلاغ السوق",
+    "D": "الحصول على موافقة مسبقة من المؤسسة التي يعمل لديها"
+   },
+   "explanation": "يجب على الموظف الحصول على موافقة مسبقة من مؤسسة السوق المالية التي يعمل لديها قبل فتح حساب استثماري لدى مؤسسة أخرى."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-08-010",
+  "exam": "CME-1B",
+  "chapter": 8,
+  "topic": "8.1 Personal dealing",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "CMI Regulations Art.50",
+  "answer": "C",
+  "en": {
+   "stem": "To whom must an employee disclose trades made through an account at another firm?",
+   "options": {
+    "A": "The external auditor",
+    "B": "No one",
+    "C": "The compliance officer",
+    "D": "The CEO"
+   },
+   "explanation": "Employees must disclose all securities transactions made through an account with another firm to the compliance officer, who sets procedures to monitor personal dealing."
+  },
+  "ar": {
+   "stem": "لمن يجب على الموظف الإفصاح عن صفقاته المنفذة عبر حساب لدى مؤسسة أخرى؟",
+   "options": {
+    "A": "المراجع الخارجي",
+    "B": "لا أحد",
+    "C": "مسؤول المطابقة والالتزام",
+    "D": "الرئيس التنفيذي"
+   },
+   "explanation": "يجب على الموظفين الإفصاح لمسؤول المطابقة والالتزام عن جميع صفقات الأوراق المالية المنفذة عبر حساب لدى مؤسسة أخرى، وهو من يضع إجراءات مراقبة التعاملات الشخصية."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-08-011",
+  "exam": "CME-1B",
+  "chapter": 8,
+  "topic": "8.1 Personal dealing",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "CMI Regulations Art.50",
+  "answer": "C",
+  "en": {
+   "stem": "An employee wants to buy shares directly from one of the firm's clients. Is this allowed?",
+   "options": {
+    "A": "Yes, if under SAR 50,000",
+    "B": "Yes, at market price",
+    "C": "No, an employee must not be a party to a transaction in which a client of the firm is a party",
+    "D": "Yes, with the client's consent"
+   },
+   "explanation": "An employee of a Capital Market Institution must not be a party to any securities transaction in which a client of the firm is also a party."
+  },
+  "ar": {
+   "stem": "يرغب موظف في شراء أسهم مباشرة من أحد عملاء المؤسسة. هل يجوز ذلك؟",
+   "options": {
+    "A": "نعم، إذا كانت أقل من 50,000 ريال",
+    "B": "نعم، بسعر السوق",
+    "C": "لا، لا يجوز للموظف أن يكون طرفًا في صفقة يكون أحد عملاء المؤسسة طرفًا فيها",
+    "D": "نعم، بموافقة العميل"
+   },
+   "explanation": "لا يجوز لموظف مؤسسة السوق المالية أن يكون طرفًا في أي صفقة أوراق مالية يكون أحد عملاء المؤسسة طرفًا فيها."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-08-012",
+  "exam": "CME-1B",
+  "chapter": 8,
+  "topic": "8.2 Contract notes and valuations",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "CMI Regulations Art.47",
+  "answer": "C",
+  "en": {
+   "stem": "When must a firm send a client a contract note?",
+   "options": {
+    "A": "Once a month",
+    "B": "Once a year",
+    "C": "After each purchase or sale of securities",
+    "D": "Only on request"
+   },
+   "explanation": "A written contract note must be sent after each purchase or sale, unless the firm manages the client's portfolio and the client has confirmed they do not need contract notes."
+  },
+  "ar": {
+   "stem": "متى يجب على المؤسسة إرسال إشعار تنفيذ للعميل؟",
+   "options": {
+    "A": "مرة كل شهر",
+    "B": "مرة كل سنة",
+    "C": "بعد كل عملية شراء أو بيع للأوراق المالية",
+    "D": "عند الطلب فقط"
+   },
+   "explanation": "يجب إرسال إشعار تنفيذ مكتوب بعد كل عملية شراء أو بيع، ما لم تكن المؤسسة مديرة لمحفظة العميل وأكد العميل عدم حاجته لإشعارات التنفيذ."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-08-013",
+  "exam": "CME-1B",
+  "chapter": 8,
+  "topic": "8.2 Contract notes and valuations",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "CMI Regulations Art.47",
+  "answer": "B",
+  "en": {
+   "stem": "In which case may a firm stop sending contract notes?",
+   "options": {
+    "A": "When trades are below SAR 10,000",
+    "B": "When the firm manages the client's portfolio and the client has confirmed they do not need them",
+    "C": "When the client is institutional",
+    "D": "When the client trades often"
+   },
+   "explanation": "The only exception is where the firm acts as the client's manager and the client has confirmed they do not need contract notes."
+  },
+  "ar": {
+   "stem": "في أي حالة يجوز للمؤسسة التوقف عن إرسال إشعارات التنفيذ؟",
+   "options": {
+    "A": "عندما تكون الصفقات أقل من 10,000 ريال",
+    "B": "عندما تدير المؤسسة محفظة العميل ويؤكد العميل عدم حاجته إليها",
+    "C": "عندما يكون العميل مؤسسيًا",
+    "D": "عندما يتداول العميل كثيرًا"
+   },
+   "explanation": "الاستثناء الوحيد أن تكون المؤسسة مديرة لمحفظة العميل ويؤكد العميل عدم حاجته لإشعارات التنفيذ."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-08-014",
+  "exam": "CME-1B",
+  "chapter": 8,
+  "topic": "8.2 Contract notes and valuations",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "CMI Regulations Art.47, Annex 5.5",
+  "answer": "B",
+  "en": {
+   "stem": "Which item is NOT required on a contract note?",
+   "options": {
+    "A": "Trade date and time",
+    "B": "The client's annual salary",
+    "C": "Settlement date",
+    "D": "Price and commission"
+   },
+   "explanation": "A contract note shows the firm's and client's details, trade date and time, the security, price, settlement date, commission, fees and taxes, currency and exchange rates where relevant, and open derivative positions."
+  },
+  "ar": {
+   "stem": "أيٌّ مما يلي لا يُشترط في إشعار التنفيذ؟",
+   "options": {
+    "A": "تاريخ الصفقة ووقتها",
+    "B": "الراتب السنوي للعميل",
+    "C": "تاريخ التسوية",
+    "D": "السعر والعمولة"
+   },
+   "explanation": "يتضمن إشعار التنفيذ بيانات المؤسسة والعميل، وتاريخ الصفقة ووقتها، والورقة المالية، والسعر، وتاريخ التسوية، والعمولة والرسوم والضرائب، والعملة وأسعار الصرف عند الاقتضاء، والمراكز المفتوحة في المشتقات."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-08-015",
+  "exam": "CME-1B",
+  "chapter": 8,
+  "topic": "8.2 Contract notes and valuations",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "CMI Regulations Art.48",
+  "answer": "A",
+  "en": {
+   "stem": "How often must a firm that manages a client's portfolio send a valuation report?",
+   "options": {
+    "A": "At least quarterly",
+    "B": "Annually",
+    "C": "Monthly",
+    "D": "Every six months"
+   },
+   "explanation": "When the firm acts as manager for the client, it must send a valuation report at least every quarter."
+  },
+  "ar": {
+   "stem": "ما الحد الأدنى لتكرار إرسال تقرير التقييم من المؤسسة التي تدير محفظة العميل؟",
+   "options": {
+    "A": "كل ربع سنة على الأقل",
+    "B": "سنويًا",
+    "C": "شهريًا",
+    "D": "كل ستة أشهر"
+   },
+   "explanation": "عندما تكون المؤسسة مديرة لمحفظة العميل، يجب أن ترسل له تقرير تقييم كل ربع سنة على الأقل."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-08-016",
+  "exam": "CME-1B",
+  "chapter": 8,
+  "topic": "8.2 Contract notes and valuations",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "CMI Regulations Art.48, Annex 5.6",
+  "answer": "D",
+  "en": {
+   "stem": "Which item must appear in a portfolio valuation report?",
+   "options": {
+    "A": "The manager's personal holdings",
+    "B": "A forecast of next year's returns",
+    "C": "The firm's profit for the quarter",
+    "D": "The basis of valuation and any securities pledged"
+   },
+   "explanation": "A valuation report shows the securities held, cash balances, total value, the basis of valuation, exchange rates, transactions in the period, fees, commissions and taxes, securities pledged, and open derivative positions."
+  },
+  "ar": {
+   "stem": "أيٌّ مما يلي يجب أن يتضمنه تقرير تقييم المحفظة؟",
+   "options": {
+    "A": "ممتلكات المدير الشخصية",
+    "B": "توقع عوائد السنة القادمة",
+    "C": "أرباح المؤسسة للربع",
+    "D": "أساس التقييم وأي أوراق مالية مرهونة"
+   },
+   "explanation": "يتضمن تقرير التقييم الأوراق المالية المملوكة، والأرصدة النقدية، والقيمة الإجمالية، وأساس التقييم، وأسعار الصرف، والعمليات خلال الفترة، والرسوم والعمولات والضرائب، والأوراق المالية المرهونة، والمراكز المفتوحة في المشتقات."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-08-017",
+  "exam": "CME-1B",
+  "chapter": 8,
+  "topic": "8.3 Client records",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "CMI Regulations Art.49",
+  "answer": "A",
+  "en": {
+   "stem": "Which statement about client records is correct?",
+   "options": {
+    "A": "They must at all times accurately record the assets and liabilities of each client and of all clients together",
+    "B": "They may be updated once a year",
+    "C": "They may be kept only by the custodian",
+    "D": "They only need to record trades above SAR 100,000"
+   },
+   "explanation": "Client records must be current and must accurately record the assets and liabilities of each client and of all clients collectively, with enough detail to prepare a statement for each client."
+  },
+  "ar": {
+   "stem": "أي العبارات التالية عن سجلات العملاء صحيحة؟",
+   "options": {
+    "A": "يجب أن تسجل في جميع الأوقات وبدقة أصول وخصوم كل عميل وجميع العملاء مجتمعين",
+    "B": "يجوز تحديثها مرة في السنة",
+    "C": "يجوز أن يحتفظ بها أمين الحفظ فقط",
+    "D": "يكفي أن تسجل الصفقات التي تتجاوز 100,000 ريال"
+   },
+   "explanation": "يجب أن تكون سجلات العملاء محدثة، وأن تسجل بدقة أصول وخصوم كل عميل وجميع العملاء مجتمعين، بتفاصيل كافية لإعداد كشف لكل عميل."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-08-018",
+  "exam": "CME-1B",
+  "chapter": 8,
+  "topic": "8.3 Client records",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "CMI Regulations Art.49",
+  "answer": "A",
+  "en": {
+   "stem": "Which item is NOT among the records a Capital Market Institution must keep?",
+   "options": {
+    "A": "The personal social media posts of clients",
+    "B": "Details of all client orders",
+    "C": "Purchases and sales for clients and for the firm's own account",
+    "D": "Receipts and payments of client money and assets"
+   },
+   "explanation": "Required records include client orders, purchases and sales for clients and the firm's own account, income and expenses per client, receipts and payments of client money and assets, holdings in each account, and client money and assets."
+  },
+  "ar": {
+   "stem": "أيٌّ مما يلي ليس من السجلات التي يجب على مؤسسة السوق المالية الاحتفاظ بها؟",
+   "options": {
+    "A": "منشورات العملاء الشخصية على وسائل التواصل الاجتماعي",
+    "B": "تفاصيل جميع أوامر العملاء",
+    "C": "عمليات الشراء والبيع للعملاء ولحساب المؤسسة الخاص",
+    "D": "المقبوضات والمدفوعات من أموال العملاء وأصولهم"
+   },
+   "explanation": "تشمل السجلات المطلوبة أوامر العملاء، وعمليات الشراء والبيع للعملاء ولحساب المؤسسة، وإيرادات ومصروفات كل عميل، ومقبوضات ومدفوعات أموال العملاء وأصولهم، وأرصدة كل حساب، وأموال العملاء وأصولهم."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-08-019",
+  "exam": "CME-1B",
+  "chapter": 8,
+  "topic": "8.3 Client records",
+  "difficulty": 3,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "CMI Regulations Art.49; AML Law Art.12",
+  "answer": "D",
+  "en": {
+   "stem": "Who may require a firm to keep AML records for longer than the usual ten years?",
+   "options": {
+    "A": "The client",
+    "B": "The firm's board",
+    "C": "The external auditor",
+    "D": "The Public Prosecution, for a criminal investigation or prosecution"
+   },
+   "explanation": "In specific cases, the Public Prosecution may require the record-keeping period to be extended for as long as needed for a criminal investigation or prosecution."
+  },
+  "ar": {
+   "stem": "من يجوز له أن يُلزم المؤسسة بالاحتفاظ بسجلات مكافحة غسل الأموال أكثر من السنوات العشر المعتادة؟",
+   "options": {
+    "A": "العميل",
+    "B": "مجلس إدارة المؤسسة",
+    "C": "المراجع الخارجي",
+    "D": "النيابة العامة، لأغراض تحقيق أو ادعاء جنائي"
+   },
+   "explanation": "في حالات معينة، يجوز للنيابة العامة إلزام المؤسسة بتمديد مدة الاحتفاظ بالسجلات طوال المدة اللازمة لتحقيق أو ادعاء جنائي."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-08-020",
+  "exam": "CME-1B",
+  "chapter": 8,
+  "topic": "8.3 Recorded calls",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "CMI Regulations Art.51",
+  "answer": "A",
+  "en": {
+   "stem": "Which telephone calls must a Capital Market Institution record?",
+   "options": {
+    "A": "All calls from clients or potential clients about securities business",
+    "B": "Only calls the client agrees to record",
+    "C": "Only calls with institutional clients",
+    "D": "Only calls over 5 minutes"
+   },
+   "explanation": "All telephone communications from clients or potential clients relating to securities business must be recorded, and the firm must tell clients that calls are recorded."
+  },
+  "ar": {
+   "stem": "ما المكالمات الهاتفية التي يجب على مؤسسة السوق المالية تسجيلها؟",
+   "options": {
+    "A": "جميع مكالمات العملاء أو العملاء المحتملين المتعلقة بأعمال الأوراق المالية",
+    "B": "المكالمات التي يوافق العميل على تسجيلها فقط",
+    "C": "المكالمات مع العملاء المؤسسيين فقط",
+    "D": "المكالمات التي تزيد على 5 دقائق فقط"
+   },
+   "explanation": "يجب تسجيل جميع الاتصالات الهاتفية من العملاء أو العملاء المحتملين المتعلقة بأعمال الأوراق المالية، ويجب على المؤسسة إبلاغ العملاء بأن المكالمات مسجلة."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-08-021",
+  "exam": "CME-1B",
+  "chapter": 8,
+  "topic": "8.3 Recorded calls",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "CMI Regulations Art.51",
+  "answer": "B",
+  "en": {
+   "stem": "How long must recordings of calls about securities business be kept?",
+   "options": {
+    "A": "Permanently",
+    "B": "10 years",
+    "C": "5 years",
+    "D": "1 year"
+   },
+   "explanation": "Call recordings must be kept for ten years from the date the call ended."
+  },
+  "ar": {
+   "stem": "ما المدة التي يجب الاحتفاظ فيها بتسجيلات المكالمات المتعلقة بأعمال الأوراق المالية؟",
+   "options": {
+    "A": "بشكل دائم",
+    "B": "10 سنوات",
+    "C": "5 سنوات",
+    "D": "سنة واحدة"
+   },
+   "explanation": "يجب الاحتفاظ بتسجيلات المكالمات عشر سنوات من تاريخ انتهاء المكالمة."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-08-022",
+  "exam": "CME-1B",
+  "chapter": 8,
+  "topic": "8.3 Recorded calls",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "CMI Regulations Art.51",
+  "answer": "C",
+  "en": {
+   "stem": "A call recording reaches the end of its ten-year retention period while a dispute about it is still open. What should the firm do?",
+   "options": {
+    "A": "Keep only a written summary",
+    "B": "Give it to the client and delete the copy",
+    "C": "Keep it until the dispute is fully resolved",
+    "D": "Delete it on schedule"
+   },
+   "explanation": "If there is a dispute or regulatory enquiry, the recording must be kept until the dispute is fully resolved or the enquiry is complete."
+  },
+  "ar": {
+   "stem": "بلغ تسجيل مكالمة نهاية مدة الاحتفاظ البالغة عشر سنوات، بينما لا يزال نزاع بشأنها قائمًا. ماذا يجب على المؤسسة أن تفعل؟",
+   "options": {
+    "A": "الاحتفاظ بملخص مكتوب فقط",
+    "B": "تسليمه للعميل وحذف النسخة",
+    "C": "الاحتفاظ به حتى تتم تسوية النزاع بالكامل",
+    "D": "حذفه في موعده"
+   },
+   "explanation": "عند وجود نزاع أو استفسار رقابي، يجب الاحتفاظ بالتسجيل حتى تتم تسوية النزاع بالكامل أو ينتهي الاستفسار."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-08-023",
+  "exam": "CME-1B",
+  "chapter": 8,
+  "topic": "8.4 Governance and compliance",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "CMI Regulations Art.53",
+  "answer": "B",
+  "en": {
+   "stem": "What is the purpose of a division of responsibilities (segregation of duties)?",
+   "options": {
+    "A": "To speed up trading",
+    "B": "To prevent errors and fraud and make clear who is responsible for what",
+    "C": "To avoid paying taxes",
+    "D": "To reduce staff numbers"
+   },
+   "explanation": "Segregation of duties means more than one person is needed to complete a task. It prevents errors and fraud, makes clear who is responsible for each area, and supports oversight by senior management and the governing body."
+  },
+  "ar": {
+   "stem": "ما الغرض من توزيع المسؤوليات (الفصل بين المهام)؟",
+   "options": {
+    "A": "تسريع التداول",
+    "B": "منع الأخطاء والاحتيال وتوضيح المسؤوليات",
+    "C": "تجنب دفع الضرائب",
+    "D": "تقليل عدد الموظفين"
+   },
+   "explanation": "يعني الفصل بين المهام الحاجة إلى أكثر من شخص لإتمام مهمة ما، وهو يمنع الأخطاء والاحتيال، ويوضح المسؤول عن كل مجال، ويدعم رقابة الإدارة العليا ومجلس الإدارة."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-08-024",
+  "exam": "CME-1B",
+  "chapter": 8,
+  "topic": "8.4 Governance and compliance",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "CMI Regulations Art.53",
+  "answer": "B",
+  "en": {
+   "stem": "Who is responsible for the division of responsibilities and oversight within a Capital Market Institution?",
+   "options": {
+    "A": "The compliance officer",
+    "B": "The governing body",
+    "C": "The Authority",
+    "D": "The external auditor"
+   },
+   "explanation": "The governing body is responsible for dividing responsibilities and for oversight within the firm."
+  },
+  "ar": {
+   "stem": "من المسؤول عن توزيع المسؤوليات والإشراف داخل مؤسسة السوق المالية؟",
+   "options": {
+    "A": "مسؤول المطابقة والالتزام",
+    "B": "مجلس الإدارة (الجهة الحاكمة)",
+    "C": "الهيئة",
+    "D": "المراجع الخارجي"
+   },
+   "explanation": "مجلس الإدارة (الجهة الحاكمة) مسؤول عن توزيع المسؤوليات والإشراف داخل المؤسسة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-08-025",
+  "exam": "CME-1B",
+  "chapter": 8,
+  "topic": "8.4 Governance and compliance",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "CMI Regulations Art.56",
+  "answer": "D",
+  "en": {
+   "stem": "How often must the governing body review the firm's responsibilities, systems and supervisory functions?",
+   "options": {
+    "A": "Every five years",
+    "B": "Every year",
+    "C": "Every two years",
+    "D": "Once every three years"
+   },
+   "explanation": "The governing body's review must be done once every three years, the resulting actions tracked to completion, and the reports kept for ten years."
+  },
+  "ar": {
+   "stem": "ما تكرار مراجعة مجلس الإدارة لمسؤوليات المؤسسة وأنظمتها ووظائفها الرقابية؟",
+   "options": {
+    "A": "كل خمس سنوات",
+    "B": "كل سنة",
+    "C": "كل سنتين",
+    "D": "مرة كل ثلاث سنوات"
+   },
+   "explanation": "يجب أن تُجرى مراجعة مجلس الإدارة مرة كل ثلاث سنوات، مع متابعة الإجراءات حتى اكتمالها، والاحتفاظ بالتقارير عشر سنوات."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-08-026",
+  "exam": "CME-1B",
+  "chapter": 8,
+  "topic": "8.4 Governance and compliance",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "CMI Regulations Art.57",
+  "answer": "B",
+  "en": {
+   "stem": "Who is ultimately responsible for making sure the firm complies with all laws and regulations?",
+   "options": {
+    "A": "The internal auditor",
+    "B": "The governing body",
+    "C": "The MLRO",
+    "D": "The compliance officer"
+   },
+   "explanation": "The firm appoints a senior compliance officer, but ultimate responsibility for compliance stays with the governing body."
+  },
+  "ar": {
+   "stem": "من يتحمل المسؤولية النهائية عن التزام المؤسسة بجميع الأنظمة واللوائح؟",
+   "options": {
+    "A": "المراجع الداخلي",
+    "B": "مجلس الإدارة (الجهة الحاكمة)",
+    "C": "مسؤول التبليغ عن غسل الأموال",
+    "D": "مسؤول المطابقة والالتزام"
+   },
+   "explanation": "تعين المؤسسة مسؤول مطابقة والتزام من كبار موظفيها، لكن المسؤولية النهائية عن الالتزام تظل على مجلس الإدارة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-08-027",
+  "exam": "CME-1B",
+  "chapter": 8,
+  "topic": "8.4 Governance and compliance",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "CMI Regulations Art.57",
+  "answer": "A",
+  "en": {
+   "stem": "Which task falls to the compliance function?",
+   "options": {
+    "A": "Writing and implementing the compliance manual and preparing reports and notifications to the Authority",
+    "B": "Auditing the financial statements",
+    "C": "Setting staff salaries",
+    "D": "Approving client trades for profit"
+   },
+   "explanation": "The compliance officer writes and implements the compliance manual, sets up and enforces the code of conduct, prepares reports and notifications to the Authority, and sets procedures for reporting compliance matters to the governing body."
+  },
+  "ar": {
+   "stem": "أي المهام التالية من اختصاص وظيفة المطابقة والالتزام؟",
+   "options": {
+    "A": "إعداد دليل المطابقة والالتزام وتطبيقه وإعداد التقارير والإشعارات المقدمة للهيئة",
+    "B": "مراجعة القوائم المالية",
+    "C": "تحديد رواتب الموظفين",
+    "D": "اعتماد صفقات العملاء لتحقيق الربح"
+   },
+   "explanation": "يعد مسؤول المطابقة والالتزام دليل المطابقة ويطبقه، ويضع قواعد السلوك ويضمن الالتزام بها، ويعد التقارير والإشعارات المقدمة للهيئة، ويضع إجراءات رفع مسائل الالتزام إلى مجلس الإدارة."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-08-028",
+  "exam": "CME-1B",
+  "chapter": 8,
+  "topic": "8.4 Governance and compliance",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "CMI Regulations Art.58",
+  "answer": "A",
+  "en": {
+   "stem": "Who should be among the members of a Compliance Committee, if a firm sets one up?",
+   "options": {
+    "A": "The CEO, the compliance officer and the MLRO",
+    "B": "The external auditor and the custodian",
+    "C": "The largest clients",
+    "D": "Only independent board members"
+   },
+   "explanation": "A Compliance Committee should include, but is not limited to, the CEO, the compliance officer and the MLRO. Its minutes are kept for ten years."
+  },
+  "ar": {
+   "stem": "من يجب أن يكون من أعضاء لجنة المطابقة والالتزام إذا أنشأتها المؤسسة؟",
+   "options": {
+    "A": "الرئيس التنفيذي ومسؤول المطابقة والالتزام ومسؤول التبليغ عن غسل الأموال",
+    "B": "المراجع الخارجي وأمين الحفظ",
+    "C": "كبار العملاء",
+    "D": "أعضاء مجلس الإدارة المستقلون فقط"
+   },
+   "explanation": "يجب أن تضم لجنة المطابقة والالتزام، دون أن تقتصر على، الرئيس التنفيذي ومسؤول المطابقة والالتزام ومسؤول التبليغ عن غسل الأموال، ويُحتفظ بمحاضرها عشر سنوات."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-08-029",
+  "exam": "CME-1B",
+  "chapter": 8,
+  "topic": "8.4 Governance and compliance",
+  "difficulty": 3,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "CMI Regulations Art.57",
+  "answer": "B",
+  "en": {
+   "stem": "Which statement about the compliance department is correct?",
+   "options": {
+    "A": "The Authority may review it only once every five years",
+    "B": "It must be adequately resourced and have free access to all the firm's records",
+    "C": "It reports only to the external auditor",
+    "D": "It may only see records the CEO approves"
+   },
+   "explanation": "The compliance department must be properly resourced and able to access all the firm's records freely. The Authority may review the firm's compliance arrangements at any time."
+  },
+  "ar": {
+   "stem": "أي العبارات التالية عن إدارة المطابقة والالتزام صحيحة؟",
+   "options": {
+    "A": "لا يجوز للهيئة مراجعتها إلا مرة كل خمس سنوات",
+    "B": "يجب أن تتوفر لها الموارد الكافية وأن تطلع بحرية على جميع سجلات المؤسسة",
+    "C": "ترفع تقاريرها للمراجع الخارجي فقط",
+    "D": "لا يجوز لها الاطلاع إلا على السجلات التي يوافق عليها الرئيس التنفيذي"
+   },
+   "explanation": "يجب أن تتوفر لإدارة المطابقة والالتزام الموارد الكافية، وأن تتمكن من الاطلاع بحرية على جميع سجلات المؤسسة، ويحق للهيئة مراجعة ترتيبات الالتزام في أي وقت."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-08-030",
+  "exam": "CME-1B",
+  "chapter": 8,
+  "topic": "8.4 Outsourcing and audit",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "CMI Regulations Art.59",
+  "answer": "A",
+  "en": {
+   "stem": "When a firm outsources a function, who remains responsible for the regulatory obligations?",
+   "options": {
+    "A": "The Capital Market Institution",
+    "B": "The outsourcing provider",
+    "C": "The Authority",
+    "D": "Responsibility is shared equally"
+   },
+   "explanation": "The firm remains responsible for its regulatory obligations. It must do due diligence on the provider, set out the scope in the contract, supervise the provider and take remedial action if needed."
+  },
+  "ar": {
+   "stem": "عندما تسند المؤسسة وظيفة إلى طرف خارجي، من يظل مسؤولًا عن الالتزامات النظامية؟",
+   "options": {
+    "A": "مؤسسة السوق المالية",
+    "B": "مقدم الخدمة الخارجي",
+    "C": "الهيئة",
+    "D": "تُقسم المسؤولية بالتساوي"
+   },
+   "explanation": "تظل المؤسسة مسؤولة عن التزاماتها النظامية، ويجب عليها إجراء العناية الواجبة على مقدم الخدمة، وتحديد نطاق الإسناد في العقد، والإشراف عليه، واتخاذ الإجراءات التصحيحية عند الحاجة."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-08-031",
+  "exam": "CME-1B",
+  "chapter": 8,
+  "topic": "8.4 Outsourcing and audit",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "CMI Regulations Art.59",
+  "answer": "D",
+  "en": {
+   "stem": "What must an outsourcing contract clearly state?",
+   "options": {
+    "A": "The provider's share price",
+    "B": "A guarantee of no errors",
+    "C": "The names of the firm's clients",
+    "D": "The extent and limits of the outsourced function"
+   },
+   "explanation": "An outsourcing contract must clearly set out the extent and limits of the outsourced function, with arrangements for the firm to supervise the provider."
+  },
+  "ar": {
+   "stem": "ما الذي يجب أن ينص عليه عقد الإسناد بوضوح؟",
+   "options": {
+    "A": "سعر سهم مقدم الخدمة",
+    "B": "ضمانًا بعدم وقوع أي أخطاء",
+    "C": "أسماء عملاء المؤسسة",
+    "D": "نطاق الوظيفة المسندة وحدودها"
+   },
+   "explanation": "يجب أن ينص عقد الإسناد بوضوح على نطاق الوظيفة المسندة وحدودها، مع وجود ترتيبات تمكّن المؤسسة من الإشراف على مقدم الخدمة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-08-032",
+  "exam": "CME-1B",
+  "chapter": 8,
+  "topic": "8.4 Outsourcing and audit",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "CMI Regulations Art.60",
+  "answer": "A",
+  "en": {
+   "stem": "How often must an Audit Committee meet, at minimum?",
+   "options": {
+    "A": "Twice a year",
+    "B": "Monthly",
+    "C": "Once a year",
+    "D": "Four times a year"
+   },
+   "explanation": "An Audit Committee must meet at least twice a year, minute its meetings and keep the minutes for ten years."
+  },
+  "ar": {
+   "stem": "ما الحد الأدنى لعدد اجتماعات لجنة المراجعة؟",
+   "options": {
+    "A": "مرتين في السنة",
+    "B": "شهريًا",
+    "C": "مرة في السنة",
+    "D": "أربع مرات في السنة"
+   },
+   "explanation": "يجب أن تجتمع لجنة المراجعة مرتين في السنة على الأقل، وأن توثق اجتماعاتها في محاضر يُحتفظ بها عشر سنوات."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-08-033",
+  "exam": "CME-1B",
+  "chapter": 8,
+  "topic": "8.4 Outsourcing and audit",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "CMI Regulations Art.60",
+  "answer": "B",
+  "en": {
+   "stem": "How long must Audit Committee minutes be kept?",
+   "options": {
+    "A": "15 years",
+    "B": "10 years",
+    "C": "5 years",
+    "D": "3 years"
+   },
+   "explanation": "Audit Committee minutes must be kept for ten years, like the minutes of the Compliance Committee and the internal audit function."
+  },
+  "ar": {
+   "stem": "ما المدة التي يجب الاحتفاظ فيها بمحاضر لجنة المراجعة؟",
+   "options": {
+    "A": "15 سنة",
+    "B": "10 سنوات",
+    "C": "5 سنوات",
+    "D": "3 سنوات"
+   },
+   "explanation": "يجب الاحتفاظ بمحاضر لجنة المراجعة عشر سنوات، مثل محاضر لجنة المطابقة والالتزام ووظيفة المراجعة الداخلية."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-08-034",
+  "exam": "CME-1B",
+  "chapter": 8,
+  "topic": "8.4 Outsourcing and audit",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "CMI Regulations Art.61",
+  "answer": "A",
+  "en": {
+   "stem": "Which feature is required to keep the internal audit function independent?",
+   "options": {
+    "A": "It is independent of day-to-day activities and reports to the Audit Committee or a suitable senior manager",
+    "B": "It runs the day-to-day trading desk",
+    "C": "It is staffed by client representatives",
+    "D": "It reports to the sales head"
+   },
+   "explanation": "Internal audit must have clear responsibilities and reporting lines to the Audit Committee or a suitable senior manager, adequate competent staff, independence from day-to-day activities, and access to the firm's records."
+  },
+  "ar": {
+   "stem": "أي السمات التالية مطلوبة لضمان استقلالية وظيفة المراجعة الداخلية؟",
+   "options": {
+    "A": "أن تكون مستقلة عن الأنشطة اليومية وترفع تقاريرها للجنة المراجعة أو لمدير أول مناسب",
+    "B": "أن تدير مكتب التداول اليومي",
+    "C": "أن يعمل فيها ممثلون عن العملاء",
+    "D": "أن ترفع تقاريرها لرئيس المبيعات"
+   },
+   "explanation": "يجب أن تكون لوظيفة المراجعة الداخلية مسؤوليات وخطوط رفع تقارير واضحة إلى لجنة المراجعة أو مدير أول مناسب، وموظفون أكفاء بعدد كافٍ، واستقلال عن الأنشطة اليومية، وإمكانية الاطلاع على سجلات المؤسسة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-08-035",
+  "exam": "CME-1B",
+  "chapter": 8,
+  "topic": "8.4 Outsourcing and audit",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "CMI Regulations Art.62",
+  "answer": "C",
+  "en": {
+   "stem": "How often must internal auditors review the books and records related to securities business?",
+   "options": {
+    "A": "Only when the Authority asks",
+    "B": "Every five years",
+    "C": "At least once every three years",
+    "D": "Every year"
+   },
+   "explanation": "Internal auditors must review the books, accounts and other records related to securities business at least once every three years, with full access to accounts, records, terms of business and agreements."
+  },
+  "ar": {
+   "stem": "ما الحد الأدنى لتكرار مراجعة المراجعين الداخليين للدفاتر والسجلات المتعلقة بأعمال الأوراق المالية؟",
+   "options": {
+    "A": "فقط عندما تطلب الهيئة ذلك",
+    "B": "كل خمس سنوات",
+    "C": "مرة كل ثلاث سنوات على الأقل",
+    "D": "كل سنة"
+   },
+   "explanation": "يجب على المراجعين الداخليين مراجعة الدفاتر والحسابات والسجلات المتعلقة بأعمال الأوراق المالية مرة كل ثلاث سنوات على الأقل، مع إتاحة جميع الحسابات والسجلات وشروط التعامل والاتفاقيات لهم."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-08-036",
+  "exam": "CME-1B",
+  "chapter": 8,
+  "topic": "8.4 Complaints, employees and continuity",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "CMI Regulations Art.63",
+  "answer": "C",
+  "en": {
+   "stem": "A client complains about a third-party service provider the firm recommended. What must the firm do?",
+   "options": {
+    "A": "Ignore it, as the provider is not part of the firm",
+    "B": "Refer the client to the Authority",
+    "C": "Intervene on the client's behalf to resolve the issue",
+    "D": "Tell the client to complain to the provider directly"
+   },
+   "explanation": "Where a complaint arises from a third party the firm employed or recommended, the firm must intervene on the client's behalf to resolve it."
+  },
+  "ar": {
+   "stem": "اشتكى عميل من مقدم خدمة خارجي أوصت به المؤسسة. ماذا يجب على المؤسسة أن تفعل؟",
+   "options": {
+    "A": "تجاهلها لأن مقدم الخدمة ليس جزءًا من المؤسسة",
+    "B": "إحالة العميل إلى الهيئة",
+    "C": "التدخل نيابة عن العميل لحل المشكلة",
+    "D": "إبلاغ العميل بأن يشتكي إلى مقدم الخدمة مباشرة"
+   },
+   "explanation": "إذا نشأت الشكوى عن طرف خارجي استعانت به المؤسسة أو أوصت به، يجب عليها التدخل نيابة عن العميل لحلها."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-08-037",
+  "exam": "CME-1B",
+  "chapter": 8,
+  "topic": "8.4 Complaints, employees and continuity",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "CMI Regulations Art.65",
+  "answer": "C",
+  "en": {
+   "stem": "How often at minimum must employees be trained on updates to the Capital Market Law and related rules?",
+   "options": {
+    "A": "Every six months",
+    "B": "Only when they join",
+    "C": "Annually",
+    "D": "Every three years"
+   },
+   "explanation": "Employees must be trained at least once a year on relevant updates to the Capital Market Law and its rules and regulations."
+  },
+  "ar": {
+   "stem": "ما الحد الأدنى لتكرار تدريب الموظفين على تحديثات نظام السوق المالية واللوائح ذات الصلة؟",
+   "options": {
+    "A": "كل ستة أشهر",
+    "B": "عند الالتحاق فقط",
+    "C": "سنويًا",
+    "D": "كل ثلاث سنوات"
+   },
+   "explanation": "يجب تدريب الموظفين مرة واحدة سنويًا على الأقل على التحديثات ذات الصلة في نظام السوق المالية ولوائحه."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-08-038",
+  "exam": "CME-1B",
+  "chapter": 8,
+  "topic": "8.4 Complaints, employees and continuity",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "CMI Regulations Art.65",
+  "answer": "A",
+  "en": {
+   "stem": "What must a record of disciplinary action against an employee include?",
+   "options": {
+    "A": "The employee's name, the conduct that led to the action and the steps taken",
+    "B": "Only the date",
+    "C": "The client's opinion",
+    "D": "Only the penalty amount"
+   },
+   "explanation": "Disciplinary action must be documented with the employee's name, the conduct that gave rise to it and the steps taken."
+  },
+  "ar": {
+   "stem": "ما الذي يجب أن يتضمنه سجل الإجراء التأديبي ضد موظف؟",
+   "options": {
+    "A": "اسم الموظف والسلوك الذي أدى إلى الإجراء والخطوات المتخذة",
+    "B": "التاريخ فقط",
+    "C": "رأي العميل",
+    "D": "مبلغ الجزاء فقط"
+   },
+   "explanation": "يجب توثيق الإجراء التأديبي متضمنًا اسم الموظف والسلوك الذي أدى إليه والخطوات المتخذة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-08-039",
+  "exam": "CME-1B",
+  "chapter": 8,
+  "topic": "8.4 Complaints, employees and continuity",
+  "difficulty": 3,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "CMI Regulations Art.65",
+  "answer": "C",
+  "en": {
+   "stem": "A firm hired an employee in June 2020. Until when must it keep the employee's recruitment, experience and qualification records?",
+   "options": {
+    "A": "Until the employee leaves",
+    "B": "June 2023",
+    "C": "June 2030",
+    "D": "June 2025"
+   },
+   "explanation": "Recruitment, experience and qualification records are kept for ten years from the date the firm recruited the employee, so here until June 2030."
+  },
+  "ar": {
+   "stem": "عينت مؤسسة موظفًا في يونيو 2020. حتى متى يجب عليها الاحتفاظ بسجلات توظيفه وخبرته ومؤهلاته؟",
+   "options": {
+    "A": "حتى يترك الموظف العمل",
+    "B": "يونيو 2023",
+    "C": "يونيو 2030",
+    "D": "يونيو 2025"
+   },
+   "explanation": "يُحتفظ بسجلات التوظيف والخبرة والمؤهلات عشر سنوات من تاريخ تعيين الموظف، أي حتى يونيو 2030 في هذه الحالة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-08-040",
+  "exam": "CME-1B",
+  "chapter": 8,
+  "topic": "8.4 Complaints, employees and continuity",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "CMI Regulations Art.66",
+  "answer": "B",
+  "en": {
+   "stem": "Which requirement applies to business continuity arrangements?",
+   "options": {
+    "A": "They are tested once every ten years",
+    "B": "They must be documented, regularly tested and updated when needed",
+    "C": "They are only for banks",
+    "D": "They need only be verbal"
+   },
+   "explanation": "Business continuity arrangements must suit the firm's nature, scale and complexity, be documented, regularly tested and updated as needed. The documentation is kept for ten years after it is amended or no longer relevant."
+  },
+  "ar": {
+   "stem": "أي المتطلبات التالية ينطبق على ترتيبات استمرارية الأعمال؟",
+   "options": {
+    "A": "تُختبر مرة كل عشر سنوات",
+    "B": "يجب توثيقها واختبارها بانتظام وتحديثها عند الحاجة",
+    "C": "تقتصر على البنوك",
+    "D": "يكفي أن تكون شفهية"
+   },
+   "explanation": "يجب أن تتناسب ترتيبات استمرارية الأعمال مع طبيعة المؤسسة وحجمها وتعقيدها، وأن تُوثق وتُختبر بانتظام وتُحدث عند الحاجة، ويُحتفظ بالوثائق عشر سنوات بعد تعديلها أو انتهاء صلتها."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-08-101",
+  "exam": "CME-1B",
+  "chapter": 8,
+  "topic": "8.1 Conflicts of interest",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 8.1.1",
+  "answer": "A",
+  "en": {
+   "stem": "Whose responsibility is it to take all necessary steps to avoid conflicts between a Capital Market Institution's own interests and those of its clients?",
+   "options": {
+    "A": "The Capital Market Institution",
+    "B": "The Securities Depository Center",
+    "C": "The client",
+    "D": "The Saudi Exchange"
+   },
+   "explanation": "A Capital Market Institution is responsible for taking all necessary steps to avoid conflicts between its own interests and its clients' interests."
+  },
+  "ar": {
+   "stem": "على من تقع مسؤولية اتخاذ جميع الخطوات اللازمة لتجنب تعارض المصالح بين مصالح مؤسسة السوق المالية ومصالح عملائها؟",
+   "options": {
+    "A": "مؤسسة السوق المالية",
+    "B": "مركز إيداع الأوراق المالية",
+    "C": "العميل",
+    "D": "السوق المالية السعودية"
+   },
+   "explanation": "تتحمل مؤسسة السوق المالية مسؤولية اتخاذ جميع الخطوات اللازمة لتجنب تعارض مصالحها مع مصالح عملائها."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-08-102",
+  "exam": "CME-1B",
+  "chapter": 8,
+  "topic": "8.1 Conflicts of interest",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 8.1.1",
+  "answer": "B",
+  "en": {
+   "stem": "In which case is a firm NOT required to disclose a conflict of interest to the client in writing?",
+   "options": {
+    "A": "When the conflict is only a potential one",
+    "B": "When the conflict relates to inside information",
+    "C": "When the client has traded with the firm before",
+    "D": "When the client is an institutional client"
+   },
+   "explanation": "Actual and potential conflicts must be disclosed to the client in writing, except where this would involve inside information. In that case the firm must take reasonable steps to treat the client fairly."
+  },
+  "ar": {
+   "stem": "في أي حالة لا تُلزم المؤسسة بالإفصاح كتابيًا للعميل عن تعارض المصالح؟",
+   "options": {
+    "A": "عندما يكون التعارض محتملًا فقط",
+    "B": "عندما يتعلق التعارض بمعلومات داخلية",
+    "C": "عندما يكون العميل قد تعامل مع المؤسسة من قبل",
+    "D": "عندما يكون العميل عميلًا مؤسسيًا"
+   },
+   "explanation": "يجب الإفصاح كتابيًا للعميل عن تعارض المصالح الفعلي والمحتمل، إلا إذا كان ذلك ينطوي على معلومات داخلية، وحينها يجب على المؤسسة اتخاذ خطوات معقولة لضمان معاملة العميل بإنصاف."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-08-103",
+  "exam": "CME-1B",
+  "chapter": 8,
+  "topic": "8.1 Conflicts of interest",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 8.1.1",
+  "answer": "C",
+  "en": {
+   "stem": "After a conflict of interest has been disclosed, how must the client tell the firm that they want to go ahead?",
+   "options": {
+    "A": "Simply by placing the order",
+    "B": "By telephone",
+    "C": "In writing",
+    "D": "Through the Exchange"
+   },
+   "explanation": "If the client decides to continue after the conflict has been disclosed, they must let the firm know in writing."
+  },
+  "ar": {
+   "stem": "بعد الإفصاح عن تعارض المصالح، كيف يجب على العميل إبلاغ المؤسسة برغبته في المضي في الصفقة؟",
+   "options": {
+    "A": "بمجرد تقديم الأمر",
+    "B": "هاتفيًا",
+    "C": "كتابيًا",
+    "D": "عن طريق السوق المالية"
+   },
+   "explanation": "إذا قرر العميل المضي في الصفقة بعد الإفصاح عن التعارض، وجب عليه إبلاغ المؤسسة بذلك كتابيًا."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-08-104",
+  "exam": "CME-1B",
+  "chapter": 8,
+  "topic": "8.1 Conflicts of interest",
+  "difficulty": 3,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 8.1.1",
+  "answer": "D",
+  "en": {
+   "stem": "A client is told about a conflict in writing and agrees by phone to go ahead, but never confirms in writing. A loss later arises from the conflict. Which statement is most accurate?",
+   "options": {
+    "A": "The firm is protected, because a recorded call equals written consent",
+    "B": "The firm is protected, because the conflict was disclosed in writing",
+    "C": "The client must bear the loss, because they chose to go ahead",
+    "D": "The firm cannot rely on the client's acceptance, as it had to be in writing"
+   },
+   "explanation": "The firm escapes responsibility for losses from a disclosed conflict only when the client has told it in writing that they wish to continue. A verbal agreement does not meet that condition."
+  },
+  "ar": {
+   "stem": "أُبلغ عميل كتابيًا بوجود تعارض في المصالح، فوافق هاتفيًا على المضي في الصفقة دون أن يؤكد ذلك كتابيًا، ثم نشأت خسارة بسبب التعارض. أي العبارات التالية أدق؟",
+   "options": {
+    "A": "المؤسسة محمية، لأن المكالمة المسجلة تعادل الموافقة الكتابية",
+    "B": "المؤسسة محمية، لأن الإفصاح عن التعارض كان كتابيًا",
+    "C": "يتحمل العميل الخسارة، لأنه اختار المضي في الصفقة",
+    "D": "لا يجوز للمؤسسة الاستناد إلى قبول العميل، لأنه كان يجب أن يكون كتابيًا"
+   },
+   "explanation": "لا تُعفى المؤسسة من مسؤولية الخسائر الناشئة عن تعارض مُفصح عنه إلا إذا أبلغها العميل كتابيًا برغبته في المضي، والموافقة الشفهية لا تحقق هذا الشرط."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-08-105",
+  "exam": "CME-1B",
+  "chapter": 8,
+  "topic": "8.1 Chinese walls",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 8.1.2",
+  "answer": "C",
+  "en": {
+   "stem": "A research analyst asks a corporate finance colleague for details of an unannounced deal to improve a report. Under the firm's Chinese wall arrangements, what should happen?",
+   "options": {
+    "A": "The details are shared once the analyst signs a confidentiality form",
+    "B": "The details are shared, since both employees work for the same firm",
+    "C": "The request is refused, as the information is only for staff who need it for their work",
+    "D": "The details are shared and the compliance officer is told afterwards"
+   },
+   "explanation": "A Chinese wall is a written arrangement ensuring that confidential or inside information is known only by employees who need it for their work. Wanting a better report is not such a need."
+  },
+  "ar": {
+   "stem": "طلب محلل في فريق الأبحاث من زميل في إدارة تمويل الشركات تفاصيل صفقة غير معلنة لتحسين تقريره. وفق ترتيبات الحواجز الصينية في المؤسسة، ما الذي ينبغي أن يحدث؟",
+   "options": {
+    "A": "تُقدَّم التفاصيل بعد توقيع المحلل نموذج سرية",
+    "B": "تُقدَّم التفاصيل، لأن الموظفَين يعملان في المؤسسة نفسها",
+    "C": "يُرفض الطلب، لأن المعلومات مقصورة على الموظفين الذين يحتاجونها لأداء عملهم",
+    "D": "تُقدَّم التفاصيل ثم يُبلغ مسؤول الالتزام لاحقًا"
+   },
+   "explanation": "الحاجز الصيني ترتيب مكتوب يضمن ألا يطّلع على المعلومات السرية أو الداخلية إلا الموظفون الذين يحتاجونها لأداء عملهم، والرغبة في تحسين تقرير ليست حاجة من هذا النوع."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-08-106",
+  "exam": "CME-1B",
+  "chapter": 8,
+  "topic": "8.1 Chinese walls",
+  "difficulty": 3,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 8.1.2",
+  "answer": "D",
+  "en": {
+   "stem": "A firm has a Chinese wall, but a dealer took advice from a corporate finance colleague who held inside information before buying the shares. Can the firm rely on the Chinese wall as a defence?",
+   "options": {
+    "A": "Yes, because the dealer did not see the documents themselves",
+    "B": "No, because Chinese walls never provide a defence",
+    "C": "Yes, because a written Chinese wall policy was in place",
+    "D": "No, it must show that nobody involved took advice from an insider"
+   },
+   "explanation": "The defence requires proof that the arrangements suit the business and are maintained, and that nobody involved in the dealing or advising had the information or took advice from an insider. Taking advice from an insider defeats the defence."
+  },
+  "ar": {
+   "stem": "لدى مؤسسة حاجز صيني، لكن أحد المتعاملين أخذ برأي زميل في إدارة تمويل الشركات يملك معلومات داخلية قبل شراء الأسهم. هل يمكن للمؤسسة الاستناد إلى الحاجز الصيني دفاعًا؟",
+   "options": {
+    "A": "نعم، لأن المتعامل لم يطلع على المستندات بنفسه",
+    "B": "لا، لأن الحواجز الصينية لا توفر أي دفاع في أي حال",
+    "C": "نعم، لأن لديها سياسة مكتوبة للحاجز الصيني",
+    "D": "لا، إذ يجب أن تثبت أن أحدًا من المعنيين لم يأخذ برأي شخص مطلع"
+   },
+   "explanation": "يتطلب الدفاع إثبات ملاءمة الترتيبات لطبيعة الأعمال والمحافظة عليها، وأن أحدًا من المشاركين في التعامل أو المشورة لم يكن لديه المعلومات ولم يأخذ برأي شخص مطلع، والأخذ برأي شخص مطلع يُسقط هذا الدفاع."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-08-107",
+  "exam": "CME-1B",
+  "chapter": 8,
+  "topic": "8.1 Personal dealing",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 8.1.3",
+  "answer": "C",
+  "en": {
+   "stem": "Who must set up procedures to monitor employees' personal dealings in securities?",
+   "options": {
+    "A": "The internal auditor",
+    "B": "The head of human resources",
+    "C": "The compliance officer",
+    "D": "The Audit Committee"
+   },
+   "explanation": "The compliance officer must establish procedures to monitor employees' personal dealings so that they comply with the law. Employees also disclose trades made through accounts at other firms to the compliance officer."
+  },
+  "ar": {
+   "stem": "من الذي يجب عليه وضع إجراءات لمراقبة تعاملات الموظفين الشخصية في الأوراق المالية؟",
+   "options": {
+    "A": "المراجع الداخلي",
+    "B": "مدير الموارد البشرية",
+    "C": "مسؤول الالتزام",
+    "D": "لجنة المراجعة"
+   },
+   "explanation": "يجب على مسؤول الالتزام وضع إجراءات لمراقبة التعاملات الشخصية للموظفين للتأكد من التزامها بالنظام، كما يُفصح الموظفون له عن الصفقات المنفذة عبر حسابات لدى مؤسسات أخرى."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-08-108",
+  "exam": "CME-1B",
+  "chapter": 8,
+  "topic": "8.2 Contract notes and valuations",
+  "difficulty": 3,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 8.2.1",
+  "answer": "A",
+  "en": {
+   "stem": "A firm only executes orders for a client and does not manage their portfolio. The client says they do not want contract notes. What must the firm do?",
+   "options": {
+    "A": "Still send a contract note after each trade, as the exemption is only for managed clients",
+    "B": "Stop sending contract notes, because the client has asked for this",
+    "C": "Send one contract note a quarter covering all trades in that period",
+    "D": "Send contract notes only for trades above a set value"
+   },
+   "explanation": "A firm may stop sending contract notes only where it acts as manager for the client and the client has confirmed they do not need them. An execution-only firm must send a written contract note after every purchase or sale."
+  },
+  "ar": {
+   "stem": "تقتصر مؤسسة على تنفيذ أوامر عميل دون إدارة محفظته، وأبلغها العميل أنه لا يريد إشعارات تنفيذ الصفقات. ما الذي يجب على المؤسسة فعله؟",
+   "options": {
+    "A": "الاستمرار في إرسال إشعار تنفيذ بعد كل صفقة، لأن الاستثناء خاص بعملاء الإدارة",
+    "B": "التوقف عن إرسال الإشعارات، لأن العميل طلب ذلك",
+    "C": "إرسال إشعار واحد كل ربع سنة يشمل جميع الصفقات",
+    "D": "إرسال الإشعارات للصفقات التي تتجاوز قيمة محددة فقط"
+   },
+   "explanation": "لا يجوز للمؤسسة التوقف عن إرسال إشعارات التنفيذ إلا إذا كانت تدير محفظة العميل وأكد العميل عدم حاجته إليها، أما مؤسسة التنفيذ فقط فيجب عليها إرسال إشعار مكتوب بعد كل عملية شراء أو بيع."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-08-109",
+  "exam": "CME-1B",
+  "chapter": 8,
+  "topic": "8.2 Contract notes and valuations",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 8.2.2",
+  "answer": "A",
+  "en": {
+   "stem": "Which firms must send their clients a periodic valuation report?",
+   "options": {
+    "A": "Firms acting as manager for the client",
+    "B": "Only firms advising on corporate finance",
+    "C": "Every firm that executes any trade",
+    "D": "Only firms acting as custodians"
+   },
+   "explanation": "If a Capital Market Institution acts as manager for the client, it must send a valuation report at least every quarter."
+  },
+  "ar": {
+   "stem": "ما المؤسسات التي يجب عليها إرسال تقرير تقويم دوري لعملائها؟",
+   "options": {
+    "A": "المؤسسات التي تعمل مديرًا لمحفظة العميل",
+    "B": "المؤسسات التي تقدم المشورة في تمويل الشركات فقط",
+    "C": "كل مؤسسة تنفذ أي صفقة",
+    "D": "المؤسسات التي تعمل أمين حفظ فقط"
+   },
+   "explanation": "إذا كانت مؤسسة السوق المالية تدير محفظة العميل، وجب عليها إرسال تقرير تقويم كل ربع سنة على الأقل."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-08-110",
+  "exam": "CME-1B",
+  "chapter": 8,
+  "topic": "8.2 Contract notes and valuations",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 8.2.2",
+  "answer": "C",
+  "en": {
+   "stem": "A portfolio manager is preparing a client's quarterly report. Which figure must it show?",
+   "options": {
+    "A": "The firm's latest audited financial statements",
+    "B": "A forecast of portfolio returns for the next year",
+    "C": "The total value of the portfolio on the date the report is sent",
+    "D": "The portfolio manager's own personal holdings"
+   },
+   "explanation": "A valuation report includes, among other things, a description of the securities held, cash balances, the total value on the date the report is sent and the basis of valuation. Forecasts and the firm's own accounts are not required."
+  },
+  "ar": {
+   "stem": "يُعدّ مدير محفظة التقرير الربع السنوي لأحد العملاء. ما الرقم الذي يجب أن يظهر فيه؟",
+   "options": {
+    "A": "أحدث القوائم المالية المراجعة للمؤسسة",
+    "B": "توقعات عوائد المحفظة للسنة القادمة",
+    "C": "إجمالي قيمة المحفظة في تاريخ إرسال التقرير",
+    "D": "الاستثمارات الشخصية لمدير المحفظة"
+   },
+   "explanation": "يتضمن تقرير التقويم من بين أمور أخرى وصف الأوراق المالية المملوكة، والأرصدة النقدية، والقيمة الإجمالية في تاريخ إرسال التقرير، وأساس التقويم، ولا يُشترط إدراج التوقعات أو حسابات المؤسسة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-08-111",
+  "exam": "CME-1B",
+  "chapter": 8,
+  "topic": "8.2 Contract notes and valuations",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 8.2.2",
+  "answer": "B",
+  "en": {
+   "stem": "Which of the following is NOT required in a valuation report sent to a managed client?",
+   "options": {
+    "A": "Cash balances, if any",
+    "B": "A recommendation on which securities to buy next",
+    "C": "Fees, commissions and taxes",
+    "D": "Open derivative positions, if any"
+   },
+   "explanation": "The valuation report covers holdings, cash balances, total value, basis of valuation, exchange rates, transactions in the period, fees, commissions and taxes, pledged securities and open derivative positions. Buy recommendations are not part of it."
+  },
+  "ar": {
+   "stem": "أي مما يلي لا يُشترط إدراجه في تقرير التقويم المرسل إلى عميل تُدار محفظته؟",
+   "options": {
+    "A": "الأرصدة النقدية إن وجدت",
+    "B": "توصية بالأوراق المالية التي ينبغي شراؤها لاحقًا",
+    "C": "الرسوم والعمولات والضرائب",
+    "D": "مراكز المشتقات المفتوحة إن وجدت"
+   },
+   "explanation": "يغطي تقرير التقويم الاستثمارات، والأرصدة النقدية، والقيمة الإجمالية، وأساس التقويم، وأسعار الصرف، والصفقات خلال الفترة، والرسوم والعمولات والضرائب، والأوراق المرهونة، ومراكز المشتقات المفتوحة، ولا يشمل توصيات الشراء."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-08-112",
+  "exam": "CME-1B",
+  "chapter": 8,
+  "topic": "8.3 Client records",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 8.3.1",
+  "answer": "D",
+  "en": {
+   "stem": "What must be true of a firm's records of the transactions it carries out?",
+   "options": {
+    "A": "They are needed only for trades worth more than SAR 1 million",
+    "B": "They may be kept by the client instead of the firm",
+    "C": "They need only be brought up to date at the end of each year",
+    "D": "They must be current at all times and enough to show compliance with the Regulations"
+   },
+   "explanation": "A firm must keep proper records of each transaction it effects. These must be current at all times and sufficient to demonstrate compliance with the Regulations."
+  },
+  "ar": {
+   "stem": "ما الذي يجب أن يتحقق في سجلات المؤسسة للصفقات التي تنفذها؟",
+   "options": {
+    "A": "أن تُمسك فقط للصفقات التي تتجاوز مليون ريال",
+    "B": "أن يحتفظ بها العميل بدلًا من المؤسسة",
+    "C": "أن تُحدَّث في نهاية كل سنة فقط",
+    "D": "أن تكون محدَّثة في جميع الأوقات وكافية لإثبات الالتزام باللوائح"
+   },
+   "explanation": "يجب على المؤسسة الاحتفاظ بسجلات سليمة لكل صفقة تنفذها، على أن تكون محدَّثة في جميع الأوقات وكافية لإثبات الالتزام باللوائح."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-08-113",
+  "exam": "CME-1B",
+  "chapter": 8,
+  "topic": "8.3 Client records",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 8.3.1",
+  "answer": "B",
+  "en": {
+   "stem": "Which of these must be in a Capital Market Institution's records?",
+   "options": {
+    "A": "The client's medical history",
+    "B": "Details of all orders in a security entered by a client",
+    "C": "The client's holiday travel plans",
+    "D": "The employers of the client's relatives"
+   },
+   "explanation": "The records must include details of all client orders, all purchases and sales for clients and for the firm's own account, income and expenses per client, receipts and payments of client money and assets, and cash and securities held per client account."
+  },
+  "ar": {
+   "stem": "أي مما يلي يجب أن تتضمنه سجلات مؤسسة السوق المالية؟",
+   "options": {
+    "A": "السجل الطبي للعميل",
+    "B": "تفاصيل جميع الأوامر التي يقدمها العميل في أي ورقة مالية",
+    "C": "خطط سفر العميل في العطلات",
+    "D": "جهات عمل أقارب العميل"
+   },
+   "explanation": "يجب أن تتضمن السجلات تفاصيل جميع أوامر العملاء، وجميع عمليات الشراء والبيع للعملاء ولحساب المؤسسة الخاص، وإيرادات كل عميل ومصروفاته، ومقبوضات أموال العملاء وأصولهم ومدفوعاتها، والنقد والأوراق المالية في كل حساب عميل."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-08-114",
+  "exam": "CME-1B",
+  "chapter": 8,
+  "topic": "8.3 Client records",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 8.3.1",
+  "answer": "A",
+  "en": {
+   "stem": "Must a firm's records include purchases and sales it makes for its own account?",
+   "options": {
+    "A": "Yes, records cover deals for clients and for the firm's own account",
+    "B": "No, only trades carried out for clients must be recorded",
+    "C": "Only if the firm acts as a market maker",
+    "D": "Only own-account trades above a set value"
+   },
+   "explanation": "The records must contain details of all purchases and sales of securities made by the firm for a client, or by the firm for its own account."
+  },
+  "ar": {
+   "stem": "هل يجب أن تتضمن سجلات المؤسسة عمليات الشراء والبيع التي تنفذها لحسابها الخاص؟",
+   "options": {
+    "A": "نعم، تشمل السجلات صفقات العملاء وصفقات المؤسسة لحسابها الخاص",
+    "B": "لا، يُشترط تسجيل صفقات العملاء فقط",
+    "C": "فقط إذا كانت المؤسسة صانع سوق",
+    "D": "فقط صفقات الحساب الخاص التي تتجاوز قيمة محددة"
+   },
+   "explanation": "يجب أن تتضمن السجلات تفاصيل جميع عمليات شراء الأوراق المالية وبيعها التي تنفذها المؤسسة للعميل أو لحسابها الخاص."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-08-115",
+  "exam": "CME-1B",
+  "chapter": 8,
+  "topic": "8.3 Client records",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 8.3.1",
+  "answer": "C",
+  "en": {
+   "stem": "For AML purposes, how long must records of domestic and international financial transactions be kept?",
+   "options": {
+    "A": "At least five years from the date of the transaction",
+    "B": "Until the Authority's next inspection of the firm",
+    "C": "At least ten years from completing the transaction or closing the account",
+    "D": "At least three years from the date of the transaction"
+   },
+   "explanation": "Financial institutions and designated non-financial businesses and professions must keep records of domestic and international transactions for at least ten years from the date the transaction was concluded or the account was closed."
+  },
+  "ar": {
+   "stem": "لأغراض مكافحة غسل الأموال، ما المدة التي يجب الاحتفاظ خلالها بسجلات المعاملات المالية المحلية والدولية؟",
+   "options": {
+    "A": "خمس سنوات على الأقل من تاريخ المعاملة",
+    "B": "حتى التفتيش التالي للهيئة على المؤسسة",
+    "C": "عشر سنوات على الأقل من تاريخ إتمام المعاملة أو إقفال الحساب",
+    "D": "ثلاث سنوات على الأقل من تاريخ المعاملة"
+   },
+   "explanation": "يجب على المؤسسات المالية والأعمال والمهن غير المالية المحددة الاحتفاظ بسجلات المعاملات المحلية والدولية مدة لا تقل عن عشر سنوات من تاريخ إتمام المعاملة أو إقفال الحساب."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-08-116",
+  "exam": "CME-1B",
+  "chapter": 8,
+  "topic": "8.3 Client records",
+  "difficulty": 3,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 8.3.1",
+  "answer": "C",
+  "en": {
+   "stem": "A client's business relationship with a firm ended in March 2021. Until at least when must the firm keep the client's due diligence records for AML purposes?",
+   "options": {
+    "A": "March 2024",
+    "B": "March 2026",
+    "C": "March 2031",
+    "D": "March 2028"
+   },
+   "explanation": "Due diligence records, account files, correspondence and identification copies must be kept for at least ten years from the end of the business relationship: March 2021 plus ten years is March 2031."
+  },
+  "ar": {
+   "stem": "انتهت علاقة العمل بين عميل ومؤسسة في مارس 2021. حتى متى على الأقل يجب على المؤسسة الاحتفاظ بسجلات العناية الواجبة الخاصة بالعميل لأغراض مكافحة غسل الأموال؟",
+   "options": {
+    "A": "مارس 2024",
+    "B": "مارس 2026",
+    "C": "مارس 2031",
+    "D": "مارس 2028"
+   },
+   "explanation": "يجب الاحتفاظ بسجلات العناية الواجبة وملفات الحسابات والمراسلات وصور وثائق الهوية مدة لا تقل عن عشر سنوات من انتهاء علاقة العمل، أي مارس 2021 مضافًا إليه عشر سنوات يساوي مارس 2031."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-08-117",
+  "exam": "CME-1B",
+  "chapter": 8,
+  "topic": "8.3 Client records",
+  "difficulty": 3,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 8.3.1",
+  "answer": "C",
+  "en": {
+   "stem": "A person with no established business relationship makes a single transaction through a firm. From when does the ten-year retention of their due diligence records run?",
+   "options": {
+    "A": "From the date the Authority asks for the records",
+    "B": "From the date the person next contacts the firm",
+    "C": "From the date the transaction was carried out",
+    "D": "From the end of the calendar year after the transaction"
+   },
+   "explanation": "For a customer without an established business relationship, due diligence records must be kept for at least ten years from the date the transaction was carried out."
+  },
+  "ar": {
+   "stem": "أجرى شخص لا تربطه علاقة عمل قائمة بمؤسسة معاملة واحدة عن طريقها. من أي تاريخ تبدأ مدة السنوات العشر للاحتفاظ بسجلات العناية الواجبة الخاصة به؟",
+   "options": {
+    "A": "من تاريخ طلب الهيئة للسجلات",
+    "B": "من تاريخ تواصل الشخص التالي مع المؤسسة",
+    "C": "من تاريخ تنفيذ المعاملة",
+    "D": "من نهاية السنة الميلادية التالية للمعاملة"
+   },
+   "explanation": "بالنسبة للعميل الذي لا تربطه علاقة عمل قائمة، يجب الاحتفاظ بسجلات العناية الواجبة مدة لا تقل عن عشر سنوات من تاريخ تنفيذ المعاملة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-08-118",
+  "exam": "CME-1B",
+  "chapter": 8,
+  "topic": "8.3 Client records",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 8.3.1",
+  "answer": "D",
+  "en": {
+   "stem": "To which entities does the AML ten-year record-keeping requirement apply?",
+   "options": {
+    "A": "The Securities Depository Center only",
+    "B": "Banks only",
+    "C": "Listed companies only",
+    "D": "Financial institutions and designated non-financial businesses and professions"
+   },
+   "explanation": "Under the Anti-Money Laundering Law and the Combating Terrorism Crimes and its Financing Law, financial institutions (FIs) and designated non-financial businesses and professions (DNFBPs) must keep the required records for at least ten years."
+  },
+  "ar": {
+   "stem": "على أي الجهات ينطبق اشتراط الاحتفاظ بالسجلات عشر سنوات لأغراض مكافحة غسل الأموال؟",
+   "options": {
+    "A": "مركز إيداع الأوراق المالية فقط",
+    "B": "البنوك فقط",
+    "C": "الشركات المدرجة فقط",
+    "D": "المؤسسات المالية والأعمال والمهن غير المالية المحددة"
+   },
+   "explanation": "بموجب نظام مكافحة غسل الأموال ونظام مكافحة جرائم الإرهاب وتمويله، يجب على المؤسسات المالية والأعمال والمهن غير المالية المحددة الاحتفاظ بالسجلات المطلوبة مدة لا تقل عن عشر سنوات."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-08-119",
+  "exam": "CME-1B",
+  "chapter": 8,
+  "topic": "8.3 Client records",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 8.3.1",
+  "answer": "C",
+  "en": {
+   "stem": "Which standard must AML records meet?",
+   "options": {
+    "A": "They need only be kept on paper at the firm's head office",
+    "B": "They may be shown to authorities only with the client's consent",
+    "C": "They must allow transactions to be reconstructed and be readily available to competent authorities",
+    "D": "They must be destroyed as soon as the account is closed"
+   },
+   "explanation": "Records must be sufficient to permit reconstruction of transactions and be kept so they can be made readily available to competent authorities on request."
+  },
+  "ar": {
+   "stem": "ما المعيار الذي يجب أن تستوفيه سجلات مكافحة غسل الأموال؟",
+   "options": {
+    "A": "أن تُحفظ ورقيًا في المقر الرئيسي للمؤسسة فقط",
+    "B": "ألا تُعرض على الجهات المختصة إلا بموافقة العميل",
+    "C": "أن تتيح إعادة تكوين المعاملات وأن تكون متاحة بسهولة للجهات المختصة",
+    "D": "أن تُتلف فور إقفال الحساب"
+   },
+   "explanation": "يجب أن تكون السجلات كافية لإعادة تكوين المعاملات، وأن تُحفظ بطريقة تتيح تقديمها بسهولة للجهات المختصة عند الطلب."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-08-120",
+  "exam": "CME-1B",
+  "chapter": 8,
+  "topic": "8.3 Recorded calls",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 8.3.2",
+  "answer": "C",
+  "en": {
+   "stem": "What must a firm do regarding the client when it records telephone calls about securities business?",
+   "options": {
+    "A": "Record only calls lasting over five minutes",
+    "B": "Get a court order for each recording",
+    "C": "Tell the client that calls are recorded",
+    "D": "Send the client a copy of every call"
+   },
+   "explanation": "All telephone communications from clients or potential clients about securities business must be recorded, and the firm must disclose this to the client."
+  },
+  "ar": {
+   "stem": "ما الذي يجب على المؤسسة فعله تجاه العميل عند تسجيل المكالمات الهاتفية المتعلقة بأعمال الأوراق المالية؟",
+   "options": {
+    "A": "تسجيل المكالمات التي تزيد على خمس دقائق فقط",
+    "B": "الحصول على أمر قضائي لكل تسجيل",
+    "C": "إبلاغ العميل بأن المكالمات مسجلة",
+    "D": "إرسال نسخة من كل مكالمة إلى العميل"
+   },
+   "explanation": "يجب تسجيل جميع الاتصالات الهاتفية الواردة من العملاء أو العملاء المحتملين بشأن أعمال الأوراق المالية، ويجب على المؤسسة الإفصاح للعميل عن ذلك."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-08-121",
+  "exam": "CME-1B",
+  "chapter": 8,
+  "topic": "8.4 Governance and compliance",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 8.4.1",
+  "answer": "B",
+  "en": {
+   "stem": "What does segregation of duties mean?",
+   "options": {
+    "A": "Keeping client money apart from the firm's own money",
+    "B": "Needing more than one person to complete a task",
+    "C": "Sharing the firm's profits among its directors",
+    "D": "Splitting a large order into several smaller trades"
+   },
+   "explanation": "Segregation of duties, or division of responsibilities, is the idea that more than one person is needed to complete a task. It is an internal control to prevent errors and fraud and to make responsibilities clear."
+  },
+  "ar": {
+   "stem": "ما المقصود بالفصل بين المهام؟",
+   "options": {
+    "A": "فصل أموال العملاء عن أموال المؤسسة",
+    "B": "الحاجة إلى أكثر من شخص لإنجاز مهمة واحدة",
+    "C": "توزيع أرباح المؤسسة على أعضاء مجلس الإدارة",
+    "D": "تقسيم أمر كبير إلى عدة صفقات أصغر"
+   },
+   "explanation": "الفصل بين المهام أو توزيع المسؤوليات يعني الحاجة إلى أكثر من شخص لإنجاز المهمة، وهو إجراء رقابي داخلي لمنع الأخطاء والاحتيال وتوضيح المسؤوليات."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-08-122",
+  "exam": "CME-1B",
+  "chapter": 8,
+  "topic": "8.4 Governance and compliance",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 8.4.1",
+  "answer": "D",
+  "en": {
+   "stem": "Among whom must a firm keep a clear and appropriate division of its principal responsibilities?",
+   "options": {
+    "A": "Its shareholders and external auditors",
+    "B": "Its clients and custodians",
+    "C": "The Exchange and the Authority",
+    "D": "Its directors and senior management"
+   },
+   "explanation": "A Capital Market Institution must keep a clear and appropriate division of its principal responsibilities among its directors and senior management, with the governing body responsible for this division and for oversight."
+  },
+  "ar": {
+   "stem": "بين من يجب على المؤسسة أن توزع مسؤولياتها الرئيسية توزيعًا واضحًا ومناسبًا؟",
+   "options": {
+    "A": "مساهميها ومراجعي حساباتها الخارجيين",
+    "B": "عملائها وأمناء الحفظ",
+    "C": "السوق المالية والهيئة",
+    "D": "أعضاء مجلس إدارتها وإدارتها العليا"
+   },
+   "explanation": "يجب على مؤسسة السوق المالية توزيع مسؤولياتها الرئيسية توزيعًا واضحًا ومناسبًا بين أعضاء مجلس إدارتها وإدارتها العليا، ويتولى مجلس الإدارة المسؤولية عن هذا التوزيع وعن الإشراف."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-08-123",
+  "exam": "CME-1B",
+  "chapter": 8,
+  "topic": "8.4 Governance and compliance",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 8.4.2",
+  "answer": "D",
+  "en": {
+   "stem": "Which factor is NOT listed as something a firm's systems and controls must take into account?",
+   "options": {
+    "A": "The volume and value of transactions",
+    "B": "The nature, scale and complexity of the business",
+    "C": "The level of risk in each area of the firm",
+    "D": "The nationality of the firm's shareholders"
+   },
+   "explanation": "Systems and controls must reflect the nature, scale and complexity of the business, the diversity of operations, the volume and value of transactions and the level of risk in each area. Shareholder nationality is not one of these factors."
+  },
+  "ar": {
+   "stem": "أي العوامل التالية ليس من العوامل التي يجب أن تراعيها أنظمة المؤسسة وضوابطها؟",
+   "options": {
+    "A": "حجم الصفقات وقيمتها",
+    "B": "طبيعة الأعمال وحجمها ودرجة تعقيدها",
+    "C": "مستوى المخاطر في كل مجال من مجالات المؤسسة",
+    "D": "جنسية مساهمي المؤسسة"
+   },
+   "explanation": "يجب أن تراعي الأنظمة والضوابط طبيعة الأعمال وحجمها ودرجة تعقيدها، وتنوع العمليات، وحجم الصفقات وقيمتها، ومستوى المخاطر في كل مجال، وليست جنسية المساهمين من هذه العوامل."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-08-124",
+  "exam": "CME-1B",
+  "chapter": 8,
+  "topic": "8.4 Governance and compliance",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 8.4.2",
+  "answer": "B",
+  "en": {
+   "stem": "Why do appropriate systems and controls matter to a firm's governing body?",
+   "options": {
+    "A": "They exempt the firm from any internal audit",
+    "B": "They help it meet its ultimate responsibility for compliance with laws and regulations",
+    "C": "They pass responsibility for compliance over to the Authority",
+    "D": "They remove the need to appoint a compliance officer"
+   },
+   "explanation": "The governing body is ultimately responsible for compliance with all laws and regulations, and having appropriate systems and controls helps it to achieve this. Responsibility stays with the governing body."
+  },
+  "ar": {
+   "stem": "لماذا تهمّ الأنظمة والضوابط المناسبة مجلس إدارة المؤسسة؟",
+   "options": {
+    "A": "لأنها تعفي المؤسسة من أي مراجعة داخلية",
+    "B": "لأنها تساعده على الوفاء بمسؤوليته النهائية عن الالتزام بالأنظمة واللوائح",
+    "C": "لأنها تنقل مسؤولية الالتزام إلى الهيئة",
+    "D": "لأنها تغني عن تعيين مسؤول التزام"
+   },
+   "explanation": "يتحمل مجلس الإدارة المسؤولية النهائية عن الالتزام بجميع الأنظمة واللوائح، ووجود أنظمة وضوابط مناسبة يساعده على تحقيق ذلك، وتبقى المسؤولية على عاتقه."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-08-125",
+  "exam": "CME-1B",
+  "chapter": 8,
+  "topic": "8.4 Governance and compliance",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 8.4.2.1",
+  "answer": "A",
+  "en": {
+   "stem": "For how long must the reports following a governing body review be kept?",
+   "options": {
+    "A": "10 years",
+    "B": "7 years",
+    "C": "5 years",
+    "D": "3 years"
+   },
+   "explanation": "Reports following a governing body review must be kept for ten years from the date the review was completed."
+  },
+  "ar": {
+   "stem": "ما مدة الاحتفاظ بالتقارير الصادرة بعد مراجعة مجلس الإدارة؟",
+   "options": {
+    "A": "10 سنوات",
+    "B": "7 سنوات",
+    "C": "5 سنوات",
+    "D": "3 سنوات"
+   },
+   "explanation": "يجب الاحتفاظ بالتقارير الصادرة بعد مراجعة مجلس الإدارة مدة عشر سنوات من تاريخ إتمام المراجعة."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-08-126",
+  "exam": "CME-1B",
+  "chapter": 8,
+  "topic": "8.4 Governance and compliance",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 8.4.2.1",
+  "answer": "A",
+  "en": {
+   "stem": "What is required for the actions that come out of a governing body review?",
+   "options": {
+    "A": "They must be monitored until they are completed",
+    "B": "They must first be approved by the Exchange",
+    "C": "They must be published to all clients",
+    "D": "They may be dropped at the next review"
+   },
+   "explanation": "Actions arising from the governing body's review must be monitored until they are completed, and the review reports are kept for ten years."
+  },
+  "ar": {
+   "stem": "ما المطلوب بشأن الإجراءات الناتجة عن مراجعة مجلس الإدارة؟",
+   "options": {
+    "A": "أن تُتابع حتى اكتمال تنفيذها",
+    "B": "أن تعتمدها السوق المالية أولًا",
+    "C": "أن تُنشر لجميع العملاء",
+    "D": "أن يجوز إسقاطها في المراجعة التالية"
+   },
+   "explanation": "يجب متابعة الإجراءات الناتجة عن مراجعة مجلس الإدارة حتى اكتمالها، ويُحتفظ بتقارير المراجعة عشر سنوات."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-08-127",
+  "exam": "CME-1B",
+  "chapter": 8,
+  "topic": "8.4 Governance and compliance",
+  "difficulty": 3,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 8.4.2.1",
+  "answer": "D",
+  "en": {
+   "stem": "A governing body completes its review in May 2024. By when should the next review take place, and until when must the May 2024 review report be kept?",
+   "options": {
+    "A": "Next review by May 2025; report kept until May 2029",
+    "B": "Next review by May 2027; report kept until May 2029",
+    "C": "Next review by May 2029; report kept until May 2034",
+    "D": "Next review by May 2027; report kept until May 2034"
+   },
+   "explanation": "The governing body review must be carried out once every three years, so the next one is due by May 2027. Review reports are kept for ten years from completion, so until May 2034."
+  },
+  "ar": {
+   "stem": "أتم مجلس إدارة مراجعته في مايو 2024. متى ينبغي أن تُجرى المراجعة التالية، وحتى متى يجب الاحتفاظ بتقرير مراجعة مايو 2024؟",
+   "options": {
+    "A": "المراجعة التالية بحلول مايو 2025، والاحتفاظ بالتقرير حتى مايو 2029",
+    "B": "المراجعة التالية بحلول مايو 2027، والاحتفاظ بالتقرير حتى مايو 2029",
+    "C": "المراجعة التالية بحلول مايو 2029، والاحتفاظ بالتقرير حتى مايو 2034",
+    "D": "المراجعة التالية بحلول مايو 2027، والاحتفاظ بالتقرير حتى مايو 2034"
+   },
+   "explanation": "يجب إجراء مراجعة مجلس الإدارة مرة كل ثلاث سنوات، فتستحق المراجعة التالية بحلول مايو 2027، ويُحتفظ بتقرير المراجعة عشر سنوات من تاريخ إتمامها، أي حتى مايو 2034."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-08-128",
+  "exam": "CME-1B",
+  "chapter": 8,
+  "topic": "8.4 Governance and compliance",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 8.4.2.2",
+  "answer": "C",
+  "en": {
+   "stem": "Whom must a Capital Market Institution appoint as its compliance officer?",
+   "options": {
+    "A": "A representative of the Authority",
+    "B": "A junior trainee",
+    "C": "A senior officer of the firm",
+    "D": "Its external auditor"
+   },
+   "explanation": "A Capital Market Institution must appoint a senior officer as its compliance officer, although ultimate responsibility for compliance stays with the governing body."
+  },
+  "ar": {
+   "stem": "من يجب على مؤسسة السوق المالية تعيينه مسؤولًا للالتزام؟",
+   "options": {
+    "A": "ممثل عن الهيئة",
+    "B": "متدرب مبتدئ",
+    "C": "أحد كبار الموظفين في المؤسسة",
+    "D": "مراجع حساباتها الخارجي"
+   },
+   "explanation": "يجب على مؤسسة السوق المالية تعيين أحد كبار موظفيها مسؤولًا للالتزام، مع بقاء المسؤولية النهائية عن الالتزام على مجلس الإدارة."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-08-129",
+  "exam": "CME-1B",
+  "chapter": 8,
+  "topic": "8.4 Governance and compliance",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 8.4.2.2",
+  "answer": "C",
+  "en": {
+   "stem": "How should a firm's compliance manual be maintained?",
+   "options": {
+    "A": "It stays fixed for the life of the licence",
+    "B": "It is replaced every ten years",
+    "C": "It is reviewed periodically and amended if needed",
+    "D": "It is updated only when the Authority instructs"
+   },
+   "explanation": "The compliance officer writes the compliance manual and implements it across the firm. The manual is reviewed periodically and amended where required."
+  },
+  "ar": {
+   "stem": "كيف ينبغي المحافظة على دليل الالتزام في المؤسسة؟",
+   "options": {
+    "A": "يبقى ثابتًا طوال مدة الترخيص",
+    "B": "يُستبدل كل عشر سنوات",
+    "C": "يُراجع دوريًا ويُعدّل عند الحاجة",
+    "D": "لا يُحدَّث إلا بتوجيه من الهيئة"
+   },
+   "explanation": "يُعدّ مسؤول الالتزام دليل الالتزام ويطبقه في جميع أنحاء المؤسسة، ويُراجع الدليل دوريًا ويُعدّل عند الحاجة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-08-130",
+  "exam": "CME-1B",
+  "chapter": 8,
+  "topic": "8.4 Governance and compliance",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 8.4.2.2",
+  "answer": "B",
+  "en": {
+   "stem": "Who may review the appropriateness of a firm's compliance arrangements at any time?",
+   "options": {
+    "A": "The Saudi Exchange",
+    "B": "The Capital Market Authority",
+    "C": "The Securities Depository Center",
+    "D": "The firm's largest client"
+   },
+   "explanation": "The Authority has the right to review the appropriateness of a Capital Market Institution's compliance arrangements at any time."
+  },
+  "ar": {
+   "stem": "من يحق له مراجعة مدى ملاءمة ترتيبات الالتزام في المؤسسة في أي وقت؟",
+   "options": {
+    "A": "السوق المالية السعودية",
+    "B": "هيئة السوق المالية",
+    "C": "مركز إيداع الأوراق المالية",
+    "D": "أكبر عملاء المؤسسة"
+   },
+   "explanation": "يحق للهيئة مراجعة مدى ملاءمة ترتيبات الالتزام لدى مؤسسة السوق المالية في أي وقت."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-08-131",
+  "exam": "CME-1B",
+  "chapter": 8,
+  "topic": "8.4 Governance and compliance",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 8.4.2.2",
+  "answer": "A",
+  "en": {
+   "stem": "Which of the following is a responsibility of the compliance department?",
+   "options": {
+    "A": "Establishing a code of conduct and making sure it is followed",
+    "B": "Choosing the firm's external auditor",
+    "C": "Approving the firm's annual dividend payment",
+    "D": "Setting the salaries of the firm's staff"
+   },
+   "explanation": "The compliance department establishes a code of conduct and ensures compliance with it, prepares reports and notifications for the Authority, and sets procedures for reporting compliance matters to the governing body."
+  },
+  "ar": {
+   "stem": "أي مما يلي من مسؤوليات إدارة الالتزام؟",
+   "options": {
+    "A": "وضع مدونة سلوك والتأكد من الالتزام بها",
+    "B": "اختيار المراجع الخارجي للمؤسسة",
+    "C": "اعتماد توزيع الأرباح السنوية للمؤسسة",
+    "D": "تحديد رواتب موظفي المؤسسة"
+   },
+   "explanation": "تتولى إدارة الالتزام وضع مدونة السلوك والتأكد من الالتزام بها، وإعداد التقارير والإشعارات المقدمة إلى الهيئة، ووضع إجراءات رفع مسائل الالتزام إلى مجلس الإدارة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-08-132",
+  "exam": "CME-1B",
+  "chapter": 8,
+  "topic": "8.4 Governance and compliance",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 8.4.2.2",
+  "answer": "C",
+  "en": {
+   "stem": "Is a Capital Market Institution required to set up a Compliance Committee?",
+   "options": {
+    "A": "No, only the Authority may form such a committee",
+    "B": "Yes, every firm must have one regardless of its size",
+    "C": "It may set one up, depending on the nature, scale and complexity of its business",
+    "D": "Only if the firm has more than 50 employees"
+   },
+   "explanation": "Depending on the nature, scale and complexity of its business, a firm may establish a Compliance Committee to monitor its securities business and its compliance programme."
+  },
+  "ar": {
+   "stem": "هل يجب على مؤسسة السوق المالية تشكيل لجنة التزام؟",
+   "options": {
+    "A": "لا، فالهيئة وحدها هي التي تشكل هذه اللجنة",
+    "B": "نعم، يجب أن تكون لدى كل مؤسسة لجنة أيًا كان حجمها",
+    "C": "يجوز لها تشكيلها بحسب طبيعة أعمالها وحجمها ودرجة تعقيدها",
+    "D": "فقط إذا زاد عدد موظفيها على 50 موظفًا"
+   },
+   "explanation": "يجوز للمؤسسة، بحسب طبيعة أعمالها وحجمها ودرجة تعقيدها، تشكيل لجنة التزام لمراقبة أعمال الأوراق المالية وبرنامج الالتزام لديها."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-08-133",
+  "exam": "CME-1B",
+  "chapter": 8,
+  "topic": "8.4 Outsourcing and audit",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 8.4.2.3",
+  "answer": "A",
+  "en": {
+   "stem": "Before outsourcing a function, what must a firm do?",
+   "options": {
+    "A": "Carry out enough due diligence to be sure the third party is suitable",
+    "B": "Notify the Saudi Exchange of the provider's name",
+    "C": "Transfer its regulatory obligations to the provider",
+    "D": "Obtain the written consent of each of its clients"
+   },
+   "explanation": "A firm may outsource functions only after assessing that the third party is suitable, which requires sufficient due diligence. The firm keeps its regulatory obligations."
+  },
+  "ar": {
+   "stem": "ما الذي يجب على المؤسسة فعله قبل إسناد إحدى مهامها إلى طرف خارجي؟",
+   "options": {
+    "A": "بذل عناية واجبة كافية للتأكد من ملاءمة الطرف الخارجي",
+    "B": "إبلاغ السوق المالية باسم مقدم الخدمة",
+    "C": "نقل التزاماتها النظامية إلى مقدم الخدمة",
+    "D": "الحصول على موافقة كتابية من كل عميل"
+   },
+   "explanation": "لا يجوز للمؤسسة إسناد المهام إلا بعد التأكد من ملاءمة الطرف الخارجي، وهو ما يتطلب بذل عناية واجبة كافية، وتبقى التزاماتها النظامية على عاتقها."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-08-134",
+  "exam": "CME-1B",
+  "chapter": 8,
+  "topic": "8.4 Outsourcing and audit",
+  "difficulty": 3,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 8.4.2.3",
+  "answer": "A",
+  "en": {
+   "stem": "A firm's outsourced back-office provider keeps making errors. What does the firm need to do?",
+   "options": {
+    "A": "Take appropriate remedial action, since it supervises the provider and stays responsible",
+    "B": "Tell the affected clients and leave them to deal with it",
+    "C": "Wait until the outsourcing contract expires",
+    "D": "Nothing, since the provider is now answerable to the Authority"
+   },
+   "explanation": "The firm must have arrangements to supervise the third party and take appropriate remedial action if there are concerns about its performance. Regulatory responsibility stays with the firm."
+  },
+  "ar": {
+   "stem": "يكرر مقدم خدمات المكتب الخلفي الذي أسندت إليه المؤسسة بعض مهامها الوقوع في الأخطاء. ما الذي يجب على المؤسسة فعله؟",
+   "options": {
+    "A": "اتخاذ الإجراءات التصحيحية المناسبة، لأنها تشرف على مقدم الخدمة وتبقى مسؤولة",
+    "B": "إبلاغ العملاء المتضررين وترك الأمر لهم",
+    "C": "الانتظار حتى انتهاء عقد الإسناد",
+    "D": "لا شيء، لأن مقدم الخدمة أصبح مسؤولًا أمام الهيئة"
+   },
+   "explanation": "يجب أن تكون لدى المؤسسة ترتيبات للإشراف على الطرف الخارجي، واتخاذ الإجراءات التصحيحية المناسبة إذا ظهرت مخاوف بشأن أدائه، وتبقى المسؤولية النظامية على المؤسسة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-08-135",
+  "exam": "CME-1B",
+  "chapter": 8,
+  "topic": "8.4 Outsourcing and audit",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 8.4.2.4",
+  "answer": "A",
+  "en": {
+   "stem": "Part of the task of monitoring a firm's systems and controls may be delegated to which function?",
+   "options": {
+    "A": "The internal audit function",
+    "B": "The client services team",
+    "C": "The external custodian",
+    "D": "The marketing department"
+   },
+   "explanation": "Part of monitoring the appropriateness and effectiveness of systems and controls may be delegated to an internal audit function, if this fits the scale, nature and complexity of the business."
+  },
+  "ar": {
+   "stem": "إلى أي وظيفة يجوز إسناد جزء من مهمة مراقبة أنظمة المؤسسة وضوابطها؟",
+   "options": {
+    "A": "وظيفة المراجعة الداخلية",
+    "B": "فريق خدمة العملاء",
+    "C": "أمين الحفظ الخارجي",
+    "D": "إدارة التسويق"
+   },
+   "explanation": "يجوز إسناد جزء من مراقبة ملاءمة الأنظمة والضوابط وفاعليتها إلى وظيفة المراجعة الداخلية، إذا كان ذلك متناسبًا مع حجم الأعمال وطبيعتها ودرجة تعقيدها."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-08-136",
+  "exam": "CME-1B",
+  "chapter": 8,
+  "topic": "8.4 Outsourcing and audit",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 8.4.2.4",
+  "answer": "B",
+  "en": {
+   "stem": "To whom must all accounts, records, terms of business and other agreements be made available?",
+   "options": {
+    "A": "Every client of the firm",
+    "B": "The internal auditor",
+    "C": "The firm's competitors",
+    "D": "The news media"
+   },
+   "explanation": "Internal auditors review books, accounts and records related to securities business at least once every three years, and all accounts, records, terms of business and other agreements must be made available to them."
+  },
+  "ar": {
+   "stem": "لمن يجب إتاحة جميع الحسابات والسجلات وشروط التعامل والاتفاقيات الأخرى؟",
+   "options": {
+    "A": "جميع عملاء المؤسسة",
+    "B": "المراجع الداخلي",
+    "C": "منافسي المؤسسة",
+    "D": "وسائل الإعلام"
+   },
+   "explanation": "يراجع المراجعون الداخليون الدفاتر والحسابات والسجلات المتعلقة بأعمال الأوراق المالية مرة كل ثلاث سنوات على الأقل، ويجب إتاحة جميع الحسابات والسجلات وشروط التعامل والاتفاقيات الأخرى لهم."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1B-08-137",
+  "exam": "CME-1B",
+  "chapter": 8,
+  "topic": "8.4 Outsourcing and audit",
+  "difficulty": 3,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 8.4.2.4",
+  "answer": "C",
+  "en": {
+   "stem": "Which arrangement would most undermine the independence of a firm's internal audit function?",
+   "options": {
+    "A": "The internal auditor reports to the Audit Committee",
+    "B": "The function is staffed by competent individuals",
+    "C": "The internal auditor also approves the firm's day-to-day trades",
+    "D": "The function has appropriate access to the firm's records"
+   },
+   "explanation": "To be independent, internal audit must be separate from the firm's day-to-day activities, report to the Audit Committee or a suitable senior manager, be properly resourced with competent staff and have access to records. Approving daily trades breaks that independence."
+  },
+  "ar": {
+   "stem": "أي الترتيبات التالية يُضعف استقلالية وظيفة المراجعة الداخلية في المؤسسة أكثر من غيره؟",
+   "options": {
+    "A": "أن يرفع المراجع الداخلي تقاريره إلى لجنة المراجعة",
+    "B": "أن يعمل في الوظيفة أشخاص أكفاء",
+    "C": "أن يعتمد المراجع الداخلي أيضًا الصفقات اليومية للمؤسسة",
+    "D": "أن تكون للوظيفة صلاحية مناسبة للاطلاع على سجلات المؤسسة"
+   },
+   "explanation": "لكي تكون المراجعة الداخلية مستقلة، يجب أن تكون منفصلة عن الأنشطة اليومية للمؤسسة، وأن ترفع تقاريرها إلى لجنة المراجعة أو أحد كبار المديرين المناسبين، وأن تتوافر لها الموارد والكفاءات وصلاحية الاطلاع على السجلات، واعتماد الصفقات اليومية يخل بهذه الاستقلالية."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-08-138",
+  "exam": "CME-1B",
+  "chapter": 8,
+  "topic": "8.4 Complaints, employees and continuity",
+  "difficulty": 1,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 8.4.2.5",
+  "answer": "A",
+  "en": {
+   "stem": "How must a firm handle client complaints?",
+   "options": {
+    "A": "Under written procedures, promptly and properly, with complaints and actions documented",
+    "B": "Only after the client has gone to the Committee",
+    "C": "Verbally, by whichever employee happens to receive them",
+    "D": "Only through the CEO, without keeping any records"
+   },
+   "explanation": "A firm must have written procedures so that complaints are handled in a timely and proper manner, and complaints and any actions taken must be clearly documented. All employees must know the procedures."
+  },
+  "ar": {
+   "stem": "كيف يجب على المؤسسة التعامل مع شكاوى العملاء؟",
+   "options": {
+    "A": "وفق إجراءات مكتوبة وفي الوقت المناسب وبالطريقة السليمة، مع توثيق الشكاوى والإجراءات",
+    "B": "بعد لجوء العميل إلى اللجنة فقط",
+    "C": "شفهيًا، من قبل أي موظف يتلقاها",
+    "D": "عن طريق الرئيس التنفيذي فقط ودون حفظ أي سجلات"
+   },
+   "explanation": "يجب أن تكون لدى المؤسسة إجراءات مكتوبة لمعالجة الشكاوى في الوقت المناسب وبالطريقة السليمة، مع توثيق الشكاوى وما يُتخذ بشأنها توثيقًا واضحًا، ويجب أن يكون جميع الموظفين على علم بهذه الإجراءات."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-08-139",
+  "exam": "CME-1B",
+  "chapter": 8,
+  "topic": "8.4 Complaints, employees and continuity",
+  "difficulty": 2,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 8.4.2.6",
+  "answer": "B",
+  "en": {
+   "stem": "What is the aim of the procedures for recruiting, training, supervising and disciplining employees?",
+   "options": {
+    "A": "To meet trading volume targets set by the Exchange",
+    "B": "To make sure staff are appropriately qualified for their jobs and honest",
+    "C": "To keep the firm's salary costs as low as possible",
+    "D": "To reduce the total number of employees over time"
+   },
+   "explanation": "Adequate procedures for recruitment, training, supervision and discipline ensure that the workforce is appropriately qualified for their jobs and honest. Ongoing training must be available to all employees."
+  },
+  "ar": {
+   "stem": "ما الهدف من إجراءات توظيف الموظفين وتدريبهم والإشراف عليهم وتأديبهم؟",
+   "options": {
+    "A": "تحقيق مستهدفات حجم التداول التي تحددها السوق المالية",
+    "B": "التأكد من أن الموظفين مؤهلون لأعمالهم تأهيلًا مناسبًا ويتسمون بالنزاهة",
+    "C": "خفض تكاليف رواتب المؤسسة إلى أدنى حد",
+    "D": "تقليل العدد الإجمالي للموظفين بمرور الوقت"
+   },
+   "explanation": "تضمن الإجراءات الكافية للتوظيف والتدريب والإشراف والتأديب أن يكون الموظفون مؤهلين لأعمالهم تأهيلًا مناسبًا ويتسمون بالنزاهة، ويجب إتاحة التدريب المستمر لجميع الموظفين."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1B-08-140",
+  "exam": "CME-1B",
+  "chapter": 8,
+  "topic": "8.4 Complaints, employees and continuity",
+  "difficulty": 3,
+  "syllabus_edition": "1B Ed.1",
+  "source_rule": "1B 8.4.2.7",
+  "answer": "C",
+  "en": {
+   "stem": "A firm amended its business continuity plan in January 2023, replacing the earlier version. Until when must the earlier documentation be kept?",
+   "options": {
+    "A": "January 2026",
+    "B": "January 2028",
+    "C": "January 2033",
+    "D": "January 2030"
+   },
+   "explanation": "Business continuity documentation must be kept for ten years after it is amended or stops being relevant. January 2023 plus ten years is January 2033."
+  },
+  "ar": {
+   "stem": "عدّلت مؤسسة خطة استمرارية الأعمال في يناير 2023، فحلت محل النسخة السابقة. حتى متى يجب الاحتفاظ بمستندات النسخة السابقة؟",
+   "options": {
+    "A": "يناير 2026",
+    "B": "يناير 2028",
+    "C": "يناير 2033",
+    "D": "يناير 2030"
+   },
+   "explanation": "يجب الاحتفاظ بمستندات استمرارية الأعمال عشر سنوات بعد تعديلها أو انتهاء صلتها بالعمل، أي يناير 2023 مضافًا إليه عشر سنوات يساوي يناير 2033."
+  },
+  "status": "draft",
+  "origin": "new"
+ }
+]

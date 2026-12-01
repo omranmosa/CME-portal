@@ -1,0 +1,1986 @@
+[
+ {
+  "id": "1A-01-001",
+  "exam": "CME-1A",
+  "chapter": 1,
+  "topic": "1.1 Wholesale and retail sectors",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A Ch1 s1",
+  "answer": "C",
+  "en": {
+   "stem": "What is the core role of the financial services sector in the global capital system?",
+   "options": {
+    "A": "Printing money",
+    "B": "Setting tax rates",
+    "C": "Linking those who need capital with those who have capital to invest",
+    "D": "Regulating companies"
+   },
+   "explanation": "The financial services sector channels money from those with capital, such as pension savers, to organisations that need it, and provides execution, payment, advisory and management services along the way."
+  },
+  "ar": {
+   "stem": "ما الدور الأساسي لقطاع الخدمات المالية في النظام الرأسمالي العالمي؟",
+   "options": {
+    "A": "طباعة النقود",
+    "B": "تحديد معدلات الضرائب",
+    "C": "الربط بين من يحتاجون رأس المال ومن لديهم رأس مال للاستثمار",
+    "D": "تنظيم الشركات"
+   },
+   "explanation": "يوجه قطاع الخدمات المالية الأموال ممن يملكون رأس المال، كالمدخرين في صناديق التقاعد، إلى الجهات التي تحتاجها، ويقدم خدمات التنفيذ والدفع والمشورة والإدارة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-01-002",
+  "exam": "CME-1A",
+  "chapter": 1,
+  "topic": "1.1 Wholesale and retail sectors",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 1.1.2",
+  "answer": "A",
+  "en": {
+   "stem": "Which activity belongs to the wholesale (professional) sector rather than the retail sector?",
+   "options": {
+    "A": "Reinsurance",
+    "B": "Personal pension accounts",
+    "C": "Current accounts for individuals",
+    "D": "Credit cards"
+   },
+   "explanation": "The wholesale sector covers equity, bond, FX, derivatives, insurance (including reinsurance), commercial lending, private and digital markets, plus fund management, investment banking and custody. Current accounts, cards and personal pensions are retail services."
+  },
+  "ar": {
+   "stem": "أي الأنشطة التالية ينتمي إلى قطاع الجملة (المهني) لا إلى قطاع التجزئة؟",
+   "options": {
+    "A": "إعادة التأمين",
+    "B": "حسابات التقاعد الشخصية",
+    "C": "الحسابات الجارية للأفراد",
+    "D": "بطاقات الائتمان"
+   },
+   "explanation": "يشمل قطاع الجملة أسواق الأسهم والسندات والعملات والمشتقات والتأمين (بما فيه إعادة التأمين) والإقراض التجاري والأسواق الخاصة والرقمية، إضافة إلى إدارة الصناديق والخدمات المصرفية الاستثمارية والحفظ، أما الحسابات الجارية والبطاقات والتقاعد الشخصي فخدمات تجزئة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-01-003",
+  "exam": "CME-1A",
+  "chapter": 1,
+  "topic": "1.1 Wholesale and retail sectors",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 1.1.2",
+  "answer": "B",
+  "en": {
+   "stem": "Which of these is a retail financial service?",
+   "options": {
+    "A": "Custodian banking for asset managers",
+    "B": "Execution-only stockbroking for individuals",
+    "C": "Mergers and acquisitions advice",
+    "D": "Commercial lending between corporations"
+   },
+   "explanation": "Retail investment services range from execution-only stockbroking to wealth management and private banking for personal customers. Custody, M&A advice and commercial lending serve organisations."
+  },
+  "ar": {
+   "stem": "أيٌّ مما يلي خدمة مالية للأفراد (تجزئة)؟",
+   "options": {
+    "A": "خدمات الحفظ لمديري الأصول",
+    "B": "الوساطة بالتنفيذ فقط للأفراد",
+    "C": "المشورة في عمليات الاندماج والاستحواذ",
+    "D": "الإقراض التجاري بين الشركات"
+   },
+   "explanation": "تتراوح خدمات الاستثمار للأفراد بين الوساطة بالتنفيذ فقط وإدارة الثروات والخدمات المصرفية الخاصة، أما الحفظ والمشورة في الاندماج والإقراض التجاري فتخدم المؤسسات."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-01-004",
+  "exam": "CME-1A",
+  "chapter": 1,
+  "topic": "1.2 Financial markets",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 1.2.1",
+  "answer": "B",
+  "en": {
+   "stem": "Which functions do equity markets perform?",
+   "options": {
+    "A": "Insuring company assets",
+    "B": "Capital allocation, price discovery and liquidity",
+    "C": "Setting interest rates",
+    "D": "Collecting taxes"
+   },
+   "explanation": "Equity markets let companies raise capital, reveal prices through supply and demand, and provide liquidity so investors can buy and sell ownership."
+  },
+  "ar": {
+   "stem": "ما الوظائف التي تؤديها أسواق الأسهم؟",
+   "options": {
+    "A": "التأمين على أصول الشركات",
+    "B": "تخصيص رأس المال واكتشاف الأسعار وتوفير السيولة",
+    "C": "تحديد أسعار الفائدة",
+    "D": "تحصيل الضرائب"
+   },
+   "explanation": "تمكّن أسواق الأسهم الشركات من جمع رأس المال، وتكشف الأسعار من خلال العرض والطلب، وتوفر السيولة ليتمكن المستثمرون من شراء الملكية وبيعها."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-01-005",
+  "exam": "CME-1A",
+  "chapter": 1,
+  "topic": "1.2 Financial markets",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 1.2.1",
+  "answer": "D",
+  "en": {
+   "stem": "What is a multilateral trading facility (MTF)?",
+   "options": {
+    "A": "A government bond auction",
+    "B": "A central bank lending facility",
+    "C": "A type of insurance syndicate",
+    "D": "A system run by an investment firm or market operator that brings together many buyers and sellers of financial instruments"
+   },
+   "explanation": "MTFs are rivals to traditional exchanges. They are systems, also called crossing networks or matching engines, operated by an investment firm or market operator, that bring together parties wanting to trade shares, bonds and derivatives."
+  },
+  "ar": {
+   "stem": "ما المقصود بمرفق التداول متعدد الأطراف؟",
+   "options": {
+    "A": "مزاد للسندات الحكومية",
+    "B": "تسهيل إقراض من البنك المركزي",
+    "C": "نوع من نقابات التأمين",
+    "D": "نظام تديره شركة استثمار أو مشغل سوق يجمع عددًا كبيرًا من مشتري الأدوات المالية وبائعيها"
+   },
+   "explanation": "مرافق التداول متعددة الأطراف منافسة للبورصات التقليدية، وهي أنظمة تُسمى أيضًا شبكات المقاصة أو محركات المطابقة، تديرها شركة استثمار أو مشغل سوق، وتجمع الأطراف الراغبة في تداول الأسهم والسندات والمشتقات."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-01-006",
+  "exam": "CME-1A",
+  "chapter": 1,
+  "topic": "1.2 Financial markets",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 1.2.3",
+  "answer": "B",
+  "en": {
+   "stem": "How is the foreign exchange market mainly organised?",
+   "options": {
+    "A": "Through monthly auctions",
+    "B": "Over the counter, through a network of banks, 24 hours a day, five days a week",
+    "C": "On a single central exchange",
+    "D": "Only through central banks"
+   },
+   "explanation": "FX trading is decentralised with no central exchange. It takes place electronically over the counter through interconnected banks and institutions, 24 hours a day, five days a week."
+  },
+  "ar": {
+   "stem": "كيف تُنظم سوق العملات الأجنبية بشكل رئيسي؟",
+   "options": {
+    "A": "عبر مزادات شهرية",
+    "B": "خارج المقصورة عبر شبكة من البنوك، على مدار 24 ساعة خمسة أيام في الأسبوع",
+    "C": "في بورصة مركزية واحدة",
+    "D": "عبر البنوك المركزية فقط"
+   },
+   "explanation": "تداول العملات لا مركزي ولا توجد له بورصة مركزية، ويتم إلكترونيًا خارج المقصورة عبر شبكة مترابطة من البنوك والمؤسسات، على مدار 24 ساعة خمسة أيام في الأسبوع."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-01-007",
+  "exam": "CME-1A",
+  "chapter": 1,
+  "topic": "1.2 Financial markets",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 1.2.4",
+  "answer": "C",
+  "en": {
+   "stem": "Which type of contract accounts for the vast majority of outstanding derivatives?",
+   "options": {
+    "A": "Equity options",
+    "B": "Commodity futures",
+    "C": "Interest rate derivatives",
+    "D": "Credit default swaps"
+   },
+   "explanation": "Interest rate derivatives, mostly interest rate swaps, account for the vast majority of outstanding derivatives contracts. FX derivatives are the next largest segment."
+  },
+  "ar": {
+   "stem": "أي أنواع العقود يمثل الغالبية العظمى من عقود المشتقات القائمة؟",
+   "options": {
+    "A": "خيارات الأسهم",
+    "B": "عقود السلع المستقبلية",
+    "C": "مشتقات أسعار الفائدة",
+    "D": "مقايضات مخاطر الائتمان"
+   },
+   "explanation": "تمثل مشتقات أسعار الفائدة، ومعظمها مقايضات أسعار الفائدة، الغالبية العظمى من عقود المشتقات القائمة، وتليها مشتقات العملات."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-01-008",
+  "exam": "CME-1A",
+  "chapter": 1,
+  "topic": "1.2 Financial markets",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 1.2.4",
+  "answer": "A",
+  "en": {
+   "stem": "Which exchange is the largest exchange-traded derivatives market?",
+   "options": {
+    "A": "Chicago Mercantile Exchange",
+    "B": "London Stock Exchange",
+    "C": "Tokyo Stock Exchange",
+    "D": "Saudi Exchange"
+   },
+   "explanation": "The Chicago Mercantile Exchange (CME) is the largest exchange-traded derivatives market, while Europe dominates OTC derivatives trading."
+  },
+  "ar": {
+   "stem": "ما أكبر سوق للمشتقات المتداولة في البورصات؟",
+   "options": {
+    "A": "بورصة شيكاغو التجارية",
+    "B": "بورصة لندن",
+    "C": "بورصة طوكيو",
+    "D": "السوق المالية السعودية"
+   },
+   "explanation": "بورصة شيكاغو التجارية هي أكبر سوق للمشتقات المتداولة في البورصات، بينما تهيمن أوروبا على تداول المشتقات خارج المقصورة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-01-009",
+  "exam": "CME-1A",
+  "chapter": 1,
+  "topic": "1.2 Financial markets",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 1.2.5",
+  "answer": "A",
+  "en": {
+   "stem": "What is Lloyd's?",
+   "options": {
+    "A": "An insurance marketplace where members accept risks through syndicates",
+    "B": "A reinsurance regulator",
+    "C": "A single large insurance company",
+    "D": "A central bank in London"
+   },
+   "explanation": "Lloyd's is not an insurance company but a marketplace. Its members, individuals and companies, accept insurance risks as members of one or more underwriting syndicates."
+  },
+  "ar": {
+   "stem": "ما هو لويدز؟",
+   "options": {
+    "A": "سوق تأمين يقبل فيه الأعضاء المخاطر من خلال نقابات",
+    "B": "جهة تنظيمية لإعادة التأمين",
+    "C": "شركة تأمين واحدة كبيرة",
+    "D": "بنك مركزي في لندن"
+   },
+   "explanation": "لويدز ليس شركة تأمين، بل سوق يقبل فيها الأعضاء، من أفراد وشركات، مخاطر التأمين بصفتهم أعضاء في نقابة اكتتاب واحدة أو أكثر."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-01-010",
+  "exam": "CME-1A",
+  "chapter": 1,
+  "topic": "1.2 Financial markets",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 1.2.5",
+  "answer": "C",
+  "en": {
+   "stem": "How does liability differ between Lloyd's 'names' and corporate members?",
+   "options": {
+    "A": "Both have limited liability",
+    "B": "Corporate members have unlimited liability; names are limited",
+    "C": "Names are liable to the full extent of their private wealth; corporate members trade with limited liability",
+    "D": "Neither bears any liability"
+   },
+   "explanation": "A small number of individual members, the 'names', are liable to the full extent of their private wealth. Most members are now corporate entities trading with limited liability."
+  },
+  "ar": {
+   "stem": "كيف تختلف المسؤولية بين «الأسماء» والأعضاء من الشركات في لويدز؟",
+   "options": {
+    "A": "كلاهما مسؤوليته محدودة",
+    "B": "الأعضاء من الشركات مسؤوليتهم غير محدودة والأسماء مسؤوليتهم محدودة",
+    "C": "الأسماء مسؤولون بكامل ثرواتهم الخاصة، والأعضاء من الشركات مسؤوليتهم محدودة",
+    "D": "لا يتحمل أي منهما مسؤولية"
+   },
+   "explanation": "يتحمل عدد قليل من الأعضاء الأفراد، أي «الأسماء»، المسؤولية بكامل ثرواتهم الخاصة، بينما أصبح معظم الأعضاء كيانات اعتبارية مسؤوليتها محدودة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-01-011",
+  "exam": "CME-1A",
+  "chapter": 1,
+  "topic": "1.2 Financial markets",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 1.2.5",
+  "answer": "A",
+  "en": {
+   "stem": "Why does an insurer use reinsurance?",
+   "options": {
+    "A": "To lay off part of the risk from the policies it has written",
+    "B": "To avoid paying claims",
+    "C": "To sell more policies to individuals",
+    "D": "To raise share capital"
+   },
+   "explanation": "Just as individuals insure against risk, insurers protect themselves by passing some of the risk from their policies to a reinsurer."
+  },
+  "ar": {
+   "stem": "لماذا تلجأ شركة التأمين إلى إعادة التأمين؟",
+   "options": {
+    "A": "لنقل جزء من مخاطر الوثائق التي أصدرتها",
+    "B": "لتجنب دفع المطالبات",
+    "C": "لبيع مزيد من الوثائق للأفراد",
+    "D": "لزيادة رأس مالها"
+   },
+   "explanation": "كما يؤمّن الأفراد أنفسهم ضد المخاطر، تحمي شركات التأمين نفسها بنقل جزء من مخاطر وثائقها إلى شركة إعادة تأمين."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-01-012",
+  "exam": "CME-1A",
+  "chapter": 1,
+  "topic": "1.2 Financial markets",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 1.2.6",
+  "answer": "C",
+  "en": {
+   "stem": "Which type of commercial lending lets a borrower draw funds repeatedly up to an agreed limit?",
+   "options": {
+    "A": "A term loan",
+    "B": "A commercial mortgage",
+    "C": "A line of credit",
+    "D": "An unsecured loan"
+   },
+   "explanation": "A line of credit gives the borrower a set limit and lets them borrow repeatedly up to it. Unsecured and term loans are usually paid out once and repaid over time."
+  },
+  "ar": {
+   "stem": "أي أنواع الإقراض التجاري يتيح للمقترض السحب مرارًا حتى حد متفق عليه؟",
+   "options": {
+    "A": "القرض لأجل",
+    "B": "الرهن العقاري التجاري",
+    "C": "خط الائتمان",
+    "D": "القرض غير المضمون"
+   },
+   "explanation": "يمنح خط الائتمان المقترض حدًا محددًا يستطيع الاقتراض ضمنه مرارًا، أما القروض غير المضمونة والقروض لأجل فتُصرف عادة مرة واحدة وتُسدد على فترات."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-01-013",
+  "exam": "CME-1A",
+  "chapter": 1,
+  "topic": "1.2 Financial markets",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 1.2.7",
+  "answer": "B",
+  "en": {
+   "stem": "Which of these is part of private markets (alternatives)?",
+   "options": {
+    "A": "Shares listed on the NYSE",
+    "B": "Private equity and private credit",
+    "C": "Government bonds on an exchange",
+    "D": "Money market funds"
+   },
+   "explanation": "Private markets cover assets invested off-exchange, including private equity, private credit and real assets such as property, antiques and collectibles."
+  },
+  "ar": {
+   "stem": "أيٌّ مما يلي جزء من الأسواق الخاصة (الاستثمارات البديلة)؟",
+   "options": {
+    "A": "الأسهم المدرجة في بورصة نيويورك",
+    "B": "الملكية الخاصة والائتمان الخاص",
+    "C": "السندات الحكومية المتداولة في البورصة",
+    "D": "صناديق أسواق النقد"
+   },
+   "explanation": "تشمل الأسواق الخاصة الأصول المستثمرة خارج البورصات، كالملكية الخاصة والائتمان الخاص والأصول الحقيقية كالعقارات والتحف والمقتنيات."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-01-014",
+  "exam": "CME-1A",
+  "chapter": 1,
+  "topic": "1.3 Participants",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 1.1.1",
+  "answer": "D",
+  "en": {
+   "stem": "Which service is typical of an investment bank?",
+   "options": {
+    "A": "Issuing personal credit cards",
+    "B": "Running a building society",
+    "C": "Taking retail deposits",
+    "D": "Advising on mergers and acquisitions and arranging new share or bond issues"
+   },
+   "explanation": "Investment banks raise finance and advise governments and companies, including on new issues and M&A. They also trade securities, provide treasury dealing and manage money for large investors."
+  },
+  "ar": {
+   "stem": "أي الخدمات التالية من الخدمات المعتادة لبنك الاستثمار؟",
+   "options": {
+    "A": "إصدار بطاقات الائتمان الشخصية",
+    "B": "إدارة جمعية ادخار تعاونية",
+    "C": "قبول ودائع الأفراد",
+    "D": "تقديم المشورة في الاندماج والاستحواذ وترتيب إصدارات الأسهم أو السندات"
+   },
+   "explanation": "تجمع بنوك الاستثمار التمويل وتقدم المشورة للحكومات والشركات، بما في ذلك الإصدارات الجديدة والاندماج والاستحواذ، كما تتداول الأوراق المالية وتقدم خدمات الخزينة وتدير أموال كبار المستثمرين."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-01-015",
+  "exam": "CME-1A",
+  "chapter": 1,
+  "topic": "1.3 Participants",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 1.1.1",
+  "answer": "C",
+  "en": {
+   "stem": "Which of these is NOT a typical custodian service?",
+   "options": {
+    "A": "Settling purchases and sales",
+    "B": "Collecting dividends and interest",
+    "C": "Choosing which shares the fund should buy",
+    "D": "Safekeeping of shares and bonds"
+   },
+   "explanation": "Custodians hold assets, arrange settlement, collect income, process corporate actions, manage cash and FX, and report on holdings. Investment decisions belong to the fund manager."
+  },
+  "ar": {
+   "stem": "أيٌّ مما يلي ليس من الخدمات المعتادة لأمين الحفظ؟",
+   "options": {
+    "A": "تسوية عمليات الشراء والبيع",
+    "B": "تحصيل التوزيعات والفوائد",
+    "C": "اختيار الأسهم التي يشتريها الصندوق",
+    "D": "حفظ الأسهم والسندات"
+   },
+   "explanation": "يحفظ أمناء الحفظ الأصول، ويرتبون التسوية، ويحصلون الدخل، ويعالجون إجراءات الشركات، ويديرون النقد والعملات، ويقدمون التقارير عن الأرصدة، أما قرارات الاستثمار فمن اختصاص مدير الصندوق."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-01-016",
+  "exam": "CME-1A",
+  "chapter": 1,
+  "topic": "1.3 Participants",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 1.1.1",
+  "answer": "B",
+  "en": {
+   "stem": "Besides safekeeping, which extra service do custodians commonly offer?",
+   "options": {
+    "A": "Setting monetary policy",
+    "B": "Stock lending",
+    "C": "Underwriting new issues",
+    "D": "Retail mortgage lending"
+   },
+   "explanation": "Custodians often also offer stock lending, performance measurement of the portfolios they hold, and management of surplus cash."
+  },
+  "ar": {
+   "stem": "إضافة إلى الحفظ، ما الخدمة الإضافية التي يقدمها أمناء الحفظ عادة؟",
+   "options": {
+    "A": "وضع السياسة النقدية",
+    "B": "إقراض الأوراق المالية",
+    "C": "التعهد بتغطية الإصدارات الجديدة",
+    "D": "التمويل العقاري للأفراد"
+   },
+   "explanation": "يقدم أمناء الحفظ غالبًا أيضًا إقراض الأوراق المالية، وقياس أداء المحافظ التي يحفظونها، وإدارة النقد الفائض."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-01-017",
+  "exam": "CME-1A",
+  "chapter": 1,
+  "topic": "1.3 Participants",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 1.1.1",
+  "answer": "C",
+  "en": {
+   "stem": "How does a savings institution, such as a building society, typically differ from a retail bank?",
+   "options": {
+    "A": "It is always state-owned",
+    "B": "It cannot take deposits",
+    "C": "It is owned by its members, the depositors and borrowers",
+    "D": "It only serves large corporations"
+   },
+   "explanation": "Savings institutions are usually mutual societies, jointly owned by their members who deposit or borrow with them. Some have demutualised and become listed banks."
+  },
+  "ar": {
+   "stem": "كيف تختلف مؤسسة الادخار، كجمعيات البناء، عادة عن بنك التجزئة؟",
+   "options": {
+    "A": "مملوكة للدولة دائمًا",
+    "B": "لا يجوز لها قبول الودائع",
+    "C": "يملكها أعضاؤها من المودعين والمقترضين",
+    "D": "تخدم الشركات الكبرى فقط"
+   },
+   "explanation": "مؤسسات الادخار عادة جمعيات تعاونية يملكها أعضاؤها من المودعين والمقترضين، وقد تحول بعضها إلى بنوك مدرجة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-01-018",
+  "exam": "CME-1A",
+  "chapter": 1,
+  "topic": "1.3 Participants",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 1.1.1",
+  "answer": "A",
+  "en": {
+   "stem": "What is demutualisation?",
+   "options": {
+    "A": "A mutual savings institution converting into a bank listed on a stock exchange",
+    "B": "A bank merging with an insurer",
+    "C": "A fund closing to new investors",
+    "D": "A company buying back all its shares"
+   },
+   "explanation": "Demutualisation is the process by which a mutual savings institution turns itself into a bank whose shares are quoted on a stock exchange."
+  },
+  "ar": {
+   "stem": "ما المقصود بالتحول من الملكية التعاونية؟",
+   "options": {
+    "A": "تحول مؤسسة ادخار تعاونية إلى بنك مدرج في البورصة",
+    "B": "اندماج بنك مع شركة تأمين",
+    "C": "إغلاق صندوق أمام المستثمرين الجدد",
+    "D": "شراء شركة لجميع أسهمها"
+   },
+   "explanation": "التحول من الملكية التعاونية هو العملية التي تتحول بها مؤسسة ادخار تعاونية إلى بنك تُتداول أسهمه في البورصة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-01-019",
+  "exam": "CME-1A",
+  "chapter": 1,
+  "topic": "1.3 Participants",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 1.1.1",
+  "answer": "B",
+  "en": {
+   "stem": "How do peer-to-peer (P2P) lending firms make their money?",
+   "options": {
+    "A": "From the spread between deposit and loan rates",
+    "B": "By charging a fee",
+    "C": "By investing savers' money in shares",
+    "D": "From government subsidies"
+   },
+   "explanation": "P2P lending cuts out the bank's spread. Borrowers often pay slightly less, savers earn more, and the P2P platform earns a fee."
+  },
+  "ar": {
+   "stem": "كيف تحقق منصات الإقراض بين النظراء أرباحها؟",
+   "options": {
+    "A": "من الفرق بين سعر الودائع وسعر القروض",
+    "B": "من خلال تحصيل رسوم",
+    "C": "من استثمار أموال المدخرين في الأسهم",
+    "D": "من الدعم الحكومي"
+   },
+   "explanation": "يُلغي الإقراض بين النظراء هامش البنك، فيدفع المقترضون غالبًا أقل قليلًا، ويحصل المدخرون على عائد أعلى، وتربح المنصة من الرسوم."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-01-020",
+  "exam": "CME-1A",
+  "chapter": 1,
+  "topic": "1.3 Participants",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 1.1.1",
+  "answer": "D",
+  "en": {
+   "stem": "Which statement about P2P lending is correct for savers?",
+   "options": {
+    "A": "It is guaranteed by the central bank",
+    "B": "Interest is paid from the day of deposit even before lending",
+    "C": "Loans are usually secured and risk-free",
+    "D": "Savers earn higher returns for accepting more risk, and immediate withdrawal is not always possible"
+   },
+   "explanation": "Most P2P loans are unsecured. Savers take more risk for higher returns, earn nothing while money waits to be lent, and may face delays or charges on withdrawal."
+  },
+  "ar": {
+   "stem": "أي العبارات التالية عن الإقراض بين النظراء صحيحة بالنسبة للمدخرين؟",
+   "options": {
+    "A": "مضمون من البنك المركزي",
+    "B": "تُدفع الفائدة من يوم الإيداع حتى قبل الإقراض",
+    "C": "القروض مضمونة عادة وخالية من المخاطر",
+    "D": "يحصل المدخرون على عائد أعلى مقابل تحمل مخاطر أكبر، وقد لا يكون السحب الفوري ممكنًا دائمًا"
+   },
+   "explanation": "معظم قروض الإقراض بين النظراء غير مضمونة، فيتحمل المدخرون مخاطر أكبر مقابل عائد أعلى، ولا يحصلون على فائدة أثناء انتظار إقراض أموالهم، وقد يواجهون تأخيرًا أو رسومًا عند السحب."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-01-021",
+  "exam": "CME-1A",
+  "chapter": 1,
+  "topic": "1.3 Participants",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 1.1.4",
+  "answer": "A",
+  "en": {
+   "stem": "In equity crowdfunding, what do investors receive?",
+   "options": {
+    "A": "Shares in the venture",
+    "B": "Nothing, it is a donation",
+    "C": "A fixed-term deposit",
+    "D": "Interest payments"
+   },
+   "explanation": "Crowdfunding can be a donation, debt (lending for interest) or equity, where people invest in exchange for shares in the venture."
+  },
+  "ar": {
+   "stem": "في التمويل الجماعي بالملكية، على ماذا يحصل المستثمرون؟",
+   "options": {
+    "A": "حصص في المشروع",
+    "B": "لا شيء، فهو تبرع",
+    "C": "وديعة لأجل",
+    "D": "مدفوعات فوائد"
+   },
+   "explanation": "قد يكون التمويل الجماعي تبرعًا، أو دينًا يُقرض مقابل فائدة، أو ملكية يستثمر فيها الأفراد مقابل حصص في المشروع."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-01-022",
+  "exam": "CME-1A",
+  "chapter": 1,
+  "topic": "1.3 Participants",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 1.1.1",
+  "answer": "D",
+  "en": {
+   "stem": "Why are insurance companies major investors in equity and bond markets?",
+   "options": {
+    "A": "Because they act as custodians",
+    "B": "Because the law requires them to own shares",
+    "C": "Because they issue most bonds",
+    "D": "Because they invest the premium income they collect"
+   },
+   "explanation": "Insurers collect premiums and invest them in equities and bonds, while keeping cash to meet claims."
+  },
+  "ar": {
+   "stem": "لماذا تُعد شركات التأمين من كبار المستثمرين في أسواق الأسهم والسندات؟",
+   "options": {
+    "A": "لأنها تعمل أمناء حفظ",
+    "B": "لأن النظام يلزمها بتملك الأسهم",
+    "C": "لأنها تصدر معظم السندات",
+    "D": "لأنها تستثمر دخل الأقساط الذي تحصله"
+   },
+   "explanation": "تحصل شركات التأمين الأقساط وتستثمرها في الأسهم والسندات، مع الاحتفاظ بالنقد للوفاء بالمطالبات."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-01-023",
+  "exam": "CME-1A",
+  "chapter": 1,
+  "topic": "1.3 Participants",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 1.1.1",
+  "answer": "D",
+  "en": {
+   "stem": "In a defined contribution pension scheme, what determines the pension at retirement?",
+   "options": {
+    "A": "The employee's final salary and years of service",
+    "B": "The employer's profits in the last year",
+    "C": "A fixed amount set by the government",
+    "D": "The value of the accumulated investment fund"
+   },
+   "explanation": "In a defined contribution scheme, the employer and usually the employee pay into an investment pot, and the accumulated fund provides the pension. Final salary schemes base the pension on salary and service."
+  },
+  "ar": {
+   "stem": "في نظام التقاعد محدد الاشتراكات، ما الذي يحدد المعاش عند التقاعد؟",
+   "options": {
+    "A": "الراتب الأخير للموظف وسنوات خدمته",
+    "B": "أرباح صاحب العمل في السنة الأخيرة",
+    "C": "مبلغ ثابت تحدده الحكومة",
+    "D": "قيمة صندوق الاستثمار المتراكم"
+   },
+   "explanation": "في النظام محدد الاشتراكات، يدفع صاحب العمل والموظف عادة في وعاء استثماري، ويوفر الصندوق المتراكم المعاش، أما الأنظمة المرتبطة بالراتب الأخير فتحدد المعاش وفق الراتب ومدة الخدمة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-01-024",
+  "exam": "CME-1A",
+  "chapter": 1,
+  "topic": "1.3 Participants",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 1.1.1",
+  "answer": "B",
+  "en": {
+   "stem": "How are fund managers usually paid?",
+   "options": {
+    "A": "A fixed salary from the client",
+    "B": "A small percentage of the fund's value, sometimes with a performance fee",
+    "C": "A commission from the regulator",
+    "D": "A share of the custodian's fees"
+   },
+   "explanation": "Fund managers usually charge a small percentage of the value of the fund under management, and may also charge fees linked to performance."
+  },
+  "ar": {
+   "stem": "كيف يتقاضى مديرو الصناديق أتعابهم عادة؟",
+   "options": {
+    "A": "راتب ثابت من العميل",
+    "B": "نسبة صغيرة من قيمة الصندوق، وأحيانًا رسوم أداء",
+    "C": "عمولة من الجهة التنظيمية",
+    "D": "حصة من رسوم أمين الحفظ"
+   },
+   "explanation": "يتقاضى مديرو الصناديق عادة نسبة صغيرة من قيمة الصندوق المُدار، وقد يتقاضون أيضًا رسومًا مرتبطة بالأداء."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-01-025",
+  "exam": "CME-1A",
+  "chapter": 1,
+  "topic": "1.3 Participants",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 1.1.1",
+  "answer": "D",
+  "en": {
+   "stem": "Which type of stockbroker typically breaks large orders into smaller trades across venues to limit market impact?",
+   "options": {
+    "A": "Execution-only broker",
+    "B": "Robo-adviser",
+    "C": "Discretionary wealth manager",
+    "D": "Institutional broker"
+   },
+   "explanation": "Institutional brokers arrange large trades for institutions. Their skill is executing big orders without moving the price much, often by splitting them up. They usually charge basis point fees."
+  },
+  "ar": {
+   "stem": "أي أنواع الوسطاء يقسم عادة الأوامر الكبيرة إلى صفقات أصغر عبر عدة منصات للحد من التأثير على السوق؟",
+   "options": {
+    "A": "الوسيط بالتنفيذ فقط",
+    "B": "المستشار الآلي",
+    "C": "مدير الثروات التقديري",
+    "D": "الوسيط المؤسسي"
+   },
+   "explanation": "يرتب الوسطاء المؤسسيون الصفقات الكبيرة للمؤسسات، وتكمن مهارتهم في تنفيذ الأوامر الكبيرة دون تحريك السعر كثيرًا، غالبًا بتقسيمها، ويتقاضون عادة رسومًا بنقاط الأساس."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-01-026",
+  "exam": "CME-1A",
+  "chapter": 1,
+  "topic": "1.3 Participants",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 1.1.1",
+  "answer": "D",
+  "en": {
+   "stem": "How does a robo-adviser typically charge?",
+   "options": {
+    "A": "Nothing, it is free",
+    "B": "A share of profits only",
+    "C": "A commission per trade",
+    "D": "A monthly or annual fee based on the portfolio's size"
+   },
+   "explanation": "A robo-adviser provides automated, algorithm-based portfolio management without human planners, and usually charges a monthly or annual fee based on assets under management."
+  },
+  "ar": {
+   "stem": "كيف يتقاضى المستشار الآلي رسومه عادة؟",
+   "options": {
+    "A": "لا شيء، فهو مجاني",
+    "B": "حصة من الأرباح فقط",
+    "C": "عمولة على كل صفقة",
+    "D": "رسم شهري أو سنوي بحسب حجم المحفظة"
+   },
+   "explanation": "يقدم المستشار الآلي إدارة محافظ آلية قائمة على الخوارزميات دون مخططين بشريين، ويتقاضى عادة رسمًا شهريًا أو سنويًا بحسب حجم الأصول المُدارة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-01-027",
+  "exam": "CME-1A",
+  "chapter": 1,
+  "topic": "1.3 Participants",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 1.1.1",
+  "answer": "D",
+  "en": {
+   "stem": "Who mainly uses investment platforms (fund supermarkets)?",
+   "options": {
+    "A": "Central banks",
+    "B": "Stock exchanges",
+    "C": "Only insurers",
+    "D": "Intermediaries such as independent financial advisers, to administer client portfolios"
+   },
+   "explanation": "Platforms are online services used by intermediaries such as IFAs to view, analyse and administer client portfolios. They usually also arrange custody and may be offered directly to investors."
+  },
+  "ar": {
+   "stem": "من يستخدم منصات الاستثمار (أسواق الصناديق) بشكل رئيسي؟",
+   "options": {
+    "A": "البنوك المركزية",
+    "B": "البورصات",
+    "C": "شركات التأمين فقط",
+    "D": "الوسطاء كالمستشارين الماليين المستقلين لإدارة محافظ عملائهم"
+   },
+   "explanation": "المنصات خدمات إلكترونية يستخدمها الوسطاء كالمستشارين الماليين المستقلين لعرض محافظ عملائهم وتحليلها وإدارتها، وتتولى عادة ترتيب الحفظ، وقد تُقدم مباشرة للمستثمرين."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-01-028",
+  "exam": "CME-1A",
+  "chapter": 1,
+  "topic": "1.3 Participants",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 1.1.1",
+  "answer": "D",
+  "en": {
+   "stem": "Who are private banks' typical clients?",
+   "options": {
+    "A": "Students",
+    "B": "Small businesses only",
+    "C": "Governments",
+    "D": "High-net-worth and ultra-high-net-worth individuals"
+   },
+   "explanation": "Private banks serve clients above a minimum investable wealth, known as high-net-worth or ultra-high-net-worth individuals, offering wealth, estate and tax planning, insurance and lending."
+  },
+  "ar": {
+   "stem": "من هم العملاء المعتادون للبنوك الخاصة؟",
+   "options": {
+    "A": "الطلاب",
+    "B": "الشركات الصغيرة فقط",
+    "C": "الحكومات",
+    "D": "الأفراد ذوو الملاءة المالية العالية والعالية جدًا"
+   },
+   "explanation": "تخدم البنوك الخاصة العملاء الذين تتجاوز ثرواتهم القابلة للاستثمار حدًا أدنى، وهم الأفراد ذوو الملاءة العالية أو العالية جدًا، وتقدم لهم إدارة الثروات وتخطيط التركات والضرائب والتأمين والإقراض."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-01-029",
+  "exam": "CME-1A",
+  "chapter": 1,
+  "topic": "1.3 Participants",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 1.1.1",
+  "answer": "D",
+  "en": {
+   "stem": "Which of these is a sovereign wealth fund?",
+   "options": {
+    "A": "BNY Mellon",
+    "B": "Lloyd's of London",
+    "C": "The Chicago Mercantile Exchange",
+    "D": "Saudi Arabia's Public Investment Fund"
+   },
+   "explanation": "A sovereign wealth fund is a state-owned investment fund. Examples include Norway's Government Pension Fund, the Abu Dhabi Investment Authority and Saudi Arabia's Public Investment Fund."
+  },
+  "ar": {
+   "stem": "أيٌّ مما يلي صندوق ثروة سيادي؟",
+   "options": {
+    "A": "بنك نيويورك ميلون",
+    "B": "لويدز لندن",
+    "C": "بورصة شيكاغو التجارية",
+    "D": "صندوق الاستثمارات العامة السعودي"
+   },
+   "explanation": "صندوق الثروة السيادي صندوق استثماري مملوك للدولة، ومن أمثلته صندوق التقاعد الحكومي النرويجي وجهاز أبوظبي للاستثمار وصندوق الاستثمارات العامة السعودي."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-01-030",
+  "exam": "CME-1A",
+  "chapter": 1,
+  "topic": "1.3 Participants",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 1.1.1",
+  "answer": "B",
+  "en": {
+   "stem": "Which is a typical source of a sovereign wealth fund's assets?",
+   "options": {
+    "A": "Retail deposits",
+    "B": "Commodity export receipts and fiscal surpluses",
+    "C": "Insurance premiums",
+    "D": "Client money from brokers"
+   },
+   "explanation": "SWF assets typically come from balance of payments surpluses, official foreign currency operations, privatisation proceeds, fiscal surpluses and commodity export receipts."
+  },
+  "ar": {
+   "stem": "أيٌّ مما يلي مصدر معتاد لأصول صندوق الثروة السيادي؟",
+   "options": {
+    "A": "ودائع الأفراد",
+    "B": "إيرادات صادرات السلع والفوائض المالية",
+    "C": "أقساط التأمين",
+    "D": "أموال العملاء لدى الوسطاء"
+   },
+   "explanation": "تأتي أصول صناديق الثروة السيادية عادة من فوائض ميزان المدفوعات، وعمليات العملات الأجنبية الرسمية، وعوائد الخصخصة، والفوائض المالية، وإيرادات صادرات السلع."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-01-031",
+  "exam": "CME-1A",
+  "chapter": 1,
+  "topic": "1.3 Participants",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 1.1.1",
+  "answer": "A",
+  "en": {
+   "stem": "What are the Santiago Principles?",
+   "options": {
+    "A": "24 voluntary principles and practices for sovereign wealth funds, aimed at more transparency",
+    "B": "Binding SWF laws enforced by the IMF",
+    "C": "Rules for P2P lending",
+    "D": "Principles for responsible investment launched at the NYSE"
+   },
+   "explanation": "The International Forum of Sovereign Wealth Funds published 24 voluntary Generally Accepted Principles and Practices, the Santiago Principles, in response to concerns about SWF transparency."
+  },
+  "ar": {
+   "stem": "ما هي مبادئ سانتياغو؟",
+   "options": {
+    "A": "24 مبدأً وممارسة طوعية لصناديق الثروة السيادية تهدف إلى تعزيز الشفافية",
+    "B": "أنظمة ملزمة لصناديق الثروة السيادية يفرضها صندوق النقد الدولي",
+    "C": "قواعد للإقراض بين النظراء",
+    "D": "مبادئ الاستثمار المسؤول التي أُطلقت في بورصة نيويورك"
+   },
+   "explanation": "أصدر المنتدى الدولي لصناديق الثروة السيادية 24 مبدأً وممارسة طوعية مقبولة عمومًا، تُعرف بمبادئ سانتياغو، استجابة للمخاوف المتعلقة بشفافية هذه الصناديق."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-01-032",
+  "exam": "CME-1A",
+  "chapter": 1,
+  "topic": "1.3 Participants",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 1.1.1",
+  "answer": "B",
+  "en": {
+   "stem": "Which trade body sets standards for firms dealing in OTC derivatives with each other?",
+   "options": {
+    "A": "PRI",
+    "B": "ISDA",
+    "C": "ICMA",
+    "D": "IFSWF"
+   },
+   "explanation": "The International Swaps and Derivatives Association (ISDA) produces the standards for OTC derivatives dealing. ICMA focuses on international bond dealing."
+  },
+  "ar": {
+   "stem": "أي الهيئات المهنية تضع معايير للشركات التي تتعامل فيما بينها في المشتقات خارج المقصورة؟",
+   "options": {
+    "A": "مبادئ الاستثمار المسؤول",
+    "B": "الرابطة الدولية للمقايضات والمشتقات",
+    "C": "الرابطة الدولية لأسواق رأس المال",
+    "D": "المنتدى الدولي لصناديق الثروة السيادية"
+   },
+   "explanation": "تضع الرابطة الدولية للمقايضات والمشتقات معايير التعامل في المشتقات خارج المقصورة، بينما تركز الرابطة الدولية لأسواق رأس المال على تداول السندات الدولية."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-01-033",
+  "exam": "CME-1A",
+  "chapter": 1,
+  "topic": "1.3 Participants",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 1.1.1",
+  "answer": "B",
+  "en": {
+   "stem": "A fund manager outsources its administration to a third-party administrator (TPA). Who keeps ultimate responsibility?",
+   "options": {
+    "A": "The custodian",
+    "B": "The fund manager that outsourced",
+    "C": "The regulator",
+    "D": "The TPA"
+   },
+   "explanation": "Outsourcing to a TPA lets a firm focus on its core business, but ultimate responsibility remains with the firm that outsourced."
+  },
+  "ar": {
+   "stem": "أسند مدير صندوق أعماله الإدارية إلى جهة إدارة خارجية. من يتحمل المسؤولية النهائية؟",
+   "options": {
+    "A": "أمين الحفظ",
+    "B": "مدير الصندوق الذي أسند العمل",
+    "C": "الجهة التنظيمية",
+    "D": "جهة الإدارة الخارجية"
+   },
+   "explanation": "يتيح الإسناد إلى جهة إدارة خارجية للشركة التركيز على أعمالها الأساسية، لكن المسؤولية النهائية تظل على الشركة التي أسندت العمل."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-01-034",
+  "exam": "CME-1A",
+  "chapter": 1,
+  "topic": "1.4 Distribution channels",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 1.1.3",
+  "answer": "C",
+  "en": {
+   "stem": "What must a firm do if it only advises on its own range of products?",
+   "options": {
+    "A": "Stop giving advice",
+    "B": "Get approval from each product provider",
+    "C": "Make it clear to clients that its advice is restricted",
+    "D": "Call its advice independent"
+   },
+   "explanation": "Independent advice must be based on a comprehensive and fair analysis of the whole market. A firm advising only on its own products gives restricted advice and must make that clear."
+  },
+  "ar": {
+   "stem": "ماذا يجب على الشركة فعله إذا كانت تقدم المشورة على منتجاتها فقط؟",
+   "options": {
+    "A": "التوقف عن تقديم المشورة",
+    "B": "الحصول على موافقة كل مزود منتجات",
+    "C": "توضيح أن مشورتها مقيدة للعملاء",
+    "D": "وصف مشورتها بأنها مستقلة"
+   },
+   "explanation": "يجب أن تستند المشورة المستقلة إلى تحليل شامل وعادل للسوق كله، أما الشركة التي تقدم المشورة على منتجاتها فقط فمشورتها مقيدة ويجب أن توضح ذلك."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-01-035",
+  "exam": "CME-1A",
+  "chapter": 1,
+  "topic": "1.4 Distribution channels",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 1.1.3",
+  "answer": "B",
+  "en": {
+   "stem": "In an execution-only transaction, who is responsible for judging whether the product is suitable?",
+   "options": {
+    "A": "The product provider",
+    "B": "The client",
+    "C": "The firm",
+    "D": "The regulator"
+   },
+   "explanation": "In execution-only business the client decides without the firm's advice, so the client bears responsibility for assessing suitability."
+  },
+  "ar": {
+   "stem": "في عملية التنفيذ فقط، من المسؤول عن تقييم ملاءمة المنتج؟",
+   "options": {
+    "A": "مزود المنتج",
+    "B": "العميل",
+    "C": "الشركة",
+    "D": "الجهة التنظيمية"
+   },
+   "explanation": "في عمليات التنفيذ فقط يقرر العميل دون مشورة الشركة، فيتحمل هو مسؤولية تقييم الملاءمة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-01-036",
+  "exam": "CME-1A",
+  "chapter": 1,
+  "topic": "1.4 Distribution channels",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 1.1.3",
+  "answer": "A",
+  "en": {
+   "stem": "What written evidence should a firm keep for an execution-only sale?",
+   "options": {
+    "A": "That it gave no advice and made clear it was not responsible for assessing suitability",
+    "B": "That the client is a professional investor",
+    "C": "That the client had held the product before",
+    "D": "That the product was the cheapest available"
+   },
+   "explanation": "Firms must record and keep written evidence that they gave no advice and made clear, at the time of sale, that they were not responsible for assessing the product's suitability."
+  },
+  "ar": {
+   "stem": "ما الدليل المكتوب الذي يجب أن تحتفظ به الشركة في عملية بيع بالتنفيذ فقط؟",
+   "options": {
+    "A": "أنها لم تقدم مشورة، وأنها أوضحت أنها غير مسؤولة عن تقييم الملاءمة",
+    "B": "أن العميل مستثمر محترف",
+    "C": "أن العميل سبق أن امتلك المنتج",
+    "D": "أن المنتج كان الأرخص المتاح"
+   },
+   "explanation": "يجب على الشركات تسجيل دليل مكتوب والاحتفاظ به على أنها لم تقدم مشورة، وأنها أوضحت وقت البيع أنها غير مسؤولة عن تقييم ملاءمة المنتج."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-01-037",
+  "exam": "CME-1A",
+  "chapter": 1,
+  "topic": "1.4 Distribution channels",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 1.1.4",
+  "answer": "D",
+  "en": {
+   "stem": "What kind of portfolio does a robo-adviser usually recommend?",
+   "options": {
+    "A": "Portfolios of physical property",
+    "B": "Concentrated single-stock portfolios",
+    "C": "Private equity only",
+    "D": "Passive portfolios built around index funds or ETFs"
+   },
+   "explanation": "A robo-adviser scores the investor's data with an algorithm and typically proposes a passive strategy based on index funds or ETFs, then monitors and rebalances it."
+  },
+  "ar": {
+   "stem": "ما نوع المحفظة التي يوصي بها المستشار الآلي عادة؟",
+   "options": {
+    "A": "محافظ عقارات مادية",
+    "B": "محافظ مركزة في سهم واحد",
+    "C": "ملكية خاصة فقط",
+    "D": "محافظ مستقلة (سلبية) قائمة على صناديق المؤشرات أو الصناديق المتداولة"
+   },
+   "explanation": "يقيّم المستشار الآلي بيانات المستثمر بخوارزمية، ويقترح عادة استراتيجية سلبية قائمة على صناديق المؤشرات أو الصناديق المتداولة، ثم يراقبها ويعيد موازنتها."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-01-038",
+  "exam": "CME-1A",
+  "chapter": 1,
+  "topic": "1.5 ESG",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 1.1.5",
+  "answer": "A",
+  "en": {
+   "stem": "What do the letters ESG stand for?",
+   "options": {
+    "A": "Environmental, Social and Governance",
+    "B": "Equity, Securities and Growth",
+    "C": "Ethical, Sustainable and Green",
+    "D": "Economic, Social and Global"
+   },
+   "explanation": "ESG stands for environmental, social and governance factors. The term became mainstream in the 2004 UN and World Bank report 'Who Cares Wins'."
+  },
+  "ar": {
+   "stem": "إلى ماذا ترمز الأحرف ESG؟",
+   "options": {
+    "A": "البيئة والمجتمع والحوكمة",
+    "B": "الأسهم والأوراق المالية والنمو",
+    "C": "الأخلاق والاستدامة والبيئة الخضراء",
+    "D": "الاقتصاد والمجتمع والعالمية"
+   },
+   "explanation": "يرمز المصطلح إلى العوامل البيئية والاجتماعية والحوكمة، وانتشر في تقرير الأمم المتحدة والبنك الدولي لعام 2004 بعنوان «من يهتم يفوز»."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-01-039",
+  "exam": "CME-1A",
+  "chapter": 1,
+  "topic": "1.5 ESG",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 1.1.5",
+  "answer": "A",
+  "en": {
+   "stem": "Under which ESG heading do consumer protection and diversity fall?",
+   "options": {
+    "A": "Social",
+    "B": "Environmental",
+    "C": "Governance",
+    "D": "None of them"
+   },
+   "explanation": "Environmental factors include sustainability and climate change. Social factors include consumer protection and diversity. Governance includes employee relations and management structures."
+  },
+  "ar": {
+   "stem": "تحت أي محور من محاور ESG تندرج حماية المستهلك والتنوع؟",
+   "options": {
+    "A": "الاجتماعي",
+    "B": "البيئي",
+    "C": "الحوكمة",
+    "D": "لا شيء منها"
+   },
+   "explanation": "تشمل العوامل البيئية الاستدامة والتغير المناخي، وتشمل العوامل الاجتماعية حماية المستهلك والتنوع، وتشمل الحوكمة علاقات الموظفين والهياكل الإدارية."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-01-040",
+  "exam": "CME-1A",
+  "chapter": 1,
+  "topic": "1.5 ESG",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 1.1.5",
+  "answer": "D",
+  "en": {
+   "stem": "How many Principles for Responsible Investment (PRI) are there?",
+   "options": {
+    "A": "Four",
+    "B": "Seventeen",
+    "C": "Ten",
+    "D": "Six"
+   },
+   "explanation": "There are six PRI principles, launched in April 2006 at the New York Stock Exchange after a process started by UN Secretary-General Kofi Annan."
+  },
+  "ar": {
+   "stem": "كم عدد مبادئ الاستثمار المسؤول؟",
+   "options": {
+    "A": "أربعة",
+    "B": "سبعة عشر",
+    "C": "عشرة",
+    "D": "ستة"
+   },
+   "explanation": "هناك ستة مبادئ للاستثمار المسؤول، أُطلقت في أبريل 2006 في بورصة نيويورك بعد عملية بدأها الأمين العام للأمم المتحدة كوفي عنان."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-01-041",
+  "exam": "CME-1A",
+  "chapter": 1,
+  "topic": "1.5 ESG",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 1.1.5",
+  "answer": "B",
+  "en": {
+   "stem": "Which is one of the Principles for Responsible Investment?",
+   "options": {
+    "A": "We will only invest in renewable energy",
+    "B": "We will be active owners and incorporate ESG issues into our ownership policies",
+    "C": "We will guarantee returns to beneficiaries",
+    "D": "We will avoid all emerging markets"
+   },
+   "explanation": "The principles commit signatories to include ESG in analysis, be active owners, seek ESG disclosure, promote the principles, work together, and report on progress. None requires specific sector exclusions."
+  },
+  "ar": {
+   "stem": "أيٌّ مما يلي من مبادئ الاستثمار المسؤول؟",
+   "options": {
+    "A": "سنستثمر في الطاقة المتجددة فقط",
+    "B": "سنكون ملاكًا فاعلين وندمج قضايا ESG في سياسات الملكية وممارساتها",
+    "C": "سنضمن العوائد للمستفيدين",
+    "D": "سنتجنب جميع الأسواق الناشئة"
+   },
+   "explanation": "تلزم المبادئ الموقعين بدمج ESG في التحليل، والملكية الفاعلة، والسعي إلى الإفصاح عن ESG، والترويج للمبادئ، والتعاون، والإبلاغ عن التقدم، ولا يشترط أي منها استبعاد قطاعات بعينها."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-01-042",
+  "exam": "CME-1A",
+  "chapter": 1,
+  "topic": "1.5 ESG",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 1.1.5",
+  "answer": "D",
+  "en": {
+   "stem": "What is the EU's Sustainable Finance Disclosure Regulation (SFDR) designed to do?",
+   "options": {
+    "A": "Set interest rates for green bonds",
+    "B": "Ban fossil fuel investment",
+    "C": "Replace the PRI",
+    "D": "Require firms to disclose how they integrate sustainability risks, so investors can compare products"
+   },
+   "explanation": "SFDR, applying since March 2021, requires disclosure at firm and product level of how sustainability risks are integrated, adds disclosures for products making sustainability claims, and helps investors compare products."
+  },
+  "ar": {
+   "stem": "ما الهدف من لائحة الإفصاح عن التمويل المستدام في الاتحاد الأوروبي؟",
+   "options": {
+    "A": "تحديد أسعار الفائدة على السندات الخضراء",
+    "B": "حظر الاستثمار في الوقود الأحفوري",
+    "C": "الحلول محل مبادئ الاستثمار المسؤول",
+    "D": "إلزام الشركات بالإفصاح عن كيفية دمج مخاطر الاستدامة لتمكين المستثمرين من مقارنة المنتجات"
+   },
+   "explanation": "تلزم اللائحة، المطبقة منذ مارس 2021، بالإفصاح على مستوى الشركة والمنتج عن كيفية دمج مخاطر الاستدامة، وتضيف إفصاحات للمنتجات التي تدّعي الاستدامة، وتساعد المستثمرين على مقارنة المنتجات."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-01-043",
+  "exam": "CME-1A",
+  "chapter": 1,
+  "topic": "1.5 ESG",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 1.1.5",
+  "answer": "D",
+  "en": {
+   "stem": "What happened to the Task Force on Climate-related Financial Disclosures (TCFD) after its October 2023 status report?",
+   "options": {
+    "A": "It was replaced by the SFDR",
+    "B": "It became a regulator",
+    "C": "It merged with the PRI",
+    "D": "It was deemed to have fulfilled its remit and disbanded, with monitoring passed to the IFRS Foundation"
+   },
+   "explanation": "The TCFD was disbanded after fulfilling its remit, and the Financial Stability Board asked the IFRS Foundation to monitor climate disclosures. ISSB standards IFRS S1 and S2 build in the TCFD recommendations."
+  },
+  "ar": {
+   "stem": "ماذا حدث لفريق العمل المعني بالإفصاحات المالية المتعلقة بالمناخ بعد تقريره في أكتوبر 2023؟",
+   "options": {
+    "A": "حلت محله لائحة الإفصاح الأوروبية",
+    "B": "تحول إلى جهة تنظيمية",
+    "C": "اندمج مع مبادئ الاستثمار المسؤول",
+    "D": "اعتُبر أنه أنجز مهمته وحُل، وانتقلت المتابعة إلى مؤسسة المعايير الدولية لإعداد التقارير المالية"
+   },
+   "explanation": "حُل فريق العمل بعد إنجاز مهمته، وطلب مجلس الاستقرار المالي من مؤسسة المعايير الدولية متابعة الإفصاحات المناخية، وتتضمن معايير مجلس معايير الاستدامة الدولية (S1 وS2) توصيات الفريق."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-01-044",
+  "exam": "CME-1A",
+  "chapter": 1,
+  "topic": "1.5 ESG",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 1.1.5",
+  "answer": "B",
+  "en": {
+   "stem": "How many UN Sustainable Development Goals are there?",
+   "options": {
+    "A": "24",
+    "B": "17",
+    "C": "12",
+    "D": "6"
+   },
+   "explanation": "The 17 Sustainable Development Goals, with 169 targets, were adopted by all UN member states in 2015 as a shared blueprint for people and the planet."
+  },
+  "ar": {
+   "stem": "كم عدد أهداف التنمية المستدامة للأمم المتحدة؟",
+   "options": {
+    "A": "24",
+    "B": "17",
+    "C": "12",
+    "D": "6"
+   },
+   "explanation": "اعتمدت جميع الدول الأعضاء في الأمم المتحدة عام 2015 أهداف التنمية المستدامة السبعة عشر، التي تضم 169 غاية، كمخطط مشترك للناس والكوكب."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-01-101",
+  "exam": "CME-1A",
+  "chapter": 1,
+  "topic": "1.2 Financial markets",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 1.1.2",
+  "answer": "C",
+  "en": {
+   "stem": "Bond markets are also known by which other name?",
+   "options": {
+    "A": "Spot markets",
+    "B": "Money transmission markets",
+    "C": "Fixed-income markets",
+    "D": "Equity markets"
+   },
+   "explanation": "Bond markets, where debt instruments are issued and traded, are also called fixed-income markets. Governments, companies and supranational agencies issue bonds there to raise capital."
+  },
+  "ar": {
+   "stem": "بأي اسم آخر تُعرف أسواق السندات؟",
+   "options": {
+    "A": "الأسواق الفورية",
+    "B": "أسواق تحويل الأموال",
+    "C": "أسواق الدخل الثابت",
+    "D": "أسواق الأسهم"
+   },
+   "explanation": "تُسمى أسواق السندات، التي تُصدر فيها أدوات الدين وتُتداول، أسواق الدخل الثابت أيضًا، وتصدر فيها الحكومات والشركات والهيئات فوق الوطنية السندات لجمع رأس المال."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-01-102",
+  "exam": "CME-1A",
+  "chapter": 1,
+  "topic": "1.3 Participants",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 1.1.1",
+  "answer": "C",
+  "en": {
+   "stem": "What best describes a 'challenger' bank?",
+   "options": {
+    "A": "A savings institution owned by its members",
+    "B": "A large bank with a long-established branch network",
+    "C": "A smaller bank using modern financial technology, with no community branches",
+    "D": "A central bank that challenges government policy"
+   },
+   "explanation": "Challenger banks are smaller banks that focus on areas underserved by large traditional banks and stand out by using modern financial technology, without community branches."
+  },
+  "ar": {
+   "stem": "ما أفضل وصف للبنك \"المنافس\" (Challenger Bank)؟",
+   "options": {
+    "A": "مؤسسة ادخار يملكها أعضاؤها",
+    "B": "بنك كبير لديه شبكة فروع قديمة وراسخة",
+    "C": "بنك أصغر حجمًا يستخدم التقنية المالية الحديثة ولا يملك فروعًا محلية",
+    "D": "بنك مركزي يعارض سياسات الحكومة"
+   },
+   "explanation": "البنوك المنافسة بنوك أصغر حجمًا تركز على مجالات لا تخدمها البنوك التقليدية الكبيرة بشكل كافٍ، وتتميز باستخدام التقنية المالية الحديثة دون فروع محلية."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-01-103",
+  "exam": "CME-1A",
+  "chapter": 1,
+  "topic": "1.3 Participants",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 1.1.4",
+  "answer": "B",
+  "en": {
+   "stem": "What is crowdfunding?",
+   "options": {
+    "A": "Issuing bonds to institutional investors only",
+    "B": "Raising small amounts of money from a large number of people, usually online",
+    "C": "A government grant paid to start-ups",
+    "D": "Borrowing a large sum from a single bank"
+   },
+   "explanation": "Crowdfunding funds a project or venture by raising small amounts from many people, using the internet to reach them, instead of asking a bank or a few people for large sums."
+  },
+  "ar": {
+   "stem": "ما المقصود بالتمويل الجماعي؟",
+   "options": {
+    "A": "إصدار سندات للمستثمرين المؤسسيين فقط",
+    "B": "جمع مبالغ صغيرة من عدد كبير من الأشخاص، عادة عبر الإنترنت",
+    "C": "منحة حكومية تُدفع للشركات الناشئة",
+    "D": "اقتراض مبلغ كبير من بنك واحد"
+   },
+   "explanation": "التمويل الجماعي هو تمويل مشروع أو نشاط بجمع مبالغ صغيرة من عدد كبير من الأشخاص عبر الإنترنت، بدلًا من طلب مبالغ كبيرة من بنك أو من عدد قليل من الأشخاص."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-01-104",
+  "exam": "CME-1A",
+  "chapter": 1,
+  "topic": "1.3 Participants",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 1.1.1",
+  "answer": "B",
+  "en": {
+   "stem": "How do execution-only stockbrokers usually charge their retail clients?",
+   "options": {
+    "A": "A share of investment profits",
+    "B": "A commission per trade",
+    "C": "A fee based on portfolio value",
+    "D": "A fixed annual advice fee"
+   },
+   "explanation": "Execution-only brokers offer telephone or internet trading and settlement with no advice, and charge commission per trade. Fees based on portfolio value are typical of wealth managers and robo-advisers."
+  },
+  "ar": {
+   "stem": "كيف يتقاضى الوسطاء الذين يقدمون خدمة التنفيذ فقط أتعابهم من عملائهم الأفراد عادة؟",
+   "options": {
+    "A": "حصة من أرباح الاستثمار",
+    "B": "عمولة عن كل صفقة",
+    "C": "رسوم مبنية على قيمة المحفظة",
+    "D": "رسوم مشورة سنوية ثابتة"
+   },
+   "explanation": "يقدم وسطاء التنفيذ فقط التداول والتسوية عبر الهاتف أو الإنترنت دون مشورة، ويتقاضون عمولة عن كل صفقة، أما الرسوم المبنية على قيمة المحفظة فهي سمة مديري الثروات والمستشارين الآليين."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-01-105",
+  "exam": "CME-1A",
+  "chapter": 1,
+  "topic": "1.4 Distribution channels",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 1.1.3",
+  "answer": "C",
+  "en": {
+   "stem": "A firm describes its advice as 'independent'. What must it do?",
+   "options": {
+    "A": "Charge no fees for its advice",
+    "B": "Recommend only its own range of products",
+    "C": "Base recommendations on a comprehensive, fair analysis of all products available in the market",
+    "D": "Avoid giving any recommendations at all"
+   },
+   "explanation": "Firms calling their advice independent must genuinely base recommendations on a comprehensive and fair analysis of all products available, giving unbiased, unrestricted advice."
+  },
+  "ar": {
+   "stem": "تصف مؤسسة مشورتها بأنها \"مستقلة\". ما الذي يجب عليها فعله؟",
+   "options": {
+    "A": "ألا تتقاضى أي رسوم مقابل المشورة",
+    "B": "أن توصي بمنتجاتها الخاصة فقط",
+    "C": "أن تبني توصياتها على تحليل شامل وعادل لجميع المنتجات المتاحة في السوق",
+    "D": "أن تمتنع عن تقديم أي توصيات"
+   },
+   "explanation": "يجب على المؤسسات التي تصف مشورتها بأنها مستقلة أن تبني توصياتها فعلًا على تحليل شامل وعادل لجميع المنتجات المتاحة، وأن تقدم مشورة غير متحيزة وغير مقيدة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-01-106",
+  "exam": "CME-1A",
+  "chapter": 1,
+  "topic": "1.3 Participants",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 1.1.1",
+  "answer": "D",
+  "en": {
+   "stem": "Why do firms outsource administration to third-party administrators (TPAs)?",
+   "options": {
+    "A": "To avoid regulation altogether",
+    "B": "To raise new capital from the TPA",
+    "C": "To pass legal responsibility for the work to the TPA",
+    "D": "To focus on their core business while another firm handles administration more efficiently"
+   },
+   "explanation": "Outsourcing lets a firm concentrate on core areas such as stock selection or financial planning, leaving administration to a firm that can process it more efficiently. Ultimate responsibility stays with the outsourcing firm."
+  },
+  "ar": {
+   "stem": "لماذا تسند المؤسسات أعمالها الإدارية إلى جهات الإدارة الخارجية؟",
+   "options": {
+    "A": "لتجنب الخضوع للتنظيم كليًا",
+    "B": "لجمع رأس مال جديد من جهة الإدارة الخارجية",
+    "C": "لنقل المسؤولية النظامية عن العمل إلى جهة الإدارة الخارجية",
+    "D": "للتركيز على أعمالها الأساسية بينما تتولى جهة أخرى الإدارة بكفاءة أعلى"
+   },
+   "explanation": "يتيح الإسناد للمؤسسة التركيز على مجالاتها الأساسية مثل اختيار الأسهم أو التخطيط المالي، وترك الإدارة لجهة تنجزها بكفاءة أعلى، مع بقاء المسؤولية النهائية على المؤسسة المُسنِدة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-01-107",
+  "exam": "CME-1A",
+  "chapter": 1,
+  "topic": "1.3 Participants",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 1.1.1",
+  "answer": "B",
+  "en": {
+   "stem": "In custody, what does 'asset servicing' involve?",
+   "options": {
+    "A": "Lending to the client's customers",
+    "B": "Collecting dividends and interest, and processing corporate actions",
+    "C": "Choosing which shares to buy for the client",
+    "D": "Underwriting new share issues"
+   },
+   "explanation": "Asset servicing means collecting income from assets (dividends on equities, interest on bonds) and processing corporate actions. Investment selection is the fund manager's job, not the custodian's."
+  },
+  "ar": {
+   "stem": "في خدمات الحفظ، ماذا تشمل \"خدمة الأصول\"؟",
+   "options": {
+    "A": "إقراض عملاء العميل",
+    "B": "تحصيل توزيعات الأرباح والفوائد ومعالجة إجراءات الشركات",
+    "C": "اختيار الأسهم التي تُشترى للعميل",
+    "D": "التعهد بتغطية إصدارات الأسهم الجديدة"
+   },
+   "explanation": "تعني خدمة الأصول تحصيل الدخل من الأصول (توزيعات الأرباح على الأسهم والفوائد على السندات) ومعالجة إجراءات الشركات، أما اختيار الاستثمارات فهو من مهام مدير الصندوق لا أمين الحفظ."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-01-108",
+  "exam": "CME-1A",
+  "chapter": 1,
+  "topic": "1.2 Financial markets",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 1.1.2",
+  "answer": "A",
+  "en": {
+   "stem": "When does the over-the-counter foreign exchange market operate?",
+   "options": {
+    "A": "24 hours a day, five days a week",
+    "B": "24 hours a day, seven days a week",
+    "C": "Eight hours a day, five days a week",
+    "D": "Only during New York trading hours"
+   },
+   "explanation": "FX trading takes place electronically over the counter through a network of banks and financial institutions, 24 hours a day, five days a week, with no central exchange."
+  },
+  "ar": {
+   "stem": "متى يعمل سوق الصرف الأجنبي خارج المنصات (OTC)؟",
+   "options": {
+    "A": "على مدار 24 ساعة، خمسة أيام في الأسبوع",
+    "B": "على مدار 24 ساعة، سبعة أيام في الأسبوع",
+    "C": "ثماني ساعات يوميًا، خمسة أيام في الأسبوع",
+    "D": "خلال ساعات التداول في نيويورك فقط"
+   },
+   "explanation": "يجري تداول العملات إلكترونيًا خارج المنصات عبر شبكة من البنوك والمؤسسات المالية على مدار 24 ساعة، خمسة أيام في الأسبوع، دون سوق مركزية."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-01-109",
+  "exam": "CME-1A",
+  "chapter": 1,
+  "topic": "1.3 Participants",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 1.1.1",
+  "answer": "D",
+  "en": {
+   "stem": "Under the Bank for International Settlements (BIS) definition, when is a group a 'financial conglomerate'?",
+   "options": {
+    "A": "When it holds more than half of its assets in retail deposits",
+    "B": "When it is listed on more than one stock exchange",
+    "C": "When it operates in at least five countries",
+    "D": "When it provides significant services in at least two of banking, securities and insurance"
+   },
+   "explanation": "The BIS defines a financial conglomerate as a group under common control whose exclusive or main activities are significant services in at least two different financial sectors: banking, securities and insurance."
+  },
+  "ar": {
+   "stem": "وفق تعريف بنك التسويات الدولية، متى تُعد المجموعة \"تكتلًا ماليًا\"؟",
+   "options": {
+    "A": "عندما يكون أكثر من نصف أصولها ودائع أفراد",
+    "B": "عندما تكون مدرجة في أكثر من سوق مالية",
+    "C": "عندما تعمل في خمس دول على الأقل",
+    "D": "عندما تقدم خدمات مهمة في قطاعين على الأقل من قطاعات البنوك والأوراق المالية والتأمين"
+   },
+   "explanation": "يعرّف بنك التسويات الدولية التكتل المالي بأنه مجموعة شركات تحت سيطرة مشتركة تتمثل أنشطتها الحصرية أو الرئيسية في تقديم خدمات مهمة في قطاعين ماليين مختلفين على الأقل من البنوك والأوراق المالية والتأمين."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1A-01-110",
+  "exam": "CME-1A",
+  "chapter": 1,
+  "topic": "1.3 Participants",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 1.1.4",
+  "answer": "D",
+  "en": {
+   "stem": "In debt crowdfunding, what do investors receive?",
+   "options": {
+    "A": "Nothing, as it is a donation",
+    "B": "A guarantee from a bank",
+    "C": "Shares in the venture",
+    "D": "Their money back with interest"
+   },
+   "explanation": "In debt crowdfunding, investors effectively lend their money and receive it back with interest. Equity crowdfunding gives shares, and donation crowdfunding gives no financial return."
+  },
+  "ar": {
+   "stem": "في التمويل الجماعي بالدين، على ماذا يحصل المستثمرون؟",
+   "options": {
+    "A": "لا شيء، لأنه تبرع",
+    "B": "ضمانًا من بنك",
+    "C": "أسهمًا في المشروع",
+    "D": "استرداد أموالهم مع فائدة"
+   },
+   "explanation": "في التمويل الجماعي بالدين يُقرض المستثمرون أموالهم ثم يستردونها مع فائدة، بينما يمنح التمويل الجماعي بالملكية أسهمًا، ولا يحقق التمويل القائم على التبرع أي عائد مالي."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1A-01-111",
+  "exam": "CME-1A",
+  "chapter": 1,
+  "topic": "1.3 Participants",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 1.1.1",
+  "answer": "C",
+  "en": {
+   "stem": "How do institutional brokers usually charge for arranging trades for large institutions?",
+   "options": {
+    "A": "A fee based on the number of staff they assign",
+    "B": "A flat monthly subscription",
+    "C": "Basis point fees per trade",
+    "D": "A share of the client's annual profits"
+   },
+   "explanation": "Institutional brokers execute large trades with minimal market impact and usually charge basis point fees per trade."
+  },
+  "ar": {
+   "stem": "كيف يتقاضى الوسطاء المؤسسيون أتعابهم عادة مقابل ترتيب الصفقات للمؤسسات الكبيرة؟",
+   "options": {
+    "A": "رسوم مبنية على عدد الموظفين المكلفين",
+    "B": "اشتراك شهري ثابت",
+    "C": "رسوم بنقاط الأساس عن كل صفقة",
+    "D": "حصة من الأرباح السنوية للعميل"
+   },
+   "explanation": "ينفذ الوسطاء المؤسسيون الصفقات الكبيرة بأقل أثر على السوق، ويتقاضون عادة رسومًا بنقاط الأساس عن كل صفقة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-01-112",
+  "exam": "CME-1A",
+  "chapter": 1,
+  "topic": "1.3 Participants",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 1.1.1",
+  "answer": "C",
+  "en": {
+   "stem": "Which trade body concentrates on international bond dealing?",
+   "options": {
+    "A": "International Forum of Sovereign Wealth Funds (IFSWF)",
+    "B": "International Swaps and Derivatives Association (ISDA)",
+    "C": "International Capital Market Association (ICMA)",
+    "D": "Bank for International Settlements (BIS)"
+   },
+   "explanation": "ICMA concentrates on international bond dealing, while ISDA sets standards for firms dealing with each other in OTC derivatives."
+  },
+  "ar": {
+   "stem": "أي هيئة مهنية تركز على تداول السندات الدولية؟",
+   "options": {
+    "A": "المنتدى الدولي لصناديق الثروة السيادية (IFSWF)",
+    "B": "الرابطة الدولية للمبادلات والمشتقات (ISDA)",
+    "C": "الرابطة الدولية لأسواق رأس المال (ICMA)",
+    "D": "بنك التسويات الدولية (BIS)"
+   },
+   "explanation": "تركز الرابطة الدولية لأسواق رأس المال على تداول السندات الدولية، بينما تضع الرابطة الدولية للمبادلات والمشتقات المعايير للمؤسسات التي تتعامل فيما بينها في المشتقات خارج المنصات."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1A-01-113",
+  "exam": "CME-1A",
+  "chapter": 1,
+  "topic": "1.3 Participants",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 1.1.1",
+  "answer": "B",
+  "en": {
+   "stem": "A commodity-exporting country sets up a sovereign wealth fund that invests mainly abroad. Which aim fits this choice?",
+   "options": {
+    "A": "Guarantee all domestic bank deposits",
+    "B": "Stabilise the local economy and build reserves for when natural resources run out",
+    "C": "Fund day-to-day government salaries only",
+    "D": "Set the country's short-term interest rate"
+   },
+   "explanation": "By diverting funds overseas, SWFs spread risk and help stabilise their local economies, and they may hold part of their wealth as reserve capital for when the country's natural resources are depleted."
+  },
+  "ar": {
+   "stem": "أنشأت دولة مصدّرة للسلع الأولية صندوق ثروة سيادي يستثمر أساسًا في الخارج. أي هدف يتفق مع هذا الاختيار؟",
+   "options": {
+    "A": "ضمان جميع الودائع المصرفية المحلية",
+    "B": "تحقيق استقرار الاقتصاد المحلي وبناء احتياطيات لمرحلة نضوب الموارد الطبيعية",
+    "C": "تمويل رواتب الحكومة اليومية فقط",
+    "D": "تحديد سعر الفائدة قصير الأجل في الدولة"
+   },
+   "explanation": "تساعد صناديق الثروة السيادية، بتوجيه أموالها إلى الخارج، على توزيع المخاطر وتحقيق استقرار الاقتصادات المحلية، وقد تحتفظ بجزء من ثروتها احتياطيًا لمرحلة نضوب الموارد الطبيعية."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-01-114",
+  "exam": "CME-1A",
+  "chapter": 1,
+  "topic": "1.3 Participants",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 1.1.1",
+  "answer": "D",
+  "en": {
+   "stem": "In private banking, what does 'offshore' banking mean?",
+   "options": {
+    "A": "Banking provided by the central bank",
+    "B": "Banking only through internet apps",
+    "C": "Banking for companies in the shipping industry",
+    "D": "Banking in a jurisdiction other than the client's home country, often with a favourable tax regime"
+   },
+   "explanation": "Offshore banking means banking in a jurisdiction different from the client's home country, usually one with a favourable tax regime. Switzerland is a well-known example."
+  },
+  "ar": {
+   "stem": "في الخدمات المصرفية الخاصة، ما المقصود بالخدمات المصرفية \"الخارجية\" (Offshore)؟",
+   "options": {
+    "A": "الخدمات المصرفية التي يقدمها البنك المركزي",
+    "B": "التعامل المصرفي عبر التطبيقات الإلكترونية فقط",
+    "C": "الخدمات المصرفية لشركات الشحن البحري",
+    "D": "التعامل المصرفي في ولاية قضائية غير بلد العميل، غالبًا ذات نظام ضريبي ملائم"
+   },
+   "explanation": "تعني الخدمات المصرفية الخارجية التعامل المصرفي في ولاية قضائية غير بلد العميل، وعادة ما تكون ذات نظام ضريبي ملائم، وتُعد سويسرا مثالًا معروفًا على ذلك."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-01-115",
+  "exam": "CME-1A",
+  "chapter": 1,
+  "topic": "1.3 Participants",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 1.1.4",
+  "answer": "B",
+  "en": {
+   "stem": "A start-up founder chooses to raise money from thousands of small investors through equity crowdfunding rather than from one large investor. Which benefit does the workbook link to this choice?",
+   "options": {
+    "A": "No need to give up any equity in the business",
+    "B": "Less pressure from a dominant investor, and investors who act as brand ambassadors",
+    "C": "Full protection from losing the invested money",
+    "D": "A guaranteed fixed return for every investor"
+   },
+   "explanation": "Large investors may have their own ideas and try to influence how the business is run; a wide base of small funders helps diffuse that pressure, and small investors can become brand ambassadors. Equity crowdfunding does mean giving up shares."
+  },
+  "ar": {
+   "stem": "اختار مؤسس شركة ناشئة جمع الأموال من آلاف المستثمرين الصغار عبر التمويل الجماعي بالملكية بدلًا من مستثمر كبير واحد. أي ميزة يربطها الكتاب بهذا الاختيار؟",
+   "options": {
+    "A": "عدم الحاجة إلى التنازل عن أي حصة في الشركة",
+    "B": "ضغط أقل من مستثمر مهيمن، ومستثمرون يصبحون سفراء للعلامة التجارية",
+    "C": "حماية كاملة من خسارة الأموال المستثمرة",
+    "D": "عائد ثابت مضمون لكل مستثمر"
+   },
+   "explanation": "قد تكون لدى المستثمرين الكبار أفكارهم الخاصة ويسعون للتأثير في إدارة الشركة، وتساعد قاعدة واسعة من الممولين الصغار على تخفيف هذا الضغط، كما يمكن أن يصبح المستثمرون الصغار سفراء للعلامة التجارية. والتمويل الجماعي بالملكية يعني فعلًا التنازل عن أسهم."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-01-116",
+  "exam": "CME-1A",
+  "chapter": 1,
+  "topic": "1.3 Participants",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 1.1.1",
+  "answer": "A",
+  "en": {
+   "stem": "Which concern about sovereign wealth funds could lead to restrictions that hamper international capital flows?",
+   "options": {
+    "A": "Worries about how their investments affect recipient countries, leading to protectionist restrictions",
+    "B": "Worries that they invest too little outside their home country",
+    "C": "Worries that they publish too much information about their holdings",
+    "D": "Worries that they are too small to matter in global markets"
+   },
+   "explanation": "Concerns about SWFs include transparency and possible political motives, and how their investments might affect recipient countries. The latter has led to talk of protectionist restrictions that could hamper international capital flows."
+  },
+  "ar": {
+   "stem": "أي المخاوف المتعلقة بصناديق الثروة السيادية قد يؤدي إلى قيود تعيق التدفق الدولي لرؤوس الأموال؟",
+   "options": {
+    "A": "المخاوف من أثر استثماراتها على الدول المستقبِلة، مما يؤدي إلى قيود حمائية",
+    "B": "المخاوف من أنها تستثمر القليل جدًا خارج بلدها",
+    "C": "المخاوف من أنها تنشر معلومات كثيرة جدًا عن ممتلكاتها",
+    "D": "المخاوف من أنها أصغر من أن تؤثر في الأسواق العالمية"
+   },
+   "explanation": "تشمل المخاوف من صناديق الثروة السيادية الشفافية والدوافع السياسية المحتملة، وأثر استثماراتها على الدول المستقبِلة، وقد أدى ذلك إلى الحديث عن قيود حمائية قد تعيق التدفق الدولي لرؤوس الأموال."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-01-117",
+  "exam": "CME-1A",
+  "chapter": 1,
+  "topic": "1.5 ESG",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 1.1.5",
+  "answer": "A",
+  "en": {
+   "stem": "Which set of objectives does the UK Sustainability Disclosure Requirements (SDR) regime address?",
+   "options": {
+    "A": "Sustainability labels for products, product and firm-level disclosure, and greenwashing",
+    "B": "Carbon taxes, emissions trading and energy prices",
+    "C": "Bank capital, liquidity and leverage limits",
+    "D": "Pension contribution rates, retirement ages and annuity pricing"
+   },
+   "explanation": "The FCA's SDR has three objectives: regulating sustainability labels used for products and funds, setting guidance for product and firm-level disclosure, and addressing greenwashing."
+  },
+  "ar": {
+   "stem": "ما مجموعة الأهداف التي يعالجها نظام متطلبات الإفصاح عن الاستدامة في المملكة المتحدة (SDR)؟",
+   "options": {
+    "A": "علامات الاستدامة للمنتجات، والإفصاح على مستوى المنتج والمؤسسة، والتصدي للغسل الأخضر",
+    "B": "ضرائب الكربون، وتداول الانبعاثات، وأسعار الطاقة",
+    "C": "رأس مال البنوك، والسيولة، وحدود الرافعة المالية",
+    "D": "معدلات اشتراكات التقاعد، وسن التقاعد، وتسعير الدفعات السنوية"
+   },
+   "explanation": "لنظام متطلبات الإفصاح عن الاستدامة الصادر عن هيئة السلوك المالي ثلاثة أهداف: تنظيم علامات الاستدامة المستخدمة للمنتجات والصناديق، ووضع إرشادات للإفصاح على مستوى المنتج والمؤسسة، والتصدي للغسل الأخضر."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-01-118",
+  "exam": "CME-1A",
+  "chapter": 1,
+  "topic": "1.5 ESG",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 1.1.5",
+  "answer": "A",
+  "en": {
+   "stem": "Under the Principles for Responsible Investment, signatories commit to 'be active owners and incorporate ESG issues into our ownership policies and practices'. Which principle is this?",
+   "options": {
+    "A": "Principle 2",
+    "B": "Principle 4",
+    "C": "Principle 6",
+    "D": "Principle 1"
+   },
+   "explanation": "Principle 2 covers active ownership. Principle 1 is about ESG in investment analysis, Principle 4 about promoting the Principles in the industry, and Principle 6 about reporting on progress."
+  },
+  "ar": {
+   "stem": "وفق مبادئ الاستثمار المسؤول، يلتزم الموقّعون بأن \"يكونوا ملاكًا فاعلين وأن يدمجوا قضايا الحوكمة البيئية والاجتماعية والمؤسسية في سياسات الملكية وممارساتها\". ما رقم هذا المبدأ؟",
+   "options": {
+    "A": "المبدأ 2",
+    "B": "المبدأ 4",
+    "C": "المبدأ 6",
+    "D": "المبدأ 1"
+   },
+   "explanation": "يتناول المبدأ 2 الملكية الفاعلة، بينما يتعلق المبدأ 1 بدمج هذه القضايا في التحليل الاستثماري، والمبدأ 4 بتعزيز قبول المبادئ في القطاع، والمبدأ 6 بالإبلاغ عن التقدم المحرز."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ }
+]

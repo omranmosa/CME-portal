@@ -1,0 +1,3362 @@
+[
+ {
+  "id": "1A-05-001",
+  "exam": "CME-1A",
+  "chapter": 5,
+  "topic": "5.1 Cash deposits",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 5.1.1",
+  "answer": "C",
+  "en": {
+   "stem": "Which statement best describes the return on a cash deposit?",
+   "options": {
+    "A": "It is made up of interest and capital growth",
+    "B": "It is made up of dividends paid by the bank",
+    "C": "It is made up only of interest income, with no potential for capital growth",
+    "D": "It depends mainly on the price of the deposit in the market"
+   },
+   "explanation": "A cash deposit earns interest only. The capital is repaid in full at the end of the term, so there is no capital growth."
+  },
+  "ar": {
+   "stem": "أي عبارة تصف عائد الوديعة النقدية بشكل أفضل؟",
+   "options": {
+    "A": "يتكون من الفائدة ونمو رأس المال",
+    "B": "يتكون من أرباح موزعة يدفعها البنك",
+    "C": "يتكون من دخل الفائدة فقط دون إمكانية نمو رأس المال",
+    "D": "يعتمد أساسًا على سعر الوديعة في السوق"
+   },
+   "explanation": "تحقق الوديعة النقدية فائدة فقط، ويُرد رأس المال كاملًا في نهاية المدة، فلا يوجد نمو في رأس المال."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-05-002",
+  "exam": "CME-1A",
+  "chapter": 5,
+  "topic": "5.1 Cash deposits",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 5.1.1",
+  "answer": "C",
+  "en": {
+   "stem": "Which type of deposit account typically pays the lowest interest among savings accounts?",
+   "options": {
+    "A": "90-day notice account",
+    "B": "Three-year fixed-term account",
+    "C": "Instant access account",
+    "D": "One-year fixed-term account"
+   },
+   "explanation": "Instant access accounts let the depositor withdraw at any time, so they typically earn the lowest rates of the deposit accounts. Tying money up for a fixed term or notice period earns a higher rate."
+  },
+  "ar": {
+   "stem": "أي نوع من حسابات الادخار يدفع عادة أقل فائدة؟",
+   "options": {
+    "A": "حساب بإشعار 90 يومًا",
+    "B": "حساب لأجل ثابت مدته ثلاث سنوات",
+    "C": "حساب السحب الفوري",
+    "D": "حساب لأجل ثابت مدته سنة"
+   },
+   "explanation": "تتيح حسابات السحب الفوري السحب في أي وقت، لذا تحقق عادة أدنى فائدة بين حسابات الودائع. أما ربط الأموال لمدة ثابتة أو بفترة إشعار فيحقق فائدة أعلى."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-05-003",
+  "exam": "CME-1A",
+  "chapter": 5,
+  "topic": "5.1 Cash deposits",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 5.1.1",
+  "answer": "C",
+  "en": {
+   "stem": "Why does a fixed-term deposit usually pay more interest than an instant access account?",
+   "options": {
+    "A": "Banks are required by law to pay more on fixed-term deposits",
+    "B": "Fixed-term deposits are not covered by any compensation scheme",
+    "C": "The investor ties up their money for a set period and demands a higher rate in exchange",
+    "D": "Fixed-term deposits carry capital growth"
+   },
+   "explanation": "In exchange for tying up funds for one, two or three years, or for a notice period such as 30, 60 or 90 days, the investor demands a higher rate than on an account with immediate access."
+  },
+  "ar": {
+   "stem": "لماذا تدفع الوديعة لأجل ثابت عادة فائدة أعلى من حساب السحب الفوري؟",
+   "options": {
+    "A": "لأن القانون يلزم البنوك بدفع فائدة أعلى عليها",
+    "B": "لأن الودائع لأجل لا يغطيها أي نظام تعويض",
+    "C": "لأن المستثمر يربط أمواله مدة محددة ويطلب مقابل ذلك فائدة أعلى",
+    "D": "لأن الودائع لأجل تحقق نموًا في رأس المال"
+   },
+   "explanation": "مقابل ربط الأموال لسنة أو سنتين أو ثلاث، أو لفترة إشعار مثل 30 أو 60 أو 90 يومًا، يطلب المستثمر فائدة أعلى من الحساب ذي السحب الفوري."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-05-004",
+  "exam": "CME-1A",
+  "chapter": 5,
+  "topic": "5.1 Cash deposits",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 5.1.1",
+  "answer": "B",
+  "en": {
+   "stem": "Why might a large deposit earn a better interest rate than a small one?",
+   "options": {
+    "A": "Large deposits are exempt from tax",
+    "B": "Large deposits are more economical for a bank to process",
+    "C": "Large deposits are always fixed-term",
+    "D": "Large deposits carry more credit risk for the bank"
+   },
+   "explanation": "Processing one large deposit costs a bank less per unit of money than many small ones, so large deposits tend to earn a better rate."
+  },
+  "ar": {
+   "stem": "لماذا قد تحصل الوديعة الكبيرة على فائدة أفضل من الصغيرة؟",
+   "options": {
+    "A": "لأن الودائع الكبيرة معفاة من الضريبة",
+    "B": "لأن معالجة الودائع الكبيرة أقل تكلفة على البنك",
+    "C": "لأن الودائع الكبيرة تكون دائمًا لأجل ثابت",
+    "D": "لأن الودائع الكبيرة تحمل مخاطر ائتمان أعلى على البنك"
+   },
+   "explanation": "تكلفة معالجة وديعة كبيرة واحدة على البنك أقل لكل وحدة نقدية من ودائع صغيرة كثيرة، لذا تحصل الودائع الكبيرة عادة على فائدة أفضل."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-05-005",
+  "exam": "CME-1A",
+  "chapter": 5,
+  "topic": "5.1 Cash deposits",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 5.1.1",
+  "answer": "C",
+  "en": {
+   "stem": "Which account typically pays the least interest, and sometimes none at all?",
+   "options": {
+    "A": "Fixed-term deposit",
+    "B": "Instant access savings account",
+    "C": "Current (checking) account",
+    "D": "Notice account"
+   },
+   "explanation": "Current accounts (checking accounts in the US) pay an even lower rate than instant access savings accounts, and sometimes pay no interest at all."
+  },
+  "ar": {
+   "stem": "أي حساب يدفع عادة أقل فائدة وأحيانًا لا يدفع فائدة إطلاقًا؟",
+   "options": {
+    "A": "الوديعة لأجل ثابت",
+    "B": "حساب الادخار بالسحب الفوري",
+    "C": "الحساب الجاري",
+    "D": "حساب الإشعار"
+   },
+   "explanation": "تدفع الحسابات الجارية فائدة أقل حتى من حسابات الادخار بالسحب الفوري، وأحيانًا لا تدفع أي فائدة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-05-006",
+  "exam": "CME-1A",
+  "chapter": 5,
+  "topic": "5.1 Cash deposits",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 5.1.1",
+  "answer": "B",
+  "en": {
+   "stem": "What is meant by 'gross interest' on a deposit?",
+   "options": {
+    "A": "The rate paid on deposits above the protection limit",
+    "B": "The headline rate before tax is deducted",
+    "C": "The rate after tax has been deducted",
+    "D": "The rate after inflation is taken into account"
+   },
+   "explanation": "Gross interest is the headline rate quoted by the deposit-taker before tax is deducted. The rate after tax is called net interest."
+  },
+  "ar": {
+   "stem": "ما المقصود بـ'الفائدة الإجمالية' على الوديعة؟",
+   "options": {
+    "A": "المعدل المدفوع على الودائع فوق حد الحماية",
+    "B": "المعدل المعلن قبل خصم الضريبة",
+    "C": "المعدل بعد خصم الضريبة",
+    "D": "المعدل بعد احتساب التضخم"
+   },
+   "explanation": "الفائدة الإجمالية هي المعدل المعلن من متلقي الوديعة قبل خصم الضريبة، أما المعدل بعد الضريبة فيسمى الفائدة الصافية."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-05-007",
+  "exam": "CME-1A",
+  "chapter": 5,
+  "topic": "5.1 Cash deposits",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 5.1.1",
+  "answer": "B",
+  "en": {
+   "stem": "In many countries, tax on deposit interest is 'deducted at source'. What does this mean?",
+   "options": {
+    "A": "The tax is deducted when the deposit is closed",
+    "B": "The deposit-taker deducts the tax before paying the interest to the depositor",
+    "C": "The central bank collects the tax from the deposit-taker",
+    "D": "The depositor pays the tax when filing an annual return"
+   },
+   "explanation": "Deduction at source means the bank or savings institution takes the tax off before the interest reaches the depositor, who then receives net interest."
+  },
+  "ar": {
+   "stem": "في كثير من الدول تُخصم ضريبة فائدة الودائع 'من المصدر'. ماذا يعني ذلك؟",
+   "options": {
+    "A": "أن الضريبة تُخصم عند إغلاق الوديعة",
+    "B": "أن متلقي الوديعة يخصم الضريبة قبل دفع الفائدة للمودع",
+    "C": "أن البنك المركزي يحصّل الضريبة من متلقي الوديعة",
+    "D": "أن المودع يدفع الضريبة عند تقديم إقراره السنوي"
+   },
+   "explanation": "الخصم من المصدر يعني أن البنك أو مؤسسة الادخار يخصم الضريبة قبل وصول الفائدة إلى المودع، فيستلم المودع الفائدة الصافية."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-05-008",
+  "exam": "CME-1A",
+  "chapter": 5,
+  "topic": "5.1 Cash deposits",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 5.1.1",
+  "answer": "B",
+  "en": {
+   "stem": "How does a Shariah-compliant savings account reward the depositor?",
+   "options": {
+    "A": "By paying a fixed rate of interest",
+    "B": "By paying a share of the profits from investing the deposit",
+    "C": "By paying a fixed fee each month",
+    "D": "By guaranteeing a capital gain"
+   },
+   "explanation": "Islamic finance avoids paying or receiving interest and aims to share risk. The bank invests the money in permissible activities and pays the depositor a share of the profits instead of interest."
+  },
+  "ar": {
+   "stem": "كيف يكافئ حساب الادخار المتوافق مع الشريعة المودع؟",
+   "options": {
+    "A": "بدفع فائدة بمعدل ثابت",
+    "B": "بدفع حصة من أرباح استثمار الوديعة",
+    "C": "بدفع رسم ثابت كل شهر",
+    "D": "بضمان ربح رأسمالي"
+   },
+   "explanation": "يتجنب التمويل الإسلامي دفع الفائدة أو تلقيها ويسعى لتقاسم المخاطر. فيستثمر البنك الأموال في أنشطة مباحة ويدفع للمودع حصة من الأرباح بدلًا من الفائدة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-05-009",
+  "exam": "CME-1A",
+  "chapter": 5,
+  "topic": "5.1 Cash deposits",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 5.1.1",
+  "answer": "A",
+  "en": {
+   "stem": "Which statement about the 'expected profit rate' on an Islamic savings account is correct?",
+   "options": {
+    "A": "It is not guaranteed, but it is highly unusual to receive less than the advertised rate",
+    "B": "It is a fixed interest rate set at opening",
+    "C": "It is always paid in full regardless of the bank's profits",
+    "D": "It is guaranteed by the central bank"
+   },
+   "explanation": "The expected profit rate depends on the bank's profits and is not guaranteed. Competitive and sometimes regulatory pressure mean it is highly unusual to receive less than advertised."
+  },
+  "ar": {
+   "stem": "أي عبارة صحيحة عن 'معدل الربح المتوقع' في حساب الادخار الإسلامي؟",
+   "options": {
+    "A": "غير مضمون، لكن من النادر جدًا الحصول على أقل من المعدل المعلن",
+    "B": "معدل فائدة ثابت يحدد عند فتح الحساب",
+    "C": "يُدفع دائمًا كاملًا بغض النظر عن أرباح البنك",
+    "D": "يضمنه البنك المركزي"
+   },
+   "explanation": "يعتمد معدل الربح المتوقع على أرباح البنك وهو غير مضمون، لكن الضغط التنافسي وأحيانًا التنظيمي يجعل الحصول على أقل من المعلن أمرًا نادرًا جدًا."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-05-010",
+  "exam": "CME-1A",
+  "chapter": 5,
+  "topic": "5.1 Cash deposits",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 5.1.1",
+  "answer": "B",
+  "en": {
+   "stem": "A bank lowers the expected profit rate on an Islamic savings account. What does the bank usually do?",
+   "options": {
+    "A": "Keeps paying the original rate until the term ends",
+    "B": "Asks the depositor whether to continue at the new rate or withdraw with profit accrued at the original rate",
+    "C": "Converts the account into an interest-bearing account",
+    "D": "Closes the account automatically"
+   },
+   "explanation": "If the profit rate falls, the bank will usually contact the depositor to ask whether they want to continue at the lower rate or withdraw their deposit and the profit accrued to date at the original rate."
+  },
+  "ar": {
+   "stem": "خفّض بنك معدل الربح المتوقع على حساب ادخار إسلامي. ماذا يفعل البنك عادة؟",
+   "options": {
+    "A": "يستمر في دفع المعدل الأصلي حتى نهاية المدة",
+    "B": "يسأل المودع هل يستمر بالمعدل الجديد أم يسحب وديعته مع الربح المستحق بالمعدل الأصلي",
+    "C": "يحوّل الحساب إلى حساب بفائدة",
+    "D": "يغلق الحساب تلقائيًا"
+   },
+   "explanation": "إذا انخفض معدل الربح، يتواصل البنك عادة مع المودع ليسأله هل يرغب في الاستمرار بالمعدل الأقل أم سحب وديعته والربح المستحق حتى تاريخه بالمعدل الأصلي."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-05-011",
+  "exam": "CME-1A",
+  "chapter": 5,
+  "topic": "5.1 Cash deposits",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 5.1.1",
+  "answer": "C",
+  "en": {
+   "stem": "Who may open an Islamic savings account?",
+   "options": {
+    "A": "Only institutional investors",
+    "B": "Only Muslims",
+    "C": "Anyone",
+    "D": "Only residents of Islamic countries"
+   },
+   "explanation": "Islamic banking accounts are open to anyone, and their ethical guidelines appeal to many non-Muslims as well."
+  },
+  "ar": {
+   "stem": "من يحق له فتح حساب ادخار إسلامي؟",
+   "options": {
+    "A": "المستثمرون المؤسسيون فقط",
+    "B": "المسلمون فقط",
+    "C": "أي شخص",
+    "D": "المقيمون في الدول الإسلامية فقط"
+   },
+   "explanation": "حسابات البنوك الإسلامية متاحة لأي شخص، وتجذب مبادئها الأخلاقية كثيرًا من غير المسلمين أيضًا."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-05-012",
+  "exam": "CME-1A",
+  "chapter": 5,
+  "topic": "5.1 Cash deposits",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 5.1.2",
+  "answer": "D",
+  "en": {
+   "stem": "What is the key reason for holding some money in cash deposits?",
+   "options": {
+    "A": "Protection against inflation",
+    "B": "Capital growth",
+    "C": "High long-term real returns",
+    "D": "Liquidity, to meet spending needs and emergencies at short notice"
+   },
+   "explanation": "Liquidity is the ease and speed with which an investment can be turned into cash. Investors should hold some cash for short-notice needs and emergencies before considering less liquid investments."
+  },
+  "ar": {
+   "stem": "ما السبب الرئيسي للاحتفاظ ببعض الأموال في ودائع نقدية؟",
+   "options": {
+    "A": "الحماية من التضخم",
+    "B": "نمو رأس المال",
+    "C": "عوائد حقيقية مرتفعة على المدى الطويل",
+    "D": "السيولة لتلبية احتياجات الإنفاق والطوارئ في وقت قصير"
+   },
+   "explanation": "السيولة هي سهولة وسرعة تحويل الاستثمار إلى نقد. وينبغي للمستثمر الاحتفاظ ببعض النقد لاحتياجات الطوارئ قبل التفكير في استثمارات أقل سيولة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-05-013",
+  "exam": "CME-1A",
+  "chapter": 5,
+  "topic": "5.1 Cash deposits",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 5.1.2",
+  "answer": "B",
+  "en": {
+   "stem": "Which of the following is a disadvantage of investing in cash?",
+   "options": {
+    "A": "Cash is exposed to stock market volatility",
+    "B": "Inflation reduces the real return, and the after-tax return can be negative",
+    "C": "Cash cannot be turned into spending money quickly",
+    "D": "Cash deposits always lose their nominal value"
+   },
+   "explanation": "Inflation erodes the real value of cash returns, and after tax the real return is often negative. Cash is not exposed to market volatility and its nominal value is preserved."
+  },
+  "ar": {
+   "stem": "أي مما يلي يعد من عيوب الاستثمار في النقد؟",
+   "options": {
+    "A": "النقد معرض لتقلبات سوق الأسهم",
+    "B": "التضخم يقلل العائد الحقيقي، وقد يكون العائد بعد الضريبة سالبًا",
+    "C": "لا يمكن تحويل النقد إلى أموال للإنفاق بسرعة",
+    "D": "الودائع النقدية تفقد قيمتها الاسمية دائمًا"
+   },
+   "explanation": "يُضعف التضخم القيمة الحقيقية لعوائد النقد، وغالبًا يكون العائد الحقيقي بعد الضريبة سالبًا. أما النقد فلا يتعرض لتقلبات السوق وتبقى قيمته الاسمية محفوظة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-05-014",
+  "exam": "CME-1A",
+  "chapter": 5,
+  "topic": "5.1 Cash deposits",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 5.1.2",
+  "answer": "D",
+  "en": {
+   "stem": "Which risk remains for a depositor even though banks are licensed and regulated?",
+   "options": {
+    "A": "The deposit may become illiquid on a stock exchange",
+    "B": "The deposit may fall in nominal value with share prices",
+    "C": "The bank may convert the deposit into shares without consent",
+    "D": "The bank may default, as seen after the 2008 financial crisis"
+   },
+   "explanation": "Banks vary in creditworthiness and can fail, as the aftermath of the 2008 crisis showed. That is why deposits are usually protected by a government-sponsored compensation scheme up to a set maximum."
+  },
+  "ar": {
+   "stem": "أي خطر يبقى على المودع رغم أن البنوك مرخصة وخاضعة للرقابة؟",
+   "options": {
+    "A": "فقدان الوديعة سيولتها في سوق الأسهم",
+    "B": "انخفاض القيمة الاسمية للوديعة مع أسعار الأسهم",
+    "C": "تحويل البنك الوديعة إلى أسهم دون موافقة",
+    "D": "احتمال تعثر البنك كما حدث بعد الأزمة المالية عام 2008"
+   },
+   "explanation": "تتفاوت البنوك في جدارتها الائتمانية وقد تتعثر، كما ظهر بعد أزمة 2008. ولهذا تُحمى الودائع عادة بنظام تعويض حكومي حتى حد أقصى محدد."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-05-015",
+  "exam": "CME-1A",
+  "chapter": 5,
+  "topic": "5.1 Cash deposits",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 5.1.2",
+  "answer": "B",
+  "en": {
+   "stem": "What does a government-sponsored deposit compensation scheme typically do?",
+   "options": {
+    "A": "Guarantees a minimum rate of interest",
+    "B": "Repays deposits lost through a bank's collapse, up to a set maximum",
+    "C": "Repays all deposits in full whatever their size",
+    "D": "Protects depositors against inflation"
+   },
+   "explanation": "The scheme repays deposited money lost through the collapse of a bank, typically up to a set maximum. The limit gives meaningful protection to most retail savers but less help to very large depositors."
+  },
+  "ar": {
+   "stem": "ماذا يفعل عادة نظام تعويض الودائع الذي ترعاه الحكومة؟",
+   "options": {
+    "A": "يضمن حدًا أدنى لسعر الفائدة",
+    "B": "يعوض الودائع المفقودة بسبب انهيار البنك حتى حد أقصى محدد",
+    "C": "يعوض جميع الودائع كاملة مهما كان حجمها",
+    "D": "يحمي المودعين من التضخم"
+   },
+   "explanation": "يعوض النظام الأموال المودعة المفقودة بسبب انهيار البنك حتى حد أقصى محدد عادة، وهو حد يوفر حماية مفيدة لمعظم صغار المودعين لكنه أقل فائدة لكبار المودعين."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-05-016",
+  "exam": "CME-1A",
+  "chapter": 5,
+  "topic": "5.1 Cash deposits",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 5.1.2",
+  "answer": "D",
+  "en": {
+   "stem": "An investor plans to deposit cash with a bank overseas. Which point should they check?",
+   "options": {
+    "A": "Whether the deposit has a credit rating of AAA",
+    "B": "Whether the deposit is listed on a stock exchange",
+    "C": "Whether the bank pays dividends",
+    "D": "Whether a depositor protection scheme exists there and covers non-residents"
+   },
+   "explanation": "Not every country runs a depositor protection scheme, and some do not cover non-residents, so the investor or adviser must check. Currency costs, exchange rate risk, tax and exchange controls should also be considered."
+  },
+  "ar": {
+   "stem": "يخطط مستثمر لإيداع نقد في بنك بالخارج. أي نقطة يجب أن يتحقق منها؟",
+   "options": {
+    "A": "هل الوديعة مصنفة AAA",
+    "B": "هل الوديعة مدرجة في سوق الأسهم",
+    "C": "هل يوزع البنك أرباحًا",
+    "D": "هل يوجد هناك نظام لحماية المودعين وهل يشمل غير المقيمين"
+   },
+   "explanation": "لا تملك كل الدول نظامًا لحماية المودعين، وبعضها لا يشمل غير المقيمين، لذا يجب على المستثمر أو مستشاره التحقق. وينبغي أيضًا مراعاة تكاليف العملة ومخاطر سعر الصرف والضريبة وقيود الصرف."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-05-017",
+  "exam": "CME-1A",
+  "chapter": 5,
+  "topic": "5.1 Cash deposits",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 5.1.2",
+  "answer": "C",
+  "en": {
+   "stem": "Why might exchange controls matter to someone depositing cash overseas?",
+   "options": {
+    "A": "They guarantee the deposit in full",
+    "B": "They fix the interest rate on the deposit",
+    "C": "They may restrict access to the money and its return to the home country",
+    "D": "They remove exchange rate risk"
+   },
+   "explanation": "Exchange controls can restrict access to deposited money and its ultimate repatriation, so they are one of the checks to make before depositing overseas."
+  },
+  "ar": {
+   "stem": "لماذا قد تهم قيود الصرف من يودع نقدًا في الخارج؟",
+   "options": {
+    "A": "لأنها تضمن الوديعة كاملة",
+    "B": "لأنها تحدد سعر الفائدة على الوديعة",
+    "C": "لأنها قد تقيد الوصول إلى الأموال وإعادتها إلى البلد الأصلي",
+    "D": "لأنها تزيل مخاطر سعر الصرف"
+   },
+   "explanation": "قد تقيد قيود الصرف الوصول إلى الأموال المودعة وإعادتها في النهاية، لذا فهي من الأمور التي يجب فحصها قبل الإيداع في الخارج."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-05-018",
+  "exam": "CME-1A",
+  "chapter": 5,
+  "topic": "5.1 Cash deposits",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 5.1.2",
+  "answer": "C",
+  "en": {
+   "stem": "What can happen to returns on money market accounts or funds when global interest rates are very low?",
+   "options": {
+    "A": "Returns rise because of lower risk",
+    "B": "Capital growth replaces interest income",
+    "C": "Charges can result in flat or negative returns",
+    "D": "Returns are guaranteed by the central bank"
+   },
+   "explanation": "When interest rates are very low, the charges on money market accounts or funds can wipe out the interest earned, leaving flat or negative returns."
+  },
+  "ar": {
+   "stem": "ماذا قد يحدث لعوائد حسابات أو صناديق سوق النقد عندما تكون أسعار الفائدة العالمية منخفضة جدًا؟",
+   "options": {
+    "A": "ترتفع العوائد بسبب انخفاض المخاطر",
+    "B": "يحل نمو رأس المال محل دخل الفائدة",
+    "C": "قد تؤدي الرسوم إلى عوائد صفرية أو سالبة",
+    "D": "يضمن البنك المركزي العوائد"
+   },
+   "explanation": "عندما تكون أسعار الفائدة منخفضة جدًا، قد تستهلك رسوم حسابات أو صناديق سوق النقد الفائدة المكتسبة، فتصبح العوائد صفرية أو سالبة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-05-019",
+  "exam": "CME-1A",
+  "chapter": 5,
+  "topic": "5.1 Cryptocurrencies and fiat money",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 5.1.3",
+  "answer": "D",
+  "en": {
+   "stem": "Which of these is the best-known and largest cryptocurrency?",
+   "options": {
+    "A": "Ether",
+    "B": "A utility token",
+    "C": "A stablecoin",
+    "D": "Bitcoin"
+   },
+   "explanation": "Bitcoin is the best-known and largest cryptocurrency. It uses blockchain technology to run a decentralised network with no central trusted authority."
+  },
+  "ar": {
+   "stem": "أي مما يلي أشهر وأكبر عملة مشفرة؟",
+   "options": {
+    "A": "إيثر",
+    "B": "الرمز الخدمي",
+    "C": "العملة المستقرة",
+    "D": "بتكوين"
+   },
+   "explanation": "بتكوين هي أشهر وأكبر عملة مشفرة، وتستخدم تقنية البلوكتشين لتشغيل شبكة لامركزية بلا جهة مركزية موثوقة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-05-020",
+  "exam": "CME-1A",
+  "chapter": 5,
+  "topic": "5.1 Cryptocurrencies and fiat money",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 5.1.3",
+  "answer": "B",
+  "en": {
+   "stem": "How does the European definition describe a cryptocurrency?",
+   "options": {
+    "A": "A digital form of a central bank's currency",
+    "B": "A virtual currency represented by a digital record and not issued by a central bank or similar institution",
+    "C": "A bank deposit recorded on a blockchain",
+    "D": "A currency backed by gold reserves"
+   },
+   "explanation": "European regulators describe cryptocurrencies as virtual currencies represented by a digital record and not issued by a central bank or similar institution."
+  },
+  "ar": {
+   "stem": "كيف يصف التعريف الأوروبي العملة المشفرة؟",
+   "options": {
+    "A": "شكل رقمي لعملة البنك المركزي",
+    "B": "عملة افتراضية ممثلة بسجل رقمي ولا يصدرها بنك مركزي أو جهة مماثلة",
+    "C": "وديعة مصرفية مسجلة على البلوكتشين",
+    "D": "عملة مغطاة باحتياطيات الذهب"
+   },
+   "explanation": "تصف الجهات التنظيمية الأوروبية العملات المشفرة بأنها عملات افتراضية ممثلة بسجل رقمي ولا يصدرها بنك مركزي أو جهة مماثلة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-05-021",
+  "exam": "CME-1A",
+  "chapter": 5,
+  "topic": "5.1 Cryptocurrencies and fiat money",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 5.1.3",
+  "answer": "A",
+  "en": {
+   "stem": "What is 'fiat money'?",
+   "options": {
+    "A": "Money with no intrinsic value that is accepted because governments have made it legal tender",
+    "B": "Money issued on a blockchain",
+    "C": "Money that can be exchanged on demand for gold",
+    "D": "Money backed by a basket of commodities"
+   },
+   "explanation": "Fiat money cannot be converted into gold or any other asset. It is accepted because people agree on its value and because governments have established it as legal tender."
+  },
+  "ar": {
+   "stem": "ما 'النقود الإلزامية' (الورقية)؟",
+   "options": {
+    "A": "نقود بلا قيمة ذاتية تُقبل لأن الحكومات جعلتها عملة قانونية",
+    "B": "نقود تصدر على البلوكتشين",
+    "C": "نقود يمكن استبدالها بالذهب عند الطلب",
+    "D": "نقود مغطاة بسلة من السلع"
+   },
+   "explanation": "لا يمكن تحويل النقود الإلزامية إلى ذهب أو أي أصل آخر، وتُقبل لأن الناس يتفقون على قيمتها ولأن الحكومات جعلتها عملة قانونية."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-05-022",
+  "exam": "CME-1A",
+  "chapter": 5,
+  "topic": "5.1 Cryptocurrencies and fiat money",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 5.1.3",
+  "answer": "D",
+  "en": {
+   "stem": "Until which year could banknotes be exchanged on demand for the gold they represented, according to the workbook?",
+   "options": {
+    "A": "2009",
+    "B": "1971",
+    "C": "1944",
+    "D": "1931"
+   },
+   "explanation": "Banknotes could be exchanged for gold on demand until 1931. Since then they have been fiat money, no longer convertible into gold or any other asset."
+  },
+  "ar": {
+   "stem": "حتى أي عام كان يمكن استبدال الأوراق النقدية بما تمثله من ذهب عند الطلب، بحسب الكتاب؟",
+   "options": {
+    "A": "2009",
+    "B": "1971",
+    "C": "1944",
+    "D": "1931"
+   },
+   "explanation": "كان يمكن استبدال الأوراق النقدية بالذهب عند الطلب حتى عام 1931، ومنذ ذلك الحين أصبحت نقودًا إلزامية لا تُستبدل بذهب أو أي أصل آخر."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-05-023",
+  "exam": "CME-1A",
+  "chapter": 5,
+  "topic": "5.1 Cryptocurrencies and fiat money",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 5.1.3",
+  "answer": "C",
+  "en": {
+   "stem": "Where did banknotes originate, according to the history of money?",
+   "options": {
+    "A": "Shares issued by the first joint-stock companies",
+    "B": "Bills of exchange used by merchants for trade",
+    "C": "Receipts that goldsmiths issued for gold coins stored with them",
+    "D": "Coupons attached to government bonds"
+   },
+   "explanation": "In the 16th century goldsmiths stored gold coins and issued receipts that could be converted back into gold. People began paying with the receipts, which became the forerunners of today's banknotes."
+  },
+  "ar": {
+   "stem": "من أين نشأت الأوراق النقدية بحسب تاريخ النقود؟",
+   "options": {
+    "A": "الأسهم التي أصدرتها أولى الشركات المساهمة",
+    "B": "الكمبيالات التي استخدمها التجار",
+    "C": "الإيصالات التي كان الصاغة يصدرونها مقابل العملات الذهبية المودعة لديهم",
+    "D": "القسائم المرفقة بالسندات الحكومية"
+   },
+   "explanation": "في القرن السادس عشر كان الصاغة يحفظون العملات الذهبية ويصدرون إيصالات قابلة للاستبدال بالذهب، ثم بدأ الناس يدفعون بهذه الإيصالات فأصبحت أصل الأوراق النقدية الحالية."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-05-024",
+  "exam": "CME-1A",
+  "chapter": 5,
+  "topic": "5.1 Cryptocurrencies and fiat money",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 5.1.3",
+  "answer": "A",
+  "en": {
+   "stem": "Which country made Bitcoin legal tender in September 2021?",
+   "options": {
+    "A": "El Salvador",
+    "B": "China",
+    "C": "Ukraine",
+    "D": "Japan"
+   },
+   "explanation": "El Salvador made Bitcoin legal tender in September 2021. Ukraine passed a law legalising Bitcoin and other cryptocurrencies in February 2022."
+  },
+  "ar": {
+   "stem": "أي دولة جعلت بتكوين عملة قانونية في سبتمبر 2021؟",
+   "options": {
+    "A": "السلفادور",
+    "B": "الصين",
+    "C": "أوكرانيا",
+    "D": "اليابان"
+   },
+   "explanation": "جعلت السلفادور بتكوين عملة قانونية في سبتمبر 2021، بينما أصدرت أوكرانيا قانونًا يجيز بتكوين والعملات المشفرة الأخرى في فبراير 2022."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-05-025",
+  "exam": "CME-1A",
+  "chapter": 5,
+  "topic": "5.1 Cryptocurrencies and fiat money",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 5.1.3",
+  "answer": "C",
+  "en": {
+   "stem": "How does the US Internal Revenue Service treat Bitcoin and other cryptocurrencies for tax?",
+   "options": {
+    "A": "As securities exempt from tax",
+    "B": "As legal tender",
+    "C": "As property",
+    "D": "As foreign currency"
+   },
+   "explanation": "The IRS considers Bitcoin and other cryptocurrencies to be property and has issued tax guidance on that basis."
+  },
+  "ar": {
+   "stem": "كيف تعامل مصلحة الضرائب الأمريكية بتكوين والعملات المشفرة الأخرى ضريبيًا؟",
+   "options": {
+    "A": "كأوراق مالية معفاة من الضريبة",
+    "B": "كعملة قانونية",
+    "C": "كممتلكات",
+    "D": "كعملة أجنبية"
+   },
+   "explanation": "تعتبر مصلحة الضرائب الأمريكية بتكوين والعملات المشفرة الأخرى ممتلكات، وأصدرت إرشادات ضريبية على هذا الأساس."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-05-026",
+  "exam": "CME-1A",
+  "chapter": 5,
+  "topic": "5.1 Cryptocurrencies and fiat money",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 5.1.3",
+  "answer": "B",
+  "en": {
+   "stem": "What is MiCA?",
+   "options": {
+    "A": "A crypto exchange in Australia",
+    "B": "The EU regulation for markets in crypto-assets",
+    "C": "Japan's law on payment services",
+    "D": "A US tax rule for crypto gains"
+   },
+   "explanation": "The Markets in Crypto Assets Regulation (MiCA) is the EU's regulation of the digital asset market. It covers transparency, disclosure, authorisation and supervision, and aims to reduce risks for consumers."
+  },
+  "ar": {
+   "stem": "ما لائحة MiCA؟",
+   "options": {
+    "A": "منصة تداول عملات مشفرة في أستراليا",
+    "B": "لائحة الاتحاد الأوروبي لأسواق الأصول المشفرة",
+    "C": "قانون خدمات الدفع في اليابان",
+    "D": "قاعدة ضريبية أمريكية لأرباح العملات المشفرة"
+   },
+   "explanation": "لائحة أسواق الأصول المشفرة (MiCA) هي تنظيم الاتحاد الأوروبي لسوق الأصول الرقمية، وتغطي الشفافية والإفصاح والترخيص والإشراف وتهدف إلى تقليل المخاطر على المستهلكين."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-05-027",
+  "exam": "CME-1A",
+  "chapter": 5,
+  "topic": "5.1 Cryptocurrencies and fiat money",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 5.1.3",
+  "answer": "C",
+  "en": {
+   "stem": "Under which law does Japan recognise Bitcoin and other digital currencies as legal property?",
+   "options": {
+    "A": "The Banking Act",
+    "B": "The Securities and Exchange Act",
+    "C": "The Payment Services Act",
+    "D": "The Foreign Exchange Act"
+   },
+   "explanation": "Japan's Payment Services Act defines crypto-assets as payment methods not denominated in fiat currency and recognises Bitcoin and other digital currencies as legal property. Crypto exchanges in Japan are registered."
+  },
+  "ar": {
+   "stem": "بموجب أي قانون تعترف اليابان ببتكوين والعملات الرقمية الأخرى كممتلكات قانونية؟",
+   "options": {
+    "A": "قانون البنوك",
+    "B": "قانون الأوراق المالية والبورصات",
+    "C": "قانون خدمات الدفع",
+    "D": "قانون الصرف الأجنبي"
+   },
+   "explanation": "يعرّف قانون خدمات الدفع الياباني الأصول المشفرة بأنها وسائل دفع غير مقومة بعملة إلزامية، ويعترف ببتكوين والعملات الرقمية الأخرى كممتلكات قانونية، وتُسجل منصات التداول في اليابان."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-05-028",
+  "exam": "CME-1A",
+  "chapter": 5,
+  "topic": "5.1 Cryptocurrencies and fiat money",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 5.1.3",
+  "answer": "D",
+  "en": {
+   "stem": "Which of these is one of the three main kinds of crypto-asset identified by regulators?",
+   "options": {
+    "A": "Dividend tokens",
+    "B": "Deposit tokens",
+    "C": "Sovereign tokens",
+    "D": "Utility tokens"
+   },
+   "explanation": "Regulators identify payment tokens (such as Bitcoin), security or investment tokens, and utility tokens, which give access to services and products."
+  },
+  "ar": {
+   "stem": "أي مما يلي أحد الأنواع الثلاثة الرئيسية للأصول المشفرة التي حددتها الجهات التنظيمية؟",
+   "options": {
+    "A": "رموز الأرباح",
+    "B": "رموز الودائع",
+    "C": "الرموز السيادية",
+    "D": "الرموز الخدمية"
+   },
+   "explanation": "تحدد الجهات التنظيمية رموز الدفع (مثل بتكوين)، ورموز الأوراق المالية أو الاستثمار، والرموز الخدمية التي تمنح الوصول إلى خدمات ومنتجات."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-05-029",
+  "exam": "CME-1A",
+  "chapter": 5,
+  "topic": "5.1 Cryptocurrencies and fiat money",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 5.1.3",
+  "answer": "A",
+  "en": {
+   "stem": "A token entitles its holder to a share of a project's future profits and can be traded. Which kind of crypto-asset is it?",
+   "options": {
+    "A": "Security or investment token",
+    "B": "Stablecoin",
+    "C": "Utility token",
+    "D": "Payment token"
+   },
+   "explanation": "Security, asset or investment tokens have features like general investments, such as ownership rights, a share of future profits, repayment of a sum of money, or tradability."
+  },
+  "ar": {
+   "stem": "رمز يمنح حامله حصة من أرباح مشروع مستقبلًا ويمكن تداوله. ما نوع هذا الأصل المشفر؟",
+   "options": {
+    "A": "رمز أوراق مالية أو استثمار",
+    "B": "عملة مستقرة",
+    "C": "رمز خدمي",
+    "D": "رمز دفع"
+   },
+   "explanation": "رموز الأوراق المالية أو الأصول أو الاستثمار لها خصائص الاستثمارات العامة، مثل حقوق الملكية أو حصة من الأرباح المستقبلية أو سداد مبلغ مالي أو قابلية التداول."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-05-030",
+  "exam": "CME-1A",
+  "chapter": 5,
+  "topic": "5.1 Cryptocurrencies and fiat money",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 5.1.3",
+  "answer": "D",
+  "en": {
+   "stem": "Which of the following is NOT one of the three economic functions of money?",
+   "options": {
+    "A": "A store of value",
+    "B": "A unit of account",
+    "C": "A medium of exchange",
+    "D": "A source of capital growth"
+   },
+   "explanation": "Economic theory says money serves as a store of value, a medium of exchange for making payments, and a unit of account for measuring value. Capital growth is not one of these functions."
+  },
+  "ar": {
+   "stem": "أي مما يلي ليس من الوظائف الاقتصادية الثلاث للنقود؟",
+   "options": {
+    "A": "مخزن للقيمة",
+    "B": "وحدة حساب",
+    "C": "وسيط للتبادل",
+    "D": "مصدر لنمو رأس المال"
+   },
+   "explanation": "تقول النظرية الاقتصادية إن النقود مخزن للقيمة ووسيط للتبادل لإجراء المدفوعات ووحدة حساب لقياس القيمة، وليس نمو رأس المال من هذه الوظائف."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-05-031",
+  "exam": "CME-1A",
+  "chapter": 5,
+  "topic": "5.1 Cryptocurrencies and fiat money",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 5.1.3",
+  "answer": "A",
+  "en": {
+   "stem": "Why are most cryptocurrencies considered a poor store of value?",
+   "options": {
+    "A": "They are too volatile",
+    "B": "Their supply is unlimited",
+    "C": "They are issued by central banks",
+    "D": "They cannot be transferred electronically"
+   },
+   "explanation": "Cryptocurrencies are too volatile to be a good store of value, with the possible exception of stablecoins. They are more commonly regarded as a speculative investment."
+  },
+  "ar": {
+   "stem": "لماذا تُعد معظم العملات المشفرة مخزنًا ضعيفًا للقيمة؟",
+   "options": {
+    "A": "لأنها شديدة التقلب",
+    "B": "لأن عرضها غير محدود",
+    "C": "لأن البنوك المركزية تصدرها",
+    "D": "لأنه لا يمكن تحويلها إلكترونيًا"
+   },
+   "explanation": "العملات المشفرة شديدة التقلب بحيث لا تصلح مخزنًا جيدًا للقيمة، باستثناء محتمل للعملات المستقرة، وتُعد غالبًا استثمارًا مضاربيًا."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-05-032",
+  "exam": "CME-1A",
+  "chapter": 5,
+  "topic": "5.1 Cryptocurrencies and fiat money",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 5.1.3",
+  "answer": "C",
+  "en": {
+   "stem": "What is a stablecoin?",
+   "options": {
+    "A": "A cryptocurrency with a capped supply of 21 million",
+    "B": "A token giving access to a service",
+    "C": "A cryptocurrency typically pegged 1:1 to a legal currency",
+    "D": "A central bank's digital banknote"
+   },
+   "explanation": "Stablecoins are a subcategory of cryptocurrency typically pegged at 1:1 to a legal currency, which makes them less volatile than other cryptocurrencies."
+  },
+  "ar": {
+   "stem": "ما العملة المستقرة؟",
+   "options": {
+    "A": "عملة مشفرة بعرض محدود بـ21 مليون وحدة",
+    "B": "رمز يمنح الوصول إلى خدمة",
+    "C": "عملة مشفرة مربوطة عادة بنسبة 1:1 بعملة قانونية",
+    "D": "ورقة نقدية رقمية يصدرها البنك المركزي"
+   },
+   "explanation": "العملات المستقرة فئة فرعية من العملات المشفرة مربوطة عادة بنسبة 1:1 بعملة قانونية، مما يجعلها أقل تقلبًا من غيرها."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-05-033",
+  "exam": "CME-1A",
+  "chapter": 5,
+  "topic": "5.1 Cryptocurrencies and fiat money",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 5.1.3",
+  "answer": "C",
+  "en": {
+   "stem": "What is the maximum total supply of Bitcoin?",
+   "options": {
+    "A": "100 million coins",
+    "B": "1 billion coins",
+    "C": "21 million coins",
+    "D": "There is no limit"
+   },
+   "explanation": "The supply of most cryptocurrencies is capped. Bitcoin's total supply is capped at 21 million coins, unlike fiat money, which central banks can issue as needed."
+  },
+  "ar": {
+   "stem": "ما الحد الأقصى لإجمالي المعروض من بتكوين؟",
+   "options": {
+    "A": "100 مليون وحدة",
+    "B": "مليار وحدة",
+    "C": "21 مليون وحدة",
+    "D": "لا يوجد حد"
+   },
+   "explanation": "عرض معظم العملات المشفرة محدود، وعرض بتكوين محدود بـ21 مليون وحدة، بخلاف النقود الإلزامية التي تستطيع البنوك المركزية إصدارها حسب الحاجة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-05-034",
+  "exam": "CME-1A",
+  "chapter": 5,
+  "topic": "5.1 Cryptocurrencies and fiat money",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 5.1.3",
+  "answer": "C",
+  "en": {
+   "stem": "How does control of supply differ between fiat currency and Bitcoin?",
+   "options": {
+    "A": "Bitcoin's supply is set by a central bank, fiat supply is fixed",
+    "B": "Both have supplies capped by law",
+    "C": "A central bank can issue or withdraw fiat money, while Bitcoin's supply is capped",
+    "D": "Neither can change its supply"
+   },
+   "explanation": "Central authorities can print more fiat money or withdraw it from circulation. Bitcoin runs on a decentralised network with no central authority, and its supply is capped at 21 million coins."
+  },
+  "ar": {
+   "stem": "كيف يختلف التحكم في العرض بين العملة الإلزامية وبتكوين؟",
+   "options": {
+    "A": "يحدد البنك المركزي عرض بتكوين، وعرض النقود الإلزامية ثابت",
+    "B": "كلاهما محدود العرض بالقانون",
+    "C": "يستطيع البنك المركزي إصدار النقود الإلزامية أو سحبها، أما عرض بتكوين فمحدود",
+    "D": "لا يمكن تغيير عرض أي منهما"
+   },
+   "explanation": "تستطيع السلطات المركزية طباعة المزيد من النقود الإلزامية أو سحبها من التداول، بينما تعمل بتكوين على شبكة لامركزية بلا سلطة مركزية وعرضها محدود بـ21 مليون وحدة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-05-035",
+  "exam": "CME-1A",
+  "chapter": 5,
+  "topic": "5.1 Cryptocurrencies and fiat money",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 5.1.3",
+  "answer": "B",
+  "en": {
+   "stem": "How is ownership of a cryptocurrency established?",
+   "options": {
+    "A": "Through the issuer's share register",
+    "B": "Through cryptographic keys, with transactions recorded on a blockchain",
+    "C": "Through physical certificates",
+    "D": "Through a register kept by the central bank"
+   },
+   "explanation": "Cryptocurrencies have no physical form. Transactions are recorded on a blockchain and ownership is established through cryptographic keys."
+  },
+  "ar": {
+   "stem": "كيف تُثبت ملكية العملة المشفرة؟",
+   "options": {
+    "A": "عبر سجل المساهمين لدى المصدر",
+    "B": "عبر مفاتيح التشفير مع تسجيل المعاملات على البلوكتشين",
+    "C": "عبر شهادات مادية",
+    "D": "عبر سجل يحتفظ به البنك المركزي"
+   },
+   "explanation": "ليس للعملات المشفرة شكل مادي، وتُسجل معاملاتها على البلوكتشين وتُثبت ملكيتها عبر مفاتيح التشفير."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-05-036",
+  "exam": "CME-1A",
+  "chapter": 5,
+  "topic": "5.1 Cryptocurrencies and fiat money",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 5.1.3",
+  "answer": "B",
+  "en": {
+   "stem": "Where does the value of a cryptocurrency mainly come from?",
+   "options": {
+    "A": "Backing by gold held in reserve",
+    "B": "Scarcity, utility within its ecosystem, market demand and network adoption",
+    "C": "Its status as legal tender worldwide",
+    "D": "A guarantee from the issuing central bank"
+   },
+   "explanation": "Cryptocurrencies are not backed by physical commodities. Their value comes from scarcity, utility within the blockchain ecosystem, market demand, network consensus and adoption."
+  },
+  "ar": {
+   "stem": "من أين تأتي قيمة العملة المشفرة أساسًا؟",
+   "options": {
+    "A": "تغطيتها بذهب محتفظ به كاحتياطي",
+    "B": "الندرة والمنفعة داخل منظومتها والطلب في السوق ومدى تبنّي الشبكة",
+    "C": "كونها عملة قانونية عالميًا",
+    "D": "ضمان من البنك المركزي المصدر"
+   },
+   "explanation": "العملات المشفرة غير مغطاة بسلع مادية، وتأتي قيمتها من الندرة والمنفعة داخل منظومة البلوكتشين والطلب في السوق وإجماع الشبكة ومدى تبنيها."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-05-037",
+  "exam": "CME-1A",
+  "chapter": 5,
+  "topic": "5.1 Cryptocurrencies and fiat money",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 5.1.3",
+  "answer": "D",
+  "en": {
+   "stem": "How does the price behaviour of cryptocurrencies compare with that of fiat currencies?",
+   "options": {
+    "A": "Fiat currencies are more volatile because central banks can print money",
+    "B": "Both are equally stable",
+    "C": "Cryptocurrencies are more stable because supply is capped",
+    "D": "Cryptocurrencies are far more volatile and behave more like commodities"
+   },
+   "explanation": "Fiat currencies are generally much more stable, helped by the huge volume of forex trading. Crypto prices can swing sharply over short and long periods and behave more like commodities than currencies."
+  },
+  "ar": {
+   "stem": "كيف يقارن سلوك أسعار العملات المشفرة بسلوك العملات الإلزامية؟",
+   "options": {
+    "A": "العملات الإلزامية أكثر تقلبًا لأن البنوك المركزية تطبع النقود",
+    "B": "كلاهما مستقر بالدرجة نفسها",
+    "C": "العملات المشفرة أكثر استقرارًا لأن عرضها محدود",
+    "D": "العملات المشفرة أكثر تقلبًا بكثير وتتصرف كالسلع"
+   },
+   "explanation": "العملات الإلزامية أكثر استقرارًا عمومًا بفضل الحجم الضخم لتداول العملات، أما أسعار العملات المشفرة فقد تتقلب بشدة على المديين القصير والطويل وتتصرف كالسلع أكثر من العملات."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-05-038",
+  "exam": "CME-1A",
+  "chapter": 5,
+  "topic": "5.2 Money market instruments",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 5.2.1",
+  "answer": "C",
+  "en": {
+   "stem": "What is the typical maximum maturity of a money market instrument?",
+   "options": {
+    "A": "Over ten years",
+    "B": "Up to five years",
+    "C": "Up to one year",
+    "D": "Up to ten years"
+   },
+   "explanation": "Money market instruments are short-dated negotiable securities with maturities of up to one year, though three months or less is more typical."
+  },
+  "ar": {
+   "stem": "ما الحد الأقصى المعتاد لأجل أداة سوق النقد؟",
+   "options": {
+    "A": "أكثر من عشر سنوات",
+    "B": "حتى خمس سنوات",
+    "C": "حتى سنة واحدة",
+    "D": "حتى عشر سنوات"
+   },
+   "explanation": "أدوات سوق النقد أوراق قابلة للتداول قصيرة الأجل لا يتجاوز أجلها سنة، والأكثر شيوعًا ثلاثة أشهر أو أقل."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-05-039",
+  "exam": "CME-1A",
+  "chapter": 5,
+  "topic": "5.2 Money market instruments",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 5.2.1",
+  "answer": "C",
+  "en": {
+   "stem": "What is the main difference between the money markets and the capital markets?",
+   "options": {
+    "A": "Money markets are for retail investors only",
+    "B": "Money markets provide equity finance",
+    "C": "Money markets deal in short-dated instruments, capital markets provide long-term finance through bonds and shares",
+    "D": "Capital markets deal only in government securities"
+   },
+   "explanation": "The money markets are wholesale markets for short-dated negotiable securities. The capital markets are the long-term providers of finance for companies through bonds or shares."
+  },
+  "ar": {
+   "stem": "ما الفرق الرئيسي بين سوق النقد وسوق رأس المال؟",
+   "options": {
+    "A": "سوق النقد مخصص للأفراد فقط",
+    "B": "سوق النقد يوفر تمويلًا بالملكية",
+    "C": "سوق النقد يتعامل بأدوات قصيرة الأجل، وسوق رأس المال يوفر تمويلًا طويل الأجل عبر السندات والأسهم",
+    "D": "سوق رأس المال يتعامل بالأوراق الحكومية فقط"
+   },
+   "explanation": "سوق النقد سوق جملة لأوراق قابلة للتداول قصيرة الأجل، أما سوق رأس المال فهو مزود التمويل طويل الأجل للشركات عبر السندات أو الأسهم."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-05-040",
+  "exam": "CME-1A",
+  "chapter": 5,
+  "topic": "5.2 Money market instruments",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 5.2.1",
+  "answer": "B",
+  "en": {
+   "stem": "Why are most money market instruments issued at a discount to face value?",
+   "options": {
+    "A": "Because they carry high default risk",
+    "B": "To save the administration of registration and paying interest over a short life",
+    "C": "Because they are always loss-making",
+    "D": "To make them eligible for stock exchange listing"
+   },
+   "explanation": "Because of their short life, issuing at a discount saves the administration of registering holders and paying interest. The return is the difference between the price paid and the amount repaid."
+  },
+  "ar": {
+   "stem": "لماذا تصدر معظم أدوات سوق النقد بخصم من قيمتها الاسمية؟",
+   "options": {
+    "A": "لأنها تحمل مخاطر تعثر عالية",
+    "B": "لتوفير أعباء التسجيل ودفع الفائدة خلال عمرها القصير",
+    "C": "لأنها تحقق خسائر دائمًا",
+    "D": "لجعلها مؤهلة للإدراج في البورصة"
+   },
+   "explanation": "بسبب قصر عمرها، يوفر الإصدار بخصم أعباء تسجيل الحملة ودفع الفائدة، ويكون العائد هو الفرق بين سعر الشراء والمبلغ المسترد."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-05-041",
+  "exam": "CME-1A",
+  "chapter": 5,
+  "topic": "5.2 Money market instruments",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 5.2.2",
+  "answer": "D",
+  "en": {
+   "stem": "Who issues Treasury bills?",
+   "options": {
+    "A": "Money market funds",
+    "B": "Banks, in return for deposits",
+    "C": "Large companies, to meet short-term borrowing needs",
+    "D": "Governments, to meet short-term borrowing needs"
+   },
+   "explanation": "Treasury bills are usually issued weekly by, or on behalf of, governments to meet the government's short-term borrowing needs."
+  },
+  "ar": {
+   "stem": "من يصدر أذونات الخزانة؟",
+   "options": {
+    "A": "صناديق سوق النقد",
+    "B": "البنوك مقابل الودائع",
+    "C": "الشركات الكبرى لتلبية احتياجات الاقتراض قصير الأجل",
+    "D": "الحكومات لتلبية احتياجات الاقتراض قصير الأجل"
+   },
+   "explanation": "تصدر أذونات الخزانة عادة أسبوعيًا من الحكومات أو نيابة عنها لتلبية احتياجات الحكومة للاقتراض قصير الأجل."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-05-042",
+  "exam": "CME-1A",
+  "chapter": 5,
+  "topic": "5.2 Money market instruments",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 5.2.2",
+  "answer": "C",
+  "en": {
+   "stem": "How does an investor earn a return on a Treasury bill?",
+   "options": {
+    "A": "By receiving a share of government revenue",
+    "B": "By receiving half-yearly coupons",
+    "C": "By buying it at a discount and receiving the full face value at maturity",
+    "D": "By selling it at a premium to par"
+   },
+   "explanation": "Treasury bills pay no interest. They are issued below par and redeemed at par, commonly after three months, so the return is the difference between the purchase price and the face value."
+  },
+  "ar": {
+   "stem": "كيف يحقق المستثمر عائدًا من إذن الخزانة؟",
+   "options": {
+    "A": "باستلام حصة من إيرادات الحكومة",
+    "B": "باستلام كوبونات نصف سنوية",
+    "C": "بشرائه بخصم واستلام قيمته الاسمية كاملة عند الاستحقاق",
+    "D": "ببيعه بعلاوة فوق القيمة الاسمية"
+   },
+   "explanation": "لا تدفع أذونات الخزانة فائدة، بل تصدر بأقل من القيمة الاسمية وتُسترد بها، عادة بعد ثلاثة أشهر، فيكون العائد هو الفرق بين سعر الشراء والقيمة الاسمية."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-05-043",
+  "exam": "CME-1A",
+  "chapter": 5,
+  "topic": "5.2 Money market instruments",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 5.2.2",
+  "answer": "B",
+  "en": {
+   "stem": "Why are Treasury bills sometimes described as 'zero coupon' instruments?",
+   "options": {
+    "A": "They have no maturity date",
+    "B": "They pay no interest",
+    "C": "They have no face value",
+    "D": "They carry no credit risk at all"
+   },
+   "explanation": "Treasury bills are non-interest-bearing. The investor's return comes from buying at a discount to par rather than from coupons."
+  },
+  "ar": {
+   "stem": "لماذا توصف أذونات الخزانة أحيانًا بأنها أدوات 'صفرية الكوبون'؟",
+   "options": {
+    "A": "لأنه ليس لها تاريخ استحقاق",
+    "B": "لأنها لا تدفع فائدة",
+    "C": "لأنه ليس لها قيمة اسمية",
+    "D": "لأنها لا تحمل أي مخاطر ائتمان إطلاقًا"
+   },
+   "explanation": "أذونات الخزانة لا تحمل فائدة، ويأتي عائد المستثمر من الشراء بخصم من القيمة الاسمية لا من الكوبونات."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-05-044",
+  "exam": "CME-1A",
+  "chapter": 5,
+  "topic": "5.2 Money market instruments",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 5.2.2",
+  "answer": "B",
+  "en": {
+   "stem": "What is a certificate of deposit (CD)?",
+   "options": {
+    "A": "A short-term government borrowing instrument",
+    "B": "A tradeable instrument issued by a bank in return for deposited money",
+    "C": "A company's short-term unsecured borrowing",
+    "D": "A share certificate issued by a bank"
+   },
+   "explanation": "CDs are issued by banks in return for deposited money. They can be thought of as tradeable deposit accounts that can be sold in the money market before maturity."
+  },
+  "ar": {
+   "stem": "ما شهادة الإيداع؟",
+   "options": {
+    "A": "أداة اقتراض حكومية قصيرة الأجل",
+    "B": "أداة قابلة للتداول يصدرها بنك مقابل أموال مودعة",
+    "C": "اقتراض قصير الأجل غير مضمون لشركة",
+    "D": "شهادة أسهم يصدرها بنك"
+   },
+   "explanation": "تصدر البنوك شهادات الإيداع مقابل الأموال المودعة، ويمكن اعتبارها حسابات ودائع قابلة للتداول تُباع في سوق النقد قبل الاستحقاق."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-05-045",
+  "exam": "CME-1A",
+  "chapter": 5,
+  "topic": "5.2 Money market instruments",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 5.2.2",
+  "answer": "A",
+  "en": {
+   "stem": "A customer holding a six-month CD needs their money after two months. What can they do?",
+   "options": {
+    "A": "Sell the CD to another investor in the money market",
+    "B": "Convert the CD into shares of the bank",
+    "C": "Nothing, the money is locked until maturity",
+    "D": "Ask the central bank to redeem it"
+   },
+   "explanation": "CDs were introduced so that deposits could be traded during their life. A holder who needs cash early can sell the CD to another investor."
+  },
+  "ar": {
+   "stem": "يحمل عميل شهادة إيداع لستة أشهر ويحتاج أمواله بعد شهرين. ماذا يمكنه أن يفعل؟",
+   "options": {
+    "A": "بيع الشهادة لمستثمر آخر في سوق النقد",
+    "B": "تحويل الشهادة إلى أسهم في البنك",
+    "C": "لا شيء، فالأموال مقيدة حتى الاستحقاق",
+    "D": "مطالبة البنك المركزي باستردادها"
+   },
+   "explanation": "استُحدثت شهادات الإيداع ليمكن تداول الودائع خلال عمرها، فإذا احتاج الحامل النقد مبكرًا يمكنه بيع الشهادة لمستثمر آخر."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-05-046",
+  "exam": "CME-1A",
+  "chapter": 5,
+  "topic": "5.2 Money market instruments",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 5.2.2",
+  "answer": "C",
+  "en": {
+   "stem": "By market convention, what is the maximum maturity of a certificate of deposit?",
+   "options": {
+    "A": "Up to 30 days",
+    "B": "Up to ten years",
+    "C": "Up to five years, though most are issued for less than six months",
+    "D": "Up to one year, though most are issued for three months"
+   },
+   "explanation": "By convention a CD can have a maturity of up to five years, but the vast majority are issued for less than six months. Interest can be fixed or variable, or the CD may be issued at a discount."
+  },
+  "ar": {
+   "stem": "بحسب عرف السوق، ما الحد الأقصى لأجل شهادة الإيداع؟",
+   "options": {
+    "A": "حتى 30 يومًا",
+    "B": "حتى عشر سنوات",
+    "C": "حتى خمس سنوات، وإن كان معظمها يصدر لأقل من ستة أشهر",
+    "D": "حتى سنة، وإن كان معظمها يصدر لثلاثة أشهر"
+   },
+   "explanation": "بحسب العرف قد يصل أجل شهادة الإيداع إلى خمس سنوات، لكن الغالبية العظمى تصدر لأقل من ستة أشهر، وقد تكون فائدتها ثابتة أو متغيرة أو تصدر بخصم."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-05-047",
+  "exam": "CME-1A",
+  "chapter": 5,
+  "topic": "5.2 Money market instruments",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 5.2.2",
+  "answer": "D",
+  "en": {
+   "stem": "What is commercial paper?",
+   "options": {
+    "A": "Short-term government borrowing",
+    "B": "Long-term bonds issued by companies",
+    "C": "A tradeable bank deposit",
+    "D": "Short-term borrowing by large companies, issued at a discount"
+   },
+   "explanation": "Commercial paper is the corporate equivalent of a Treasury bill. Large companies issue it to meet short-term borrowing needs, and it is zero coupon and issued at a discount to par."
+  },
+  "ar": {
+   "stem": "ما الأوراق التجارية؟",
+   "options": {
+    "A": "اقتراض حكومي قصير الأجل",
+    "B": "سندات طويلة الأجل تصدرها الشركات",
+    "C": "وديعة مصرفية قابلة للتداول",
+    "D": "اقتراض قصير الأجل للشركات الكبرى يصدر بخصم"
+   },
+   "explanation": "الأوراق التجارية هي المقابل المؤسسي لأذونات الخزانة، تصدرها الشركات الكبرى لتلبية احتياجات الاقتراض قصير الأجل، وهي صفرية الكوبون وتصدر بخصم من القيمة الاسمية."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-05-048",
+  "exam": "CME-1A",
+  "chapter": 5,
+  "topic": "5.2 Money market instruments",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 5.2.2",
+  "answer": "B",
+  "en": {
+   "stem": "How is a company's ability to issue commercial paper usually arranged?",
+   "options": {
+    "A": "Each issue needs a shareholder vote",
+    "B": "A programme is agreed with banks in advance",
+    "C": "It is arranged through a stock exchange listing",
+    "D": "The central bank allocates issuing quotas"
+   },
+   "explanation": "A company agrees a CP programme with its banks in advance, for example US$10 million, and can then issue paper with different maturities and possibly in different currencies."
+  },
+  "ar": {
+   "stem": "كيف تُرتب عادة قدرة الشركة على إصدار الأوراق التجارية؟",
+   "options": {
+    "A": "يحتاج كل إصدار تصويت المساهمين",
+    "B": "يُتفق مسبقًا مع البنوك على برنامج إصدار",
+    "C": "يُرتب عبر الإدراج في البورصة",
+    "D": "يوزع البنك المركزي حصص الإصدار"
+   },
+   "explanation": "تتفق الشركة مسبقًا مع بنوكها على برنامج للأوراق التجارية، مثل 10 ملايين دولار، ثم تصدر أوراقًا بآجال مختلفة وربما بعملات مختلفة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-05-049",
+  "exam": "CME-1A",
+  "chapter": 5,
+  "topic": "5.2 Money market instruments",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 5.2.2",
+  "answer": "B",
+  "en": {
+   "stem": "How is ownership of Treasury bills, CDs and commercial paper evidenced?",
+   "options": {
+    "A": "Through entries in the central bank's share register",
+    "B": "They are bearer instruments, so holding them is the evidence, though in practice they are immobilised in central depositories",
+    "C": "Through a contract note only",
+    "D": "Through a register kept by the issuer"
+   },
+   "explanation": "These money market instruments are bearer instruments, so the issuer keeps no register of owners. In practice they are immobilised in vaults by central securities depositories."
+  },
+  "ar": {
+   "stem": "كيف تُثبت ملكية أذونات الخزانة وشهادات الإيداع والأوراق التجارية؟",
+   "options": {
+    "A": "عبر قيود في سجل أسهم البنك المركزي",
+    "B": "هي أدوات لحاملها فحيازتها هي الإثبات، وإن كانت عمليًا تُحفظ في مراكز إيداع مركزية",
+    "C": "عبر إشعار التنفيذ فقط",
+    "D": "عبر سجل يحتفظ به المصدر"
+   },
+   "explanation": "هذه الأدوات لحاملها فلا يحتفظ المصدر بسجل للملاك، وعمليًا تُحفظ في خزائن مراكز إيداع الأوراق المالية المركزية."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-05-050",
+  "exam": "CME-1A",
+  "chapter": 5,
+  "topic": "5.2 Money market instruments",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 5.2.2",
+  "answer": "C",
+  "en": {
+   "stem": "When are trades in money market instruments typically settled?",
+   "options": {
+    "A": "At maturity only",
+    "B": "Two weeks after the trade",
+    "C": "On the trade day or the following business day",
+    "D": "On the last business day of the month"
+   },
+   "explanation": "Money market trades are settled through the same systems used for equities and bonds, commonly on the day of the trade or the following business day."
+  },
+  "ar": {
+   "stem": "متى تُسوّى عادة صفقات أدوات سوق النقد؟",
+   "options": {
+    "A": "عند الاستحقاق فقط",
+    "B": "بعد أسبوعين من الصفقة",
+    "C": "في يوم الصفقة أو يوم العمل التالي",
+    "D": "في آخر يوم عمل من الشهر"
+   },
+   "explanation": "تُسوى صفقات سوق النقد عبر الأنظمة نفسها المستخدمة للأسهم والسندات، وعادة في يوم الصفقة أو يوم العمل التالي."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-05-051",
+  "exam": "CME-1A",
+  "chapter": 5,
+  "topic": "5.2 Money market accounts and funds",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 5.2.1",
+  "answer": "A",
+  "en": {
+   "stem": "Why is direct investment in money market instruments more suitable for institutions than for retail investors?",
+   "options": {
+    "A": "Direct investment usually needs a relatively high minimum subscription",
+    "B": "They can only be settled through CLS Bank",
+    "C": "They pay no return",
+    "D": "Retail investors are banned from holding them"
+   },
+   "explanation": "The money market is a professional, wholesale market. Direct investment is often subject to a high minimum subscription, so retail investors usually gain access through money market accounts or funds."
+  },
+  "ar": {
+   "stem": "لماذا يناسب الاستثمار المباشر في أدوات سوق النقد المؤسسات أكثر من الأفراد؟",
+   "options": {
+    "A": "لأن الاستثمار المباشر يتطلب عادة حدًا أدنى مرتفعًا نسبيًا للاكتتاب",
+    "B": "لأنها لا تُسوى إلا عبر بنك CLS",
+    "C": "لأنها لا تحقق عائدًا",
+    "D": "لأن الأفراد ممنوعون من حيازتها"
+   },
+   "explanation": "سوق النقد سوق جملة احترافي، والاستثمار المباشر فيه يخضع غالبًا لحد أدنى مرتفع، لذا يصل إليه الأفراد عادة عبر حسابات أو صناديق سوق النقد."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-05-052",
+  "exam": "CME-1A",
+  "chapter": 5,
+  "topic": "5.2 Money market accounts and funds",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 5.2.2",
+  "answer": "B",
+  "en": {
+   "stem": "What is a money market account?",
+   "options": {
+    "A": "An account held at the central bank",
+    "B": "A bank savings account that usually needs a substantial minimum balance and notice period",
+    "C": "A tradeable certificate issued by a bank",
+    "D": "A fund pooling investors' money in Treasury bills and CP"
+   },
+   "explanation": "A money market account is essentially a money market deposit account: a bank savings account with a substantial minimum balance and notice period, generally protected by a depositor protection scheme."
+  },
+  "ar": {
+   "stem": "ما حساب سوق النقد؟",
+   "options": {
+    "A": "حساب لدى البنك المركزي",
+    "B": "حساب ادخار مصرفي يتطلب عادة رصيدًا أدنى كبيرًا وفترة إشعار",
+    "C": "شهادة قابلة للتداول يصدرها بنك",
+    "D": "صندوق يجمع أموال المستثمرين في أذونات الخزانة والأوراق التجارية"
+   },
+   "explanation": "حساب سوق النقد هو في الأساس حساب ودائع: حساب ادخار مصرفي برصيد أدنى كبير وفترة إشعار، ويشمله عادة نظام حماية المودعين."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-05-053",
+  "exam": "CME-1A",
+  "chapter": 5,
+  "topic": "5.2 Money market accounts and funds",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 5.2.2",
+  "answer": "D",
+  "en": {
+   "stem": "What is a money market fund?",
+   "options": {
+    "A": "A government savings bond",
+    "B": "A bank deposit account with a notice period",
+    "C": "A fund investing in shares of banks",
+    "D": "A collective investment scheme that pools investors' money in short-term debt instruments"
+   },
+   "explanation": "A money market fund is a money market mutual fund that pools investors' money to invest in short-term debt instruments such as Treasury bills and commercial paper."
+  },
+  "ar": {
+   "stem": "ما صندوق سوق النقد؟",
+   "options": {
+    "A": "سند ادخار حكومي",
+    "B": "حساب وديعة مصرفية بفترة إشعار",
+    "C": "صندوق يستثمر في أسهم البنوك",
+    "D": "برنامج استثمار جماعي يجمع أموال المستثمرين في أدوات دين قصيرة الأجل"
+   },
+   "explanation": "صندوق سوق النقد صندوق استثمار مشترك يجمع أموال المستثمرين للاستثمار في أدوات دين قصيرة الأجل مثل أذونات الخزانة والأوراق التجارية."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-05-054",
+  "exam": "CME-1A",
+  "chapter": 5,
+  "topic": "5.2 Money market accounts and funds",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 5.2.3",
+  "answer": "B",
+  "en": {
+   "stem": "Why do money market funds tend to return more than money market accounts?",
+   "options": {
+    "A": "Funds invest mainly in equities",
+    "B": "The investor takes more risk, since funds are not covered by the depositor protection scheme",
+    "C": "Funds pay no management charges",
+    "D": "Funds are guaranteed by the government"
+   },
+   "explanation": "Pooling gives access to assets an individual could not reach, and the investor takes more risk because money market funds are not covered by the depositor protection scheme, so returns tend to be higher."
+  },
+  "ar": {
+   "stem": "لماذا تحقق صناديق سوق النقد عادة عائدًا أعلى من حسابات سوق النقد؟",
+   "options": {
+    "A": "لأن الصناديق تستثمر أساسًا في الأسهم",
+    "B": "لأن المستثمر يتحمل مخاطر أكبر، إذ لا يشمل نظام حماية المودعين الصناديق",
+    "C": "لأن الصناديق لا تتقاضى رسوم إدارة",
+    "D": "لأن الحكومة تضمن الصناديق"
+   },
+   "explanation": "يتيح التجميع الوصول إلى أصول لا يصل إليها الفرد، كما يتحمل المستثمر مخاطر أكبر لأن صناديق سوق النقد لا يشملها نظام حماية المودعين، لذا تكون العوائد أعلى عادة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-05-055",
+  "exam": "CME-1A",
+  "chapter": 5,
+  "topic": "5.2 Money market accounts and funds",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 5.2.3",
+  "answer": "A",
+  "en": {
+   "stem": "How does the credit risk of a money market fund differ from that of a money market account?",
+   "options": {
+    "A": "The account is exposed to one bank, the fund spreads across many providers",
+    "B": "Neither carries any credit risk",
+    "C": "The fund is exposed to one bank, the account spreads across many",
+    "D": "Both are exposed only to the central bank"
+   },
+   "explanation": "A money market account exposes the investor to the risk of that one bank. A money market fund invests in instruments from many providers and, if these are AAA-rated, can offer high security."
+  },
+  "ar": {
+   "stem": "كيف تختلف مخاطر الائتمان في صندوق سوق النقد عنها في حساب سوق النقد؟",
+   "options": {
+    "A": "الحساب معرض لبنك واحد، والصندوق يوزع على جهات كثيرة",
+    "B": "لا يحمل أي منهما مخاطر ائتمان",
+    "C": "الصندوق معرض لبنك واحد، والحساب يوزع على جهات كثيرة",
+    "D": "كلاهما معرض للبنك المركزي فقط"
+   },
+   "explanation": "يعرض حساب سوق النقد المستثمر لمخاطر ذلك البنك وحده، بينما يستثمر الصندوق في أدوات جهات كثيرة، وإذا كانت مصنفة AAA فقد يوفر أمانًا عاليًا."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-05-056",
+  "exam": "CME-1A",
+  "chapter": 5,
+  "topic": "5.2 Money market accounts and funds",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 5.2.3",
+  "answer": "C",
+  "en": {
+   "stem": "What does a credit rating of AAA indicate?",
+   "options": {
+    "A": "The lowest investment-grade rating",
+    "B": "A default has occurred",
+    "C": "The highest rating a credit rating agency assigns",
+    "D": "A speculative investment"
+   },
+   "explanation": "AAA is the highest rating assigned by a credit rating agency, indicating the highest credit quality."
+  },
+  "ar": {
+   "stem": "على ماذا يدل التصنيف الائتماني AAA؟",
+   "options": {
+    "A": "أدنى تصنيف ضمن الدرجة الاستثمارية",
+    "B": "وقوع تعثر",
+    "C": "أعلى تصنيف تمنحه وكالة التصنيف الائتماني",
+    "D": "استثمار مضاربي"
+   },
+   "explanation": "التصنيف AAA هو أعلى تصنيف تمنحه وكالة التصنيف الائتماني، ويدل على أعلى جودة ائتمانية."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-05-057",
+  "exam": "CME-1A",
+  "chapter": 5,
+  "topic": "5.2 Money market accounts and funds",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 5.2.3",
+  "answer": "A",
+  "en": {
+   "stem": "Which is a common role for money market investments in a client's portfolio?",
+   "options": {
+    "A": "A short-term home for cash or an alternative to bonds and equities in uncertain times",
+    "B": "A way to gain voting rights in companies",
+    "C": "A source of long-term capital growth",
+    "D": "A hedge against high inflation over decades"
+   },
+   "explanation": "Money market investments can act as a short-term home for cash balances or as an alternative to bonds and equities, particularly in uncertain times."
+  },
+  "ar": {
+   "stem": "ما الدور الشائع لاستثمارات سوق النقد في محفظة العميل؟",
+   "options": {
+    "A": "مكان مؤقت للنقد أو بديل للسندات والأسهم في أوقات عدم اليقين",
+    "B": "وسيلة للحصول على حقوق تصويت في الشركات",
+    "C": "مصدر لنمو رأس المال على المدى الطويل",
+    "D": "تحوط من التضخم المرتفع لعقود"
+   },
+   "explanation": "يمكن لاستثمارات سوق النقد أن تكون مكانًا مؤقتًا لأرصدة النقد أو بديلًا للسندات والأسهم، خاصة في أوقات عدم اليقين."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-05-058",
+  "exam": "CME-1A",
+  "chapter": 5,
+  "topic": "5.2 Money market accounts and funds",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 5.2.3",
+  "answer": "D",
+  "en": {
+   "stem": "After a long bull market, an investor fears a downturn. How might money markets help?",
+   "options": {
+    "A": "They provide leveraged exposure to the downturn",
+    "B": "They lock in the peak share prices",
+    "C": "They guarantee gains if the market falls",
+    "D": "They can hold the profits taken at the peak until better opportunities arise"
+   },
+   "explanation": "Money markets offer a potential safe haven. An investor can take profits near the peak and place the money in money market instruments, which have limited exposure to market risk, until better opportunities arise."
+  },
+  "ar": {
+   "stem": "بعد فترة صعود طويلة يخشى مستثمر هبوط السوق. كيف تساعده أسواق النقد؟",
+   "options": {
+    "A": "توفر تعرضًا برافعة مالية للهبوط",
+    "B": "تثبت أسعار الأسهم عند القمة",
+    "C": "تضمن أرباحًا إذا هبط السوق",
+    "D": "يمكن أن تحفظ الأرباح المحققة عند القمة حتى تظهر فرص أفضل"
+   },
+   "explanation": "توفر أسواق النقد ملاذًا آمنًا محتملًا، فيمكن للمستثمر جني الأرباح قرب القمة ووضع الأموال في أدوات سوق النقد ذات التعرض المحدود لمخاطر السوق حتى تظهر فرص أفضل."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-05-059",
+  "exam": "CME-1A",
+  "chapter": 5,
+  "topic": "5.2 Money market accounts and funds",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 5.2.3",
+  "answer": "D",
+  "en": {
+   "stem": "Which is a risk of money market funds?",
+   "options": {
+    "A": "Their prices never move",
+    "B": "They are fully protected by the depositor scheme",
+    "C": "They must hold only domestic bank deposits",
+    "D": "Some may invest in assets where capital is at risk or in other currencies"
+   },
+   "explanation": "Some money market funds invest in instruments where capital is at risk or in other currencies, adding exchange rate risk. Short-term rates also change often, causing some price volatility."
+  },
+  "ar": {
+   "stem": "أي مما يلي يعد من مخاطر صناديق سوق النقد؟",
+   "options": {
+    "A": "أسعارها لا تتحرك أبدًا",
+    "B": "يحميها نظام حماية المودعين بالكامل",
+    "C": "يجب أن تحتفظ بودائع مصرفية محلية فقط",
+    "D": "قد يستثمر بعضها في أصول يتعرض فيها رأس المال للخطر أو بعملات أخرى"
+   },
+   "explanation": "قد تستثمر بعض صناديق سوق النقد في أدوات يتعرض فيها رأس المال للخطر أو بعملات أخرى فتضيف مخاطر الصرف، كما تتغير الأسعار قصيرة الأجل كثيرًا مما يسبب بعض التذبذب في الأسعار."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-05-060",
+  "exam": "CME-1A",
+  "chapter": 5,
+  "topic": "5.2 Money market accounts and funds",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 5.2.3",
+  "answer": "D",
+  "en": {
+   "stem": "Why are cash deposits unsuitable for anything other than the short term?",
+   "options": {
+    "A": "They are too volatile",
+    "B": "They cannot be withdrawn for many years",
+    "C": "They pay no interest",
+    "D": "Historically they have underperformed most other assets over the medium to long term"
+   },
+   "explanation": "Cash has historically underperformed most other asset types over the medium to long term, and after inflation and tax the long-term return has often been barely positive."
+  },
+  "ar": {
+   "stem": "لماذا لا تناسب الودائع النقدية إلا المدى القصير؟",
+   "options": {
+    "A": "لأنها شديدة التقلب",
+    "B": "لأنه لا يمكن سحبها لسنوات طويلة",
+    "C": "لأنها لا تدفع فائدة",
+    "D": "لأنها تاريخيًا كانت أقل أداءً من معظم الأصول الأخرى على المديين المتوسط والطويل"
+   },
+   "explanation": "تاريخيًا كان أداء النقد أقل من معظم أنواع الأصول على المديين المتوسط والطويل، وبعد التضخم والضريبة كان العائد طويل الأجل بالكاد إيجابيًا."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-05-061",
+  "exam": "CME-1A",
+  "chapter": 5,
+  "topic": "5.4 Foreign exchange market",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 5.4.1",
+  "answer": "C",
+  "en": {
+   "stem": "What is the largest market in the world?",
+   "options": {
+    "A": "The government bond market",
+    "B": "The global equity market",
+    "C": "The foreign exchange market",
+    "D": "The commodities market"
+   },
+   "explanation": "The foreign exchange market, where one currency is traded for another, is by far the largest market in the world."
+  },
+  "ar": {
+   "stem": "ما أكبر سوق في العالم؟",
+   "options": {
+    "A": "سوق السندات الحكومية",
+    "B": "سوق الأسهم العالمي",
+    "C": "سوق الصرف الأجنبي",
+    "D": "سوق السلع"
+   },
+   "explanation": "سوق الصرف الأجنبي، حيث تُتداول العملات مقابل بعضها، هو أكبر سوق في العالم بفارق كبير."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-05-062",
+  "exam": "CME-1A",
+  "chapter": 5,
+  "topic": "5.4 Foreign exchange market",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 5.4.1",
+  "answer": "D",
+  "en": {
+   "stem": "Under the Bretton Woods Agreement, how were currencies valued?",
+   "options": {
+    "A": "Pegged to a basket of commodities",
+    "B": "Allowed to float freely",
+    "C": "Fixed against sterling",
+    "D": "Fixed against the US dollar, which was convertible to gold at US$35 an ounce"
+   },
+   "explanation": "Bretton Woods replaced the gold standard after the Second World War. It fixed currencies against the US dollar and made the dollar convertible to gold at US$35 per ounce. It was abandoned in the 1970s."
+  },
+  "ar": {
+   "stem": "بموجب اتفاقية بريتون وودز، كيف كانت تُقيّم العملات؟",
+   "options": {
+    "A": "مربوطة بسلة من السلع",
+    "B": "معوّمة بحرية",
+    "C": "مثبتة مقابل الجنيه الإسترليني",
+    "D": "مثبتة مقابل الدولار الأمريكي القابل للتحويل إلى ذهب بسعر 35 دولارًا للأونصة"
+   },
+   "explanation": "حلت بريتون وودز محل معيار الذهب بعد الحرب العالمية الثانية، فثبتت العملات مقابل الدولار وجعلته قابلًا للتحويل إلى ذهب بسعر 35 دولارًا للأونصة، ثم تُخلي عنها في السبعينيات."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-05-063",
+  "exam": "CME-1A",
+  "chapter": 5,
+  "topic": "5.4 Foreign exchange market",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 5.4.1",
+  "answer": "A",
+  "en": {
+   "stem": "Under Bretton Woods, by how much were countries prohibited from devaluing their currencies?",
+   "options": {
+    "A": "More than 10%",
+    "B": "More than 20%",
+    "C": "More than 5%",
+    "D": "More than 25%"
+   },
+   "explanation": "Countries could not devalue by more than 10%, a limit meant to stop them weakening their currencies to improve their trade position."
+  },
+  "ar": {
+   "stem": "بموجب بريتون وودز، ما النسبة التي مُنعت الدول من تخفيض عملاتها بأكثر منها؟",
+   "options": {
+    "A": "أكثر من 10%",
+    "B": "أكثر من 20%",
+    "C": "أكثر من 5%",
+    "D": "أكثر من 25%"
+   },
+   "explanation": "لم يكن مسموحًا للدول بتخفيض عملاتها بأكثر من 10%، وهو حد يهدف إلى منعها من إضعاف عملاتها لتحسين وضعها التجاري."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-05-064",
+  "exam": "CME-1A",
+  "chapter": 5,
+  "topic": "5.4 Foreign exchange market",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 5.4.1",
+  "answer": "C",
+  "en": {
+   "stem": "Which city is the world's largest forex centre?",
+   "options": {
+    "A": "New York",
+    "B": "Tokyo",
+    "C": "London",
+    "D": "Singapore"
+   },
+   "explanation": "London sits between the Asian and American time zones, which helped it become the world's largest forex market. Other large centres include the US, Singapore, Hong Kong and Japan."
+  },
+  "ar": {
+   "stem": "ما أكبر مركز لتداول العملات في العالم؟",
+   "options": {
+    "A": "نيويورك",
+    "B": "طوكيو",
+    "C": "لندن",
+    "D": "سنغافورة"
+   },
+   "explanation": "تقع لندن بين المناطق الزمنية الآسيوية والأمريكية، مما ساعدها على أن تصبح أكبر سوق للعملات في العالم، ومن المراكز الكبيرة الأخرى الولايات المتحدة وسنغافورة وهونغ كونغ واليابان."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-05-065",
+  "exam": "CME-1A",
+  "chapter": 5,
+  "topic": "5.4 Foreign exchange market",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 5.4.1",
+  "answer": "B",
+  "en": {
+   "stem": "In the quote EUR/USD 1.1250, which is the base currency?",
+   "options": {
+    "A": "Both currencies",
+    "B": "The euro",
+    "C": "Neither currency",
+    "D": "The US dollar"
+   },
+   "explanation": "The first currency in a pair is the base currency and always equals one unit. Here €1 is worth US$1.125, and the US dollar is the counter or quote currency."
+  },
+  "ar": {
+   "stem": "في التسعير EUR/USD 1.1250، ما العملة الأساس؟",
+   "options": {
+    "A": "العملتان معًا",
+    "B": "اليورو",
+    "C": "لا أي منهما",
+    "D": "الدولار الأمريكي"
+   },
+   "explanation": "العملة الأولى في الزوج هي العملة الأساس وتساوي دائمًا وحدة واحدة، فهنا يساوي اليورو الواحد 1.125 دولار، والدولار هو العملة المقابلة أو عملة التسعير."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-05-066",
+  "exam": "CME-1A",
+  "chapter": 5,
+  "topic": "5.4 Foreign exchange market",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 5.4.1",
+  "answer": "D",
+  "en": {
+   "stem": "The EUR/USD rate rises from 1.10 to 1.15. What has happened?",
+   "options": {
+    "A": "Neither currency has changed in value",
+    "B": "The euro has weakened against the dollar",
+    "C": "The dollar has strengthened against the euro",
+    "D": "The euro has strengthened against the dollar"
+   },
+   "explanation": "When an exchange rate goes up, the base currency is rising relative to the other currency. Each euro now buys more dollars, so the euro has strengthened."
+  },
+  "ar": {
+   "stem": "ارتفع سعر EUR/USD من 1.10 إلى 1.15. ماذا حدث؟",
+   "options": {
+    "A": "لم تتغير قيمة أي من العملتين",
+    "B": "ضعف اليورو مقابل الدولار",
+    "C": "قوي الدولار مقابل اليورو",
+    "D": "قوي اليورو مقابل الدولار"
+   },
+   "explanation": "عندما يرتفع سعر الصرف فإن العملة الأساس ترتفع مقابل الأخرى، فكل يورو يشتري الآن دولارات أكثر، أي أن اليورو قوي."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-05-067",
+  "exam": "CME-1A",
+  "chapter": 5,
+  "topic": "5.4 Foreign exchange market",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 5.4.1",
+  "answer": "B",
+  "en": {
+   "stem": "What type of market is the foreign exchange market?",
+   "options": {
+    "A": "An order-driven auction run by central banks",
+    "B": "An over-the-counter market where dealers negotiate directly",
+    "C": "A market open only to retail investors",
+    "D": "A single centralised exchange"
+   },
+   "explanation": "The forex market is an OTC market where brokers and dealers negotiate directly. Large international banks continually quote bid and ask prices, and central banks also take part."
+  },
+  "ar": {
+   "stem": "ما نوع سوق الصرف الأجنبي؟",
+   "options": {
+    "A": "مزاد تديره البنوك المركزية",
+    "B": "سوق خارج المقصورة يتفاوض فيه المتعاملون مباشرة",
+    "C": "سوق مفتوح للأفراد فقط",
+    "D": "بورصة مركزية واحدة"
+   },
+   "explanation": "سوق العملات سوق خارج المقصورة يتفاوض فيه الوسطاء والمتعاملون مباشرة، وتقدم البنوك الدولية الكبرى أسعار شراء وبيع باستمرار، وتشارك البنوك المركزية أيضًا."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-05-068",
+  "exam": "CME-1A",
+  "chapter": 5,
+  "topic": "5.4 Foreign exchange market",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 5.4.1",
+  "answer": "A",
+  "en": {
+   "stem": "Why do central banks take part in the FX market?",
+   "options": {
+    "A": "To try to control money supply, inflation and interest rates",
+    "B": "To settle trades between member banks",
+    "C": "To earn trading commissions",
+    "D": "To set the rate for every currency pair each day"
+   },
+   "explanation": "Central banks are major FX participants and use the market to try to control money supply, inflation and interest rates."
+  },
+  "ar": {
+   "stem": "لماذا تشارك البنوك المركزية في سوق الصرف؟",
+   "options": {
+    "A": "لمحاولة التحكم في عرض النقود والتضخم وأسعار الفائدة",
+    "B": "لتسوية الصفقات بين البنوك الأعضاء",
+    "C": "لتحقيق عمولات تداول",
+    "D": "لتحديد سعر كل زوج عملات يوميًا"
+   },
+   "explanation": "البنوك المركزية من كبار المشاركين في سوق الصرف، وتستخدمه لمحاولة التحكم في عرض النقود والتضخم وأسعار الفائدة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-05-069",
+  "exam": "CME-1A",
+  "chapter": 5,
+  "topic": "5.4 Foreign exchange market",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 5.4.1",
+  "answer": "A",
+  "en": {
+   "stem": "When is a spot FX trade usually settled?",
+   "options": {
+    "A": "Two business days after the trade (T+2)",
+    "B": "On the trade date (T+0)",
+    "C": "Three months after the trade",
+    "D": "One week after the trade"
+   },
+   "explanation": "The spot rate is for exchange with immediate effect, but spot trades are usually settled two business days after the transaction date, known as T+2."
+  },
+  "ar": {
+   "stem": "متى تُسوى صفقة الصرف الفورية عادة؟",
+   "options": {
+    "A": "بعد يومي عمل من الصفقة (T+2)",
+    "B": "في يوم الصفقة (T+0)",
+    "C": "بعد ثلاثة أشهر من الصفقة",
+    "D": "بعد أسبوع من الصفقة"
+   },
+   "explanation": "السعر الفوري للتبادل بأثر فوري، لكن الصفقات الفورية تُسوى عادة بعد يومي عمل من تاريخ الصفقة، أي T+2."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-05-070",
+  "exam": "CME-1A",
+  "chapter": 5,
+  "topic": "5.4 Foreign exchange market",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 5.4.1",
+  "answer": "D",
+  "en": {
+   "stem": "A company agrees today to exchange US dollars for its own currency in one month at a rate fixed now. What is this?",
+   "options": {
+    "A": "A currency future",
+    "B": "A currency swap",
+    "C": "A spot transaction",
+    "D": "A forward transaction"
+   },
+   "explanation": "In a forward transaction the parties agree a rate now for a fixed sum to be exchanged on a future date, whatever the market rate is then. It is negotiated directly, not traded on an exchange."
+  },
+  "ar": {
+   "stem": "اتفقت شركة اليوم على مبادلة دولارات بعملتها المحلية بعد شهر بسعر محدد الآن. ما هذه الصفقة؟",
+   "options": {
+    "A": "عقد عملات مستقبلي",
+    "B": "مبادلة عملات",
+    "C": "صفقة فورية",
+    "D": "صفقة آجلة"
+   },
+   "explanation": "في الصفقة الآجلة يتفق الطرفان الآن على سعر لمبلغ محدد يُبادل في تاريخ مستقبلي بغض النظر عن سعر السوق حينها، ويتم التفاوض عليها مباشرة لا عبر بورصة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-05-071",
+  "exam": "CME-1A",
+  "chapter": 5,
+  "topic": "5.4 Foreign exchange market",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 5.4.1",
+  "answer": "C",
+  "en": {
+   "stem": "How do currency futures differ from forward transactions?",
+   "options": {
+    "A": "Futures settle immediately",
+    "B": "Futures have no fixed maturity",
+    "C": "Futures are standardised and traded on exchanges in set sizes and dates",
+    "D": "Futures are negotiated privately between two parties"
+   },
+   "explanation": "Currency futures are standardised versions of forwards traded on derivatives exchanges in standard sizes and maturity dates. The average contract length is roughly three months."
+  },
+  "ar": {
+   "stem": "كيف تختلف عقود العملات المستقبلية عن الصفقات الآجلة؟",
+   "options": {
+    "A": "العقود المستقبلية تُسوى فورًا",
+    "B": "العقود المستقبلية ليس لها استحقاق محدد",
+    "C": "العقود المستقبلية موحدة وتُتداول في البورصات بأحجام وتواريخ محددة",
+    "D": "العقود المستقبلية يتفاوض عليها طرفان بشكل خاص"
+   },
+   "explanation": "عقود العملات المستقبلية نسخ موحدة من العقود الآجلة تُتداول في بورصات المشتقات بأحجام وتواريخ استحقاق قياسية، ومتوسط مدتها نحو ثلاثة أشهر."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-05-072",
+  "exam": "CME-1A",
+  "chapter": 5,
+  "topic": "5.4 Foreign exchange market",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 5.4.1",
+  "answer": "C",
+  "en": {
+   "stem": "What happens in a currency swap?",
+   "options": {
+    "A": "A central bank fixes two currencies at one rate",
+    "B": "Two parties exchange shares in each other's company",
+    "C": "Two parties exchange currencies for a period and agree to reverse the exchange later",
+    "D": "A bank converts a deposit into another currency permanently"
+   },
+   "explanation": "In a currency swap two parties exchange currencies for a set time and agree to reverse the transaction later. Swaps are negotiated individually and are OTC derivatives, not exchange-traded."
+  },
+  "ar": {
+   "stem": "ماذا يحدث في مبادلة العملات؟",
+   "options": {
+    "A": "يثبت بنك مركزي عملتين عند سعر واحد",
+    "B": "يتبادل طرفان الأسهم في شركتيهما",
+    "C": "يتبادل طرفان العملات لفترة ويتفقان على عكس التبادل لاحقًا",
+    "D": "يحول بنك وديعة إلى عملة أخرى بشكل دائم"
+   },
+   "explanation": "في مبادلة العملات يتبادل طرفان العملات لمدة محددة ويتفقان على عكس الصفقة لاحقًا، ويتم التفاوض على المبادلات بشكل فردي فهي مشتقات خارج المقصورة لا تُتداول في البورصة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-05-073",
+  "exam": "CME-1A",
+  "chapter": 5,
+  "topic": "5.4 Foreign exchange market",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 5.4.1",
+  "answer": "D",
+  "en": {
+   "stem": "What is CLS Bank used for?",
+   "options": {
+    "A": "Issuing Treasury bills for governments",
+    "B": "Setting central bank interest rates",
+    "C": "Providing deposit protection to savers",
+    "D": "Settling FX trades between member banks on a payment-versus-payment basis"
+   },
+   "explanation": "CLS Bank, created in 2002 and owned by many of the world's largest financial institutions, settles FX trades between members using payment-versus-payment. The currencies are exchanged only if both instructions match and funds are held."
+  },
+  "ar": {
+   "stem": "فيم يُستخدم بنك CLS؟",
+   "options": {
+    "A": "إصدار أذونات الخزانة للحكومات",
+    "B": "تحديد أسعار فائدة البنوك المركزية",
+    "C": "توفير حماية الودائع للمدخرين",
+    "D": "تسوية صفقات العملات بين البنوك الأعضاء على أساس الدفع مقابل الدفع"
+   },
+   "explanation": "بنك CLS، الذي أُنشئ عام 2002 وتملكه كثير من أكبر المؤسسات المالية، يسوي صفقات العملات بين الأعضاء بنظام الدفع مقابل الدفع، فلا تُبادل العملات إلا إذا تطابقت التعليمات وتوفرت الأموال."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-05-074",
+  "exam": "CME-1A",
+  "chapter": 5,
+  "topic": "5.4 Forward exchange rates",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 5.4.2",
+  "answer": "A",
+  "en": {
+   "stem": "What determines the difference between the spot and forward exchange rate of two currencies?",
+   "options": {
+    "A": "The difference between their interest rates over the period",
+    "B": "The volume of trading in the pair",
+    "C": "The credit ratings of the two governments",
+    "D": "Market expectations of future exchange rates"
+   },
+   "explanation": "The forward rate is set by the differential between the two currencies' nominal interest rates over the term. The relationship is purely mathematical and has nothing to do with market expectations, which are reflected in the spot rate."
+  },
+  "ar": {
+   "stem": "ما الذي يحدد الفرق بين السعر الفوري والسعر الآجل لعملتين؟",
+   "options": {
+    "A": "الفرق بين أسعار الفائدة على العملتين خلال الفترة",
+    "B": "حجم تداول الزوج",
+    "C": "التصنيف الائتماني للحكومتين",
+    "D": "توقعات السوق لأسعار الصرف المستقبلية"
+   },
+   "explanation": "يتحدد السعر الآجل بالفرق بين أسعار الفائدة الاسمية للعملتين خلال المدة، وهي علاقة رياضية بحتة لا علاقة لها بتوقعات السوق التي تنعكس في السعر الفوري."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-05-075",
+  "exam": "CME-1A",
+  "chapter": 5,
+  "topic": "5.4 Forward exchange rates",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 5.4.2",
+  "answer": "C",
+  "en": {
+   "stem": "Interest rates in the quote currency are higher than in the base currency. How will the forward rate compare with spot?",
+   "options": {
+    "A": "It cannot be predicted from interest rates",
+    "B": "Lower than spot",
+    "C": "Higher than spot",
+    "D": "Equal to spot"
+   },
+   "explanation": "Forward = spot × (1 + quote rate) ÷ (1 + base rate). When the quote currency rate is higher, the fraction is above 1, so the forward rate is higher than spot."
+  },
+  "ar": {
+   "stem": "أسعار الفائدة على عملة التسعير أعلى منها على العملة الأساس. كيف يقارن السعر الآجل بالفوري؟",
+   "options": {
+    "A": "لا يمكن توقعه من أسعار الفائدة",
+    "B": "أقل من الفوري",
+    "C": "أعلى من الفوري",
+    "D": "مساوٍ للفوري"
+   },
+   "explanation": "السعر الآجل = الفوري × (1 + فائدة عملة التسعير) ÷ (1 + فائدة العملة الأساس)، فإذا كانت فائدة عملة التسعير أعلى كان الكسر أكبر من 1 والسعر الآجل أعلى من الفوري."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-05-076",
+  "exam": "CME-1A",
+  "chapter": 5,
+  "topic": "5.4 Forward exchange rates",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 5.4.2",
+  "answer": "A",
+  "en": {
+   "stem": "What is the logic behind interest rate parity?",
+   "options": {
+    "A": "The forward rate should make investors indifferent between deposit rates in the two countries",
+    "B": "The forward rate predicts where the spot rate will be",
+    "C": "Forward rates always equal spot rates",
+    "D": "Central banks set forward rates to match inflation"
+   },
+   "explanation": "Interest rate parity means the forward rate offsets the interest differential, so an investor ends up the same whether they keep money in one currency or convert, deposit and convert back at the forward rate."
+  },
+  "ar": {
+   "stem": "ما المنطق وراء تعادل أسعار الفائدة؟",
+   "options": {
+    "A": "يجب أن يجعل السعر الآجل المستثمرين غير مبالين بين أسعار الودائع في البلدين",
+    "B": "يتنبأ السعر الآجل بالسعر الفوري المستقبلي",
+    "C": "الأسعار الآجلة تساوي دائمًا الفورية",
+    "D": "تحدد البنوك المركزية الأسعار الآجلة لتوافق التضخم"
+   },
+   "explanation": "يعني تعادل أسعار الفائدة أن السعر الآجل يعادل فرق الفائدة، فيصل المستثمر إلى النتيجة نفسها سواء أبقى أمواله بعملة واحدة أو حولها وأودعها ثم أعاد تحويلها بالسعر الآجل."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-05-077",
+  "exam": "CME-1A",
+  "chapter": 5,
+  "topic": "5.4 Forward exchange rates",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 5.4.2",
+  "answer": "B",
+  "en": {
+   "stem": "Annual interest rates are quoted, but a three-month forward is needed. What adjustment does the workbook's simple method make?",
+   "options": {
+    "A": "Divide each annual rate by 12",
+    "B": "Divide each annual rate by 4",
+    "C": "Use the annual rates unchanged",
+    "D": "Multiply each annual rate by 4"
+   },
+   "explanation": "For simplicity the three-month rate is taken as one quarter of the annual rate, so each is divided by 4. In practice the number of days in the period is used."
+  },
+  "ar": {
+   "stem": "أسعار الفائدة معلنة سنويًا لكن المطلوب سعر آجل لثلاثة أشهر. ما التعديل في الطريقة المبسطة بالكتاب؟",
+   "options": {
+    "A": "قسمة كل معدل سنوي على 12",
+    "B": "قسمة كل معدل سنوي على 4",
+    "C": "استخدام المعدلات السنوية دون تغيير",
+    "D": "ضرب كل معدل سنوي في 4"
+   },
+   "explanation": "للتبسيط يؤخذ معدل الأشهر الثلاثة على أنه ربع المعدل السنوي فيقسم كل منهما على 4، أما عمليًا فيُستخدم عدد أيام الفترة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-05-078",
+  "exam": "CME-1A",
+  "chapter": 5,
+  "topic": "5.3 Property",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 5.3.1",
+  "answer": "C",
+  "en": {
+   "stem": "Which is a distinguishing feature of property as an asset class?",
+   "options": {
+    "A": "It has low transaction costs",
+    "B": "It is highly liquid",
+    "C": "Each property is unique and valuation is subjective",
+    "D": "It trades on a centralised exchange with continuous prices"
+   },
+   "explanation": "Each property is unique in location, structure and design. It is not traded in a centralised marketplace, so valuation is subjective and reliable continuous price data is not available."
+  },
+  "ar": {
+   "stem": "ما الذي يميز العقار كفئة أصول؟",
+   "options": {
+    "A": "تكاليف معاملاته منخفضة",
+    "B": "عالي السيولة",
+    "C": "كل عقار فريد وتقييمه ذاتي",
+    "D": "يُتداول في سوق مركزي بأسعار مستمرة"
+   },
+   "explanation": "كل عقار فريد في موقعه وبنائه وتصميمه، ولا يُتداول في سوق مركزي، لذا يكون تقييمه ذاتيًا ولا تتوفر بيانات أسعار مستمرة وموثوقة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-05-079",
+  "exam": "CME-1A",
+  "chapter": 5,
+  "topic": "5.3 Property",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 5.3.1",
+  "answer": "A",
+  "en": {
+   "stem": "Why is property illiquid in more than one sense?",
+   "options": {
+    "A": "It cannot be sold instantly, and usually must be sold whole rather than in part",
+    "B": "It cannot be sold for ten years",
+    "C": "It can only be sold to the government",
+    "D": "It must be sold through a stock exchange"
+   },
+   "explanation": "Property is not instantly tradeable, and the investor generally has to sell all or nothing: a homeowner cannot sell a spare bedroom to raise cash."
+  },
+  "ar": {
+   "stem": "لماذا يُعد العقار غير سائل بأكثر من معنى؟",
+   "options": {
+    "A": "لا يمكن بيعه فورًا، وعادة يجب بيعه كاملًا لا جزءًا منه",
+    "B": "لا يمكن بيعه قبل عشر سنوات",
+    "C": "لا يمكن بيعه إلا للحكومة",
+    "D": "يجب بيعه عبر البورصة"
+   },
+   "explanation": "العقار غير قابل للتداول الفوري، وعادة يجب على المستثمر بيعه كله أو لا شيء، فصاحب المنزل لا يستطيع بيع غرفة إضافية لتوفير نقد."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-05-080",
+  "exam": "CME-1A",
+  "chapter": 5,
+  "topic": "5.3 Property",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 5.3.1",
+  "answer": "D",
+  "en": {
+   "stem": "Why is property price mainly driven by changes in demand?",
+   "options": {
+    "A": "Governments fix the supply of buildings each year",
+    "B": "Property is priced by a central exchange",
+    "C": "Demand for property never changes",
+    "D": "The supply of land is finite and restricted by planning rules"
+   },
+   "explanation": "Land supply is finite and can be further restricted by legislation and local planning rules, so prices are mainly determined by changes in demand."
+  },
+  "ar": {
+   "stem": "لماذا يتحدد سعر العقار أساسًا بتغيرات الطلب؟",
+   "options": {
+    "A": "لأن الحكومات تحدد عرض المباني كل عام",
+    "B": "لأن العقار يسعّر عبر بورصة مركزية",
+    "C": "لأن الطلب على العقار لا يتغير",
+    "D": "لأن عرض الأراضي محدود ومقيد بأنظمة التخطيط"
+   },
+   "explanation": "عرض الأراضي محدود وقد يقيده التشريع وأنظمة التخطيط المحلية أكثر، لذا تتحدد الأسعار أساسًا بتغيرات الطلب."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-05-081",
+  "exam": "CME-1A",
+  "chapter": 5,
+  "topic": "5.3 Property",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 5.3.1",
+  "answer": "A",
+  "en": {
+   "stem": "Why is it difficult for most investors to build a diversified direct property portfolio?",
+   "options": {
+    "A": "Property can only be bought in discrete, sizeable units",
+    "B": "Property cannot be insured",
+    "C": "Property prices are too volatile",
+    "D": "Property produces no income"
+   },
+   "explanation": "Because property is bought in discrete, sizeable units, only the largest investors, usually institutions or very wealthy individuals, can buy enough to build a diversified portfolio."
+  },
+  "ar": {
+   "stem": "لماذا يصعب على معظم المستثمرين بناء محفظة عقارية مباشرة متنوعة؟",
+   "options": {
+    "A": "لأن العقار لا يُشترى إلا بوحدات منفصلة كبيرة الحجم",
+    "B": "لأنه لا يمكن التأمين على العقار",
+    "C": "لأن أسعار العقار شديدة التقلب",
+    "D": "لأن العقار لا يدر دخلًا"
+   },
+   "explanation": "لأن العقار يُشترى بوحدات منفصلة كبيرة، فلا يستطيع بناء محفظة متنوعة إلا كبار المستثمرين، وعادة المؤسسات أو الأثرياء جدًا."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-05-082",
+  "exam": "CME-1A",
+  "chapter": 5,
+  "topic": "5.3 Property",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 5.3.1",
+  "answer": "B",
+  "en": {
+   "stem": "Under a typical commercial property lease, who is usually responsible for repairs?",
+   "options": {
+    "A": "The landlord",
+    "B": "The tenant",
+    "C": "The local authority",
+    "D": "The mortgage lender"
+   },
+   "explanation": "For commercial property the tenant is usually responsible for repairs, while for residential property the landlord is responsible."
+  },
+  "ar": {
+   "stem": "في عقد إيجار العقار التجاري المعتاد، من يتحمل عادة مسؤولية الإصلاحات؟",
+   "options": {
+    "A": "المالك",
+    "B": "المستأجر",
+    "C": "السلطة المحلية",
+    "D": "جهة التمويل العقاري"
+   },
+   "explanation": "في العقار التجاري يتحمل المستأجر عادة الإصلاحات، أما في العقار السكني فيتحملها المالك."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-05-083",
+  "exam": "CME-1A",
+  "chapter": 5,
+  "topic": "5.3 Property",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 5.3.1",
+  "answer": "C",
+  "en": {
+   "stem": "How do commercial and residential tenancies typically differ?",
+   "options": {
+    "A": "Both usually exceed 25 years",
+    "B": "Residential leases often exceed ten years, commercial leases are short",
+    "C": "Commercial leases often exceed ten years, residential leases are short and renewable",
+    "D": "Both are usually for one year"
+   },
+   "explanation": "Commercial property usually has long-term contracts, commonly over ten years. Residential property typically has short renewable leases."
+  },
+  "ar": {
+   "stem": "كيف تختلف عقود الإيجار التجارية والسكنية عادة؟",
+   "options": {
+    "A": "كلاهما عادة يتجاوز 25 سنة",
+    "B": "العقود السكنية تتجاوز غالبًا عشر سنوات، والتجارية قصيرة",
+    "C": "العقود التجارية تتجاوز غالبًا عشر سنوات، والسكنية قصيرة وقابلة للتجديد",
+    "D": "كلاهما عادة لسنة واحدة"
+   },
+   "explanation": "للعقار التجاري عادة عقود طويلة الأجل تتجاوز غالبًا عشر سنوات، أما العقار السكني فعقوده عادة قصيرة وقابلة للتجديد."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-05-084",
+  "exam": "CME-1A",
+  "chapter": 5,
+  "topic": "5.3 Property",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 5.3.1",
+  "answer": "A",
+  "en": {
+   "stem": "Where do returns on residential property mainly come from, compared with commercial property?",
+   "options": {
+    "A": "Residential returns mainly from rising house prices, commercial returns largely from rent",
+    "B": "Residential returns mainly from rent, commercial returns from price rises",
+    "C": "Both mainly from rent",
+    "D": "Both mainly from government subsidies"
+   },
+   "explanation": "Residential returns are largely linked to rises in house prices, while a significant part of commercial property returns is rental income."
+  },
+  "ar": {
+   "stem": "من أين تأتي عوائد العقار السكني أساسًا مقارنة بالعقار التجاري؟",
+   "options": {
+    "A": "السكني أساسًا من ارتفاع أسعار المنازل، والتجاري بدرجة كبيرة من الإيجار",
+    "B": "السكني أساسًا من الإيجار، والتجاري من ارتفاع الأسعار",
+    "C": "كلاهما أساسًا من الإيجار",
+    "D": "كلاهما أساسًا من الدعم الحكومي"
+   },
+   "explanation": "ترتبط عوائد العقار السكني بدرجة كبيرة بارتفاع أسعار المنازل، بينما يشكل دخل الإيجار جزءًا كبيرًا من عوائد العقار التجاري."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-05-085",
+  "exam": "CME-1A",
+  "chapter": 5,
+  "topic": "5.3 Property",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 5.3.1",
+  "answer": "B",
+  "en": {
+   "stem": "Which is a way to gain indirect exposure to property?",
+   "options": {
+    "A": "Buying a buy-to-let flat",
+    "B": "Buying shares in a listed property company",
+    "C": "Buying a second home",
+    "D": "Buying farmland outright"
+   },
+   "explanation": "Indirect exposure comes through property mutual funds, property bonds issued by insurers, or shares in publicly quoted property companies. Buy-to-let and second homes are direct investment."
+  },
+  "ar": {
+   "stem": "أي مما يلي وسيلة للتعرض غير المباشر للعقار؟",
+   "options": {
+    "A": "شراء شقة للتأجير",
+    "B": "شراء أسهم في شركة عقارية مدرجة",
+    "C": "شراء منزل ثانٍ",
+    "D": "شراء أرض زراعية مباشرة"
+   },
+   "explanation": "يأتي التعرض غير المباشر عبر صناديق العقار المشتركة أو سندات العقار التي تصدرها شركات التأمين أو أسهم الشركات العقارية المدرجة، أما الشراء للتأجير والمنزل الثاني فهما استثمار مباشر."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-05-086",
+  "exam": "CME-1A",
+  "chapter": 5,
+  "topic": "5.3 Property",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 5.3.2",
+  "answer": "B",
+  "en": {
+   "stem": "What happened to some property funds in 2008 when investors rushed to cash in?",
+   "options": {
+    "A": "They converted into listed companies",
+    "B": "They imposed gating on encashments, in some cases for 12 months",
+    "C": "They paid investors in property titles",
+    "D": "They were guaranteed by governments"
+   },
+   "explanation": "When prices fell in 2008 and investors tried to cash in, property funds brought in measures to stem outflows, in some cases gating encashments for 12 months. Investing through a fund does not always mean the money can be readily realised."
+  },
+  "ar": {
+   "stem": "ماذا حدث لبعض صناديق العقار في 2008 عندما سارع المستثمرون للاسترداد؟",
+   "options": {
+    "A": "تحولت إلى شركات مدرجة",
+    "B": "فرضت قيودًا على الاسترداد وصلت في بعض الحالات إلى 12 شهرًا",
+    "C": "دفعت للمستثمرين بصكوك عقارية",
+    "D": "ضمنتها الحكومات"
+   },
+   "explanation": "عندما انخفضت الأسعار في 2008 وحاول المستثمرون الاسترداد، اتخذت صناديق العقار إجراءات لوقف التدفقات الخارجة وصلت أحيانًا إلى تعليق الاسترداد 12 شهرًا، فالاستثمار عبر صندوق لا يعني دائمًا إمكانية تسييل المال بسهولة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-05-087",
+  "exam": "CME-1A",
+  "chapter": 5,
+  "topic": "5.3 Property",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 5.3.2",
+  "answer": "C",
+  "en": {
+   "stem": "Which is a potential advantage of including property in a portfolio?",
+   "options": {
+    "A": "High liquidity",
+    "B": "Low transaction costs",
+    "C": "Diversification, because of its low correlation with other asset classes",
+    "D": "Guaranteed rental income"
+   },
+   "explanation": "Property has at times given positive real long-term returns with low volatility and reliable income, and its low correlation with traditional and alternative assets brings diversification benefits."
+  },
+  "ar": {
+   "stem": "ما الميزة المحتملة لإدراج العقار في المحفظة؟",
+   "options": {
+    "A": "السيولة العالية",
+    "B": "تكاليف المعاملات المنخفضة",
+    "C": "التنويع بسبب ارتباطه المنخفض بفئات الأصول الأخرى",
+    "D": "دخل إيجار مضمون"
+   },
+   "explanation": "حقق العقار أحيانًا عوائد حقيقية إيجابية طويلة الأجل بتقلب منخفض ودخل موثوق، ويوفر ارتباطه المنخفض بالأصول التقليدية والبديلة فوائد التنويع."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-05-088",
+  "exam": "CME-1A",
+  "chapter": 5,
+  "topic": "5.3 Property",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 5.3.2",
+  "answer": "A",
+  "en": {
+   "stem": "Why is direct commercial property mainly suited to long-term institutions such as pension funds?",
+   "options": {
+    "A": "Illiquidity, high costs, maintenance and the risk of empty premises suit only long-term investors",
+    "B": "It always rises in value over short periods",
+    "C": "It is banned for private investors",
+    "D": "It pays no income"
+   },
+   "explanation": "Prolonged downturns, poor liquidity, significant maintenance costs, high transfer costs and the risk of having no tenant make direct commercial property suitable mainly for long-term institutions."
+  },
+  "ar": {
+   "stem": "لماذا يناسب العقار التجاري المباشر أساسًا المؤسسات طويلة الأجل مثل صناديق التقاعد؟",
+   "options": {
+    "A": "لأن ضعف السيولة وارتفاع التكاليف والصيانة وخطر خلوه من المستأجرين لا تناسب إلا المستثمرين طويلي الأجل",
+    "B": "لأن قيمته ترتفع دائمًا في فترات قصيرة",
+    "C": "لأنه محظور على المستثمرين الأفراد",
+    "D": "لأنه لا يدر دخلًا"
+   },
+   "explanation": "فترات الهبوط الطويلة وضعف السيولة وتكاليف الصيانة الكبيرة وتكاليف النقل المرتفعة وخطر عدم وجود مستأجر تجعل العقار التجاري المباشر مناسبًا أساسًا للمؤسسات طويلة الأجل."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-05-089",
+  "exam": "CME-1A",
+  "chapter": 5,
+  "topic": "5.2 Money market instruments",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 5.2.2",
+  "answer": "C",
+  "en": {
+   "stem": "A Treasury bill is bought for US$998 and matures at US$1,000 in 3 months. What is the investor's return in dollars?",
+   "options": {
+    "A": "US$4",
+    "B": "US$1,000",
+    "C": "US$2",
+    "D": "US$998"
+   },
+   "explanation": "The return on a Treasury bill is the difference between the price paid and the face value received at maturity: US$1,000 − US$998 = US$2."
+  },
+  "ar": {
+   "stem": "اشترى مستثمر إذن خزانة بمبلغ 998 دولار ويستحق بقيمة 1,000 دولار بعد 3 أشهر. كم عائده بالدولار؟",
+   "options": {
+    "A": "4 دولار",
+    "B": "1,000 دولار",
+    "C": "2 دولار",
+    "D": "998 دولار"
+   },
+   "explanation": "عائد إذن الخزانة هو الفرق بين سعر الشراء والقيمة الاسمية المستلمة عند الاستحقاق: 1,000 − 998 = 2 دولار."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-05-090",
+  "exam": "CME-1A",
+  "chapter": 5,
+  "topic": "5.2 Money market instruments",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 5.2.2",
+  "answer": "A",
+  "en": {
+   "stem": "A Treasury bill is bought for US$990 and matures at US$1,000 in 6 months. What is the investor's return in dollars?",
+   "options": {
+    "A": "US$10",
+    "B": "US$20",
+    "C": "US$990",
+    "D": "US$1,000"
+   },
+   "explanation": "The return on a Treasury bill is the difference between the price paid and the face value received at maturity: US$1,000 − US$990 = US$10."
+  },
+  "ar": {
+   "stem": "اشترى مستثمر إذن خزانة بمبلغ 990 دولار ويستحق بقيمة 1,000 دولار بعد 6 أشهر. كم عائده بالدولار؟",
+   "options": {
+    "A": "10 دولار",
+    "B": "20 دولار",
+    "C": "990 دولار",
+    "D": "1,000 دولار"
+   },
+   "explanation": "عائد إذن الخزانة هو الفرق بين سعر الشراء والقيمة الاسمية المستلمة عند الاستحقاق: 1,000 − 990 = 10 دولار."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-05-091",
+  "exam": "CME-1A",
+  "chapter": 5,
+  "topic": "5.2 Money market instruments",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 5.2.2",
+  "answer": "A",
+  "en": {
+   "stem": "A Treasury bill is bought for US$4,950 and matures at US$5,000 in 3 months. What is the investor's return in dollars?",
+   "options": {
+    "A": "US$50",
+    "B": "US$5,000",
+    "C": "US$4,950",
+    "D": "US$100"
+   },
+   "explanation": "The return on a Treasury bill is the difference between the price paid and the face value received at maturity: US$5,000 − US$4,950 = US$50."
+  },
+  "ar": {
+   "stem": "اشترى مستثمر إذن خزانة بمبلغ 4,950 دولار ويستحق بقيمة 5,000 دولار بعد 3 أشهر. كم عائده بالدولار؟",
+   "options": {
+    "A": "50 دولار",
+    "B": "5,000 دولار",
+    "C": "4,950 دولار",
+    "D": "100 دولار"
+   },
+   "explanation": "عائد إذن الخزانة هو الفرق بين سعر الشراء والقيمة الاسمية المستلمة عند الاستحقاق: 5,000 − 4,950 = 50 دولار."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-05-092",
+  "exam": "CME-1A",
+  "chapter": 5,
+  "topic": "5.4 Foreign exchange market",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 5.4.1",
+  "answer": "D",
+  "en": {
+   "stem": "A dealer quotes EUR/USD 1.1250/1.1260. A client wants to buy €100,000. How many US dollars are involved?",
+   "options": {
+    "A": "US$112,500.00",
+    "B": "US$112,550.00",
+    "C": "US$88,809.95",
+    "D": "US$112,600.00"
+   },
+   "explanation": "A client who buys the base currency pays the higher (ask) price: 100,000 × 1.1260 = US$112,600.00."
+  },
+  "ar": {
+   "stem": "يعرض متعامل سعر EUR/USD 1.1250/1.1260. يريد عميل شراء 100,000 يورو. كم دولارًا تتضمن الصفقة؟",
+   "options": {
+    "A": "112,500.00 دولار",
+    "B": "112,550.00 دولار",
+    "C": "88,809.95 دولار",
+    "D": "112,600.00 دولار"
+   },
+   "explanation": "العميل الذي يشتري العملة الأساس يدفع السعر الأعلى (سعر البيع لدى المتعامل): 100,000 × 1.1260 = 112,600.00 دولار."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-05-093",
+  "exam": "CME-1A",
+  "chapter": 5,
+  "topic": "5.4 Foreign exchange market",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 5.4.1",
+  "answer": "B",
+  "en": {
+   "stem": "A dealer quotes EUR/USD 1.1250/1.1260. A client wants to sell €100,000. How many US dollars are involved?",
+   "options": {
+    "A": "US$112,600.00",
+    "B": "US$112,500.00",
+    "C": "US$88,888.89",
+    "D": "US$112,550.00"
+   },
+   "explanation": "A client who sells the base currency receives the lower (bid) price: 100,000 × 1.1250 = US$112,500.00."
+  },
+  "ar": {
+   "stem": "يعرض متعامل سعر EUR/USD 1.1250/1.1260. يريد عميل بيع 100,000 يورو. كم دولارًا تتضمن الصفقة؟",
+   "options": {
+    "A": "112,600.00 دولار",
+    "B": "112,500.00 دولار",
+    "C": "88,888.89 دولار",
+    "D": "112,550.00 دولار"
+   },
+   "explanation": "العميل الذي يبيع العملة الأساس يحصل على السعر الأدنى (سعر الشراء لدى المتعامل): 100,000 × 1.1250 = 112,500.00 دولار."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-05-094",
+  "exam": "CME-1A",
+  "chapter": 5,
+  "topic": "5.4 Foreign exchange market",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 5.4.1",
+  "answer": "B",
+  "en": {
+   "stem": "A dealer quotes GBP/USD 1.2710/1.2725. A client wants to buy £50,000. How many US dollars are involved?",
+   "options": {
+    "A": "US$63,587.50",
+    "B": "US$63,625.00",
+    "C": "US$39,292.73",
+    "D": "US$63,550.00"
+   },
+   "explanation": "A client who buys the base currency pays the higher (ask) price: 50,000 × 1.2725 = US$63,625.00."
+  },
+  "ar": {
+   "stem": "يعرض متعامل سعر GBP/USD 1.2710/1.2725. يريد عميل شراء 50,000 جنيه. كم دولارًا تتضمن الصفقة؟",
+   "options": {
+    "A": "63,587.50 دولار",
+    "B": "63,625.00 دولار",
+    "C": "39,292.73 دولار",
+    "D": "63,550.00 دولار"
+   },
+   "explanation": "العميل الذي يشتري العملة الأساس يدفع السعر الأعلى (سعر البيع لدى المتعامل): 50,000 × 1.2725 = 63,625.00 دولار."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-05-095",
+  "exam": "CME-1A",
+  "chapter": 5,
+  "topic": "5.4 Foreign exchange market",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 5.4.1",
+  "answer": "B",
+  "en": {
+   "stem": "A dealer quotes GBP/USD 1.2710/1.2725. A client wants to sell £200,000. How many US dollars are involved?",
+   "options": {
+    "A": "US$157,356.41",
+    "B": "US$254,200.00",
+    "C": "US$254,500.00",
+    "D": "US$254,350.00"
+   },
+   "explanation": "A client who sells the base currency receives the lower (bid) price: 200,000 × 1.2710 = US$254,200.00."
+  },
+  "ar": {
+   "stem": "يعرض متعامل سعر GBP/USD 1.2710/1.2725. يريد عميل بيع 200,000 جنيه. كم دولارًا تتضمن الصفقة؟",
+   "options": {
+    "A": "157,356.41 دولار",
+    "B": "254,200.00 دولار",
+    "C": "254,500.00 دولار",
+    "D": "254,350.00 دولار"
+   },
+   "explanation": "العميل الذي يبيع العملة الأساس يحصل على السعر الأدنى (سعر الشراء لدى المتعامل): 200,000 × 1.2710 = 254,200.00 دولار."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-05-096",
+  "exam": "CME-1A",
+  "chapter": 5,
+  "topic": "5.4 Forward exchange rates",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 5.4.2",
+  "answer": "B",
+  "en": {
+   "stem": "The GBP/USD spot rate is 1.2500. Three-month interest rates are 0.5% a year for GBP and 1.0% a year for USD. Using interest rate parity and one quarter of each annual rate, what is the three-month forward rate?",
+   "options": {
+    "A": "1.2562",
+    "B": "1.2516",
+    "C": "1.2500",
+    "D": "1.2484"
+   },
+   "explanation": "Quarterly rates are GBP 0.5% ÷ 4 = 0.00125 and USD 1.0% ÷ 4 = 0.00250. Forward = spot × (1 + quote rate) ÷ (1 + base rate) = 1.25 × 1.00250 ÷ 1.00125 = 1.2516."
+  },
+  "ar": {
+   "stem": "السعر الفوري لـGBP/USD هو 1.2500. أسعار الفائدة لثلاثة أشهر 0.5% سنويًا لـGBP و1.0% سنويًا لـUSD. باستخدام تعادل أسعار الفائدة وربع كل معدل سنوي، ما السعر الآجل لثلاثة أشهر؟",
+   "options": {
+    "A": "1.2562",
+    "B": "1.2516",
+    "C": "1.2500",
+    "D": "1.2484"
+   },
+   "explanation": "المعدلات الربعية: GBP 0.5% ÷ 4 = 0.00125 وUSD 1.0% ÷ 4 = 0.00250. السعر الآجل = الفوري × (1 + فائدة عملة التسعير) ÷ (1 + فائدة العملة الأساس) = 1.25 × 1.00250 ÷ 1.00125 = 1.2516."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-05-097",
+  "exam": "CME-1A",
+  "chapter": 5,
+  "topic": "5.4 Forward exchange rates",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 5.4.2",
+  "answer": "C",
+  "en": {
+   "stem": "The EUR/USD spot rate is 1.1000. Three-month interest rates are 2.0% a year for EUR and 4.0% a year for USD. Using interest rate parity and one quarter of each annual rate, what is the three-month forward rate?",
+   "options": {
+    "A": "1.0946",
+    "B": "1.1000",
+    "C": "1.1055",
+    "D": "1.1216"
+   },
+   "explanation": "Quarterly rates are EUR 2.0% ÷ 4 = 0.00500 and USD 4.0% ÷ 4 = 0.01000. Forward = spot × (1 + quote rate) ÷ (1 + base rate) = 1.1 × 1.01000 ÷ 1.00500 = 1.1055."
+  },
+  "ar": {
+   "stem": "السعر الفوري لـEUR/USD هو 1.1000. أسعار الفائدة لثلاثة أشهر 2.0% سنويًا لـEUR و4.0% سنويًا لـUSD. باستخدام تعادل أسعار الفائدة وربع كل معدل سنوي، ما السعر الآجل لثلاثة أشهر؟",
+   "options": {
+    "A": "1.0946",
+    "B": "1.1000",
+    "C": "1.1055",
+    "D": "1.1216"
+   },
+   "explanation": "المعدلات الربعية: EUR 2.0% ÷ 4 = 0.00500 وUSD 4.0% ÷ 4 = 0.01000. السعر الآجل = الفوري × (1 + فائدة عملة التسعير) ÷ (1 + فائدة العملة الأساس) = 1.1 × 1.01000 ÷ 1.00500 = 1.1055."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-05-098",
+  "exam": "CME-1A",
+  "chapter": 5,
+  "topic": "5.4 Forward exchange rates",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 5.4.2",
+  "answer": "C",
+  "en": {
+   "stem": "The GBP/USD spot rate is 1.3000. Three-month interest rates are 4.0% a year for GBP and 2.0% a year for USD. Using interest rate parity and one quarter of each annual rate, what is the three-month forward rate?",
+   "options": {
+    "A": "1.3065",
+    "B": "1.3000",
+    "C": "1.2936",
+    "D": "1.2750"
+   },
+   "explanation": "Quarterly rates are GBP 4.0% ÷ 4 = 0.01000 and USD 2.0% ÷ 4 = 0.00500. Forward = spot × (1 + quote rate) ÷ (1 + base rate) = 1.3 × 1.00500 ÷ 1.01000 = 1.2936."
+  },
+  "ar": {
+   "stem": "السعر الفوري لـGBP/USD هو 1.3000. أسعار الفائدة لثلاثة أشهر 4.0% سنويًا لـGBP و2.0% سنويًا لـUSD. باستخدام تعادل أسعار الفائدة وربع كل معدل سنوي، ما السعر الآجل لثلاثة أشهر؟",
+   "options": {
+    "A": "1.3065",
+    "B": "1.3000",
+    "C": "1.2936",
+    "D": "1.2750"
+   },
+   "explanation": "المعدلات الربعية: GBP 4.0% ÷ 4 = 0.01000 وUSD 2.0% ÷ 4 = 0.00500. السعر الآجل = الفوري × (1 + فائدة عملة التسعير) ÷ (1 + فائدة العملة الأساس) = 1.3 × 1.00500 ÷ 1.01000 = 1.2936."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-05-099",
+  "exam": "CME-1A",
+  "chapter": 5,
+  "topic": "5.4 Forward exchange rates",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 5.4.2",
+  "answer": "C",
+  "en": {
+   "stem": "The USD/JPY spot rate is 150.00. Three-month interest rates are 4.0% a year for USD and 0.4% a year for JPY. Using interest rate parity and one quarter of each annual rate, what is the three-month forward rate?",
+   "options": {
+    "A": "151.35",
+    "B": "150.00",
+    "C": "148.66",
+    "D": "144.81"
+   },
+   "explanation": "Quarterly rates are USD 4.0% ÷ 4 = 0.01000 and JPY 0.4% ÷ 4 = 0.00100. Forward = spot × (1 + quote rate) ÷ (1 + base rate) = 150.0 × 1.00100 ÷ 1.01000 = 148.66."
+  },
+  "ar": {
+   "stem": "السعر الفوري لـUSD/JPY هو 150.00. أسعار الفائدة لثلاثة أشهر 4.0% سنويًا لـUSD و0.4% سنويًا لـJPY. باستخدام تعادل أسعار الفائدة وربع كل معدل سنوي، ما السعر الآجل لثلاثة أشهر؟",
+   "options": {
+    "A": "151.35",
+    "B": "150.00",
+    "C": "148.66",
+    "D": "144.81"
+   },
+   "explanation": "المعدلات الربعية: USD 4.0% ÷ 4 = 0.01000 وJPY 0.4% ÷ 4 = 0.00100. السعر الآجل = الفوري × (1 + فائدة عملة التسعير) ÷ (1 + فائدة العملة الأساس) = 150.0 × 1.00100 ÷ 1.01000 = 148.66."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-05-101",
+  "exam": "CME-1A",
+  "chapter": 5,
+  "topic": "5.4 Foreign exchange market",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 5.4.1",
+  "answer": "A",
+  "en": {
+   "stem": "Which of these is one of the most commonly quoted currency pairs?",
+   "options": {
+    "A": "USD/CHF",
+    "B": "NZD/SGD",
+    "C": "SEK/NOK",
+    "D": "CAD/HKD"
+   },
+   "explanation": "The most commonly quoted pairs are USD/JPY, EUR/USD, USD/CHF, GBP/USD and EUR/GBP."
+  },
+  "ar": {
+   "stem": "أي مما يلي من أزواج العملات الأكثر تداولًا في التسعير؟",
+   "options": {
+    "A": "USD/CHF",
+    "B": "NZD/SGD",
+    "C": "SEK/NOK",
+    "D": "CAD/HKD"
+   },
+   "explanation": "أزواج العملات الأكثر تداولًا في التسعير هي USD/JPY وEUR/USD وUSD/CHF وGBP/USD وEUR/GBP."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-05-102",
+  "exam": "CME-1A",
+  "chapter": 5,
+  "topic": "5.2 Money market instruments",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 5.2.2",
+  "answer": "C",
+  "en": {
+   "stem": "Why were certificates of deposit (CDs) introduced?",
+   "options": {
+    "A": "Companies wanted to raise equity without issuing shares",
+    "B": "Depositors wanted protection from a compensation scheme",
+    "C": "Interbank deposits could not be traded during their life, so a tradeable form was needed",
+    "D": "Governments needed a way to borrow for more than ten years"
+   },
+   "explanation": "Until the late 1960s, a rigidity in the interbank market meant deposits could not be traded once taken. CDs were introduced so deposits could be traded on a secondary market."
+  },
+  "ar": {
+   "stem": "لماذا استُحدثت شهادات الإيداع؟",
+   "options": {
+    "A": "لأن الشركات أرادت جمع رأس مال دون إصدار أسهم",
+    "B": "لأن المودعين أرادوا الحماية من خلال نظام تعويض",
+    "C": "لأن الودائع بين البنوك لم يكن ممكنًا تداولها خلال مدتها، فاحتيج إلى صيغة قابلة للتداول",
+    "D": "لأن الحكومات احتاجت وسيلة للاقتراض لأكثر من عشر سنوات"
+   },
+   "explanation": "حتى أواخر الستينيات كان جمود سوق ما بين البنوك يعني تعذر تداول الودائع بعد قبولها، فاستُحدثت شهادات الإيداع لتصبح الودائع قابلة للتداول في سوق ثانوية."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-05-103",
+  "exam": "CME-1A",
+  "chapter": 5,
+  "topic": "5.1 Cryptocurrencies and fiat money",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 5.1.3",
+  "answer": "A",
+  "en": {
+   "stem": "How do cryptocurrency transactions generally compare with fiat currency transactions in speed and accessibility?",
+   "options": {
+    "A": "Crypto is often faster and open to anyone with an internet connection",
+    "B": "Fiat is always faster, especially across borders",
+    "C": "Crypto can only be accessed through a central bank",
+    "D": "Both always settle at exactly the same speed"
+   },
+   "explanation": "Crypto transactions are often faster and accessible to anyone with an internet connection. Fiat transactions can take longer, especially across borders, and access may be limited in some regions."
+  },
+  "ar": {
+   "stem": "كيف تُقارن معاملات العملات المشفرة عمومًا بمعاملات العملات الورقية الرسمية من حيث السرعة وسهولة الوصول؟",
+   "options": {
+    "A": "العملات المشفرة غالبًا أسرع ومتاحة لكل من لديه اتصال بالإنترنت",
+    "B": "العملات الورقية دائمًا أسرع، خاصة عبر الحدود",
+    "C": "لا يمكن الوصول إلى العملات المشفرة إلا عبر بنك مركزي",
+    "D": "كلاهما يُسوّى دائمًا بالسرعة نفسها تمامًا"
+   },
+   "explanation": "معاملات العملات المشفرة غالبًا أسرع ومتاحة لكل من لديه اتصال بالإنترنت، بينما قد تستغرق معاملات العملات الورقية وقتًا أطول، خاصة عبر الحدود، وقد يكون الوصول إليها محدودًا في بعض المناطق."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-05-104",
+  "exam": "CME-1A",
+  "chapter": 5,
+  "topic": "5.3 Property",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 5.3.1",
+  "answer": "C",
+  "en": {
+   "stem": "Large institutional investors building a diversified direct property portfolio tend to concentrate on which type of property?",
+   "options": {
+    "A": "Small residential units for owner-occupiers",
+    "B": "Holiday homes and buy-to-let flats",
+    "C": "Commercial property, such as shops, offices, industrial property and farmland",
+    "D": "Second homes in popular tourist areas"
+   },
+   "explanation": "Institutions tend to avoid residential property and concentrate on commercial property such as shops and offices, industrial property and farmland."
+  },
+  "ar": {
+   "stem": "على أي نوع من العقارات يركز كبار المستثمرين المؤسسيين عند بناء محفظة عقارية مباشرة متنوعة؟",
+   "options": {
+    "A": "الوحدات السكنية الصغيرة لمن يسكنها مالكها",
+    "B": "منازل العطلات والشقق المشتراة بغرض التأجير",
+    "C": "العقارات التجارية كالمحلات والمكاتب والعقارات الصناعية والأراضي الزراعية",
+    "D": "المساكن الثانية في المناطق السياحية"
+   },
+   "explanation": "تميل المؤسسات إلى تجنب العقارات السكنية والتركيز على العقارات التجارية كالمحلات والمكاتب والعقارات الصناعية والأراضي الزراعية."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-05-105",
+  "exam": "CME-1A",
+  "chapter": 5,
+  "topic": "5.1 Cryptocurrencies and fiat money",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 5.1.3",
+  "answer": "C",
+  "en": {
+   "stem": "In the UK, what are crypto exchanges and wallet providers typically required to do?",
+   "options": {
+    "A": "Obtain a banking licence from the central bank",
+    "B": "Back every coin they hold with physical gold",
+    "C": "Follow anti-money laundering rules and register with the FCA",
+    "D": "Guarantee the value of their clients' holdings"
+   },
+   "explanation": "Crypto exchanges and wallet providers are typically subject to AML regulations to prevent illicit activity and must be officially registered with the FCA."
+  },
+  "ar": {
+   "stem": "في المملكة المتحدة، ما المطلوب عادةً من منصات تداول العملات المشفرة ومزودي المحافظ الرقمية؟",
+   "options": {
+    "A": "الحصول على ترخيص مصرفي من البنك المركزي",
+    "B": "تغطية كل عملة تحتفظ بها بالذهب",
+    "C": "الالتزام بقواعد مكافحة غسل الأموال والتسجيل لدى هيئة السلوك المالي (FCA)",
+    "D": "ضمان قيمة ممتلكات عملائها"
+   },
+   "explanation": "تخضع منصات تداول العملات المشفرة ومزودو المحافظ عادةً لأنظمة مكافحة غسل الأموال لمنع الأنشطة غير المشروعة، ويجب تسجيلهم رسميًا لدى هيئة السلوك المالي."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-05-106",
+  "exam": "CME-1A",
+  "chapter": 5,
+  "topic": "5.1 Cryptocurrencies and fiat money",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 5.1.3",
+  "answer": "D",
+  "en": {
+   "stem": "Which statement about the anonymity and transparency of currency transactions is correct?",
+   "options": {
+    "A": "Blockchain transactions are traceable, and every cryptocurrency offers the same privacy",
+    "B": "Blockchain transactions are hidden, and all cryptocurrencies offer equal anonymity",
+    "C": "Fiat transactions are rarely traceable, as banks keep few records",
+    "D": "Blockchain transactions are traceable, but anonymity varies by cryptocurrency"
+   },
+   "explanation": "Blockchain transactions are transparent and traceable, but the level of anonymity varies, as some cryptocurrencies offer more privacy features. Fiat transactions are generally traceable because banks are subject to record-keeping rules."
+  },
+  "ar": {
+   "stem": "أي العبارات التالية صحيحة بشأن السرية والشفافية في معاملات العملات؟",
+   "options": {
+    "A": "معاملات سلسلة الكتل قابلة للتتبع، وكل العملات المشفرة توفر الخصوصية نفسها",
+    "B": "معاملات سلسلة الكتل مخفية، وكل العملات المشفرة توفر السرية نفسها",
+    "C": "معاملات العملات الورقية نادرًا ما تكون قابلة للتتبع لأن البنوك تحتفظ بسجلات قليلة",
+    "D": "معاملات سلسلة الكتل قابلة للتتبع، لكن درجة السرية تختلف من عملة مشفرة إلى أخرى"
+   },
+   "explanation": "معاملات سلسلة الكتل شفافة وقابلة للتتبع، لكن درجة السرية تتفاوت لأن بعض العملات المشفرة توفر خصائص خصوصية أكثر من غيرها، أما معاملات العملات الورقية فقابلة للتتبع عمومًا لخضوع البنوك لمتطلبات حفظ السجلات."
+  },
+  "status": "draft",
+  "origin": "new"
+ }
+]

@@ -1,0 +1,5826 @@
+[
+ {
+  "id": "1A-03-001",
+  "exam": "CME-1A",
+  "chapter": 3,
+  "topic": "3.1 Company formation",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 3.1.1",
+  "answer": "C",
+  "en": {
+   "stem": "Which companies are permitted to issue shares to the public?",
+   "options": {
+    "A": "Only private companies",
+    "B": "Any company with more than 50 employees",
+    "C": "Only public companies",
+    "D": "Only banks"
+   },
+   "explanation": "Only public companies may issue shares to the public. All listed companies are public, but not every public company is listed."
+  },
+  "ar": {
+   "stem": "أي الشركات يُسمح لها بطرح أسهمها للجمهور؟",
+   "options": {
+    "A": "الشركات الخاصة فقط",
+    "B": "أي شركة يزيد عدد موظفيها على 50",
+    "C": "الشركات العامة فقط",
+    "D": "البنوك فقط"
+   },
+   "explanation": "لا يجوز طرح الأسهم للجمهور إلا للشركات العامة، وجميع الشركات المدرجة عامة، لكن ليست كل شركة عامة مدرجة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-03-002",
+  "exam": "CME-1A",
+  "chapter": 3,
+  "topic": "3.1 Company formation",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 3.1.1",
+  "answer": "D",
+  "en": {
+   "stem": "Which statement about public companies is correct?",
+   "options": {
+    "A": "Private companies are always listed",
+    "B": "Every public company is listed",
+    "C": "Public companies cannot issue shares",
+    "D": "A company can be a plc without being listed on a stock exchange"
+   },
+   "explanation": "Being public allows a company to offer shares to the public, but listing is a separate step. Virgin Holdings, for example, is a plc that is not listed."
+  },
+  "ar": {
+   "stem": "أي العبارات التالية عن الشركات العامة صحيحة؟",
+   "options": {
+    "A": "الشركات الخاصة مدرجة دائمًا",
+    "B": "كل شركة عامة مدرجة",
+    "C": "لا يجوز للشركات العامة إصدار أسهم",
+    "D": "يمكن أن تكون الشركة عامة محدودة دون أن تكون مدرجة في البورصة"
+   },
+   "explanation": "يتيح كون الشركة عامة طرح أسهمها للجمهور، لكن الإدراج خطوة منفصلة، فمثلًا فيرجن القابضة شركة عامة غير مدرجة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-03-003",
+  "exam": "CME-1A",
+  "chapter": 3,
+  "topic": "3.1 Company formation",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 3.1.1",
+  "answer": "D",
+  "en": {
+   "stem": "In the UK, which document sets out the relationship between a company and its owners?",
+   "options": {
+    "A": "Memorandum of Association",
+    "B": "Certificate of Incorporation",
+    "C": "Prospectus",
+    "D": "Articles of Association"
+   },
+   "explanation": "In the UK, the Memorandum confirms the intent to form the company, and the Articles of Association set out the relationship between the company and its owners."
+  },
+  "ar": {
+   "stem": "في المملكة المتحدة، أي الوثائق تحدد العلاقة بين الشركة ومالكيها؟",
+   "options": {
+    "A": "عقد التأسيس",
+    "B": "شهادة التأسيس",
+    "C": "نشرة الإصدار",
+    "D": "النظام الأساسي"
+   },
+   "explanation": "في المملكة المتحدة، يؤكد عقد التأسيس نية إنشاء الشركة، ويحدد النظام الأساسي العلاقة بين الشركة ومالكيها."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-03-004",
+  "exam": "CME-1A",
+  "chapter": 3,
+  "topic": "3.1 Company formation",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 3.1.2",
+  "answer": "D",
+  "en": {
+   "stem": "An investor subscribed for 2,000 fully paid shares of $0.01 each in a company that later goes bankrupt. What is the most the investor can lose?",
+   "options": {
+    "A": "$0.01",
+    "B": "Unlimited",
+    "C": "$2,000",
+    "D": "$20"
+   },
+   "explanation": "With limited liability, a shareholder's liability is limited to the amount they agreed to pay on subscription: 2,000 × $0.01 = $20."
+  },
+  "ar": {
+   "stem": "اكتتب مستثمر في 2,000 سهم مدفوعة بالكامل قيمة كل منها 0.01 دولار في شركة أفلست لاحقًا. ما أقصى ما يمكن أن يخسره؟",
+   "options": {
+    "A": "0.01 دولار",
+    "B": "غير محدود",
+    "C": "2,000 دولار",
+    "D": "20 دولارًا"
+   },
+   "explanation": "في ظل المسؤولية المحدودة، تقتصر مسؤولية المساهم على المبلغ الذي التزم بدفعه عند الاكتتاب: 2,000 × 0.01 = 20 دولارًا."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-03-005",
+  "exam": "CME-1A",
+  "chapter": 3,
+  "topic": "3.1 Company formation",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 3.1.2",
+  "answer": "B",
+  "en": {
+   "stem": "A shareholder holds partly paid shares with $0.50 of each $1 share unpaid. The company goes into liquidation. What can the liquidator do?",
+   "options": {
+    "A": "Nothing, the shareholder has no further liability",
+    "B": "Call for the unpaid $0.50 per share to settle the company's debts",
+    "C": "Convert the shares into bonds",
+    "D": "Cancel the shares and refund the paid amount"
+   },
+   "explanation": "Holders of partly paid shares must pay the remaining amount when called. In liquidation, the liquidator can call the unpaid balance to settle debts."
+  },
+  "ar": {
+   "stem": "يملك مساهم أسهمًا مدفوعة جزئيًا بقي من كل سهم قيمته دولار واحد 0.50 دولار غير مدفوع. دخلت الشركة في التصفية. ماذا يجوز للمصفي أن يفعل؟",
+   "options": {
+    "A": "لا شيء، فلا مسؤولية إضافية على المساهم",
+    "B": "المطالبة بالـ0.50 دولار غير المدفوعة عن كل سهم لسداد ديون الشركة",
+    "C": "تحويل الأسهم إلى سندات",
+    "D": "إلغاء الأسهم ورد المبلغ المدفوع"
+   },
+   "explanation": "يلتزم حملة الأسهم المدفوعة جزئيًا بدفع المبلغ المتبقي عند المطالبة، وفي التصفية يجوز للمصفي المطالبة بالرصيد غير المدفوع لسداد الديون."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-03-006",
+  "exam": "CME-1A",
+  "chapter": 3,
+  "topic": "3.1 Ordinary and preference shares",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 3.1.2",
+  "answer": "D",
+  "en": {
+   "stem": "Who is paid last if a company is wound up?",
+   "options": {
+    "A": "Banks",
+    "B": "Suppliers",
+    "C": "Tax authorities",
+    "D": "Ordinary shareholders"
+   },
+   "explanation": "On a winding up, ordinary shareholders are paid after everyone else, including tax authorities, banks, suppliers and other creditors. Anything left belongs to them."
+  },
+  "ar": {
+   "stem": "من يُدفع له أخيرًا عند تصفية الشركة؟",
+   "options": {
+    "A": "البنوك",
+    "B": "الموردون",
+    "C": "الجهات الضريبية",
+    "D": "حملة الأسهم العادية"
+   },
+   "explanation": "عند التصفية، يُدفع لحملة الأسهم العادية بعد الجميع، بمن فيهم الجهات الضريبية والبنوك والموردون والدائنون الآخرون، وما يتبقى يعود إليهم."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-03-007",
+  "exam": "CME-1A",
+  "chapter": 3,
+  "topic": "3.1 Ordinary and preference shares",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 3.1.2",
+  "answer": "A",
+  "en": {
+   "stem": "Who must approve a proposed final dividend before it is formally declared payable?",
+   "options": {
+    "A": "The shareholders",
+    "B": "The stock exchange",
+    "C": "The external auditor",
+    "D": "The regulator"
+   },
+   "explanation": "Directors propose the dividend, but it must be ratified by shareholders before it is formally declared payable."
+  },
+  "ar": {
+   "stem": "من يجب أن يوافق على توزيع الأرباح النهائي المقترح قبل إعلانه رسميًا مستحق الدفع؟",
+   "options": {
+    "A": "المساهمون",
+    "B": "البورصة",
+    "C": "المراجع الخارجي",
+    "D": "الجهة التنظيمية"
+   },
+   "explanation": "يقترح أعضاء مجلس الإدارة التوزيع، لكن يجب أن يصادق عليه المساهمون قبل إعلانه رسميًا مستحق الدفع."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-03-008",
+  "exam": "CME-1A",
+  "chapter": 3,
+  "topic": "3.1 Ordinary and preference shares",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 3.1.2",
+  "answer": "A",
+  "en": {
+   "stem": "Which feature normally applies to preference shares?",
+   "options": {
+    "A": "A fixed dividend paid before any ordinary dividend",
+    "B": "They rank last in a winding up",
+    "C": "Full voting rights in all cases",
+    "D": "Dividends that rise with profits"
+   },
+   "explanation": "Preference shares usually pay a fixed dividend that must be paid before ordinary dividends, rank ahead of ordinary shares on a winding up, and are usually non-voting."
+  },
+  "ar": {
+   "stem": "أي السمات التالية تنطبق عادة على الأسهم الممتازة؟",
+   "options": {
+    "A": "توزيع ثابت يُدفع قبل أي توزيع على الأسهم العادية",
+    "B": "تأتي في المرتبة الأخيرة عند التصفية",
+    "C": "حقوق تصويت كاملة في جميع الأحوال",
+    "D": "توزيعات ترتفع مع الأرباح"
+   },
+   "explanation": "تدفع الأسهم الممتازة عادة توزيعًا ثابتًا يجب دفعه قبل توزيعات الأسهم العادية، وتتقدم على الأسهم العادية عند التصفية، ولا تحمل عادة حق التصويت."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-03-009",
+  "exam": "CME-1A",
+  "chapter": 3,
+  "topic": "3.1 Ordinary and preference shares",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 3.1.2",
+  "answer": "B",
+  "en": {
+   "stem": "When do preference shareholders usually gain voting rights?",
+   "options": {
+    "A": "Only at the first AGM",
+    "B": "In certain circumstances, such as when their dividends have not been paid",
+    "C": "Always",
+    "D": "Never"
+   },
+   "explanation": "Preference shares are normally non-voting, except in certain circumstances such as when their dividends are unpaid."
+  },
+  "ar": {
+   "stem": "متى يحصل حملة الأسهم الممتازة عادة على حق التصويت؟",
+   "options": {
+    "A": "في أول جمعية عامة فقط",
+    "B": "في ظروف معينة كعدم دفع توزيعاتهم",
+    "C": "دائمًا",
+    "D": "أبدًا"
+   },
+   "explanation": "الأسهم الممتازة لا تحمل عادة حق التصويت، إلا في ظروف معينة كعدم دفع توزيعاتها."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-03-010",
+  "exam": "CME-1A",
+  "chapter": 3,
+  "topic": "3.1 Ordinary and preference shares",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 3.1.2",
+  "answer": "B",
+  "en": {
+   "stem": "Why are preference shares described as hybrid securities?",
+   "options": {
+    "A": "They are issued by two companies",
+    "B": "They are equity but have debt-like features such as a fixed income",
+    "C": "They are half shares and half options",
+    "D": "They trade on two exchanges"
+   },
+   "explanation": "Preference shares are technically equity but behave partly like debt, paying a fixed income and ranking above ordinary shares."
+  },
+  "ar": {
+   "stem": "لماذا توصف الأسهم الممتازة بأنها أوراق مالية هجينة؟",
+   "options": {
+    "A": "لأن شركتين تصدرانها",
+    "B": "لأنها ملكية لكنها تحمل سمات الدين كالدخل الثابت",
+    "C": "لأنها نصف أسهم ونصف خيارات",
+    "D": "لأنها تُتداول في بورصتين"
+   },
+   "explanation": "الأسهم الممتازة ملكية من الناحية الفنية، لكنها تشبه الدين جزئيًا إذ تدفع دخلًا ثابتًا وتتقدم على الأسهم العادية."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-03-011",
+  "exam": "CME-1A",
+  "chapter": 3,
+  "topic": "3.1 Ordinary and preference shares",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 3.1.2",
+  "answer": "D",
+  "en": {
+   "stem": "What does a participating preference share entitle the holder to?",
+   "options": {
+    "A": "Conversion into bonds",
+    "B": "Unlimited voting rights",
+    "C": "Repayment on a fixed date",
+    "D": "A basic fixed dividend plus a share in exceptional profits"
+   },
+   "explanation": "Participating preference shares pay a basic dividend, but directors can pay more when profits exceed a set level, so the holder shares in bumper profits."
+  },
+  "ar": {
+   "stem": "إلى ماذا يخوّل السهم الممتاز المشارك حامله؟",
+   "options": {
+    "A": "التحويل إلى سندات",
+    "B": "حقوق تصويت غير محدودة",
+    "C": "السداد في تاريخ محدد",
+    "D": "توزيع ثابت أساسي إضافة إلى المشاركة في الأرباح الاستثنائية"
+   },
+   "explanation": "تدفع الأسهم الممتازة المشاركة توزيعًا أساسيًا، ويجوز لأعضاء مجلس الإدارة دفع المزيد عندما تتجاوز الأرباح مستوى محددًا، فيشارك حاملها في الأرباح الاستثنائية."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-03-012",
+  "exam": "CME-1A",
+  "chapter": 3,
+  "topic": "3.1 Ordinary and preference shares",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 3.1.2",
+  "answer": "C",
+  "en": {
+   "stem": "What is a redeemable preference share?",
+   "options": {
+    "A": "One that votes on all matters",
+    "B": "One with no dividend",
+    "C": "One with a date on which its nominal value is repaid and the share cancelled",
+    "D": "One that can be converted into ordinary shares"
+   },
+   "explanation": "A redeemable preference share has a date on which the nominal value is paid back and the shares are cancelled. Convertible preference shares can be switched into ordinary shares."
+  },
+  "ar": {
+   "stem": "ما المقصود بالسهم الممتاز القابل للاسترداد؟",
+   "options": {
+    "A": "سهم يصوّت على جميع المسائل",
+    "B": "سهم بلا توزيعات",
+    "C": "سهم له تاريخ تُسدد فيه قيمته الاسمية ويُلغى",
+    "D": "سهم يمكن تحويله إلى أسهم عادية"
+   },
+   "explanation": "للسهم الممتاز القابل للاسترداد تاريخ تُسدد فيه قيمته الاسمية ويُلغى، أما السهم الممتاز القابل للتحويل فيمكن تحويله إلى أسهم عادية."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-03-013",
+  "exam": "CME-1A",
+  "chapter": 3,
+  "topic": "3.1 Ordinary and preference shares",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 3.1.2",
+  "answer": "B",
+  "en": {
+   "stem": "An investor holds £1,000 nominal of 7⅜% non-cumulative irredeemable preference shares. What annual dividend do they receive if profits are sufficient?",
+   "options": {
+    "A": "£737.50",
+    "B": "£73.75",
+    "C": "£7.38",
+    "D": "£36.88"
+   },
+   "explanation": "The dividend is the nominal value times the rate: £1,000 × 7.375% = £73.75 a year, typically paid in two half-yearly instalments."
+  },
+  "ar": {
+   "stem": "يملك مستثمر أسهمًا ممتازة غير تراكمية وغير قابلة للاسترداد بقيمة اسمية 1,000 جنيه بعائد 7⅜%. ما التوزيع السنوي الذي يحصل عليه إذا كانت الأرباح كافية؟",
+   "options": {
+    "A": "737.50 جنيه",
+    "B": "73.75 جنيه",
+    "C": "7.38 جنيه",
+    "D": "36.88 جنيه"
+   },
+   "explanation": "التوزيع يساوي القيمة الاسمية مضروبة في النسبة: 1,000 × 7.375% = 73.75 جنيهًا سنويًا، يُدفع عادة على قسطين نصف سنويين."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-03-014",
+  "exam": "CME-1A",
+  "chapter": 3,
+  "topic": "3.1 Benefits of shares",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 3.1.3",
+  "answer": "C",
+  "en": {
+   "stem": "What are distributable reserves?",
+   "options": {
+    "A": "Cash held by the custodian",
+    "B": "The company's share capital",
+    "C": "Post-tax profits over the company's life in excess of dividends paid",
+    "D": "Bank loans available to pay dividends"
+   },
+   "explanation": "Distributable reserves are the post-tax profits made over the company's life, less dividends already paid. Dividends are paid out of them."
+  },
+  "ar": {
+   "stem": "ما المقصود بالاحتياطيات القابلة للتوزيع؟",
+   "options": {
+    "A": "النقد المحفوظ لدى أمين الحفظ",
+    "B": "رأس مال الشركة",
+    "C": "الأرباح بعد الضريبة طوال عمر الشركة بعد خصم التوزيعات المدفوعة",
+    "D": "القروض البنكية المتاحة لدفع التوزيعات"
+   },
+   "explanation": "الاحتياطيات القابلة للتوزيع هي الأرباح بعد الضريبة التي حققتها الشركة طوال عمرها مطروحًا منها التوزيعات المدفوعة، ومنها تُدفع التوزيعات."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-03-015",
+  "exam": "CME-1A",
+  "chapter": 3,
+  "topic": "3.1 Benefits of shares",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 3.1.3",
+  "answer": "A",
+  "en": {
+   "stem": "A company has opening distributable reserves of $7m, makes $3m post-tax profit this year and pays a $1m dividend. What are its closing reserves?",
+   "options": {
+    "A": "$9m",
+    "B": "$11m",
+    "C": "$10m",
+    "D": "$6m"
+   },
+   "explanation": "Closing reserves = opening 7 + profit 3 − dividend 1 = $9m."
+  },
+  "ar": {
+   "stem": "لدى شركة احتياطيات قابلة للتوزيع في بداية السنة 7 ملايين دولار، وحققت ربحًا بعد الضريبة 3 ملايين، ودفعت توزيعات بمليون دولار. ما احتياطياتها في نهاية السنة؟",
+   "options": {
+    "A": "9 ملايين دولار",
+    "B": "11 مليون دولار",
+    "C": "10 ملايين دولار",
+    "D": "6 ملايين دولار"
+   },
+   "explanation": "الاحتياطيات الختامية = 7 الافتتاحية + 3 الربح − 1 التوزيع = 9 ملايين دولار."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-03-016",
+  "exam": "CME-1A",
+  "chapter": 3,
+  "topic": "3.1 Benefits of shares",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 3.1.3",
+  "answer": "B",
+  "en": {
+   "stem": "A company pays a dividend larger than this year's profit, using past retained profits. What is this called?",
+   "options": {
+    "A": "A scrip dividend",
+    "B": "A naked or uncovered dividend",
+    "C": "A special dividend",
+    "D": "An illegal dividend"
+   },
+   "explanation": "Paying more than the current year's profits from earlier undistributed profits is legal and is called a naked or uncovered dividend. It cannot be sustained long term."
+  },
+  "ar": {
+   "stem": "دفعت شركة توزيعات أكبر من ربح هذه السنة مستخدمة أرباحًا محتجزة من سنوات سابقة. ماذا يُسمى ذلك؟",
+   "options": {
+    "A": "توزيع بالأسهم",
+    "B": "توزيع مكشوف أو غير مغطى",
+    "C": "توزيع خاص",
+    "D": "توزيع غير نظامي"
+   },
+   "explanation": "دفع توزيعات تتجاوز أرباح السنة الحالية من أرباح سابقة غير موزعة أمر نظامي، ويُسمى توزيعًا مكشوفًا أو غير مغطى، ولا يمكن الاستمرار فيه طويلًا."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-03-017",
+  "exam": "CME-1A",
+  "chapter": 3,
+  "topic": "3.1 Benefits of shares",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 3.1.3",
+  "answer": "D",
+  "en": {
+   "stem": "Why might a utility company have a higher-than-average dividend yield?",
+   "options": {
+    "A": "It has high growth prospects",
+    "B": "Its share price is very high",
+    "C": "It never pays dividends",
+    "D": "It is mature with healthy cash flow but limited growth, so it pays out more of its profits"
+   },
+   "explanation": "Mature companies such as utilities generate steady cash but have limited growth, often because prices are regulated, so they distribute more of their profits."
+  },
+  "ar": {
+   "stem": "لماذا قد يكون عائد التوزيعات لشركة مرافق أعلى من المتوسط؟",
+   "options": {
+    "A": "لأن لديها آفاق نمو عالية",
+    "B": "لأن سعر سهمها مرتفع جدًا",
+    "C": "لأنها لا توزع أرباحًا أبدًا",
+    "D": "لأنها شركة ناضجة ذات تدفق نقدي جيد ونمو محدود فتوزع جزءًا أكبر من أرباحها"
+   },
+   "explanation": "تولّد الشركات الناضجة كشركات المرافق نقدًا ثابتًا لكن نموها محدود، غالبًا بسبب تنظيم الأسعار، فتوزع جزءًا أكبر من أرباحها."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-03-018",
+  "exam": "CME-1A",
+  "chapter": 3,
+  "topic": "3.1 Benefits of shares",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 3.1.3",
+  "answer": "C",
+  "en": {
+   "stem": "Why might a fast-growing technology company have a low dividend yield?",
+   "options": {
+    "A": "Regulation caps its dividends",
+    "B": "It is about to fail",
+    "C": "Its share price is high and it reinvests most profits",
+    "D": "Its dividends are paid in bonds"
+   },
+   "explanation": "A high share price reflecting growth prospects, and ploughing profits back into the business, both lower the dividend yield."
+  },
+  "ar": {
+   "stem": "لماذا قد يكون عائد التوزيعات لشركة تقنية سريعة النمو منخفضًا؟",
+   "options": {
+    "A": "لأن التنظيم يحد من توزيعاتها",
+    "B": "لأنها على وشك الانهيار",
+    "C": "لأن سعر سهمها مرتفع وتعيد استثمار معظم أرباحها",
+    "D": "لأن توزيعاتها تُدفع سندات"
+   },
+   "explanation": "يؤدي ارتفاع سعر السهم الذي يعكس آفاق النمو وإعادة استثمار الأرباح في الشركة إلى انخفاض عائد التوزيعات."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-03-019",
+  "exam": "CME-1A",
+  "chapter": 3,
+  "topic": "3.1 Benefits of shares",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 3.1.3",
+  "answer": "C",
+  "en": {
+   "stem": "An investor bought a share for $3 and it is now worth $5, but they have not sold it. How is the $2 gain described?",
+   "options": {
+    "A": "A rights premium",
+    "B": "Realised",
+    "C": "Unrealised",
+    "D": "A dividend"
+   },
+   "explanation": "A capital gain is unrealised until the share is sold. Until then the investor risks the price falling."
+  },
+  "ar": {
+   "stem": "اشترى مستثمر سهمًا بـ3 دولارات وأصبح يساوي 5 دولارات، لكنه لم يبعه. كيف يوصف الربح البالغ دولارين؟",
+   "options": {
+    "A": "علاوة حقوق",
+    "B": "محقق",
+    "C": "غير محقق",
+    "D": "توزيع أرباح"
+   },
+   "explanation": "الربح الرأسمالي غير محقق حتى يُباع السهم، وحتى ذلك الحين يبقى المستثمر معرضًا لانخفاض السعر."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-03-020",
+  "exam": "CME-1A",
+  "chapter": 3,
+  "topic": "3.1 Benefits of shares",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 3.1.2",
+  "answer": "B",
+  "en": {
+   "stem": "What do pre-emption rights give existing shareholders?",
+   "options": {
+    "A": "The right to sell shares back to the company",
+    "B": "The right to subscribe for new shares before they are offered to others",
+    "C": "Extra votes",
+    "D": "Guaranteed dividends"
+   },
+   "explanation": "Pre-emption rights let existing shareholders subscribe for new shares before they go to the wider public, which protects them from dilution."
+  },
+  "ar": {
+   "stem": "ماذا تمنح حقوق الأولوية المساهمين الحاليين؟",
+   "options": {
+    "A": "حق إعادة بيع الأسهم للشركة",
+    "B": "حق الاكتتاب في الأسهم الجديدة قبل طرحها للآخرين",
+    "C": "أصوات إضافية",
+    "D": "توزيعات مضمونة"
+   },
+   "explanation": "تتيح حقوق الأولوية للمساهمين الحاليين الاكتتاب في الأسهم الجديدة قبل طرحها للجمهور، مما يحميهم من تخفيف ملكيتهم."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-03-021",
+  "exam": "CME-1A",
+  "chapter": 3,
+  "topic": "3.1 Benefits of shares",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 3.1.2",
+  "answer": "C",
+  "en": {
+   "stem": "An investor owns 20,000 of a company's 100,000 shares. The company issues 50,000 new shares with pre-emption rights. How many must the investor take up to keep a 20% stake?",
+   "options": {
+    "A": "30,000",
+    "B": "20,000",
+    "C": "10,000",
+    "D": "5,000"
+   },
+   "explanation": "The investor is offered 20% of the new shares: 20% × 50,000 = 10,000. They then hold 30,000 of 150,000, still 20%."
+  },
+  "ar": {
+   "stem": "يملك مستثمر 20,000 سهم من أصل 100,000 سهم لشركة. أصدرت الشركة 50,000 سهم جديد مع حقوق الأولوية. كم سهمًا يجب أن يكتتب فيه للحفاظ على حصة 20%؟",
+   "options": {
+    "A": "30,000",
+    "B": "20,000",
+    "C": "10,000",
+    "D": "5,000"
+   },
+   "explanation": "يُعرض على المستثمر 20% من الأسهم الجديدة: 20% × 50,000 = 10,000، فيصبح لديه 30,000 من 150,000، أي 20% كما كان."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-03-022",
+  "exam": "CME-1A",
+  "chapter": 3,
+  "topic": "3.1 Benefits of shares",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 3.1.2",
+  "answer": "C",
+  "en": {
+   "stem": "In which market are pre-emption rights for public companies NOT common?",
+   "options": {
+    "A": "The Middle East",
+    "B": "Most European markets",
+    "C": "The US",
+    "D": "The UK"
+   },
+   "explanation": "The UK takes pre-emption rights very seriously. In the US they are not common for public companies, and management can sell new shares to the highest bidder."
+  },
+  "ar": {
+   "stem": "في أي الأسواق لا تكون حقوق الأولوية شائعة للشركات العامة؟",
+   "options": {
+    "A": "الشرق الأوسط",
+    "B": "معظم الأسواق الأوروبية",
+    "C": "الولايات المتحدة",
+    "D": "المملكة المتحدة"
+   },
+   "explanation": "تولي المملكة المتحدة حقوق الأولوية أهمية كبيرة، أما في الولايات المتحدة فهي غير شائعة للشركات العامة، ويجوز للإدارة بيع الأسهم الجديدة لأعلى مزايد."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-03-023",
+  "exam": "CME-1A",
+  "chapter": 3,
+  "topic": "3.1 Benefits of shares",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 3.1.2",
+  "answer": "C",
+  "en": {
+   "stem": "A shareholder cannot attend the AGM and appoints someone else to vote for them. What is this called?",
+   "options": {
+    "A": "Pre-emption",
+    "B": "Novation",
+    "C": "Voting by proxy",
+    "D": "Nominee trading"
+   },
+   "explanation": "Appointing someone else to vote on your behalf is voting by proxy. Votes are normally one per share."
+  },
+  "ar": {
+   "stem": "لم يتمكن مساهم من حضور الجمعية العامة فعيّن شخصًا آخر للتصويت نيابة عنه. ماذا يُسمى ذلك؟",
+   "options": {
+    "A": "حق الأولوية",
+    "B": "الإحلال",
+    "C": "التصويت بالوكالة",
+    "D": "التداول عبر الأمين"
+   },
+   "explanation": "تعيين شخص آخر للتصويت نيابة عنك يُسمى التصويت بالوكالة، ويكون التصويت عادة بصوت واحد لكل سهم."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-03-024",
+  "exam": "CME-1A",
+  "chapter": 3,
+  "topic": "3.1 Benefits of shares",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 3.1.2",
+  "answer": "C",
+  "en": {
+   "stem": "Why is a nominee company described as 'bankruptcy remote'?",
+   "options": {
+    "A": "It is guaranteed by the government",
+    "B": "It holds no assets",
+    "C": "It does not trade, so it is unlikely to go into liquidation",
+    "D": "It is regulated by the central bank"
+   },
+   "explanation": "A nominee company exists only to hold and administer investments and does not trade, so the chance of it going into liquidation is low."
+  },
+  "ar": {
+   "stem": "لماذا توصف شركة الأمين (الوكيل) بأنها «بعيدة عن الإفلاس»؟",
+   "options": {
+    "A": "لأن الحكومة تضمنها",
+    "B": "لأنها لا تملك أصولًا",
+    "C": "لأنها لا تمارس التجارة فيقل احتمال تصفيتها",
+    "D": "لأن البنك المركزي ينظمها"
+   },
+   "explanation": "توجد شركة الأمين لحفظ الاستثمارات وإدارتها فقط ولا تمارس التجارة، فيقل احتمال دخولها في التصفية."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-03-025",
+  "exam": "CME-1A",
+  "chapter": 3,
+  "topic": "3.2 Risks of shares",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 3.1.4",
+  "answer": "D",
+  "en": {
+   "stem": "What is price risk in owning shares?",
+   "options": {
+    "A": "The risk of currency moves",
+    "B": "The risk of being unable to sell",
+    "C": "The risk the issuer collapses",
+    "D": "The risk that share prices in general fall"
+   },
+   "explanation": "Price risk is the risk that share prices fall, causing a capital loss even if dividends continue. Defensive shares like utilities tend to have less price risk than cyclical ones."
+  },
+  "ar": {
+   "stem": "ما المقصود بمخاطر السعر في تملك الأسهم؟",
+   "options": {
+    "A": "خطر تحركات العملة",
+    "B": "خطر عدم القدرة على البيع",
+    "C": "خطر انهيار المصدر",
+    "D": "خطر انخفاض أسعار الأسهم عمومًا"
+   },
+   "explanation": "مخاطر السعر هي خطر انخفاض أسعار الأسهم مما يسبب خسارة رأسمالية حتى لو استمرت التوزيعات، وتكون مخاطر الأسهم الدفاعية كالمرافق أقل عادة من الأسهم الدورية."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-03-026",
+  "exam": "CME-1A",
+  "chapter": 3,
+  "topic": "3.2 Risks of shares",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 3.1.4",
+  "answer": "A",
+  "en": {
+   "stem": "Which type of share usually has the highest liquidity risk?",
+   "options": {
+    "A": "Shares of small, thinly traded companies",
+    "B": "Large, actively traded company shares",
+    "C": "Government-owned company shares",
+    "D": "Shares in a major index"
+   },
+   "explanation": "Liquidity risk is the risk that shares are hard to sell at a reasonable price. It is highest for small, thinly traded companies, which also tend to have wider spreads."
+  },
+  "ar": {
+   "stem": "أي أنواع الأسهم يحمل عادة أعلى مخاطر سيولة؟",
+   "options": {
+    "A": "أسهم الشركات الصغيرة قليلة التداول",
+    "B": "أسهم الشركات الكبيرة النشطة التداول",
+    "C": "أسهم الشركات المملوكة للحكومة",
+    "D": "أسهم المؤشرات الرئيسية"
+   },
+   "explanation": "مخاطر السيولة هي صعوبة بيع الأسهم بسعر معقول، وتكون أعلى في الشركات الصغيرة قليلة التداول التي يكون فارق أسعارها أوسع عادة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-03-027",
+  "exam": "CME-1A",
+  "chapter": 3,
+  "topic": "3.2 Risks of shares",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 3.1.4",
+  "answer": "D",
+  "en": {
+   "stem": "A share is quoted $7.20–$7.22. What is the price an investor would receive if they sold now?",
+   "options": {
+    "A": "$7.21",
+    "B": "$7.22",
+    "C": "$7.42",
+    "D": "$7.20"
+   },
+   "explanation": "The bid price, the lower figure, is what dealers pay to buy shares, so a seller receives $7.20. A buyer pays the offer price of $7.22."
+  },
+  "ar": {
+   "stem": "سعر سهم معروض 7.20–7.22 دولار. ما السعر الذي يحصل عليه المستثمر إذا باع الآن؟",
+   "options": {
+    "A": "7.21 دولار",
+    "B": "7.22 دولار",
+    "C": "7.42 دولار",
+    "D": "7.20 دولار"
+   },
+   "explanation": "سعر الشراء من المتعامل (العرض الأدنى) هو ما يدفعه المتعاملون لشراء الأسهم، فيحصل البائع على 7.20 دولار، ويدفع المشتري سعر البيع 7.22 دولار."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-03-028",
+  "exam": "CME-1A",
+  "chapter": 3,
+  "topic": "3.2 Risks of shares",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 3.1.4",
+  "answer": "B",
+  "en": {
+   "stem": "What is issuer risk?",
+   "options": {
+    "A": "The risk of a wide bid-offer spread",
+    "B": "The risk the issuer collapses and its shares become worthless",
+    "C": "The risk of a market crash",
+    "D": "The risk of exchange rate changes"
+   },
+   "explanation": "Issuer risk is the risk that the company collapses and the shares become worthless, as Enron and Lehman Brothers showed."
+  },
+  "ar": {
+   "stem": "ما المقصود بمخاطر المُصدر؟",
+   "options": {
+    "A": "خطر اتساع الفارق بين سعري الشراء والبيع",
+    "B": "خطر انهيار المصدر وفقدان أسهمه لقيمتها",
+    "C": "خطر انهيار السوق",
+    "D": "خطر تغير أسعار الصرف"
+   },
+   "explanation": "مخاطر المُصدر هي خطر انهيار الشركة وفقدان أسهمها لقيمتها، كما حدث مع إنرون وليمان براذرز."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-03-029",
+  "exam": "CME-1A",
+  "chapter": 3,
+  "topic": "3.2 Risks of shares",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 3.1.4",
+  "answer": "C",
+  "en": {
+   "stem": "A European investor buys US shares for $1,000 when $1 = €0.75. They sell for $1,200 when $1 = €0.60. What is the result in euros?",
+   "options": {
+    "A": "No change",
+    "B": "A gain of €200",
+    "C": "A loss of €30",
+    "D": "A gain of €150"
+   },
+   "explanation": "Cost = $1,000 × 0.75 = €750. Proceeds = $1,200 × 0.60 = €720. The 20% dollar gain becomes a €30 loss because the dollar weakened."
+  },
+  "ar": {
+   "stem": "اشترى مستثمر أوروبي أسهمًا أمريكية بـ1,000 دولار عندما كان الدولار = 0.75 يورو، وباعها بـ1,200 دولار عندما أصبح الدولار = 0.60 يورو. ما النتيجة باليورو؟",
+   "options": {
+    "A": "لا تغيير",
+    "B": "ربح 200 يورو",
+    "C": "خسارة 30 يورو",
+    "D": "ربح 150 يورو"
+   },
+   "explanation": "التكلفة = 1,000 × 0.75 = 750 يورو، والعائد = 1,200 × 0.60 = 720 يورو، فتحول ربح الدولار البالغ 20% إلى خسارة 30 يورو بسبب ضعف الدولار."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-03-030",
+  "exam": "CME-1A",
+  "chapter": 3,
+  "topic": "3.3 Corporate actions",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 3.1.5",
+  "answer": "D",
+  "en": {
+   "stem": "What is a corporate action?",
+   "options": {
+    "A": "A lawsuit against a company",
+    "B": "A change in the regulator",
+    "C": "A trade by a director",
+    "D": "An event initiated by a company that affects its shares or bonds"
+   },
+   "explanation": "A corporate action occurs when a company does something that affects its share capital or bonds, such as paying a dividend."
+  },
+  "ar": {
+   "stem": "ما المقصود بإجراء الشركة؟",
+   "options": {
+    "A": "دعوى قضائية ضد شركة",
+    "B": "تغيير الجهة التنظيمية",
+    "C": "صفقة يجريها أحد أعضاء مجلس الإدارة",
+    "D": "حدث تقوم به الشركة يؤثر في أسهمها أو سنداتها"
+   },
+   "explanation": "إجراء الشركة هو ما تقوم به الشركة ويؤثر في رأس مالها أو سنداتها، كدفع توزيعات الأرباح."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-03-031",
+  "exam": "CME-1A",
+  "chapter": 3,
+  "topic": "3.3 Corporate actions",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 3.1.5",
+  "answer": "D",
+  "en": {
+   "stem": "A rights issue is which type of corporate action?",
+   "options": {
+    "A": "Mandatory",
+    "B": "Voluntary",
+    "C": "None of these",
+    "D": "Mandatory with options"
+   },
+   "explanation": "A rights issue has a default outcome if the shareholder does nothing, but they may choose other options before then, so it is mandatory with options."
+  },
+  "ar": {
+   "stem": "إلى أي أنواع إجراءات الشركات ينتمي إصدار حقوق الأولوية؟",
+   "options": {
+    "A": "إلزامي",
+    "B": "اختياري",
+    "C": "لا شيء مما سبق",
+    "D": "إلزامي مع خيارات"
+   },
+   "explanation": "لإصدار حقوق الأولوية نتيجة افتراضية إذا لم يتصرف المساهم، لكن يمكنه اختيار بدائل أخرى قبل ذلك، فهو إجراء إلزامي مع خيارات."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-03-032",
+  "exam": "CME-1A",
+  "chapter": 3,
+  "topic": "3.3 Corporate actions",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 3.1.5",
+  "answer": "A",
+  "en": {
+   "stem": "A takeover bid where each shareholder decides whether to accept is which type of corporate action?",
+   "options": {
+    "A": "Voluntary",
+    "B": "Mandatory",
+    "C": "Compulsory",
+    "D": "Mandatory with options"
+   },
+   "explanation": "A voluntary corporate action requires the shareholder to make a decision, as with accepting or rejecting a takeover offer."
+  },
+  "ar": {
+   "stem": "عرض الاستحواذ الذي يقرر فيه كل مساهم القبول أو الرفض ينتمي إلى أي أنواع إجراءات الشركات؟",
+   "options": {
+    "A": "اختياري",
+    "B": "إلزامي",
+    "C": "إجباري",
+    "D": "إلزامي مع خيارات"
+   },
+   "explanation": "يتطلب الإجراء الاختياري من المساهم اتخاذ قرار، كما في قبول عرض الاستحواذ أو رفضه."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-03-033",
+  "exam": "CME-1A",
+  "chapter": 3,
+  "topic": "3.3 Corporate actions",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 3.1.5",
+  "answer": "A",
+  "en": {
+   "stem": "How does the US classify corporate actions differently from Europe?",
+   "options": {
+    "A": "It uses only voluntary and mandatory",
+    "B": "It uses four categories",
+    "C": "It does not classify them",
+    "D": "It treats all as mandatory"
+   },
+   "explanation": "The US uses only voluntary and mandatory. Mandatory-with-options events are split into two or more separate events there."
+  },
+  "ar": {
+   "stem": "كيف تختلف الولايات المتحدة عن أوروبا في تصنيف إجراءات الشركات؟",
+   "options": {
+    "A": "تستخدم فئتين فقط: اختياري وإلزامي",
+    "B": "تستخدم أربع فئات",
+    "C": "لا تصنفها",
+    "D": "تعاملها جميعها كإلزامية"
+   },
+   "explanation": "تستخدم الولايات المتحدة فئتين فقط هما الاختياري والإلزامي، وتُقسم فيها الأحداث الإلزامية ذات الخيارات إلى حدثين منفصلين أو أكثر."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-03-034",
+  "exam": "CME-1A",
+  "chapter": 3,
+  "topic": "3.3 Corporate actions",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 3.1.5",
+  "answer": "B",
+  "en": {
+   "stem": "A European bonus issue is quoted as 1:4. What does the investor receive?",
+   "options": {
+    "A": "Four new shares for each share held",
+    "B": "One new share for every four shares held",
+    "C": "One share for every five held",
+    "D": "Four shares for every five held"
+   },
+   "explanation": "In European and Asian markets, the ratio means X new shares for each Y existing, so 1:4 is one new share for every four held."
+  },
+  "ar": {
+   "stem": "أُعلن عن إصدار أسهم منحة أوروبي بنسبة 1:4. ماذا يحصل عليه المستثمر؟",
+   "options": {
+    "A": "أربعة أسهم جديدة لكل سهم",
+    "B": "سهم جديد لكل أربعة أسهم",
+    "C": "سهم لكل خمسة أسهم",
+    "D": "أربعة أسهم لكل خمسة أسهم"
+   },
+   "explanation": "في الأسواق الأوروبية والآسيوية تعني النسبة X أسهم جديدة لكل Y أسهم قائمة، فتعني 1:4 سهمًا جديدًا لكل أربعة أسهم."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-03-035",
+  "exam": "CME-1A",
+  "chapter": 3,
+  "topic": "3.3 Corporate actions",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 3.1.5",
+  "answer": "B",
+  "en": {
+   "stem": "A US company announces a 5:4 bonus issue. An investor holds 10,000 shares. How many will they hold afterwards?",
+   "options": {
+    "A": "12,000",
+    "B": "12,500",
+    "C": "14,000",
+    "D": "50,000"
+   },
+   "explanation": "In US terms the first number is the final holding and the second the original holding: 10,000 × 5/4 = 12,500."
+  },
+  "ar": {
+   "stem": "أعلنت شركة أمريكية إصدار منحة بنسبة 5:4، ويملك مستثمر 10,000 سهم. كم سهمًا سيملك بعد ذلك؟",
+   "options": {
+    "A": "12,000",
+    "B": "12,500",
+    "C": "14,000",
+    "D": "50,000"
+   },
+   "explanation": "في الصيغة الأمريكية يمثل الرقم الأول الملكية النهائية والثاني الملكية الأصلية: 10,000 × 5/4 = 12,500."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-03-036",
+  "exam": "CME-1A",
+  "chapter": 3,
+  "topic": "3.3 Corporate actions",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 3.1.6",
+  "answer": "A",
+  "en": {
+   "stem": "What is a rights issue?",
+   "options": {
+    "A": "An offer of new shares to existing shareholders in proportion to their holdings, usually at a discount",
+    "B": "A dividend paid in shares",
+    "C": "A share buyback",
+    "D": "Free shares given to shareholders"
+   },
+   "explanation": "A rights issue offers new shares to existing shareholders pro rata to their holdings, usually at a discount to the market price, to raise new capital."
+  },
+  "ar": {
+   "stem": "ما المقصود بإصدار حقوق الأولوية؟",
+   "options": {
+    "A": "عرض أسهم جديدة على المساهمين الحاليين بنسبة ملكيتهم، عادة بخصم",
+    "B": "توزيع أرباح على شكل أسهم",
+    "C": "إعادة شراء الأسهم",
+    "D": "أسهم مجانية تُمنح للمساهمين"
+   },
+   "explanation": "إصدار حقوق الأولوية عرض أسهم جديدة على المساهمين الحاليين بنسبة ملكيتهم، عادة بخصم عن سعر السوق، لجمع رأس مال جديد."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-03-037",
+  "exam": "CME-1A",
+  "chapter": 3,
+  "topic": "3.3 Corporate actions",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 3.1.6",
+  "answer": "D",
+  "en": {
+   "stem": "Which is NOT an option normally open to a shareholder in a tradable rights issue?",
+   "options": {
+    "A": "Take up the rights",
+    "B": "Sell the rights",
+    "C": "Sell some rights and use the cash to take up the rest",
+    "D": "Force the company to buy back the existing shares"
+   },
+   "explanation": "A shareholder can take up the rights, sell them, do nothing (the advisers may sell them and pass on the proceeds), or sell some to fund taking up the rest."
+  },
+  "ar": {
+   "stem": "أيٌّ مما يلي ليس من الخيارات المتاحة عادة للمساهم في إصدار حقوق قابلة للتداول؟",
+   "options": {
+    "A": "الاكتتاب في الحقوق",
+    "B": "بيع الحقوق",
+    "C": "بيع جزء من الحقوق واستخدام النقد للاكتتاب في الباقي",
+    "D": "إلزام الشركة بإعادة شراء الأسهم القائمة"
+   },
+   "explanation": "يجوز للمساهم الاكتتاب في الحقوق أو بيعها أو عدم اتخاذ أي إجراء (وقد يبيعها المستشارون ويحولون له العائد)، أو بيع جزء منها لتمويل الاكتتاب في الباقي."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-03-038",
+  "exam": "CME-1A",
+  "chapter": 3,
+  "topic": "3.3 Corporate actions",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 3.1.7",
+  "answer": "C",
+  "en": {
+   "stem": "A company's shares trade at £4.00. It makes a 1-for-4 rights issue at £2.00. What is the theoretical ex-rights price?",
+   "options": {
+    "A": "£3.50",
+    "B": "£3.80",
+    "C": "£3.60",
+    "D": "£3.00"
+   },
+   "explanation": "Four old shares worth £16.00 plus one new share at £2.00 gives five shares worth £18.00, so £18.00 ÷ 5 = £3.60."
+  },
+  "ar": {
+   "stem": "يُتداول سهم شركة بسعر 4.00 جنيه، وأعلنت إصدار حقوق بنسبة سهم لكل أربعة بسعر 2.00 جنيه. ما السعر النظري بعد الحقوق؟",
+   "options": {
+    "A": "3.50 جنيه",
+    "B": "3.80 جنيه",
+    "C": "3.60 جنيه",
+    "D": "3.00 جنيه"
+   },
+   "explanation": "أربعة أسهم قديمة قيمتها 16.00 جنيه، إضافة إلى سهم جديد بـ2.00 جنيه، تعطي خمسة أسهم قيمتها 18.00 جنيه، أي 18.00 ÷ 5 = 3.60 جنيه."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-03-039",
+  "exam": "CME-1A",
+  "chapter": 3,
+  "topic": "3.3 Corporate actions",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 3.1.7",
+  "answer": "B",
+  "en": {
+   "stem": "Using a theoretical ex-rights price of £3.60 and a subscription price of £2.00, what is the theoretical value (premium) of one right?",
+   "options": {
+    "A": "£0.40",
+    "B": "£1.60",
+    "C": "£2.00",
+    "D": "£3.60"
+   },
+   "explanation": "The right lets the holder buy a share worth £3.60 for £2.00, so its theoretical value is £3.60 − £2.00 = £1.60."
+  },
+  "ar": {
+   "stem": "إذا كان السعر النظري بعد الحقوق 3.60 جنيه وسعر الاكتتاب 2.00 جنيه، فما القيمة النظرية (العلاوة) لحق واحد؟",
+   "options": {
+    "A": "0.40 جنيه",
+    "B": "1.60 جنيه",
+    "C": "2.00 جنيه",
+    "D": "3.60 جنيه"
+   },
+   "explanation": "يتيح الحق شراء سهم قيمته 3.60 جنيه بسعر 2.00 جنيه، فتكون قيمته النظرية 3.60 − 2.00 = 1.60 جنيه."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-03-040",
+  "exam": "CME-1A",
+  "chapter": 3,
+  "topic": "3.3 Corporate actions",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 3.1.6",
+  "answer": "C",
+  "en": {
+   "stem": "What do underwriters of a share issue agree to do?",
+   "options": {
+    "A": "Guarantee the share price for a year",
+    "B": "Pay the company's dividends",
+    "C": "Buy, for a fee, any shares not taken up at the issue price",
+    "D": "Vote on behalf of shareholders"
+   },
+   "explanation": "Underwriters agree, for a fee, to buy any part of the issue not taken up. They later sell those shares and may make a gain or a loss."
+  },
+  "ar": {
+   "stem": "ما الذي يلتزم به متعهدو التغطية في إصدار الأسهم؟",
+   "options": {
+    "A": "ضمان سعر السهم لمدة سنة",
+    "B": "دفع توزيعات الشركة",
+    "C": "شراء أي أسهم لم يُكتتب فيها بسعر الإصدار مقابل رسوم",
+    "D": "التصويت نيابة عن المساهمين"
+   },
+   "explanation": "يلتزم متعهدو التغطية، مقابل رسوم، بشراء أي جزء من الإصدار لم يُكتتب فيه، ثم يبيعون تلك الأسهم لاحقًا وقد يربحون أو يخسرون."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-03-041",
+  "exam": "CME-1A",
+  "chapter": 3,
+  "topic": "3.3 Corporate actions",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 3.1.6",
+  "answer": "A",
+  "en": {
+   "stem": "How does an open offer differ from a rights issue?",
+   "options": {
+    "A": "The right to buy the new shares cannot be sold",
+    "B": "It gives free shares",
+    "C": "It is offered to the public, not shareholders",
+    "D": "It is always at a premium"
+   },
+   "explanation": "An open offer is made to existing shareholders like a rights issue, but the entitlement is not transferable, so it cannot be sold."
+  },
+  "ar": {
+   "stem": "كيف يختلف العرض المفتوح عن إصدار حقوق الأولوية؟",
+   "options": {
+    "A": "حق شراء الأسهم الجديدة غير قابل للبيع",
+    "B": "يمنح أسهمًا مجانية",
+    "C": "يُطرح للجمهور لا للمساهمين",
+    "D": "يكون دائمًا بعلاوة"
+   },
+   "explanation": "يُقدم العرض المفتوح للمساهمين الحاليين كإصدار الحقوق، لكن الاستحقاق غير قابل للتحويل فلا يمكن بيعه."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-03-042",
+  "exam": "CME-1A",
+  "chapter": 3,
+  "topic": "3.3 Corporate actions",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 3.1.6",
+  "answer": "C",
+  "en": {
+   "stem": "In a bonus (scrip or capitalisation) issue, what do shareholders pay for the extra shares?",
+   "options": {
+    "A": "The market price",
+    "B": "The nominal value",
+    "C": "Nothing",
+    "D": "A discounted price"
+   },
+   "explanation": "A bonus issue gives existing shareholders extra shares without them paying anything. It is a mandatory corporate action."
+  },
+  "ar": {
+   "stem": "في إصدار أسهم المنحة (الرسملة)، كم يدفع المساهمون مقابل الأسهم الإضافية؟",
+   "options": {
+    "A": "سعر السوق",
+    "B": "القيمة الاسمية",
+    "C": "لا شيء",
+    "D": "سعرًا مخفضًا"
+   },
+   "explanation": "يمنح إصدار المنحة المساهمين الحاليين أسهمًا إضافية دون أن يدفعوا شيئًا، وهو إجراء إلزامي."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-03-043",
+  "exam": "CME-1A",
+  "chapter": 3,
+  "topic": "3.3 Corporate actions",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 3.1.7",
+  "answer": "D",
+  "en": {
+   "stem": "A share trades at $12 and the company makes a one-for-one bonus issue. What is the theoretical ex-bonus price?",
+   "options": {
+    "A": "$4",
+    "B": "$12",
+    "C": "$24",
+    "D": "$6"
+   },
+   "explanation": "The number of shares doubles while the company's value is unchanged, so the price halves: $12 ÷ 2 = $6."
+  },
+  "ar": {
+   "stem": "يُتداول سهم بسعر 12 دولارًا، وأعلنت الشركة إصدار منحة بنسبة سهم لكل سهم. ما السعر النظري بعد المنحة؟",
+   "options": {
+    "A": "4 دولارات",
+    "B": "12 دولارًا",
+    "C": "24 دولارًا",
+    "D": "6 دولارات"
+   },
+   "explanation": "يتضاعف عدد الأسهم بينما لا تتغير قيمة الشركة، فينخفض السعر إلى النصف: 12 ÷ 2 = 6 دولارات."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-03-044",
+  "exam": "CME-1A",
+  "chapter": 3,
+  "topic": "3.3 Corporate actions",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 3.1.6",
+  "answer": "C",
+  "en": {
+   "stem": "A share with a market price of $10 is split five-for-one. What is the theoretical price of each new share?",
+   "options": {
+    "A": "$5",
+    "B": "$1",
+    "C": "$2",
+    "D": "$50"
+   },
+   "explanation": "A five-for-one split turns each share into five, so the price should be $10 ÷ 5 = $2. The aim is usually to make shares more marketable."
+  },
+  "ar": {
+   "stem": "سهم سعره السوقي 10 دولارات جرى تقسيمه بنسبة خمسة لواحد. ما السعر النظري لكل سهم جديد؟",
+   "options": {
+    "A": "5 دولارات",
+    "B": "دولار واحد",
+    "C": "دولاران",
+    "D": "50 دولارًا"
+   },
+   "explanation": "يحول التقسيم بنسبة خمسة لواحد كل سهم إلى خمسة أسهم، فيصبح السعر 10 ÷ 5 = 2 دولار، والهدف عادة جعل الأسهم أسهل تداولًا."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-03-045",
+  "exam": "CME-1A",
+  "chapter": 3,
+  "topic": "3.3 Corporate actions",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 3.1.6",
+  "answer": "A",
+  "en": {
+   "stem": "A company with a share price of $0.10 consolidates ten shares into one. What is this, and what is the new theoretical price?",
+   "options": {
+    "A": "A reverse split, $1.00",
+    "B": "A stock split, $0.01",
+    "C": "A bonus issue, $0.10",
+    "D": "A rights issue, $1.10"
+   },
+   "explanation": "Combining shares is a reverse split or consolidation. Ten shares at $0.10 become one share worth $1.00."
+  },
+  "ar": {
+   "stem": "شركة سعر سهمها 0.10 دولار دمجت كل عشرة أسهم في سهم واحد. ما هذا الإجراء وما السعر النظري الجديد؟",
+   "options": {
+    "A": "تقسيم عكسي، 1.00 دولار",
+    "B": "تقسيم أسهم، 0.01 دولار",
+    "C": "إصدار منحة، 0.10 دولار",
+    "D": "إصدار حقوق، 1.10 دولار"
+   },
+   "explanation": "دمج الأسهم يُسمى التقسيم العكسي أو التوحيد، فتصبح عشرة أسهم بسعر 0.10 دولار سهمًا واحدًا قيمته 1.00 دولار."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-03-046",
+  "exam": "CME-1A",
+  "chapter": 3,
+  "topic": "3.3 Corporate actions",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 3.1.6",
+  "answer": "B",
+  "en": {
+   "stem": "An investor buys shares when they are ex-dividend. Are they entitled to the declared dividend?",
+   "options": {
+    "A": "Only half of it",
+    "B": "No",
+    "C": "Yes",
+    "D": "Only if they hold until the payment date"
+   },
+   "explanation": "Buyers of shares cum-dividend receive the declared dividend. Buyers of shares ex-dividend do not; the seller keeps it."
+  },
+  "ar": {
+   "stem": "اشترى مستثمر أسهمًا وهي بدون توزيعات. هل يستحق التوزيع المعلن؟",
+   "options": {
+    "A": "نصفه فقط",
+    "B": "لا",
+    "C": "نعم",
+    "D": "فقط إذا احتفظ بها حتى تاريخ الدفع"
+   },
+   "explanation": "يحصل مشترو الأسهم مع التوزيع على التوزيع المعلن، أما مشتروها بدون توزيع فلا يحصلون عليه ويبقى للبائع."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-03-047",
+  "exam": "CME-1A",
+  "chapter": 3,
+  "topic": "3.3 Corporate actions",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 3.1.6",
+  "answer": "A",
+  "en": {
+   "stem": "On what day of the week does the LSE normally set its ex-dividend date?",
+   "options": {
+    "A": "Thursday",
+    "B": "Wednesday",
+    "C": "Monday",
+    "D": "Friday"
+   },
+   "explanation": "On the LSE the ex-dividend date is normally a Thursday, the day before a Friday record date, so all participants know when it happens."
+  },
+  "ar": {
+   "stem": "في أي أيام الأسبوع تحدد بورصة لندن عادة تاريخ الاستحقاق بدون توزيع؟",
+   "options": {
+    "A": "الخميس",
+    "B": "الأربعاء",
+    "C": "الاثنين",
+    "D": "الجمعة"
+   },
+   "explanation": "تحدد بورصة لندن عادة تاريخ الاستحقاق بدون توزيع يوم الخميس، أي قبل تاريخ التسجيل يوم الجمعة، ليعرف جميع المشاركين موعده."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-03-048",
+  "exam": "CME-1A",
+  "chapter": 3,
+  "topic": "3.3 Corporate actions",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 3.1.6",
+  "answer": "A",
+  "en": {
+   "stem": "What is another name for the record date of a dividend?",
+   "options": {
+    "A": "Books closed date",
+    "B": "Declaration date",
+    "C": "Payment date",
+    "D": "Ex-date"
+   },
+   "explanation": "The record date is also called the register date or books closed date. Shareholders on the register that day receive the dividend."
+  },
+  "ar": {
+   "stem": "ما الاسم الآخر لتاريخ تسجيل التوزيع؟",
+   "options": {
+    "A": "تاريخ إقفال السجلات",
+    "B": "تاريخ الإعلان",
+    "C": "تاريخ الدفع",
+    "D": "تاريخ الاستحقاق بدون توزيع"
+   },
+   "explanation": "يُسمى تاريخ التسجيل أيضًا تاريخ السجل أو تاريخ إقفال السجلات، ويحصل على التوزيع المساهمون المسجلون في ذلك اليوم."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-03-049",
+  "exam": "CME-1A",
+  "chapter": 3,
+  "topic": "3.3 Corporate actions",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 3.1.5",
+  "answer": "C",
+  "en": {
+   "stem": "In a successful takeover, what share of the target does the predator usually need to gain control?",
+   "options": {
+    "A": "100%",
+    "B": "Exactly 75%",
+    "C": "More than 50%",
+    "D": "More than 25%"
+   },
+   "explanation": "A predator that acquires more than 50% of the target's shares has gained control, though it usually aims to buy all of them."
+  },
+  "ar": {
+   "stem": "في الاستحواذ الناجح، ما النسبة التي يحتاجها المستحوذ عادة من الشركة المستهدفة للسيطرة عليها؟",
+   "options": {
+    "A": "100%",
+    "B": "75% بالضبط",
+    "C": "أكثر من 50%",
+    "D": "أكثر من 25%"
+   },
+   "explanation": "يسيطر المستحوذ على الشركة المستهدفة عندما يمتلك أكثر من 50% من أسهمها، وإن كان يسعى عادة لشرائها كلها."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-03-050",
+  "exam": "CME-1A",
+  "chapter": 3,
+  "topic": "3.3 Corporate actions",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 3.1.5",
+  "answer": "B",
+  "en": {
+   "stem": "How is a merger usually carried out?",
+   "options": {
+    "A": "One company pays cash for all of the other's assets",
+    "B": "One company exchanges new shares for the shares of the other, forming a bigger entity",
+    "C": "Both companies are liquidated",
+    "D": "The regulator combines them"
+   },
+   "explanation": "In a merger the two companies agree to combine, usually with one issuing new shares in exchange for the other's shares."
+  },
+  "ar": {
+   "stem": "كيف يتم الاندماج عادة؟",
+   "options": {
+    "A": "تدفع إحدى الشركتين نقدًا مقابل جميع أصول الأخرى",
+    "B": "تصدر إحدى الشركتين أسهمًا جديدة مقابل أسهم الأخرى فتتكون كيان أكبر",
+    "C": "تُصفى الشركتان",
+    "D": "تدمجهما الجهة التنظيمية"
+   },
+   "explanation": "في الاندماج تتفق الشركتان على الاتحاد، وعادة تصدر إحداهما أسهمًا جديدة مقابل أسهم الأخرى."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-03-051",
+  "exam": "CME-1A",
+  "chapter": 3,
+  "topic": "3.3 Company meetings",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 3.1.8",
+  "answer": "A",
+  "en": {
+   "stem": "What majority does an ordinary resolution at a company meeting need?",
+   "options": {
+    "A": "More than 50% of those voting",
+    "B": "At least 75%",
+    "C": "Unanimity",
+    "D": "At least 66%"
+   },
+   "explanation": "Most matters are ordinary resolutions needing a simple majority of more than 50% of votes cast."
+  },
+  "ar": {
+   "stem": "ما الأغلبية التي يحتاجها القرار العادي في اجتماع الشركة؟",
+   "options": {
+    "A": "أكثر من 50% من المصوتين",
+    "B": "75% على الأقل",
+    "C": "الإجماع",
+    "D": "66% على الأقل"
+   },
+   "explanation": "معظم المسائل قرارات عادية تحتاج أغلبية بسيطة تزيد على 50% من الأصوات."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-03-052",
+  "exam": "CME-1A",
+  "chapter": 3,
+  "topic": "3.3 Company meetings",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 3.1.8",
+  "answer": "D",
+  "en": {
+   "stem": "A company wants to change its constitution. What vote is generally needed?",
+   "options": {
+    "A": "A unanimous vote",
+    "B": "A simple majority",
+    "C": "Board approval only",
+    "D": "A special resolution of at least 75% of those voting"
+   },
+   "explanation": "Matters of major importance, such as changing the constitution, need a special resolution, generally at least 75% of those voting."
+  },
+  "ar": {
+   "stem": "ترغب شركة في تعديل نظامها الأساسي. ما التصويت المطلوب عادة؟",
+   "options": {
+    "A": "تصويت بالإجماع",
+    "B": "أغلبية بسيطة",
+    "C": "موافقة مجلس الإدارة فقط",
+    "D": "قرار خاص بنسبة 75% على الأقل من المصوتين"
+   },
+   "explanation": "تحتاج المسائل الكبرى، كتعديل النظام الأساسي، إلى قرار خاص بنسبة 75% على الأقل من المصوتين عادة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-03-053",
+  "exam": "CME-1A",
+  "chapter": 3,
+  "topic": "3.4 Primary and secondary markets",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 3.1.9",
+  "answer": "B",
+  "en": {
+   "stem": "What is the primary market?",
+   "options": {
+    "A": "Where existing shares change hands",
+    "B": "Where new securities are sold to investors for the first time",
+    "C": "The OTC market",
+    "D": "The largest stock exchange"
+   },
+   "explanation": "The primary market is where new shares are marketed to investors for the first time. The secondary market is where investors later trade them."
+  },
+  "ar": {
+   "stem": "ما المقصود بالسوق الأولية؟",
+   "options": {
+    "A": "السوق التي تنتقل فيها ملكية الأسهم القائمة",
+    "B": "السوق التي تُباع فيها الأوراق المالية الجديدة للمستثمرين لأول مرة",
+    "C": "السوق خارج المقصورة",
+    "D": "أكبر بورصة"
+   },
+   "explanation": "السوق الأولية هي التي تُطرح فيها الأسهم الجديدة للمستثمرين لأول مرة، أما السوق الثانوية فيتداولها فيها المستثمرون لاحقًا."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-03-054",
+  "exam": "CME-1A",
+  "chapter": 3,
+  "topic": "3.4 Primary and secondary markets",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 3.1.9",
+  "answer": "C",
+  "en": {
+   "stem": "Why does a secondary market matter to the primary market?",
+   "options": {
+    "A": "It sets the IPO price",
+    "B": "It replaces the need for a prospectus",
+    "C": "It lets investors trade issued securities, which makes them willing to buy new issues",
+    "D": "It guarantees returns"
+   },
+   "explanation": "Secondary markets allow two-way trade in issued securities. Knowing they can sell later makes investors willing to buy in the primary market."
+  },
+  "ar": {
+   "stem": "لماذا تُعد السوق الثانوية مهمة للسوق الأولية؟",
+   "options": {
+    "A": "لأنها تحدد سعر الطرح العام",
+    "B": "لأنها تغني عن نشرة الإصدار",
+    "C": "لأنها تتيح للمستثمرين تداول الأوراق المصدرة مما يشجعهم على شراء الإصدارات الجديدة",
+    "D": "لأنها تضمن العوائد"
+   },
+   "explanation": "تتيح السوق الثانوية تداول الأوراق المصدرة في الاتجاهين، ومعرفة المستثمرين بإمكانية البيع لاحقًا تشجعهم على الشراء في السوق الأولية."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-03-055",
+  "exam": "CME-1A",
+  "chapter": 3,
+  "topic": "3.4 Primary and secondary markets",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 3.1.9",
+  "answer": "A",
+  "en": {
+   "stem": "Which is an advantage of a stock exchange listing for a company?",
+   "options": {
+    "A": "Ability to use its shares to pay for acquisitions",
+    "B": "Less disclosure",
+    "C": "Lower costs",
+    "D": "Protection from takeovers"
+   },
+   "explanation": "Listing helps raise capital, lets the company use its shares in takeovers, adds status and makes staff share options more attractive."
+  },
+  "ar": {
+   "stem": "أيٌّ مما يلي من مزايا إدراج الشركة في البورصة؟",
+   "options": {
+    "A": "إمكانية استخدام أسهمها لدفع ثمن عمليات الاستحواذ",
+    "B": "إفصاح أقل",
+    "C": "تكاليف أقل",
+    "D": "الحماية من الاستحواذ"
+   },
+   "explanation": "يساعد الإدراج على جمع رأس المال، ويتيح استخدام الأسهم في الاستحواذات، ويعزز المكانة، ويجعل خيارات الأسهم للموظفين أكثر جاذبية."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-03-056",
+  "exam": "CME-1A",
+  "chapter": 3,
+  "topic": "3.4 Primary and secondary markets",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 3.1.9",
+  "answer": "C",
+  "en": {
+   "stem": "Which is a disadvantage of a stock exchange listing?",
+   "options": {
+    "A": "An exit route for founders",
+    "B": "Better status with suppliers",
+    "C": "Pressure from shareholders to meet short-term goals",
+    "D": "Easier future share offers"
+   },
+   "explanation": "Disadvantages include tighter regulation and disclosure, the risk of being taken over, short-termism, and listing and ongoing costs."
+  },
+  "ar": {
+   "stem": "أيٌّ مما يلي من عيوب الإدراج في البورصة؟",
+   "options": {
+    "A": "توفير مخرج للمؤسسين",
+    "B": "مكانة أفضل لدى الموردين",
+    "C": "ضغط المساهمين لتحقيق أهداف قصيرة الأجل",
+    "D": "سهولة الطروحات المستقبلية"
+   },
+   "explanation": "من العيوب تشديد التنظيم والإفصاح، وخطر الاستحواذ، والتركيز على المدى القصير، وتكاليف الإدراج والتكاليف المستمرة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-03-057",
+  "exam": "CME-1A",
+  "chapter": 3,
+  "topic": "3.5 Depositary receipts",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 3.1.10",
+  "answer": "D",
+  "en": {
+   "stem": "What was the original purpose of American depositary receipts (ADRs)?",
+   "options": {
+    "A": "To replace US Treasury bonds",
+    "B": "To let US companies list abroad",
+    "C": "To avoid all taxes",
+    "D": "To let US investors hold overseas shares without high dealing costs and settlement delays"
+   },
+   "explanation": "ADRs, introduced in 1927, let US investors hold overseas shares without the high costs and delays of overseas trading. They are dollar-denominated."
+  },
+  "ar": {
+   "stem": "ما الغرض الأصلي من شهادات الإيداع الأمريكية؟",
+   "options": {
+    "A": "الحلول محل سندات الخزانة الأمريكية",
+    "B": "تمكين الشركات الأمريكية من الإدراج في الخارج",
+    "C": "تجنب جميع الضرائب",
+    "D": "تمكين المستثمرين الأمريكيين من تملك أسهم أجنبية دون تكاليف تداول عالية أو تأخير في التسوية"
+   },
+   "explanation": "أُطلقت شهادات الإيداع الأمريكية عام 1927 لتمكين المستثمرين الأمريكيين من تملك أسهم أجنبية دون تكاليف وتأخيرات التداول الخارجي، وهي مقومة بالدولار."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-03-058",
+  "exam": "CME-1A",
+  "chapter": 3,
+  "topic": "3.5 Depositary receipts",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 3.1.10",
+  "answer": "A",
+  "en": {
+   "stem": "Who is the registered shareholder of the shares behind an ADR?",
+   "options": {
+    "A": "The depository bank",
+    "B": "The stock exchange",
+    "C": "The ADR holder",
+    "D": "The issuing company"
+   },
+   "explanation": "ADRs are issued in bearer form with a depository bank as the registered shareholder. The bank arranges dividends in dollars and proxy voting."
+  },
+  "ar": {
+   "stem": "من المساهم المسجل للأسهم التي تقف خلف شهادة الإيداع الأمريكية؟",
+   "options": {
+    "A": "بنك الإيداع",
+    "B": "البورصة",
+    "C": "حامل الشهادة",
+    "D": "الشركة المصدرة"
+   },
+   "explanation": "تُصدر الشهادات لحاملها، ويكون بنك الإيداع هو المساهم المسجل، ويتولى ترتيب دفع التوزيعات بالدولار والتصويت بالوكالة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-03-059",
+  "exam": "CME-1A",
+  "chapter": 3,
+  "topic": "3.5 Depositary receipts",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 3.1.10",
+  "answer": "C",
+  "en": {
+   "stem": "What are depositary receipts issued outside the US called?",
+   "options": {
+    "A": "ETFs",
+    "B": "Eurobonds",
+    "C": "Global depositary receipts (GDRs)",
+    "D": "ADRs"
+   },
+   "explanation": "Depositary receipts issued outside the US are global depositary receipts, issued since 1990 and traded on many exchanges."
+  },
+  "ar": {
+   "stem": "ماذا تُسمى شهادات الإيداع التي تُصدر خارج الولايات المتحدة؟",
+   "options": {
+    "A": "الصناديق المتداولة",
+    "B": "السندات الأوروبية",
+    "C": "شهادات الإيداع العالمية",
+    "D": "شهادات الإيداع الأمريكية"
+   },
+   "explanation": "شهادات الإيداع التي تُصدر خارج الولايات المتحدة هي شهادات الإيداع العالمية، وتصدر منذ 1990 وتُتداول في بورصات عديدة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-03-060",
+  "exam": "CME-1A",
+  "chapter": 3,
+  "topic": "3.5 Depositary receipts",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 3.1.10",
+  "answer": "A",
+  "en": {
+   "stem": "What happens when a rights issue is made on shares underlying a GDR quoted in London?",
+   "options": {
+    "A": "The rights are sold and the cash distributed to GDR holders",
+    "B": "GDR holders take up the rights directly",
+    "C": "The GDRs are cancelled",
+    "D": "Holders get extra votes"
+   },
+   "explanation": "GDR holders cannot take up rights issues. Instead the rights are sold and the cash is distributed."
+  },
+  "ar": {
+   "stem": "ماذا يحدث عند إصدار حقوق أولوية على أسهم تقف خلف شهادة إيداع عالمية مدرجة في لندن؟",
+   "options": {
+    "A": "تُباع الحقوق ويوزع النقد على حملة الشهادات",
+    "B": "يكتتب حملة الشهادات في الحقوق مباشرة",
+    "C": "تُلغى الشهادات",
+    "D": "يحصل الحملة على أصوات إضافية"
+   },
+   "explanation": "لا يستطيع حملة شهادات الإيداع العالمية الاكتتاب في حقوق الأولوية، بل تُباع الحقوق ويوزع النقد عليهم."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-03-061",
+  "exam": "CME-1A",
+  "chapter": 3,
+  "topic": "3.5 Depositary receipts",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 3.1.10",
+  "answer": "C",
+  "en": {
+   "stem": "Up to what share of a company's voting capital may be converted into depositary receipts?",
+   "options": {
+    "A": "5%",
+    "B": "10%",
+    "C": "20%",
+    "D": "50%"
+   },
+   "explanation": "Up to 20% of a company's voting share capital may be converted into depositary receipts."
+  },
+  "ar": {
+   "stem": "ما أقصى نسبة من رأس المال المصوت للشركة يجوز تحويلها إلى شهادات إيداع؟",
+   "options": {
+    "A": "5%",
+    "B": "10%",
+    "C": "20%",
+    "D": "50%"
+   },
+   "explanation": "يجوز تحويل ما يصل إلى 20% من رأس المال المصوت للشركة إلى شهادات إيداع."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-03-062",
+  "exam": "CME-1A",
+  "chapter": 3,
+  "topic": "3.5 Depositary receipts",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 3.1.10",
+  "answer": "D",
+  "en": {
+   "stem": "What is a pre-release of an ADR?",
+   "options": {
+    "A": "Cancelling ADRs before maturity",
+    "B": "Paying dividends early",
+    "C": "Selling ADRs before an IPO",
+    "D": "Issuing ADRs before the underlying shares are deposited, closed out once they are delivered"
+   },
+   "explanation": "In certain circumstances the custodian bank may issue ADRs before the underlying shares are deposited. This pre-release is closed out once the shares are delivered."
+  },
+  "ar": {
+   "stem": "ما المقصود بالإصدار المسبق لشهادة الإيداع الأمريكية؟",
+   "options": {
+    "A": "إلغاء الشهادات قبل الاستحقاق",
+    "B": "دفع التوزيعات مبكرًا",
+    "C": "بيع الشهادات قبل الطرح العام",
+    "D": "إصدار الشهادات قبل إيداع الأسهم الأساسية، وإقفالها عند تسليم الأسهم"
+   },
+   "explanation": "في ظروف معينة، يجوز لبنك الحفظ إصدار الشهادات قبل إيداع الأسهم الأساسية، ويُقفل هذا الإصدار المسبق عند تسليم الأسهم."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-03-063",
+  "exam": "CME-1A",
+  "chapter": 3,
+  "topic": "3.6 Trading systems",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 3.1.12",
+  "answer": "B",
+  "en": {
+   "stem": "In a quote-driven trading system, who provides continuous two-way prices?",
+   "options": {
+    "A": "The custodian",
+    "B": "Market makers",
+    "C": "The central bank",
+    "D": "The registrar"
+   },
+   "explanation": "Quote-driven systems rely on market makers who quote bid and offer prices all day and profit from the spread. NASDAQ is an example."
+  },
+  "ar": {
+   "stem": "في نظام التداول القائم على الأسعار المعلنة، من يقدم أسعار شراء وبيع مستمرة؟",
+   "options": {
+    "A": "أمين الحفظ",
+    "B": "صناع السوق",
+    "C": "البنك المركزي",
+    "D": "أمين السجل"
+   },
+   "explanation": "تعتمد أنظمة الأسعار المعلنة على صناع السوق الذين يعلنون أسعار الشراء والبيع طوال اليوم ويربحون من الفارق، ومن أمثلتها ناسداك."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-03-064",
+  "exam": "CME-1A",
+  "chapter": 3,
+  "topic": "3.6 Trading systems",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 3.1.12",
+  "answer": "D",
+  "en": {
+   "stem": "How are orders prioritised in an order-driven system such as SETS?",
+   "options": {
+    "A": "By client type",
+    "B": "Randomly",
+    "C": "By size, then time",
+    "D": "By price, then time"
+   },
+   "explanation": "Order-driven systems match buyers and sellers by price first, then by time of entry for orders at the same price. No market makers are needed."
+  },
+  "ar": {
+   "stem": "كيف تُرتب أولوية الأوامر في نظام قائم على الأوامر مثل SETS؟",
+   "options": {
+    "A": "حسب نوع العميل",
+    "B": "عشوائيًا",
+    "C": "حسب الحجم ثم الوقت",
+    "D": "حسب السعر ثم الوقت"
+   },
+   "explanation": "تطابق الأنظمة القائمة على الأوامر بين المشترين والبائعين حسب السعر أولًا، ثم حسب وقت الإدخال للأوامر ذات السعر الواحد، دون حاجة لصناع السوق."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-03-065",
+  "exam": "CME-1A",
+  "chapter": 3,
+  "topic": "3.6 Trading systems",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 3.1.12",
+  "answer": "D",
+  "en": {
+   "stem": "Two buy orders at 1.22 sit in an order book: 19,250 shares above 44,000 shares. What does this tell you?",
+   "options": {
+    "A": "Both will be filled at once",
+    "B": "The 44,000 order was entered first",
+    "C": "The smaller order has priority because it is smaller",
+    "D": "The 19,250 order was entered first"
+   },
+   "explanation": "At the same price, priority goes to the earlier order, so the 19,250 order must have been entered before the 44,000 order."
+  },
+  "ar": {
+   "stem": "يوجد في سجل الأوامر أمرا شراء عند 1.22: أمر 19,250 سهمًا فوق أمر 44,000 سهم. ماذا يعني ذلك؟",
+   "options": {
+    "A": "سيُنفذ الأمران معًا",
+    "B": "أُدخل أمر 44,000 أولًا",
+    "C": "الأمر الأصغر له الأولوية لأنه أصغر",
+    "D": "أُدخل أمر 19,250 أولًا"
+   },
+   "explanation": "عند تساوي السعر، تكون الأولوية للأمر الأسبق، فلا بد أن أمر 19,250 أُدخل قبل أمر 44,000."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-03-066",
+  "exam": "CME-1A",
+  "chapter": 3,
+  "topic": "3.6 Trading systems",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 3.1.12",
+  "answer": "B",
+  "en": {
+   "stem": "When might a large institutional order be traded off-exchange (OTC)?",
+   "options": {
+    "A": "When the shares are unlisted government bonds",
+    "B": "When it is too large to execute on-exchange and must be negotiated",
+    "C": "Never",
+    "D": "When the exchange is closed for holidays only"
+   },
+   "explanation": "OTC trading happens directly between counterparties, for example when an institutional order is too large for the exchange and has to be negotiated."
+  },
+  "ar": {
+   "stem": "متى قد يُتداول أمر مؤسسي كبير خارج البورصة؟",
+   "options": {
+    "A": "عندما تكون الأسهم سندات حكومية غير مدرجة",
+    "B": "عندما يكون كبيرًا جدًا لتنفيذه في البورصة ويحتاج إلى تفاوض",
+    "C": "أبدًا",
+    "D": "عند إغلاق البورصة في العطل فقط"
+   },
+   "explanation": "يتم التداول خارج البورصة مباشرة بين الأطراف، مثلًا عندما يكون الأمر المؤسسي أكبر من أن ينفذ في البورصة ويحتاج إلى تفاوض."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-03-067",
+  "exam": "CME-1A",
+  "chapter": 3,
+  "topic": "3.6 Trading systems",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 3.1.12",
+  "answer": "A",
+  "en": {
+   "stem": "Which major equity exchange still has a physical trading floor?",
+   "options": {
+    "A": "NYSE",
+    "B": "NASDAQ",
+    "C": "Euronext",
+    "D": "LSE"
+   },
+   "explanation": "Most exchanges are now electronic. The NYSE is the only remaining major equity exchange with a physical trading floor."
+  },
+  "ar": {
+   "stem": "أي البورصات الكبرى لا تزال تملك قاعة تداول فعلية؟",
+   "options": {
+    "A": "بورصة نيويورك",
+    "B": "ناسداك",
+    "C": "يورونكست",
+    "D": "بورصة لندن"
+   },
+   "explanation": "أصبحت معظم البورصات إلكترونية، وبورصة نيويورك هي البورصة الكبرى الوحيدة التي لا تزال تملك قاعة تداول فعلية."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-03-068",
+  "exam": "CME-1A",
+  "chapter": 3,
+  "topic": "3.7 Indices",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 3.1.11",
+  "answer": "A",
+  "en": {
+   "stem": "Which is NOT a common use of stock market indices?",
+   "options": {
+    "A": "Setting company dividends",
+    "B": "Performance benchmark",
+    "C": "Market barometer",
+    "D": "Basis for trackers, ETFs and index derivatives"
+   },
+   "explanation": "Indices act as market barometers, performance benchmarks, the basis for index products, and support for research and asset allocation."
+  },
+  "ar": {
+   "stem": "أيٌّ مما يلي ليس من الاستخدامات الشائعة لمؤشرات الأسهم؟",
+   "options": {
+    "A": "تحديد توزيعات الشركات",
+    "B": "معيار لقياس الأداء",
+    "C": "مقياس لحالة السوق",
+    "D": "أساس لصناديق المؤشرات والصناديق المتداولة ومشتقات المؤشرات"
+   },
+   "explanation": "تعمل المؤشرات مقياسًا لحالة السوق، ومعيارًا للأداء، وأساسًا لمنتجات المؤشرات، وتدعم الأبحاث وتوزيع الأصول."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-03-069",
+  "exam": "CME-1A",
+  "chapter": 3,
+  "topic": "3.7 Indices",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 3.1.11",
+  "answer": "B",
+  "en": {
+   "stem": "How is the Dow Jones Industrial Average calculated?",
+   "options": {
+    "A": "Market-cap weighted",
+    "B": "Price-weighted",
+    "C": "Equal-weighted",
+    "D": "Free-float weighted"
+   },
+   "explanation": "The DJIA is price-weighted, so only each share's price counts and a high-priced share can move the index disproportionately. The Nikkei 225 is also price-weighted."
+  },
+  "ar": {
+   "stem": "كيف يُحسب مؤشر داو جونز الصناعي؟",
+   "options": {
+    "A": "مرجح بالقيمة السوقية",
+    "B": "مرجح بالسعر",
+    "C": "مرجح بالتساوي",
+    "D": "مرجح بالأسهم الحرة"
+   },
+   "explanation": "مؤشر داو جونز مرجح بالسعر، فلا يُحتسب إلا سعر كل سهم، وقد يحرك السهم المرتفع السعر المؤشر بشكل غير متناسب، ومؤشر نيكاي 225 مرجح بالسعر أيضًا."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-03-070",
+  "exam": "CME-1A",
+  "chapter": 3,
+  "topic": "3.7 Indices",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 3.1.11",
+  "answer": "C",
+  "en": {
+   "stem": "What does a free-float adjustment to a market-cap index do?",
+   "options": {
+    "A": "Gives every share equal weight",
+    "B": "Weights shares by price only",
+    "C": "Excludes holdings by large investors and governments not readily available for trading",
+    "D": "Removes foreign companies"
+   },
+   "explanation": "Free-float adjustment excludes shareholdings by large investors and governments that are not readily available to trade."
+  },
+  "ar": {
+   "stem": "ماذا يفعل تعديل الأسهم الحرة في مؤشر مرجح بالقيمة السوقية؟",
+   "options": {
+    "A": "يمنح كل سهم وزنًا متساويًا",
+    "B": "يرجح الأسهم بالسعر فقط",
+    "C": "يستبعد ملكيات كبار المستثمرين والحكومات غير المتاحة للتداول",
+    "D": "يستبعد الشركات الأجنبية"
+   },
+   "explanation": "يستبعد تعديل الأسهم الحرة ملكيات كبار المستثمرين والحكومات غير المتاحة للتداول بسهولة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-03-071",
+  "exam": "CME-1A",
+  "chapter": 3,
+  "topic": "3.7 Indices",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 3.1.11",
+  "answer": "B",
+  "en": {
+   "stem": "The CAC 40 is the main index of which market?",
+   "options": {
+    "A": "Germany",
+    "B": "France",
+    "C": "Japan",
+    "D": "Hong Kong"
+   },
+   "explanation": "The CAC 40 represents the 40 most significant stocks among the 100 largest on Euronext Paris."
+  },
+  "ar": {
+   "stem": "مؤشر CAC 40 هو المؤشر الرئيسي لأي سوق؟",
+   "options": {
+    "A": "ألمانيا",
+    "B": "فرنسا",
+    "C": "اليابان",
+    "D": "هونغ كونغ"
+   },
+   "explanation": "يمثل مؤشر CAC 40 أهم 40 سهمًا من بين أكبر 100 شركة في يورونكست باريس."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-03-072",
+  "exam": "CME-1A",
+  "chapter": 3,
+  "topic": "3.7 Indices",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 3.1.11",
+  "answer": "B",
+  "en": {
+   "stem": "How many companies are now in Germany's DAX index?",
+   "options": {
+    "A": "30",
+    "B": "40",
+    "C": "100",
+    "D": "225"
+   },
+   "explanation": "The DAX had 30 companies until 2021 and now includes 40."
+  },
+  "ar": {
+   "stem": "كم عدد الشركات في مؤشر داكس الألماني حاليًا؟",
+   "options": {
+    "A": "30",
+    "B": "40",
+    "C": "100",
+    "D": "225"
+   },
+   "explanation": "كان مؤشر داكس يضم 30 شركة حتى 2021، وأصبح يضم 40 شركة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-03-073",
+  "exam": "CME-1A",
+  "chapter": 3,
+  "topic": "3.7 Indices",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 3.1.11",
+  "answer": "B",
+  "en": {
+   "stem": "Which index is price-weighted?",
+   "options": {
+    "A": "S&P 500",
+    "B": "Nikkei 225",
+    "C": "Hang Seng",
+    "D": "FTSE 100"
+   },
+   "explanation": "The Nikkei 225 and the DJIA are price-weighted. The FTSE 100, S&P 500 and Hang Seng are market-cap weighted."
+  },
+  "ar": {
+   "stem": "أي المؤشرات التالية مرجح بالسعر؟",
+   "options": {
+    "A": "إس آند بي 500",
+    "B": "نيكاي 225",
+    "C": "هانغ سينغ",
+    "D": "فوتسي 100"
+   },
+   "explanation": "مؤشرا نيكاي 225 وداو جونز مرجحان بالسعر، أما فوتسي 100 وإس آند بي 500 وهانغ سينغ فمرجحة بالقيمة السوقية."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-03-074",
+  "exam": "CME-1A",
+  "chapter": 3,
+  "topic": "3.8 Clearing and settlement",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 3.1.13",
+  "answer": "A",
+  "en": {
+   "stem": "Why are bearer shares viewed unfavourably by regulators?",
+   "options": {
+    "A": "They offer opportunities for money laundering, as ownership passes by handing over the certificate",
+    "B": "They pay no dividends",
+    "C": "They cannot be traded",
+    "D": "They are only issued by banks"
+   },
+   "explanation": "Whoever holds a bearer share owns it, so ownership is hard to trace. Regulators dislike this because of money laundering risk, and bearer shares are often immobilised in depositories."
+  },
+  "ar": {
+   "stem": "لماذا تنظر الجهات التنظيمية إلى أسهم الحامل بشكل سلبي؟",
+   "options": {
+    "A": "لأنها تتيح فرصًا لغسل الأموال إذ تنتقل ملكيتها بتسليم الشهادة",
+    "B": "لأنها لا تدفع توزيعات",
+    "C": "لأنها غير قابلة للتداول",
+    "D": "لأن البنوك فقط تصدرها"
+   },
+   "explanation": "من يحمل سهم الحامل يملكه، فيصعب تتبع الملكية، ولذلك لا تحبذه الجهات التنظيمية بسبب مخاطر غسل الأموال، وغالبًا ما يُجمد في جهات الإيداع."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-03-075",
+  "exam": "CME-1A",
+  "chapter": 3,
+  "topic": "3.8 Clearing and settlement",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 3.1.13",
+  "answer": "B",
+  "en": {
+   "stem": "What does it mean for shares to be held in dematerialised form?",
+   "options": {
+    "A": "They have been cancelled",
+    "B": "Ownership is recorded electronically in a central securities depository",
+    "C": "They are held as paper certificates",
+    "D": "They are held by the bearer"
+   },
+   "explanation": "Dematerialised shares have no certificate. A central securities depository records ownership and transfers happen electronically."
+  },
+  "ar": {
+   "stem": "ماذا يعني الاحتفاظ بالأسهم بشكل غير مادي (إلكتروني)؟",
+   "options": {
+    "A": "أُلغيت",
+    "B": "تُسجل الملكية إلكترونيًا لدى مركز إيداع الأوراق المالية",
+    "C": "تُحفظ كشهادات ورقية",
+    "D": "يملكها حاملها"
+   },
+   "explanation": "لا توجد شهادة للأسهم غير المادية، بل يسجل مركز إيداع الأوراق المالية الملكية وتتم عمليات النقل إلكترونيًا."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-03-076",
+  "exam": "CME-1A",
+  "chapter": 3,
+  "topic": "3.8 Clearing and settlement",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 3.1.14",
+  "answer": "C",
+  "en": {
+   "stem": "What does a central counterparty (CCP) do?",
+   "options": {
+    "A": "Advises clients on trades",
+    "B": "Sets share prices",
+    "C": "Becomes the buyer to every seller and the seller to every buyer",
+    "D": "Issues new shares"
+   },
+   "explanation": "A CCP steps between the two sides of a trade, becoming buyer to every seller and seller to every buyer. This is called novation and keeps the parties anonymous."
+  },
+  "ar": {
+   "stem": "ما دور الطرف المقابل المركزي؟",
+   "options": {
+    "A": "تقديم المشورة للعملاء في الصفقات",
+    "B": "تحديد أسعار الأسهم",
+    "C": "يصبح المشتري لكل بائع والبائع لكل مشترٍ",
+    "D": "إصدار أسهم جديدة"
+   },
+   "explanation": "يتوسط الطرف المقابل المركزي بين طرفي الصفقة، فيصبح المشتري لكل بائع والبائع لكل مشترٍ، ويُسمى ذلك الإحلال، ويحافظ على سرية هوية الطرفين."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-03-077",
+  "exam": "CME-1A",
+  "chapter": 3,
+  "topic": "3.8 Clearing and settlement",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 3.1.14",
+  "answer": "B",
+  "en": {
+   "stem": "Which statement about central counterparties is correct?",
+   "options": {
+    "A": "They eliminate the risk of any institution defaulting",
+    "B": "They spread default risk across participants and make it easier to monitor",
+    "C": "They increase bilateral credit exposure",
+    "D": "They are banned by most regulators"
+   },
+   "explanation": "A CCP does not remove default risk, but it spreads it across all participants and makes it easier to monitor. Regulators promote their use."
+  },
+  "ar": {
+   "stem": "أي العبارات التالية عن الأطراف المقابلة المركزية صحيحة؟",
+   "options": {
+    "A": "تلغي خطر تعثر أي مؤسسة",
+    "B": "توزع مخاطر التعثر على المشاركين وتسهل مراقبتها",
+    "C": "تزيد التعرض الائتماني الثنائي",
+    "D": "تحظرها معظم الجهات التنظيمية"
+   },
+   "explanation": "لا يلغي الطرف المقابل المركزي مخاطر التعثر، لكنه يوزعها على جميع المشاركين ويسهل مراقبتها، وتشجع الجهات التنظيمية على استخدامه."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-03-078",
+  "exam": "CME-1A",
+  "chapter": 3,
+  "topic": "3.8 Clearing and settlement",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 3.1.15",
+  "answer": "B",
+  "en": {
+   "stem": "What does delivery versus payment (DvP) mean?",
+   "options": {
+    "A": "Securities are delivered without payment",
+    "B": "Securities and cash are exchanged simultaneously",
+    "C": "Cash is paid a week before delivery",
+    "D": "Payment is made in instalments"
+   },
+   "explanation": "DvP is the accepted settlement method: stock and cash are exchanged at the same time, so neither side is exposed to the other failing to deliver."
+  },
+  "ar": {
+   "stem": "ما المقصود بالتسليم مقابل الدفع؟",
+   "options": {
+    "A": "تُسلم الأوراق دون دفع",
+    "B": "تُتبادل الأوراق المالية والنقد في وقت واحد",
+    "C": "يُدفع النقد قبل التسليم بأسبوع",
+    "D": "يُدفع المبلغ على أقساط"
+   },
+   "explanation": "التسليم مقابل الدفع هو أسلوب التسوية المعتمد، إذ تُتبادل الأوراق والنقد في الوقت نفسه، فلا يتعرض أي طرف لإخفاق الآخر في التسليم."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-03-079",
+  "exam": "CME-1A",
+  "chapter": 3,
+  "topic": "3.8 Clearing and settlement",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 3.1.15",
+  "answer": "A",
+  "en": {
+   "stem": "A trade is executed on Monday in a T+2 market with no holidays. When does it settle?",
+   "options": {
+    "A": "Wednesday",
+    "B": "Tuesday",
+    "C": "Monday",
+    "D": "Thursday"
+   },
+   "explanation": "T+2 means settlement two business days after the trade date, so a Monday trade settles on Wednesday."
+  },
+  "ar": {
+   "stem": "نُفذت صفقة يوم الاثنين في سوق تسويته T+2 دون عطل. متى تتم تسويتها؟",
+   "options": {
+    "A": "الأربعاء",
+    "B": "الثلاثاء",
+    "C": "الاثنين",
+    "D": "الخميس"
+   },
+   "explanation": "تعني T+2 التسوية بعد يومي عمل من تاريخ الصفقة، فتُسوى صفقة الاثنين يوم الأربعاء."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-03-080",
+  "exam": "CME-1A",
+  "chapter": 3,
+  "topic": "3.8 Clearing and settlement",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 3.1.15",
+  "answer": "B",
+  "en": {
+   "stem": "Which markets moved to T+1 settlement in May 2024?",
+   "options": {
+    "A": "Japan",
+    "B": "North America (US, Canada and Mexico)",
+    "C": "The UK",
+    "D": "The EU"
+   },
+   "explanation": "North America moved to T+1 in May 2024. The EU was consulting on the same move at the time the workbook was written."
+  },
+  "ar": {
+   "stem": "أي الأسواق انتقلت إلى التسوية T+1 في مايو 2024؟",
+   "options": {
+    "A": "اليابان",
+    "B": "أمريكا الشمالية (الولايات المتحدة وكندا والمكسيك)",
+    "C": "المملكة المتحدة",
+    "D": "الاتحاد الأوروبي"
+   },
+   "explanation": "انتقلت أمريكا الشمالية إلى التسوية T+1 في مايو 2024، وكان الاتحاد الأوروبي يدرس الخطوة نفسها وقت إعداد المنهج."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-03-081",
+  "exam": "CME-1A",
+  "chapter": 3,
+  "topic": "3.8 Clearing and settlement",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 3.1.14",
+  "answer": "D",
+  "en": {
+   "stem": "What is clearing?",
+   "options": {
+    "A": "The final exchange of cash and stock",
+    "B": "Paying dividends",
+    "C": "Listing new shares",
+    "D": "Defining and formalising what each side must deliver, including matching and confirming trade details"
+   },
+   "explanation": "Clearing defines and formalises each party's obligations: recording and matching trade details, agreeing settlement, calculating obligations and managing margin. Settlement is the final exchange."
+  },
+  "ar": {
+   "stem": "ما المقصود بالمقاصة؟",
+   "options": {
+    "A": "التبادل النهائي للنقد والأوراق",
+    "B": "دفع التوزيعات",
+    "C": "إدراج أسهم جديدة",
+    "D": "تحديد ما يجب على كل طرف تسليمه وإضفاء الصفة النظامية عليه، بما في ذلك مطابقة تفاصيل الصفقة وتأكيدها"
+   },
+   "explanation": "تحدد المقاصة التزامات كل طرف وتضفي عليها الصفة النظامية: تسجيل تفاصيل الصفقة ومطابقتها، والاتفاق على التسوية، وحساب الالتزامات، وإدارة الهامش، أما التسوية فهي التبادل النهائي."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-03-082",
+  "exam": "CME-1A",
+  "chapter": 3,
+  "topic": "3.1 Benefits of shares",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 3.1.3",
+  "answer": "B",
+  "en": {
+   "stem": "A share trades at 4.00 and pays an annual dividend of 0.12 per share. What is the dividend yield?",
+   "options": {
+    "A": "1.5%",
+    "B": "3.0%",
+    "C": "4.0%",
+    "D": "6.0%"
+   },
+   "explanation": "Dividend yield = dividend per share ÷ share price × 100 = 0.12 ÷ 4.00 × 100 = 3.0%."
+  },
+  "ar": {
+   "stem": "يُتداول سهم بسعر 4.00 ويدفع توزيعًا سنويًا قدره 0.12 للسهم. ما عائد التوزيعات؟",
+   "options": {
+    "A": "1.5%",
+    "B": "3.0%",
+    "C": "4.0%",
+    "D": "6.0%"
+   },
+   "explanation": "عائد التوزيعات = التوزيع للسهم ÷ سعر السهم × 100 = 0.12 ÷ 4.00 × 100 = 3.0%."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-03-083",
+  "exam": "CME-1A",
+  "chapter": 3,
+  "topic": "3.1 Benefits of shares",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 3.1.3",
+  "answer": "C",
+  "en": {
+   "stem": "A share trades at 60.00 and pays an annual dividend of 1.50 per share. What is the dividend yield?",
+   "options": {
+    "A": "5.0%",
+    "B": "3.5%",
+    "C": "2.5%",
+    "D": "1.2%"
+   },
+   "explanation": "Dividend yield = dividend per share ÷ share price × 100 = 1.50 ÷ 60.00 × 100 = 2.5%."
+  },
+  "ar": {
+   "stem": "يُتداول سهم بسعر 60.00 ويدفع توزيعًا سنويًا قدره 1.50 للسهم. ما عائد التوزيعات؟",
+   "options": {
+    "A": "5.0%",
+    "B": "3.5%",
+    "C": "2.5%",
+    "D": "1.2%"
+   },
+   "explanation": "عائد التوزيعات = التوزيع للسهم ÷ سعر السهم × 100 = 1.50 ÷ 60.00 × 100 = 2.5%."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-03-084",
+  "exam": "CME-1A",
+  "chapter": 3,
+  "topic": "3.1 Benefits of shares",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 3.1.3",
+  "answer": "C",
+  "en": {
+   "stem": "A share trades at 28.00 and pays an annual dividend of 0.84 per share. What is the dividend yield?",
+   "options": {
+    "A": "6.0%",
+    "B": "4.0%",
+    "C": "3.0%",
+    "D": "1.5%"
+   },
+   "explanation": "Dividend yield = dividend per share ÷ share price × 100 = 0.84 ÷ 28.00 × 100 = 3.0%."
+  },
+  "ar": {
+   "stem": "يُتداول سهم بسعر 28.00 ويدفع توزيعًا سنويًا قدره 0.84 للسهم. ما عائد التوزيعات؟",
+   "options": {
+    "A": "6.0%",
+    "B": "4.0%",
+    "C": "3.0%",
+    "D": "1.5%"
+   },
+   "explanation": "عائد التوزيعات = التوزيع للسهم ÷ سعر السهم × 100 = 0.84 ÷ 28.00 × 100 = 3.0%."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-03-085",
+  "exam": "CME-1A",
+  "chapter": 3,
+  "topic": "3.1 Benefits of shares",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 3.1.3",
+  "answer": "C",
+  "en": {
+   "stem": "A share trades at 45.00 and pays an annual dividend of 2.25 per share. What is the dividend yield?",
+   "options": {
+    "A": "10.0%",
+    "B": "6.0%",
+    "C": "5.0%",
+    "D": "2.5%"
+   },
+   "explanation": "Dividend yield = dividend per share ÷ share price × 100 = 2.25 ÷ 45.00 × 100 = 5.0%."
+  },
+  "ar": {
+   "stem": "يُتداول سهم بسعر 45.00 ويدفع توزيعًا سنويًا قدره 2.25 للسهم. ما عائد التوزيعات؟",
+   "options": {
+    "A": "10.0%",
+    "B": "6.0%",
+    "C": "5.0%",
+    "D": "2.5%"
+   },
+   "explanation": "عائد التوزيعات = التوزيع للسهم ÷ سعر السهم × 100 = 2.25 ÷ 45.00 × 100 = 5.0%."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-03-086",
+  "exam": "CME-1A",
+  "chapter": 3,
+  "topic": "3.3 Corporate actions",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 3.1.7",
+  "answer": "B",
+  "en": {
+   "stem": "A share trades at 10.00. The company makes a 1-for-4 rights issue at 7.00. What is the theoretical ex-rights price?",
+   "options": {
+    "A": "10.00",
+    "B": "9.40",
+    "C": "8.90",
+    "D": "8.50"
+   },
+   "explanation": "TERP = (old shares × price + new shares × subscription price) ÷ total shares = (4 × 10.00 + 1 × 7.00) ÷ 5 = 9.40."
+  },
+  "ar": {
+   "stem": "يُتداول سهم بسعر 10.00، وأعلنت الشركة إصدار حقوق بنسبة 1 لكل 4 بسعر 7.00. ما السعر النظري بعد الحقوق؟",
+   "options": {
+    "A": "10.00",
+    "B": "9.40",
+    "C": "8.90",
+    "D": "8.50"
+   },
+   "explanation": "السعر النظري = (الأسهم القديمة × السعر + الأسهم الجديدة × سعر الاكتتاب) ÷ إجمالي الأسهم = (4 × 10.00 + 1 × 7.00) ÷ 5 = 9.40."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-03-087",
+  "exam": "CME-1A",
+  "chapter": 3,
+  "topic": "3.3 Corporate actions",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 3.1.7",
+  "answer": "B",
+  "en": {
+   "stem": "A share trades at 24.00. The company makes a 2-for-5 rights issue at 17.00. What is the theoretical ex-rights price?",
+   "options": {
+    "A": "24.00",
+    "B": "22.00",
+    "C": "21.50",
+    "D": "20.50"
+   },
+   "explanation": "TERP = (old shares × price + new shares × subscription price) ÷ total shares = (5 × 24.00 + 2 × 17.00) ÷ 7 = 22.00."
+  },
+  "ar": {
+   "stem": "يُتداول سهم بسعر 24.00، وأعلنت الشركة إصدار حقوق بنسبة 2 لكل 5 بسعر 17.00. ما السعر النظري بعد الحقوق؟",
+   "options": {
+    "A": "24.00",
+    "B": "22.00",
+    "C": "21.50",
+    "D": "20.50"
+   },
+   "explanation": "السعر النظري = (الأسهم القديمة × السعر + الأسهم الجديدة × سعر الاكتتاب) ÷ إجمالي الأسهم = (5 × 24.00 + 2 × 17.00) ÷ 7 = 22.00."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-03-088",
+  "exam": "CME-1A",
+  "chapter": 3,
+  "topic": "3.3 Corporate actions",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 3.1.7",
+  "answer": "C",
+  "en": {
+   "stem": "A share trades at 8.00. The company makes a 1-for-3 rights issue at 6.00. What is the theoretical ex-rights price?",
+   "options": {
+    "A": "8.30",
+    "B": "8.00",
+    "C": "7.50",
+    "D": "7.00"
+   },
+   "explanation": "TERP = (old shares × price + new shares × subscription price) ÷ total shares = (3 × 8.00 + 1 × 6.00) ÷ 4 = 7.50."
+  },
+  "ar": {
+   "stem": "يُتداول سهم بسعر 8.00، وأعلنت الشركة إصدار حقوق بنسبة 1 لكل 3 بسعر 6.00. ما السعر النظري بعد الحقوق؟",
+   "options": {
+    "A": "8.30",
+    "B": "8.00",
+    "C": "7.50",
+    "D": "7.00"
+   },
+   "explanation": "السعر النظري = (الأسهم القديمة × السعر + الأسهم الجديدة × سعر الاكتتاب) ÷ إجمالي الأسهم = (3 × 8.00 + 1 × 6.00) ÷ 4 = 7.50."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-03-089",
+  "exam": "CME-1A",
+  "chapter": 3,
+  "topic": "3.3 Corporate actions",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 3.1.7",
+  "answer": "C",
+  "en": {
+   "stem": "A share trades at 9.00. The company makes a 1-for-2 bonus issue (European convention). What is the theoretical ex-bonus price?",
+   "options": {
+    "A": "18.00",
+    "B": "8.00",
+    "C": "6.00",
+    "D": "4.50"
+   },
+   "explanation": "The company's value is spread over more shares: 9.00 × 2 ÷ (2 + 1) = 6.00."
+  },
+  "ar": {
+   "stem": "يُتداول سهم بسعر 9.00، وأعلنت الشركة إصدار منحة بنسبة 1 لكل 2 (وفق الصيغة الأوروبية). ما السعر النظري بعد المنحة؟",
+   "options": {
+    "A": "18.00",
+    "B": "8.00",
+    "C": "6.00",
+    "D": "4.50"
+   },
+   "explanation": "تتوزع قيمة الشركة على عدد أكبر من الأسهم: 9.00 × 2 ÷ (2 + 1) = 6.00."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-03-090",
+  "exam": "CME-1A",
+  "chapter": 3,
+  "topic": "3.3 Corporate actions",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 3.1.7",
+  "answer": "C",
+  "en": {
+   "stem": "A share trades at 25.00. The company makes a 1-for-4 bonus issue (European convention). What is the theoretical ex-bonus price?",
+   "options": {
+    "A": "100.00",
+    "B": "24.00",
+    "C": "20.00",
+    "D": "12.50"
+   },
+   "explanation": "The company's value is spread over more shares: 25.00 × 4 ÷ (4 + 1) = 20.00."
+  },
+  "ar": {
+   "stem": "يُتداول سهم بسعر 25.00، وأعلنت الشركة إصدار منحة بنسبة 1 لكل 4 (وفق الصيغة الأوروبية). ما السعر النظري بعد المنحة؟",
+   "options": {
+    "A": "100.00",
+    "B": "24.00",
+    "C": "20.00",
+    "D": "12.50"
+   },
+   "explanation": "تتوزع قيمة الشركة على عدد أكبر من الأسهم: 25.00 × 4 ÷ (4 + 1) = 20.00."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-03-091",
+  "exam": "CME-1A",
+  "chapter": 3,
+  "topic": "3.3 Corporate actions",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 3.1.7",
+  "answer": "C",
+  "en": {
+   "stem": "A share trades at 50.00. The company makes a 3-for-2 bonus issue (European convention). What is the theoretical ex-bonus price?",
+   "options": {
+    "A": "47.00",
+    "B": "33.33",
+    "C": "20.00",
+    "D": "12.50"
+   },
+   "explanation": "The company's value is spread over more shares: 50.00 × 2 ÷ (2 + 3) = 20.00."
+  },
+  "ar": {
+   "stem": "يُتداول سهم بسعر 50.00، وأعلنت الشركة إصدار منحة بنسبة 3 لكل 2 (وفق الصيغة الأوروبية). ما السعر النظري بعد المنحة؟",
+   "options": {
+    "A": "47.00",
+    "B": "33.33",
+    "C": "20.00",
+    "D": "12.50"
+   },
+   "explanation": "تتوزع قيمة الشركة على عدد أكبر من الأسهم: 50.00 × 2 ÷ (2 + 3) = 20.00."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-03-092",
+  "exam": "CME-1A",
+  "chapter": 3,
+  "topic": "3.1 Ordinary and preference shares",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 3.1.2",
+  "answer": "A",
+  "en": {
+   "stem": "A cumulative preference share normally pays $2 a year. The company skips last year's dividend and has enough profit this year. How much does the holder receive this year?",
+   "options": {
+    "A": "$4",
+    "B": "$0",
+    "C": "$6",
+    "D": "$2"
+   },
+   "explanation": "With cumulative preference shares, unpaid dividends accumulate. This year the holder receives the $2 arrears plus the current $2, so $4. A non-cumulative holder would get only $2."
+  },
+  "ar": {
+   "stem": "يدفع سهم ممتاز تراكمي عادة دولارين سنويًا. لم تدفع الشركة توزيع العام الماضي، ولديها أرباح كافية هذا العام. كم يحصل حامل السهم هذا العام؟",
+   "options": {
+    "A": "4 دولارات",
+    "B": "0 دولار",
+    "C": "6 دولارات",
+    "D": "دولاران"
+   },
+   "explanation": "في الأسهم الممتازة التراكمية تتراكم التوزيعات غير المدفوعة، فيحصل حامل السهم هذا العام على متأخرات دولارين إضافة إلى دولارين للسنة الحالية، أي 4 دولارات، بينما يحصل حامل السهم غير التراكمي على دولارين فقط."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-03-101",
+  "exam": "CME-1A",
+  "chapter": 3,
+  "topic": "3.1 Company formation",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 3.1.1",
+  "answer": "B",
+  "en": {
+   "stem": "In the UK, which document confirms the founders' intention to form a company?",
+   "options": {
+    "A": "Share register",
+    "B": "Memorandum of Association",
+    "C": "Certificate of Incorporation",
+    "D": "Articles of Association"
+   },
+   "explanation": "A UK company lodges a Memorandum of Association, confirming the intent to form the company, together with Articles of Association, which set out the relationship between the company and its owners."
+  },
+  "ar": {
+   "stem": "في المملكة المتحدة، ما المستند الذي يؤكد نية المؤسسين تكوين شركة؟",
+   "options": {
+    "A": "سجل المساهمين",
+    "B": "عقد التأسيس (Memorandum of Association)",
+    "C": "شهادة التسجيل (Certificate of Incorporation)",
+    "D": "النظام الأساسي (Articles of Association)"
+   },
+   "explanation": "تودع الشركة في المملكة المتحدة عقد التأسيس الذي يؤكد نية تكوين الشركة، إلى جانب النظام الأساسي الذي ينظم العلاقة بين الشركة ومالكيها."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-03-102",
+  "exam": "CME-1A",
+  "chapter": 3,
+  "topic": "3.1 Company formation",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 3.1.1",
+  "answer": "B",
+  "en": {
+   "stem": "Where are the formation documents of a UK company lodged?",
+   "options": {
+    "A": "With the Bank of England",
+    "B": "With the Registrar of Companies at Companies House",
+    "C": "With the company's auditors",
+    "D": "With the London Stock Exchange"
+   },
+   "explanation": "In the UK, the Memorandum and Articles of Association are lodged with the Registrar of Companies at Companies House."
+  },
+  "ar": {
+   "stem": "أين تُودَع مستندات تأسيس الشركة في المملكة المتحدة؟",
+   "options": {
+    "A": "لدى بنك إنجلترا",
+    "B": "لدى مسجل الشركات في دار الشركات (Companies House)",
+    "C": "لدى مراجعي حسابات الشركة",
+    "D": "لدى بورصة لندن"
+   },
+   "explanation": "في المملكة المتحدة يُودَع عقد التأسيس والنظام الأساسي لدى مسجل الشركات في دار الشركات (Companies House)."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-03-103",
+  "exam": "CME-1A",
+  "chapter": 3,
+  "topic": "3.1 Company formation",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 3.1.1",
+  "answer": "B",
+  "en": {
+   "stem": "In the US, what must be lodged with the Secretary of State office of the relevant state to form a company?",
+   "options": {
+    "A": "A share certificate for each founder",
+    "B": "Articles of Incorporation or a Certificate of Incorporation",
+    "C": "A Memorandum of Understanding",
+    "D": "A prospectus approved by the stock exchange"
+   },
+   "explanation": "US companies are formed by lodging Articles of Incorporation or a Certificate of Incorporation with the Secretary of State office of the relevant state."
+  },
+  "ar": {
+   "stem": "في الولايات المتحدة، ما الذي يجب إيداعه لدى مكتب وزير الخارجية في الولاية المعنية لتكوين شركة؟",
+   "options": {
+    "A": "شهادة أسهم لكل مؤسس",
+    "B": "عقد التأسيس أو شهادة التأسيس (Articles/Certificate of Incorporation)",
+    "C": "مذكرة تفاهم",
+    "D": "نشرة إصدار معتمدة من البورصة"
+   },
+   "explanation": "تُؤسَّس الشركات الأمريكية بإيداع عقد التأسيس أو شهادة التأسيس لدى مكتب وزير الخارجية في الولاية المعنية."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-03-104",
+  "exam": "CME-1A",
+  "chapter": 3,
+  "topic": "3.1 Company formation",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 3.1.1",
+  "answer": "D",
+  "en": {
+   "stem": "A UK company has 'Ltd' at the end of its name. What does this tell you?",
+   "options": {
+    "A": "It is a public company that is not listed",
+    "B": "It is a public company listed in London",
+    "C": "It is a nominee company",
+    "D": "It is a private company"
+   },
+   "explanation": "UK private companies use 'limited' or 'ltd' in their names, while UK public companies use 'plc'."
+  },
+  "ar": {
+   "stem": "تنتهي تسمية شركة بريطانية بعبارة 'Ltd'. ماذا يدل ذلك؟",
+   "options": {
+    "A": "أنها شركة عامة غير مدرجة",
+    "B": "أنها شركة عامة مدرجة في لندن",
+    "C": "أنها شركة حفظ أمين (nominee)",
+    "D": "أنها شركة خاصة"
+   },
+   "explanation": "تستخدم الشركات الخاصة في المملكة المتحدة كلمة 'limited' أو 'ltd' في أسمائها، بينما تستخدم الشركات العامة 'plc'."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-03-105",
+  "exam": "CME-1A",
+  "chapter": 3,
+  "topic": "3.1 Company formation",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 3.1.1",
+  "answer": "C",
+  "en": {
+   "stem": "Which statement about listed companies is correct?",
+   "options": {
+    "A": "Private companies may list without changing status",
+    "B": "Listed companies cannot have 'plc' in their name",
+    "C": "All listed companies are public companies",
+    "D": "All public companies are listed"
+   },
+   "explanation": "Only public companies may issue shares to the public, so every listed company is public; however, a public company need not be listed."
+  },
+  "ar": {
+   "stem": "أي العبارات التالية عن الشركات المدرجة صحيحة؟",
+   "options": {
+    "A": "يجوز للشركات الخاصة الإدراج دون تغيير وضعها",
+    "B": "لا يجوز أن تحمل الشركات المدرجة عبارة 'plc' في اسمها",
+    "C": "جميع الشركات المدرجة شركات عامة",
+    "D": "جميع الشركات العامة مدرجة"
+   },
+   "explanation": "لا يجوز طرح الأسهم للجمهور إلا للشركات العامة، لذا فكل شركة مدرجة هي شركة عامة، ولكن لا يلزم أن تكون كل شركة عامة مدرجة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-03-106",
+  "exam": "CME-1A",
+  "chapter": 3,
+  "topic": "3.1 Company formation",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 3.1.1",
+  "answer": "A",
+  "en": {
+   "stem": "An investor subscribed for 5,000 fully paid ordinary shares of $0.01 each. The company later goes bankrupt. What is the most the investor can lose?",
+   "options": {
+    "A": "$50",
+    "B": "$5",
+    "C": "$500",
+    "D": "$5,000"
+   },
+   "explanation": "With limited liability, a shareholder's liability is limited to what they agreed to pay on subscription: 5,000 × $0.01 = $50."
+  },
+  "ar": {
+   "stem": "اكتتب مستثمر في 5,000 سهم عادي مدفوع بالكامل بقيمة 0.01 دولار للسهم، ثم أفلست الشركة. ما أقصى مبلغ يمكن أن يخسره المستثمر؟",
+   "options": {
+    "A": "50 دولار",
+    "B": "5 دولارات",
+    "C": "500 دولار",
+    "D": "5,000 دولار"
+   },
+   "explanation": "بموجب المسؤولية المحدودة تقتصر مسؤولية المساهم على ما التزم بدفعه عند الاكتتاب: 5,000 × 0.01 = 50 دولارًا."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-03-107",
+  "exam": "CME-1A",
+  "chapter": 3,
+  "topic": "3.1 Company formation",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 3.1.1",
+  "answer": "B",
+  "en": {
+   "stem": "An investor holds 400 shares of $1 nominal value on which only $0.25 per share has been paid. The company goes into liquidation. How much more can the liquidator call from this investor?",
+   "options": {
+    "A": "$0",
+    "B": "$300",
+    "C": "$400",
+    "D": "$100"
+   },
+   "explanation": "For partly paid shares the liquidator can call the unpaid balance: $0.75 unpaid × 400 shares = $300."
+  },
+  "ar": {
+   "stem": "يملك مستثمر 400 سهم بقيمة اسمية دولار واحد للسهم، دُفع منها 0.25 دولار فقط للسهم. دخلت الشركة في التصفية. ما المبلغ الإضافي الذي يمكن للمصفي مطالبة المستثمر به؟",
+   "options": {
+    "A": "0 دولار",
+    "B": "300 دولار",
+    "C": "400 دولار",
+    "D": "100 دولار"
+   },
+   "explanation": "في الأسهم المدفوعة جزئيًا يحق للمصفي المطالبة بالرصيد غير المدفوع: 0.75 دولار × 400 سهم = 300 دولار."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-03-108",
+  "exam": "CME-1A",
+  "chapter": 3,
+  "topic": "3.1 Company formation",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 3.1.1",
+  "answer": "B",
+  "en": {
+   "stem": "When a US company sets a high number of authorised shares, what trade-off does it face?",
+   "options": {
+    "A": "Fewer shareholders, but higher liability for each",
+    "B": "More room for future fundraising, but possible dilution of ownership",
+    "C": "Lower tax on dividends, but no voting rights",
+    "D": "Guaranteed listing, but higher par value"
+   },
+   "explanation": "A higher number of authorised shares gives flexibility for future fundraising and growth, but may dilute ownership and erode shareholder value."
+  },
+  "ar": {
+   "stem": "عندما تحدد شركة أمريكية عددًا كبيرًا من الأسهم المصرح بها، ما الموازنة التي تواجهها؟",
+   "options": {
+    "A": "عدد أقل من المساهمين مقابل مسؤولية أكبر على كل منهم",
+    "B": "مجال أوسع لجمع التمويل مستقبلًا مقابل احتمال تخفيف الملكية",
+    "C": "ضريبة أقل على الأرباح مقابل انعدام حقوق التصويت",
+    "D": "إدراج مضمون مقابل قيمة اسمية أعلى"
+   },
+   "explanation": "يمنح العدد الأكبر من الأسهم المصرح بها مرونة لجمع التمويل والنمو مستقبلًا، لكنه قد يؤدي إلى تخفيف الملكية وتآكل قيمة المساهمين."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-03-109",
+  "exam": "CME-1A",
+  "chapter": 3,
+  "topic": "3.1 Company formation",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 3.1.1",
+  "answer": "B",
+  "en": {
+   "stem": "What is another name for partly paid shares?",
+   "options": {
+    "A": "Bearer shares",
+    "B": "Contributing shares",
+    "C": "Treasury shares",
+    "D": "Bonus shares"
+   },
+   "explanation": "Shares on which only part of the nominal value has been paid are called partly paid or contributing shares."
+  },
+  "ar": {
+   "stem": "ما الاسم الآخر للأسهم المدفوعة جزئيًا؟",
+   "options": {
+    "A": "الأسهم لحاملها",
+    "B": "الأسهم المساهِمة (contributing shares)",
+    "C": "أسهم الخزينة",
+    "D": "أسهم المنحة"
+   },
+   "explanation": "الأسهم التي لم يُدفع سوى جزء من قيمتها الاسمية تُسمى الأسهم المدفوعة جزئيًا أو الأسهم المساهِمة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-03-110",
+  "exam": "CME-1A",
+  "chapter": 3,
+  "topic": "3.1 Ordinary and preference shares",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 3.1.2",
+  "answer": "C",
+  "en": {
+   "stem": "Which term is used in some markets for ordinary shares?",
+   "options": {
+    "A": "Preferred stock",
+    "B": "Depositary receipts",
+    "C": "Common stock",
+    "D": "Debentures"
+   },
+   "explanation": "Equity capital may be called ordinary shares, common shares or common stock; all carry the full risk and reward of investing in the company."
+  },
+  "ar": {
+   "stem": "ما المصطلح المستخدم في بعض الأسواق للدلالة على الأسهم العادية؟",
+   "options": {
+    "A": "الأسهم الممتازة (preferred stock)",
+    "B": "شهادات الإيداع",
+    "C": "الأسهم المشتركة (common stock)",
+    "D": "سندات الدين المضمونة"
+   },
+   "explanation": "قد يُطلق على رأس المال السهمي اسم الأسهم العادية أو الأسهم المشتركة، وجميعها تتحمل كامل مخاطر الاستثمار في الشركة وعوائده."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-03-111",
+  "exam": "CME-1A",
+  "chapter": 3,
+  "topic": "3.1 Ordinary and preference shares",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 3.1.2",
+  "answer": "C",
+  "en": {
+   "stem": "How often do companies tend to pay dividends on ordinary shares?",
+   "options": {
+    "A": "Monthly, by law",
+    "B": "Only when the company is wound up",
+    "C": "Half-yearly or even quarterly",
+    "D": "Only once every five years"
+   },
+   "explanation": "Dividends on ordinary shares tend to be paid half-yearly or even quarterly."
+  },
+  "ar": {
+   "stem": "كم مرة تميل الشركات إلى توزيع أرباح على الأسهم العادية؟",
+   "options": {
+    "A": "شهريًا بحكم النظام",
+    "B": "عند تصفية الشركة فقط",
+    "C": "نصف سنوي أو حتى ربع سنوي",
+    "D": "مرة واحدة كل خمس سنوات فقط"
+   },
+   "explanation": "تميل الشركات إلى توزيع الأرباح على الأسهم العادية بشكل نصف سنوي أو حتى ربع سنوي."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-03-112",
+  "exam": "CME-1A",
+  "chapter": 3,
+  "topic": "3.1 Ordinary and preference shares",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 3.1.2",
+  "answer": "D",
+  "en": {
+   "stem": "Directors recommend accepting a takeover offer. Who decides whether the resolution is passed?",
+   "options": {
+    "A": "The company's auditors",
+    "B": "The stock exchange",
+    "C": "The directors alone",
+    "D": "The shareholders, by voting"
+   },
+   "explanation": "As owners, shareholders vote yes or no on resolutions put forward by directors; if they vote no, the resolution is not passed."
+  },
+  "ar": {
+   "stem": "أوصى أعضاء مجلس الإدارة بقبول عرض استحواذ. من يقرر ما إذا كان القرار سيُعتمد؟",
+   "options": {
+    "A": "مراجعو حسابات الشركة",
+    "B": "البورصة",
+    "C": "أعضاء مجلس الإدارة وحدهم",
+    "D": "المساهمون عبر التصويت"
+   },
+   "explanation": "بصفتهم مالكين، يصوت المساهمون بالموافقة أو الرفض على القرارات التي يقترحها المجلس، وإذا رفضوها لا يُعتمد القرار."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-03-113",
+  "exam": "CME-1A",
+  "chapter": 3,
+  "topic": "3.1 Ordinary and preference shares",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 3.1.2",
+  "answer": "D",
+  "en": {
+   "stem": "A company is wound up. After the tax authorities, bank, suppliers and other creditors are paid, a surplus remains. Who is it paid to?",
+   "options": {
+    "A": "The tax authorities",
+    "B": "The directors",
+    "C": "The company's employees",
+    "D": "The ordinary shareholders"
+   },
+   "explanation": "Ordinary shareholders are paid after everybody else; if anything is left, it all belongs to them."
+  },
+  "ar": {
+   "stem": "صُفيت شركة، وبعد سداد مستحقات الجهات الضريبية والبنك والموردين والدائنين الآخرين تبقى فائض. لمن يُدفع؟",
+   "options": {
+    "A": "الجهات الضريبية",
+    "B": "أعضاء مجلس الإدارة",
+    "C": "موظفي الشركة",
+    "D": "المساهمين العاديين"
+   },
+   "explanation": "يُدفع للمساهمين العاديين بعد الجميع، وإذا تبقى شيء فهو ملك لهم بالكامل."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-03-114",
+  "exam": "CME-1A",
+  "chapter": 3,
+  "topic": "3.1 Ordinary and preference shares",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 3.1.2",
+  "answer": "B",
+  "en": {
+   "stem": "What feature does a convertible preference share have?",
+   "options": {
+    "A": "Full voting rights on all resolutions",
+    "B": "An option to convert into the company's ordinary shares on pre-set terms",
+    "C": "A dividend that rises with inflation",
+    "D": "A guaranteed repayment date at twice nominal value"
+   },
+   "explanation": "Convertible preference shares carry an option to convert into the company's ordinary shares at set intervals and on pre-set terms."
+  },
+  "ar": {
+   "stem": "ما الميزة التي يتمتع بها السهم الممتاز القابل للتحويل؟",
+   "options": {
+    "A": "حقوق تصويت كاملة على جميع القرارات",
+    "B": "خيار التحويل إلى أسهم عادية في الشركة وفق شروط محددة مسبقًا",
+    "C": "توزيعات ترتفع مع التضخم",
+    "D": "تاريخ سداد مضمون بضعف القيمة الاسمية"
+   },
+   "explanation": "تمنح الأسهم الممتازة القابلة للتحويل خيار تحويلها إلى أسهم عادية في الشركة على فترات محددة ووفق شروط مسبقة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-03-115",
+  "exam": "CME-1A",
+  "chapter": 3,
+  "topic": "3.1 Ordinary and preference shares",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 3.1.2",
+  "answer": "C",
+  "en": {
+   "stem": "What term describes the legal priority preference shares have over ordinary shares for earnings and assets?",
+   "options": {
+    "A": "Liquidity",
+    "B": "Dilution",
+    "C": "Seniority",
+    "D": "Novation"
+   },
+   "explanation": "Preference shares have legal priority, known as seniority, over ordinary shares for earnings and, in bankruptcy, for assets."
+  },
+  "ar": {
+   "stem": "ما المصطلح الذي يصف الأولوية النظامية للأسهم الممتازة على الأسهم العادية في الأرباح والأصول؟",
+   "options": {
+    "A": "السيولة",
+    "B": "التخفيف",
+    "C": "الأقدمية (seniority)",
+    "D": "الإحلال (novation)"
+   },
+   "explanation": "تتمتع الأسهم الممتازة بأولوية نظامية تُعرف بالأقدمية على الأسهم العادية في الأرباح، وفي الأصول عند الإفلاس."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-03-116",
+  "exam": "CME-1A",
+  "chapter": 3,
+  "topic": "3.1 Ordinary and preference shares",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 3.1.2",
+  "answer": "D",
+  "en": {
+   "stem": "An investor holds £5,000 nominal of 6½% preference shares with the dividend paid in two equal half-yearly instalments. How much is each instalment, assuming sufficient profits?",
+   "options": {
+    "A": "£65.00",
+    "B": "£325.00",
+    "C": "£650.00",
+    "D": "£162.50"
+   },
+   "explanation": "Annual dividend = £5,000 × 6.5% = £325, paid in two equal instalments of £162.50."
+  },
+  "ar": {
+   "stem": "يملك مستثمر أسهمًا ممتازة بقيمة اسمية 5,000 جنيه بعائد 6.5% تُدفع توزيعاتها على قسطين نصف سنويين متساويين. كم يبلغ كل قسط بافتراض كفاية الأرباح؟",
+   "options": {
+    "A": "65.00 جنيه",
+    "B": "325.00 جنيه",
+    "C": "650.00 جنيه",
+    "D": "162.50 جنيه"
+   },
+   "explanation": "التوزيع السنوي = 5,000 × 6.5% = 325 جنيهًا، يُدفع على قسطين متساويين قيمة كل منهما 162.50 جنيه."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-03-117",
+  "exam": "CME-1A",
+  "chapter": 3,
+  "topic": "3.1 Ordinary and preference shares",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 3.1.2",
+  "answer": "C",
+  "en": {
+   "stem": "A non-cumulative preference share normally pays $1.50 a year. Last year's dividend was not paid; this year profits are sufficient. How much does the holder receive this year?",
+   "options": {
+    "A": "$0",
+    "B": "$4.50",
+    "C": "$1.50",
+    "D": "$3.00"
+   },
+   "explanation": "With non-cumulative shares, a dividend missed in a year of insufficient profits is lost, so only the current $1.50 is paid."
+  },
+  "ar": {
+   "stem": "سهم ممتاز غير تراكمي يدفع عادة 1.50 دولار سنويًا. لم تُدفع توزيعات العام الماضي، وأرباح هذا العام كافية. كم يحصل حامله هذا العام؟",
+   "options": {
+    "A": "0 دولار",
+    "B": "4.50 دولار",
+    "C": "1.50 دولار",
+    "D": "3.00 دولار"
+   },
+   "explanation": "في الأسهم غير التراكمية تضيع التوزيعات التي لم تُدفع في سنة عدم كفاية الأرباح، فلا يُدفع إلا توزيع العام الحالي البالغ 1.50 دولار."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-03-118",
+  "exam": "CME-1A",
+  "chapter": 3,
+  "topic": "3.1 Ordinary and preference shares",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 3.1.2",
+  "answer": "C",
+  "en": {
+   "stem": "A cumulative preference share normally pays $3 a year. No dividend was paid in either of the last two years. This year profits are ample. What is the holder entitled to receive this year?",
+   "options": {
+    "A": "$3",
+    "B": "$6",
+    "C": "$9",
+    "D": "$12"
+   },
+   "explanation": "Cumulative shares carry arrears forward: two missed years ($6) plus the current year ($3) gives $9, assuming sufficient profits."
+  },
+  "ar": {
+   "stem": "سهم ممتاز تراكمي يدفع عادة 3 دولارات سنويًا. لم تُدفع أي توزيعات في العامين الماضيين، وأرباح هذا العام وفيرة. ما المبلغ الذي يستحقه حامله هذا العام؟",
+   "options": {
+    "A": "3 دولارات",
+    "B": "6 دولارات",
+    "C": "9 دولارات",
+    "D": "12 دولارًا"
+   },
+   "explanation": "تُرحَّل المتأخرات في الأسهم التراكمية: سنتان فائتتان (6 دولارات) إضافة إلى العام الحالي (3 دولارات) = 9 دولارات بافتراض كفاية الأرباح."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-03-119",
+  "exam": "CME-1A",
+  "chapter": 3,
+  "topic": "3.1 Ordinary and preference shares",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 3.1.2",
+  "answer": "C",
+  "en": {
+   "stem": "When would the capital on an irredeemable preference share normally be repaid?",
+   "options": {
+    "A": "On a fixed date set at issue",
+    "B": "After ten years at market value",
+    "C": "Only if the company is wound up, at nominal value if funds allow",
+    "D": "Whenever the holder asks for it"
+   },
+   "explanation": "Irredeemable means there is no fixed repayment date; capital is normally repaid only on winding up, at nominal value if funds allow and ahead of ordinary shareholders."
+  },
+  "ar": {
+   "stem": "متى يُسدَّد عادة رأس مال السهم الممتاز غير القابل للاسترداد؟",
+   "options": {
+    "A": "في تاريخ محدد عند الإصدار",
+    "B": "بعد عشر سنوات بالقيمة السوقية",
+    "C": "فقط عند تصفية الشركة، بالقيمة الاسمية إذا سمحت الأموال",
+    "D": "متى طلب حامله ذلك"
+   },
+   "explanation": "غير قابل للاسترداد يعني عدم وجود تاريخ سداد محدد، ولا يُرد رأس المال عادة إلا عند التصفية بالقيمة الاسمية إن كفت الأموال، وقبل المساهمين العاديين."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-03-120",
+  "exam": "CME-1A",
+  "chapter": 3,
+  "topic": "3.1 Ordinary and preference shares",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 3.1.2",
+  "answer": "D",
+  "en": {
+   "stem": "How do US 'preferreds' differ from US 'preferred stocks'?",
+   "options": {
+    "A": "Preferreds are ordinary shares; preferred stocks are bank deposits",
+    "B": "Preferreds carry votes; preferred stocks never pay dividends",
+    "C": "They are identical instruments under different names",
+    "D": "Preferreds are hybrid bonds; preferred stocks are similar to preference shares"
+   },
+   "explanation": "Although the names sound alike, US preferreds are considered hybrid bonds, whereas preferred stocks are similar to preference shares in practice."
+  },
+  "ar": {
+   "stem": "ما الفرق بين 'preferreds' و'preferred stocks' في الولايات المتحدة؟",
+   "options": {
+    "A": "الأولى أسهم عادية والثانية ودائع مصرفية",
+    "B": "الأولى لها حق تصويت والثانية لا تدفع توزيعات أبدًا",
+    "C": "هما أداة واحدة بتسميتين مختلفتين",
+    "D": "الأولى سندات هجينة والثانية مماثلة للأسهم الممتازة"
+   },
+   "explanation": "رغم تشابه الاسمين، تُعد 'preferreds' الأمريكية سندات هجينة، بينما تشبه 'preferred stocks' الأسهم الممتازة من الناحية العملية."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-03-121",
+  "exam": "CME-1A",
+  "chapter": 3,
+  "topic": "3.1 Benefits of shares",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 3.1.3",
+  "answer": "B",
+  "en": {
+   "stem": "What is the dividend yield of a share?",
+   "options": {
+    "A": "The capital gain made over a year",
+    "B": "The dividend expressed as a percentage of the current share price",
+    "C": "The profit kept back in the business",
+    "D": "The share price divided by the nominal value"
+   },
+   "explanation": "Dividend yield is the dividend as a percentage of the current share price, which lets investors compare returns with other investments."
+  },
+  "ar": {
+   "stem": "ما عائد التوزيعات للسهم؟",
+   "options": {
+    "A": "المكسب الرأسمالي المحقق خلال سنة",
+    "B": "التوزيعات منسوبة كنسبة مئوية إلى سعر السهم الحالي",
+    "C": "الأرباح المحتجزة في الشركة",
+    "D": "سعر السهم مقسومًا على قيمته الاسمية"
+   },
+   "explanation": "عائد التوزيعات هو التوزيعات كنسبة مئوية من سعر السهم الحالي، ويتيح للمستثمرين مقارنة العائد بالاستثمارات الأخرى."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-03-122",
+  "exam": "CME-1A",
+  "chapter": 3,
+  "topic": "3.1 Benefits of shares",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 3.1.3",
+  "answer": "B",
+  "en": {
+   "stem": "A share trades at 10.00 and pays an annual dividend of 0.50. What is the dividend yield?",
+   "options": {
+    "A": "20.0%",
+    "B": "5.0%",
+    "C": "2.0%",
+    "D": "0.5%"
+   },
+   "explanation": "Dividend yield = 0.50 ÷ 10.00 × 100 = 5.0%."
+  },
+  "ar": {
+   "stem": "يُتداول سهم بسعر 10.00 ويدفع توزيعات سنوية قدرها 0.50. ما عائد التوزيعات؟",
+   "options": {
+    "A": "20.0%",
+    "B": "5.0%",
+    "C": "2.0%",
+    "D": "0.5%"
+   },
+   "explanation": "عائد التوزيعات = 0.50 ÷ 10.00 × 100 = 5.0%."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-03-123",
+  "exam": "CME-1A",
+  "chapter": 3,
+  "topic": "3.1 Benefits of shares",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 3.1.3",
+  "answer": "B",
+  "en": {
+   "stem": "A company has 50 million shares trading at $4.00 each and pays total dividends of $6 million. What is its dividend yield?",
+   "options": {
+    "A": "1.5%",
+    "B": "3.0%",
+    "C": "12.0%",
+    "D": "33.3%"
+   },
+   "explanation": "Market capitalisation = 50m × $4.00 = $200m. Yield = $6m ÷ $200m × 100 = 3.0%."
+  },
+  "ar": {
+   "stem": "لدى شركة 50 مليون سهم يُتداول كل منها بسعر 4.00 دولارات، وتدفع توزيعات إجمالية قدرها 6 ملايين دولار. ما عائد التوزيعات؟",
+   "options": {
+    "A": "1.5%",
+    "B": "3.0%",
+    "C": "12.0%",
+    "D": "33.3%"
+   },
+   "explanation": "القيمة السوقية = 50 مليون × 4.00 = 200 مليون دولار. العائد = 6 ملايين ÷ 200 مليون × 100 = 3.0%."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-03-124",
+  "exam": "CME-1A",
+  "chapter": 3,
+  "topic": "3.1 Benefits of shares",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 3.1.3",
+  "answer": "C",
+  "en": {
+   "stem": "A company with 30 million shares pays total dividends of 2.4 million. Its shares trade at 1.60. What is the dividend yield?",
+   "options": {
+    "A": "12.5%",
+    "B": "8.0%",
+    "C": "5.0%",
+    "D": "1.5%"
+   },
+   "explanation": "Dividend per share = 2.4m ÷ 30m = 0.08. Yield = 0.08 ÷ 1.60 × 100 = 5.0%."
+  },
+  "ar": {
+   "stem": "شركة لديها 30 مليون سهم وتدفع توزيعات إجمالية قدرها 2.4 مليون، ويُتداول سهمها بسعر 1.60. ما عائد التوزيعات؟",
+   "options": {
+    "A": "12.5%",
+    "B": "8.0%",
+    "C": "5.0%",
+    "D": "1.5%"
+   },
+   "explanation": "التوزيع للسهم = 2.4 مليون ÷ 30 مليون = 0.08. العائد = 0.08 ÷ 1.60 × 100 = 5.0%."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-03-125",
+  "exam": "CME-1A",
+  "chapter": 3,
+  "topic": "3.1 Benefits of shares",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 3.1.3",
+  "answer": "C",
+  "en": {
+   "stem": "A share trades at 7.50 and pays an annual dividend of 0.30. What is the dividend yield?",
+   "options": {
+    "A": "2.5%",
+    "B": "3.0%",
+    "C": "4.0%",
+    "D": "25.0%"
+   },
+   "explanation": "Dividend yield = 0.30 ÷ 7.50 × 100 = 4.0%."
+  },
+  "ar": {
+   "stem": "يُتداول سهم بسعر 7.50 ويدفع توزيعات سنوية قدرها 0.30. ما عائد التوزيعات؟",
+   "options": {
+    "A": "2.5%",
+    "B": "3.0%",
+    "C": "4.0%",
+    "D": "25.0%"
+   },
+   "explanation": "عائد التوزيعات = 0.30 ÷ 7.50 × 100 = 4.0%."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-03-126",
+  "exam": "CME-1A",
+  "chapter": 3,
+  "topic": "3.1 Benefits of shares",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 3.1.3",
+  "answer": "C",
+  "en": {
+   "stem": "A share trades at 18.00. The company paid an interim dividend of 0.20 and a final dividend of 0.25. What is the dividend yield?",
+   "options": {
+    "A": "1.1%",
+    "B": "1.4%",
+    "C": "2.5%",
+    "D": "4.5%"
+   },
+   "explanation": "Total annual dividend = 0.20 + 0.25 = 0.45. Yield = 0.45 ÷ 18.00 × 100 = 2.5%."
+  },
+  "ar": {
+   "stem": "يُتداول سهم بسعر 18.00، ودفعت الشركة توزيعًا مرحليًا قدره 0.20 وتوزيعًا نهائيًا قدره 0.25. ما عائد التوزيعات؟",
+   "options": {
+    "A": "1.1%",
+    "B": "1.4%",
+    "C": "2.5%",
+    "D": "4.5%"
+   },
+   "explanation": "إجمالي التوزيعات السنوية = 0.20 + 0.25 = 0.45. العائد = 0.45 ÷ 18.00 × 100 = 2.5%."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-03-127",
+  "exam": "CME-1A",
+  "chapter": 3,
+  "topic": "3.1 Benefits of shares",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 3.1.3",
+  "answer": "C",
+  "en": {
+   "stem": "A share has a dividend yield of 4% and trades at 12.50. What annual dividend per share does it pay?",
+   "options": {
+    "A": "0.32",
+    "B": "0.40",
+    "C": "0.50",
+    "D": "3.13"
+   },
+   "explanation": "Dividend = yield × price = 4% × 12.50 = 0.50."
+  },
+  "ar": {
+   "stem": "سهم عائد توزيعاته 4% ويُتداول بسعر 12.50. ما التوزيع السنوي للسهم؟",
+   "options": {
+    "A": "0.32",
+    "B": "0.40",
+    "C": "0.50",
+    "D": "3.13"
+   },
+   "explanation": "التوزيع = العائد × السعر = 4% × 12.50 = 0.50."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-03-128",
+  "exam": "CME-1A",
+  "chapter": 3,
+  "topic": "3.1 Benefits of shares",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 3.1.3",
+  "answer": "B",
+  "en": {
+   "stem": "A company's shares trade at 2.00. It has 40 million shares and wants a dividend yield of 6%. What total dividend must it pay?",
+   "options": {
+    "A": "12.0 million",
+    "B": "4.8 million",
+    "C": "2.4 million",
+    "D": "1.2 million"
+   },
+   "explanation": "Market capitalisation = 40m × 2.00 = 80m. Total dividend = 6% × 80m = 4.8m (0.12 per share)."
+  },
+  "ar": {
+   "stem": "يُتداول سهم شركة بسعر 2.00، ولديها 40 مليون سهم، وتريد أن يبلغ عائد التوزيعات 6%. ما إجمالي التوزيعات المطلوب دفعها؟",
+   "options": {
+    "A": "12.0 مليون",
+    "B": "4.8 مليون",
+    "C": "2.4 مليون",
+    "D": "1.2 مليون"
+   },
+   "explanation": "القيمة السوقية = 40 مليون × 2.00 = 80 مليون. إجمالي التوزيعات = 6% × 80 مليون = 4.8 مليون (0.12 للسهم)."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-03-129",
+  "exam": "CME-1A",
+  "chapter": 3,
+  "topic": "3.1 Benefits of shares",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 3.1.2",
+  "answer": "C",
+  "en": {
+   "stem": "Over its life a company has made post-tax profits of $12 million and paid dividends of $8 million. What are its distributable reserves?",
+   "options": {
+    "A": "$8 million",
+    "B": "$20 million",
+    "C": "$4 million",
+    "D": "$12 million"
+   },
+   "explanation": "Distributable reserves are post-tax profits over the company's life in excess of dividends paid: $12m − $8m = $4m."
+  },
+  "ar": {
+   "stem": "حققت شركة على مدى عمرها أرباحًا بعد الضريبة قدرها 12 مليون دولار، ودفعت توزيعات بقيمة 8 ملايين دولار. ما احتياطياتها القابلة للتوزيع؟",
+   "options": {
+    "A": "8 ملايين دولار",
+    "B": "20 مليون دولار",
+    "C": "4 ملايين دولار",
+    "D": "12 مليون دولار"
+   },
+   "explanation": "الاحتياطيات القابلة للتوزيع هي الأرباح بعد الضريبة على مدى عمر الشركة بعد طرح التوزيعات المدفوعة: 12 − 8 = 4 ملايين دولار."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-03-130",
+  "exam": "CME-1A",
+  "chapter": 3,
+  "topic": "3.1 Benefits of shares",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 3.1.2",
+  "answer": "A",
+  "en": {
+   "stem": "A company starts the year with distributable reserves of $15m, makes post-tax profit of $4m and pays a dividend of $6m. Which statement is correct?",
+   "options": {
+    "A": "Closing reserves are $13m and the dividend is uncovered",
+    "B": "Closing reserves are $13m and the dividend is illegal",
+    "C": "Closing reserves are $17m and the dividend is covered",
+    "D": "Closing reserves are $25m and the dividend is covered"
+   },
+   "explanation": "15 + 4 − 6 = $13m. Paying more than the year's profit from past reserves is legal and is called a naked or uncovered dividend."
+  },
+  "ar": {
+   "stem": "تبدأ شركة العام باحتياطيات قابلة للتوزيع قدرها 15 مليون دولار، وتحقق ربحًا بعد الضريبة قدره 4 ملايين، وتدفع توزيعات بقيمة 6 ملايين. أي العبارات صحيحة؟",
+   "options": {
+    "A": "الاحتياطيات الختامية 13 مليونًا والتوزيع غير مغطى",
+    "B": "الاحتياطيات الختامية 13 مليونًا والتوزيع غير نظامي",
+    "C": "الاحتياطيات الختامية 17 مليونًا والتوزيع مغطى",
+    "D": "الاحتياطيات الختامية 25 مليونًا والتوزيع مغطى"
+   },
+   "explanation": "15 + 4 − 6 = 13 مليون دولار. ودفع توزيعات تزيد على ربح العام من احتياطيات سابقة أمر نظامي ويُسمى توزيعًا مكشوفًا أو غير مغطى."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-03-131",
+  "exam": "CME-1A",
+  "chapter": 3,
+  "topic": "3.1 Benefits of shares",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 3.1.2",
+  "answer": "C",
+  "en": {
+   "stem": "Why do companies try to pay steadily growing dividends?",
+   "options": {
+    "A": "It allows the company to avoid holding an AGM",
+    "B": "The law requires dividends to rise every year",
+    "C": "A fall in dividends can make investors less willing to hold the shares or provide capital",
+    "D": "Rising dividends reduce the company's tax bill"
+   },
+   "explanation": "A fall in dividend payments can cause a negative reaction among shareholders and a general fall in willingness to hold the shares or provide more capital."
+  },
+  "ar": {
+   "stem": "لماذا تسعى الشركات إلى دفع توزيعات متنامية بشكل مطرد؟",
+   "options": {
+    "A": "لأن ذلك يعفي الشركة من عقد الجمعية العامة السنوية",
+    "B": "لأن النظام يشترط زيادة التوزيعات سنويًا",
+    "C": "لأن انخفاض التوزيعات قد يقلل رغبة المستثمرين في الاحتفاظ بالأسهم أو تقديم رأس المال",
+    "D": "لأن زيادة التوزيعات تخفض ضريبة الشركة"
+   },
+   "explanation": "قد يؤدي انخفاض التوزيعات إلى رد فعل سلبي لدى المساهمين وتراجع عام في الرغبة في الاحتفاظ بالأسهم أو تقديم رأس مال إضافي."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-03-132",
+  "exam": "CME-1A",
+  "chapter": 3,
+  "topic": "3.1 Benefits of shares",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 3.1.2",
+  "answer": "D",
+  "en": {
+   "stem": "A company has a high dividend yield because its share price is low, as it is expected to be relatively unsuccessful. How should an investor view this yield?",
+   "options": {
+    "A": "As a sign of strong growth prospects",
+    "B": "As a guarantee of future capital gains",
+    "C": "As evidence that the company is a regulated utility",
+    "D": "As a disadvantage, since the dividend is not expected to be sustained"
+   },
+   "explanation": "Here the high current dividend is not expected to be sustained and the share price is not expected to rise, so the high yield is a disadvantage."
+  },
+  "ar": {
+   "stem": "لدى شركة عائد توزيعات مرتفع لأن سعر سهمها منخفض بسبب توقع ضعف أدائها نسبيًا. كيف ينبغي للمستثمر النظر إلى هذا العائد؟",
+   "options": {
+    "A": "علامة على آفاق نمو قوية",
+    "B": "ضمانًا لمكاسب رأسمالية مستقبلية",
+    "C": "دليلًا على أن الشركة مرفق خاضع للتنظيم",
+    "D": "عيبًا، لأنه لا يُتوقع استمرار التوزيعات"
+   },
+   "explanation": "في هذه الحالة لا يُتوقع استمرار التوزيعات المرتفعة الحالية ولا ارتفاع سعر السهم، لذا يُعد العائد المرتفع عيبًا."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-03-133",
+  "exam": "CME-1A",
+  "chapter": 3,
+  "topic": "3.1 Benefits of shares",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 3.1.2",
+  "answer": "A",
+  "en": {
+   "stem": "An investor bought 1,000 shares at 6.40 and the price is now 9.10. They have not sold. What is their position?",
+   "options": {
+    "A": "An unrealised gain of 2,700",
+    "B": "A realised gain of 2,700",
+    "C": "An unrealised gain of 9,100",
+    "D": "A realised gain of 270"
+   },
+   "explanation": "The gain is (9.10 − 6.40) × 1,000 = 2,700. Because the shares have not been sold, it is unrealised and could disappear if the price falls."
+  },
+  "ar": {
+   "stem": "اشترى مستثمر 1,000 سهم بسعر 6.40 ويبلغ السعر حاليًا 9.10 ولم يبع بعد. ما وضعه؟",
+   "options": {
+    "A": "مكسب غير محقق قدره 2,700",
+    "B": "مكسب محقق قدره 2,700",
+    "C": "مكسب غير محقق قدره 9,100",
+    "D": "مكسب محقق قدره 270"
+   },
+   "explanation": "المكسب = (9.10 − 6.40) × 1,000 = 2,700. ولأن الأسهم لم تُبع فهو مكسب غير محقق وقد يتلاشى إذا انخفض السعر."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-03-134",
+  "exam": "CME-1A",
+  "chapter": 3,
+  "topic": "3.1 Benefits of shares",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 3.1.2",
+  "answer": "B",
+  "en": {
+   "stem": "How has the long-term total return from equities been split in the recent past?",
+   "options": {
+    "A": "Mainly from shareholder perks",
+    "B": "Fairly evenly between dividends and capital gain",
+    "C": "Almost entirely from capital gain",
+    "D": "Almost entirely from dividends"
+   },
+   "explanation": "In the recent past, long-term total return from equities has been fairly evenly split between dividends and capital gain."
+  },
+  "ar": {
+   "stem": "كيف توزع العائد الإجمالي طويل الأجل من الأسهم في الماضي القريب؟",
+   "options": {
+    "A": "أساسًا من مزايا المساهمين",
+    "B": "بالتساوي تقريبًا بين التوزيعات والمكاسب الرأسمالية",
+    "C": "بالكامل تقريبًا من المكاسب الرأسمالية",
+    "D": "بالكامل تقريبًا من التوزيعات"
+   },
+   "explanation": "في الماضي القريب توزع العائد الإجمالي طويل الأجل من الأسهم بالتساوي تقريبًا بين التوزيعات والمكاسب الرأسمالية."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-03-135",
+  "exam": "CME-1A",
+  "chapter": 3,
+  "topic": "3.1 Benefits of shares",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 3.1.2",
+  "answer": "B",
+  "en": {
+   "stem": "A ferry company offers its shareholders cheap tickets. How important are such perks normally in investment decisions?",
+   "options": {
+    "A": "The main reason to buy shares",
+    "B": "A pleasant bonus but not normally a big factor",
+    "C": "A legal right of all shareholders",
+    "D": "A replacement for dividends"
+   },
+   "explanation": "Shareholder perks can be a pleasant bonus for small investors but are not normally a big factor in investment decisions."
+  },
+  "ar": {
+   "stem": "تقدم شركة عبّارات تذاكر مخفضة لمساهميها. ما أهمية هذه المزايا عادة في قرارات الاستثمار؟",
+   "options": {
+    "A": "السبب الرئيس لشراء الأسهم",
+    "B": "ميزة لطيفة لكنها ليست عادة عاملًا كبيرًا",
+    "C": "حق نظامي لجميع المساهمين",
+    "D": "بديل عن التوزيعات"
+   },
+   "explanation": "قد تكون مزايا المساهمين إضافة لطيفة لصغار المستثمرين، لكنها ليست عادة عاملًا كبيرًا في قرارات الاستثمار."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-03-136",
+  "exam": "CME-1A",
+  "chapter": 3,
+  "topic": "3.1 Benefits of shares",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 3.1.2",
+  "answer": "B",
+  "en": {
+   "stem": "An investor owns 15,000 of a company's 60,000 shares. The company offers 20,000 new shares under pre-emption rights. How many shares will the investor hold if they take up their full entitlement?",
+   "options": {
+    "A": "35,000",
+    "B": "20,000",
+    "C": "18,750",
+    "D": "15,000"
+   },
+   "explanation": "The investor owns 25%, so is offered 25% × 20,000 = 5,000 new shares, giving 20,000 in total and keeping a 25% stake."
+  },
+  "ar": {
+   "stem": "يملك مستثمر 15,000 سهم من أصل 60,000 سهم لشركة. عرضت الشركة 20,000 سهم جديد وفق حقوق الأولوية. كم سهمًا سيملك المستثمر إذا اكتتب في كامل حصته؟",
+   "options": {
+    "A": "35,000",
+    "B": "20,000",
+    "C": "18,750",
+    "D": "15,000"
+   },
+   "explanation": "يملك المستثمر 25%، فيُعرض عليه 25% × 20,000 = 5,000 سهم جديد، فيصبح مجموع ما يملكه 20,000 سهم محافظًا على حصة 25%."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-03-137",
+  "exam": "CME-1A",
+  "chapter": 3,
+  "topic": "3.1 Benefits of shares",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 3.1.2",
+  "answer": "A",
+  "en": {
+   "stem": "An investor holds 30,000 of a company's 200,000 shares. The company issues 80,000 new shares and the investor takes none. What is their stake afterwards (to one decimal place)?",
+   "options": {
+    "A": "10.7%",
+    "B": "12.5%",
+    "C": "15.0%",
+    "D": "37.5%"
+   },
+   "explanation": "Before the issue the stake is 15%. After it, 30,000 ÷ 280,000 = 10.7%, showing the dilution pre-emption rights protect against."
+  },
+  "ar": {
+   "stem": "يملك مستثمر 30,000 سهم من أصل 200,000 سهم لشركة. أصدرت الشركة 80,000 سهم جديد ولم يكتتب المستثمر في أي منها. ما نسبة ملكيته بعد ذلك (لأقرب منزلة عشرية)؟",
+   "options": {
+    "A": "10.7%",
+    "B": "12.5%",
+    "C": "15.0%",
+    "D": "37.5%"
+   },
+   "explanation": "كانت الحصة 15% قبل الإصدار، وبعده 30,000 ÷ 280,000 = 10.7%، وهو ما يوضح التخفيف الذي تحمي منه حقوق الأولوية."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-03-138",
+  "exam": "CME-1A",
+  "chapter": 3,
+  "topic": "3.1 Benefits of shares",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 3.1.2",
+  "answer": "D",
+  "en": {
+   "stem": "How are pre-emption rights treated in the UK?",
+   "options": {
+    "A": "They do not exist for listed companies",
+    "B": "They apply only to bond issues",
+    "C": "They can be ignored by management at will",
+    "D": "They are taken very seriously and impose some of the toughest constraints on fundraising"
+   },
+   "explanation": "In the UK, pre-emption rights are taken very seriously and impose some of the toughest constraints on companies raising funds."
+  },
+  "ar": {
+   "stem": "كيف يُتعامل مع حقوق الأولوية في المملكة المتحدة؟",
+   "options": {
+    "A": "لا وجود لها في الشركات المدرجة",
+    "B": "تنطبق على إصدارات السندات فقط",
+    "C": "يمكن للإدارة تجاهلها متى شاءت",
+    "D": "تؤخذ بجدية كبيرة وتفرض بعض أشد القيود على جمع التمويل"
+   },
+   "explanation": "في المملكة المتحدة تؤخذ حقوق الأولوية بجدية كبيرة وتفرض بعضًا من أشد القيود على الشركات عند جمع التمويل."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-03-139",
+  "exam": "CME-1A",
+  "chapter": 3,
+  "topic": "3.1 Benefits of shares",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 3.1.2",
+  "answer": "D",
+  "en": {
+   "stem": "On what basis are votes normally allocated to ordinary shareholders?",
+   "options": {
+    "A": "One shareholder, one vote",
+    "B": "Votes go only to directors",
+    "C": "One vote per $1,000 invested",
+    "D": "One share, one vote"
+   },
+   "explanation": "Votes are normally allocated on the basis of one share = one vote."
+  },
+  "ar": {
+   "stem": "على أي أساس تُوزَّع الأصوات عادة على المساهمين العاديين؟",
+   "options": {
+    "A": "مساهم واحد مقابل صوت واحد",
+    "B": "الأصوات لأعضاء المجلس فقط",
+    "C": "صوت واحد لكل 1,000 دولار مستثمرة",
+    "D": "سهم واحد مقابل صوت واحد"
+   },
+   "explanation": "تُوزَّع الأصوات عادة على أساس أن لكل سهم صوتًا واحدًا."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-03-140",
+  "exam": "CME-1A",
+  "chapter": 3,
+  "topic": "3.1 Benefits of shares",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 3.1.2",
+  "answer": "D",
+  "en": {
+   "stem": "Why do some companies, such as Alphabet, issue share classes with restricted or no voting rights?",
+   "options": {
+    "A": "To pay higher dividends to retail investors",
+    "B": "To avoid holding an annual general meeting",
+    "C": "To meet ESG disclosure rules",
+    "D": "So some shareholders can control the company while holding a smaller proportion of the shares"
+   },
+   "explanation": "Different share classes let some shareholders, such as founders, control the company without a majority of shares; investors have reacted negatively as governance demands grow."
+  },
+  "ar": {
+   "stem": "لماذا تصدر بعض الشركات، مثل Alphabet، فئات أسهم بحقوق تصويت مقيدة أو معدومة؟",
+   "options": {
+    "A": "لدفع توزيعات أعلى لصغار المستثمرين",
+    "B": "لتجنب عقد الجمعية العامة السنوية",
+    "C": "للوفاء بقواعد الإفصاح البيئي والاجتماعي والحوكمة",
+    "D": "ليتمكن بعض المساهمين من السيطرة على الشركة مع امتلاك نسبة أصغر من الأسهم"
+   },
+   "explanation": "تتيح فئات الأسهم المختلفة لبعض المساهمين، كالمؤسسين، السيطرة على الشركة دون امتلاك أغلبية الأسهم، وقد قوبل ذلك بردود فعل سلبية من المستثمرين مع تزايد مطالب الحوكمة."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1A-03-141",
+  "exam": "CME-1A",
+  "chapter": 3,
+  "topic": "3.1 Benefits of shares",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 3.1.2",
+  "answer": "A",
+  "en": {
+   "stem": "An investor's shares are held in a broker's nominee account. Whose name appears on the record of ownership?",
+   "options": {
+    "A": "The nominee company's",
+    "B": "The stock exchange's",
+    "C": "The company registrar's",
+    "D": "The investor's"
+   },
+   "explanation": "The nominee's name appears on the register, so an investor who wants to vote must arrange for the nominee account operator to vote on their behalf."
+  },
+  "ar": {
+   "stem": "أسهم مستثمر محفوظة في حساب أمين (nominee) لدى وسيط. اسم من يظهر في سجل الملكية؟",
+   "options": {
+    "A": "اسم شركة الحفظ الأمين",
+    "B": "اسم البورصة",
+    "C": "اسم مسجل الشركة",
+    "D": "اسم المستثمر"
+   },
+   "explanation": "يظهر اسم شركة الحفظ الأمين في السجل، لذا يجب على المستثمر الراغب في التصويت أن يرتب مع مشغل الحساب ليصوت نيابة عنه."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-03-142",
+  "exam": "CME-1A",
+  "chapter": 3,
+  "topic": "3.2 Risks of shares",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 3.1.4",
+  "answer": "B",
+  "en": {
+   "stem": "What is liquidity risk for a shareholder?",
+   "options": {
+    "A": "The risk that dividends are cut",
+    "B": "The risk that shares may be difficult to sell at a reasonable price",
+    "C": "The risk that exchange rates move against the investor",
+    "D": "The risk that the issuer collapses"
+   },
+   "explanation": "Liquidity risk is the risk that shares may be difficult to sell at a reasonable price, typically in thinly traded companies."
+  },
+  "ar": {
+   "stem": "ما مخاطر السيولة بالنسبة إلى المساهم؟",
+   "options": {
+    "A": "خطر خفض التوزيعات",
+    "B": "خطر صعوبة بيع الأسهم بسعر معقول",
+    "C": "خطر تحرك أسعار الصرف ضد المستثمر",
+    "D": "خطر انهيار الجهة المصدرة"
+   },
+   "explanation": "مخاطر السيولة هي خطر صعوبة بيع الأسهم بسعر معقول، وتظهر عادة في أسهم الشركات قليلة التداول."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-03-143",
+  "exam": "CME-1A",
+  "chapter": 3,
+  "topic": "3.2 Risks of shares",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 3.1.4",
+  "answer": "A",
+  "en": {
+   "stem": "A share is normally quoted 3.40–3.42. An investor buys at the offer price. Which bid price is the lowest that would give them a gain if they sold?",
+   "options": {
+    "A": "3.43",
+    "B": "3.42",
+    "C": "3.41",
+    "D": "3.40"
+   },
+   "explanation": "The investor paid the offer of 3.42 but can only sell at the bid, so the bid must rise above 3.42 (to 3.43) before they see a gain."
+  },
+  "ar": {
+   "stem": "يُسعَّر سهم عادة 3.40–3.42، واشترى مستثمر بسعر العرض. ما أدنى سعر شراء (bid) يحقق له مكسبًا إذا باع؟",
+   "options": {
+    "A": "3.43",
+    "B": "3.42",
+    "C": "3.41",
+    "D": "3.40"
+   },
+   "explanation": "دفع المستثمر سعر العرض 3.42 لكنه لا يستطيع البيع إلا بسعر الشراء، لذا يجب أن يرتفع سعر الشراء فوق 3.42 (إلى 3.43) ليحقق مكسبًا."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-03-144",
+  "exam": "CME-1A",
+  "chapter": 3,
+  "topic": "3.2 Risks of shares",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 3.1.4",
+  "answer": "D",
+  "en": {
+   "stem": "During a general market downturn, what may a dealer do to the bid–offer spread?",
+   "options": {
+    "A": "Narrow it to attract sellers",
+    "B": "Fix it by law",
+    "C": "Remove it completely",
+    "D": "Widen it to deter sellers"
+   },
+   "explanation": "When share prices generally fall, dealers may widen the spread, for example from 7.20–7.22 to 7.00–7.20, forcing sellers to accept lower prices."
+  },
+  "ar": {
+   "stem": "ماذا قد يفعل المتعامل بفارق سعري الشراء والبيع في أثناء هبوط عام في السوق؟",
+   "options": {
+    "A": "يضيقه لجذب البائعين",
+    "B": "يثبته بحكم النظام",
+    "C": "يلغيه تمامًا",
+    "D": "يوسعه لردع البائعين"
+   },
+   "explanation": "عند الهبوط العام للأسعار قد يوسع المتعاملون الفارق، مثلًا من 7.20–7.22 إلى 7.00–7.20، مما يضطر البائعين إلى قبول أسعار أدنى."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-03-145",
+  "exam": "CME-1A",
+  "chapter": 3,
+  "topic": "3.2 Risks of shares",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 3.1.4",
+  "answer": "D",
+  "en": {
+   "stem": "Which shares tend to show less price risk?",
+   "options": {
+    "A": "Shares of companies highly exposed to global economic trends",
+    "B": "Newly floated technology shares",
+    "C": "Shares in thinly traded small companies",
+    "D": "Defensive shares such as utility companies"
+   },
+   "explanation": "Volatile shares highly exposed to global economic trends show more price risk than defensive shares such as utilities."
+  },
+  "ar": {
+   "stem": "أي الأسهم تميل إلى إظهار مخاطر سعرية أقل؟",
+   "options": {
+    "A": "أسهم الشركات شديدة التأثر بالاتجاهات الاقتصادية العالمية",
+    "B": "أسهم التقنية المطروحة حديثًا",
+    "C": "أسهم الشركات الصغيرة قليلة التداول",
+    "D": "الأسهم الدفاعية مثل شركات المرافق"
+   },
+   "explanation": "تُظهر الأسهم المتقلبة شديدة التأثر بالاتجاهات الاقتصادية العالمية مخاطر سعرية أكبر من الأسهم الدفاعية كأسهم المرافق."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-03-146",
+  "exam": "CME-1A",
+  "chapter": 3,
+  "topic": "3.2 Risks of shares",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 3.1.4",
+  "answer": "B",
+  "en": {
+   "stem": "Which shares are likely to carry substantial issuer risk?",
+   "options": {
+    "A": "Shares in a nominee company",
+    "B": "Shares in new companies that have not yet reported profits",
+    "C": "Shares held through a central counterparty",
+    "D": "Shares in large, well-established companies"
+   },
+   "explanation": "Shares in new companies that have not yet reported profits may have substantial issuer risk, although even large firms such as Lehman Brothers have collapsed."
+  },
+  "ar": {
+   "stem": "أي الأسهم يُرجَّح أن تنطوي على مخاطر جهة مصدرة كبيرة؟",
+   "options": {
+    "A": "أسهم شركة حفظ أمين",
+    "B": "أسهم الشركات الجديدة التي لم تعلن أرباحًا بعد",
+    "C": "أسهم محفوظة عبر طرف مقابل مركزي",
+    "D": "أسهم الشركات الكبيرة الراسخة"
+   },
+   "explanation": "قد تنطوي أسهم الشركات الجديدة التي لم تعلن أرباحًا بعد على مخاطر جهة مصدرة كبيرة، وإن كانت شركات كبيرة مثل ليمان براذرز قد انهارت أيضًا."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-03-147",
+  "exam": "CME-1A",
+  "chapter": 3,
+  "topic": "3.2 Risks of shares",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 3.1.4",
+  "answer": "A",
+  "en": {
+   "stem": "Compared with large, actively traded companies, how do the bid–offer spreads of smaller companies tend to look?",
+   "options": {
+    "A": "Wider",
+    "B": "Zero",
+    "C": "Exactly the same",
+    "D": "Narrower"
+   },
+   "explanation": "Smaller companies tend to have greater liquidity risk and wider price spreads than larger, more actively traded companies."
+  },
+  "ar": {
+   "stem": "مقارنة بالشركات الكبيرة النشطة التداول، كيف يكون عادة فارق سعري الشراء والبيع لأسهم الشركات الأصغر؟",
+   "options": {
+    "A": "أوسع",
+    "B": "صفر",
+    "C": "مماثل تمامًا",
+    "D": "أضيق"
+   },
+   "explanation": "تميل الشركات الأصغر إلى مخاطر سيولة أكبر وفوارق سعرية أوسع من الشركات الأكبر الأنشط تداولًا."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-03-148",
+  "exam": "CME-1A",
+  "chapter": 3,
+  "topic": "3.2 Risks of shares",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 3.1.4",
+  "answer": "C",
+  "en": {
+   "stem": "A euro-based investor buys US shares for $2,000 when $1 = €0.80 and later sells them for $2,000 when $1 = €0.90. What is the result in euros?",
+   "options": {
+    "A": "A gain of €1,800",
+    "B": "A loss of €200",
+    "C": "A gain of €200",
+    "D": "No gain or loss"
+   },
+   "explanation": "Cost = $2,000 × 0.80 = €1,600; proceeds = $2,000 × 0.90 = €1,800. The stronger dollar gives a €200 gain even though the dollar price did not change."
+  },
+  "ar": {
+   "stem": "اشترى مستثمر يتعامل باليورو أسهمًا أمريكية بمبلغ 2,000 دولار عندما كان الدولار = 0.80 يورو، ثم باعها بمبلغ 2,000 دولار عندما أصبح الدولار = 0.90 يورو. ما النتيجة باليورو؟",
+   "options": {
+    "A": "مكسب 1,800 يورو",
+    "B": "خسارة 200 يورو",
+    "C": "مكسب 200 يورو",
+    "D": "لا مكسب ولا خسارة"
+   },
+   "explanation": "التكلفة = 2,000 × 0.80 = 1,600 يورو، والعائد = 2,000 × 0.90 = 1,800 يورو. ارتفاع الدولار حقق مكسبًا قدره 200 يورو رغم ثبات السعر بالدولار."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-03-149",
+  "exam": "CME-1A",
+  "chapter": 3,
+  "topic": "3.2 Risks of shares",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 3.1.4",
+  "answer": "C",
+  "en": {
+   "stem": "What effect can currency movements have on a gain made on overseas shares?",
+   "options": {
+    "A": "They can only ever reduce the gain",
+    "B": "They affect only dividends, not capital",
+    "C": "They can reduce or wipe out the gain, or enhance it",
+    "D": "They have no effect once shares are sold"
+   },
+   "explanation": "Foreign exchange risk works both ways: currency moves can wipe out or reduce a gain, or enhance it if the move is in the investor's favour."
+  },
+  "ar": {
+   "stem": "ما الأثر الذي يمكن أن تحدثه تحركات العملات على مكسب محقق من أسهم أجنبية؟",
+   "options": {
+    "A": "لا يمكنها إلا تقليص المكسب",
+    "B": "تؤثر في التوزيعات فقط لا في رأس المال",
+    "C": "قد تقلص المكسب أو تمحوه أو تعززه",
+    "D": "لا أثر لها بعد بيع الأسهم"
+   },
+   "explanation": "تعمل مخاطر الصرف في الاتجاهين: قد تمحو تحركات العملة المكسب أو تقلصه، أو تعززه إذا كانت الحركة لصالح المستثمر."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-03-150",
+  "exam": "CME-1A",
+  "chapter": 3,
+  "topic": "3.3 Corporate actions",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 3.1.5",
+  "answer": "B",
+  "en": {
+   "stem": "A company pays a cash dividend to all its shareholders. What type of corporate action is this?",
+   "options": {
+    "A": "Voluntary",
+    "B": "Mandatory",
+    "C": "Optional with conditions",
+    "D": "Mandatory with options"
+   },
+   "explanation": "A dividend is the most obvious mandatory corporate action: every shareholder receives it automatically without intervening."
+  },
+  "ar": {
+   "stem": "تدفع شركة توزيعات نقدية لجميع مساهميها. ما نوع هذا الإجراء المؤسسي؟",
+   "options": {
+    "A": "اختياري",
+    "B": "إلزامي",
+    "C": "اختياري بشروط",
+    "D": "إلزامي مع خيارات"
+   },
+   "explanation": "التوزيعات النقدية أوضح مثال على الإجراء المؤسسي الإلزامي، إذ يحصل عليها كل مساهم تلقائيًا دون أي تدخل."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-03-151",
+  "exam": "CME-1A",
+  "chapter": 3,
+  "topic": "3.3 Corporate actions",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 3.1.5",
+  "answer": "C",
+  "en": {
+   "stem": "Which bodies use the three-way classification of corporate actions (mandatory, voluntary, mandatory with options)?",
+   "options": {
+    "A": "Credit rating agencies",
+    "B": "US markets only",
+    "C": "European markets and the ICSDs Euroclear and Clearstream",
+    "D": "Central banks only"
+   },
+   "explanation": "The three-way classification is used throughout Europe and by Euroclear and Clearstream; the US uses only voluntary and mandatory."
+  },
+  "ar": {
+   "stem": "أي الجهات تستخدم التصنيف الثلاثي للإجراءات المؤسسية (إلزامي، اختياري، إلزامي مع خيارات)؟",
+   "options": {
+    "A": "وكالات التصنيف الائتماني",
+    "B": "الأسواق الأمريكية فقط",
+    "C": "الأسواق الأوروبية والمودعان الدوليان يوروكلير وكليرستريم",
+    "D": "البنوك المركزية فقط"
+   },
+   "explanation": "يُستخدم التصنيف الثلاثي في أنحاء أوروبا ولدى يوروكلير وكليرستريم، بينما تستخدم الولايات المتحدة تصنيفين فقط: اختياري وإلزامي."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-03-152",
+  "exam": "CME-1A",
+  "chapter": 3,
+  "topic": "3.3 Corporate actions",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 3.1.5",
+  "answer": "D",
+  "en": {
+   "stem": "A bonus issue is announced as 1:2 in European terms. How would the same issue be expressed in the US?",
+   "options": {
+    "A": "2:3",
+    "B": "1:3",
+    "C": "2:1",
+    "D": "3:2"
+   },
+   "explanation": "European 1:2 means one new share for every two held. In the US the first number is the final holding, so two shares become three: 3:2."
+  },
+  "ar": {
+   "stem": "أُعلن عن إصدار أسهم منحة بنسبة 1:2 وفق الصيغة الأوروبية. كيف يُعبَّر عن الإصدار نفسه في الولايات المتحدة؟",
+   "options": {
+    "A": "2:3",
+    "B": "1:3",
+    "C": "2:1",
+    "D": "3:2"
+   },
+   "explanation": "تعني صيغة 1:2 الأوروبية سهمًا جديدًا لكل سهمين. وفي الولايات المتحدة يمثل الرقم الأول الحيازة النهائية، فيصبح السهمان ثلاثة: 3:2."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1A-03-153",
+  "exam": "CME-1A",
+  "chapter": 3,
+  "topic": "3.3 Corporate actions",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 3.1.5",
+  "answer": "C",
+  "en": {
+   "stem": "A US company announces a 7:4 bonus issue. An investor holds 4,000 shares. How many shares will they hold afterwards?",
+   "options": {
+    "A": "28,000",
+    "B": "11,000",
+    "C": "7,000",
+    "D": "5,714"
+   },
+   "explanation": "In US terms the first number is the final holding for each second-number shares held: 4,000 × 7/4 = 7,000."
+  },
+  "ar": {
+   "stem": "أعلنت شركة أمريكية إصدار أسهم منحة بنسبة 7:4، ويملك مستثمر 4,000 سهم. كم سهمًا سيملك بعد الإصدار؟",
+   "options": {
+    "A": "28,000",
+    "B": "11,000",
+    "C": "7,000",
+    "D": "5,714"
+   },
+   "explanation": "في الصيغة الأمريكية يمثل الرقم الأول الحيازة النهائية لكل عدد الأسهم في الرقم الثاني: 4,000 × 7/4 = 7,000."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-03-154",
+  "exam": "CME-1A",
+  "chapter": 3,
+  "topic": "3.3 Corporate actions",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 3.1.5",
+  "answer": "A",
+  "en": {
+   "stem": "A European company makes a 1:5 bonus issue. An investor holds 2,500 shares. How many new shares do they receive?",
+   "options": {
+    "A": "500",
+    "B": "2,000",
+    "C": "3,000",
+    "D": "12,500"
+   },
+   "explanation": "European 1:5 means one new share for every five held: 2,500 ÷ 5 = 500 new shares, taking the holding to 3,000."
+  },
+  "ar": {
+   "stem": "أصدرت شركة أوروبية أسهم منحة بنسبة 1:5، ويملك مستثمر 2,500 سهم. كم سهمًا جديدًا سيحصل عليه؟",
+   "options": {
+    "A": "500",
+    "B": "2,000",
+    "C": "3,000",
+    "D": "12,500"
+   },
+   "explanation": "تعني صيغة 1:5 الأوروبية سهمًا جديدًا لكل خمسة أسهم: 2,500 ÷ 5 = 500 سهم جديد، فتصبح الحيازة 3,000 سهم."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-03-155",
+  "exam": "CME-1A",
+  "chapter": 3,
+  "topic": "3.3 Corporate actions",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 3.1.5",
+  "answer": "B",
+  "en": {
+   "stem": "A company makes a 3:4 bonus issue quoted in the European/Asian style. An investor holds 6,000 shares. What is their total holding afterwards?",
+   "options": {
+    "A": "13,500",
+    "B": "10,500",
+    "C": "8,000",
+    "D": "4,500"
+   },
+   "explanation": "Three new shares for every four held: 6,000 × 3/4 = 4,500 new shares, so the holding becomes 6,000 + 4,500 = 10,500."
+  },
+  "ar": {
+   "stem": "أصدرت شركة أسهم منحة بنسبة 3:4 وفق الصيغة الأوروبية/الآسيوية، ويملك مستثمر 6,000 سهم. كم يبلغ إجمالي حيازته بعد الإصدار؟",
+   "options": {
+    "A": "13,500",
+    "B": "10,500",
+    "C": "8,000",
+    "D": "4,500"
+   },
+   "explanation": "ثلاثة أسهم جديدة لكل أربعة أسهم: 6,000 × 3/4 = 4,500 سهم جديد، فتصبح الحيازة 6,000 + 4,500 = 10,500 سهم."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-03-156",
+  "exam": "CME-1A",
+  "chapter": 3,
+  "topic": "3.3 Corporate actions",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 3.1.7",
+  "answer": "B",
+  "en": {
+   "stem": "A share trades at 6.00. The company makes a 1-for-5 rights issue at 4.80. What is the theoretical ex-rights price?",
+   "options": {
+    "A": "5.90",
+    "B": "5.80",
+    "C": "5.76",
+    "D": "5.40"
+   },
+   "explanation": "Five old shares worth 30.00 plus one new share at 4.80 = 34.80 for six shares, so TERP = 34.80 ÷ 6 = 5.80."
+  },
+  "ar": {
+   "stem": "يُتداول سهم بسعر 6.00، وأعلنت الشركة إصدار حقوق بنسبة سهم لكل خمسة أسهم بسعر 4.80. ما السعر النظري بعد الحقوق؟",
+   "options": {
+    "A": "5.90",
+    "B": "5.80",
+    "C": "5.76",
+    "D": "5.40"
+   },
+   "explanation": "خمسة أسهم قديمة قيمتها 30.00 مضافًا إليها سهم جديد بسعر 4.80 = 34.80 لستة أسهم، فيكون السعر النظري = 34.80 ÷ 6 = 5.80."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-03-157",
+  "exam": "CME-1A",
+  "chapter": 3,
+  "topic": "3.3 Corporate actions",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 3.1.7",
+  "answer": "B",
+  "en": {
+   "stem": "A share trades at 15.00. The company makes a 1-for-2 rights issue at 12.00. What is the theoretical ex-rights price?",
+   "options": {
+    "A": "14.50",
+    "B": "14.00",
+    "C": "13.50",
+    "D": "13.00"
+   },
+   "explanation": "Two old shares worth 30.00 plus one new at 12.00 = 42.00 for three shares, so TERP = 42.00 ÷ 3 = 14.00."
+  },
+  "ar": {
+   "stem": "يُتداول سهم بسعر 15.00، وأعلنت الشركة إصدار حقوق بنسبة سهم لكل سهمين بسعر 12.00. ما السعر النظري بعد الحقوق؟",
+   "options": {
+    "A": "14.50",
+    "B": "14.00",
+    "C": "13.50",
+    "D": "13.00"
+   },
+   "explanation": "سهمان قديمان قيمتهما 30.00 مضافًا إليهما سهم جديد بسعر 12.00 = 42.00 لثلاثة أسهم، فيكون السعر النظري = 42.00 ÷ 3 = 14.00."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-03-158",
+  "exam": "CME-1A",
+  "chapter": 3,
+  "topic": "3.3 Corporate actions",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 3.1.7",
+  "answer": "B",
+  "en": {
+   "stem": "A share trades at 3.20. The company makes a 3-for-5 rights issue at 2.40. What is the theoretical ex-rights price?",
+   "options": {
+    "A": "3.00",
+    "B": "2.90",
+    "C": "2.80",
+    "D": "2.72"
+   },
+   "explanation": "Five old shares worth 16.00 plus three new at 2.40 (7.20) = 23.20 for eight shares, so TERP = 23.20 ÷ 8 = 2.90."
+  },
+  "ar": {
+   "stem": "يُتداول سهم بسعر 3.20، وأعلنت الشركة إصدار حقوق بنسبة ثلاثة أسهم لكل خمسة بسعر 2.40. ما السعر النظري بعد الحقوق؟",
+   "options": {
+    "A": "3.00",
+    "B": "2.90",
+    "C": "2.80",
+    "D": "2.72"
+   },
+   "explanation": "خمسة أسهم قديمة قيمتها 16.00 مضافًا إليها ثلاثة أسهم جديدة بسعر 2.40 (7.20) = 23.20 لثمانية أسهم، فيكون السعر النظري = 23.20 ÷ 8 = 2.90."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-03-159",
+  "exam": "CME-1A",
+  "chapter": 3,
+  "topic": "3.3 Corporate actions",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 3.1.7",
+  "answer": "B",
+  "en": {
+   "stem": "A share trades at 12.00. The company makes a 1-for-1 rights issue at 8.00. What is the theoretical ex-rights price?",
+   "options": {
+    "A": "11.00",
+    "B": "10.00",
+    "C": "8.00",
+    "D": "6.00"
+   },
+   "explanation": "One old share at 12.00 plus one new at 8.00 = 20.00 for two shares, so TERP = 10.00."
+  },
+  "ar": {
+   "stem": "يُتداول سهم بسعر 12.00، وأعلنت الشركة إصدار حقوق بنسبة سهم لكل سهم بسعر 8.00. ما السعر النظري بعد الحقوق؟",
+   "options": {
+    "A": "11.00",
+    "B": "10.00",
+    "C": "8.00",
+    "D": "6.00"
+   },
+   "explanation": "سهم قديم بسعر 12.00 مضافًا إليه سهم جديد بسعر 8.00 = 20.00 لسهمين، فيكون السعر النظري = 10.00."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-03-160",
+  "exam": "CME-1A",
+  "chapter": 3,
+  "topic": "3.3 Corporate actions",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 3.1.7",
+  "answer": "B",
+  "en": {
+   "stem": "A share trades at 6.00 and the company makes a 1-for-5 rights issue at 4.80, giving a theoretical ex-rights price of 5.80. What is the theoretical value of one right?",
+   "options": {
+    "A": "1.20",
+    "B": "1.00",
+    "C": "0.80",
+    "D": "0.20"
+   },
+   "explanation": "The value of a right (its premium) is the theoretical ex-rights price less the subscription price: 5.80 − 4.80 = 1.00."
+  },
+  "ar": {
+   "stem": "يُتداول سهم بسعر 6.00، وأعلنت الشركة إصدار حقوق بنسبة سهم لكل خمسة بسعر 4.80، فكان السعر النظري بعد الحقوق 5.80. ما القيمة النظرية للحق الواحد؟",
+   "options": {
+    "A": "1.20",
+    "B": "1.00",
+    "C": "0.80",
+    "D": "0.20"
+   },
+   "explanation": "قيمة الحق (علاوته) هي السعر النظري بعد الحقوق مطروحًا منه سعر الاكتتاب: 5.80 − 4.80 = 1.00."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-03-161",
+  "exam": "CME-1A",
+  "chapter": 3,
+  "topic": "3.3 Corporate actions",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 3.1.7",
+  "answer": "B",
+  "en": {
+   "stem": "An investor holds 2,000 shares trading at 9.00. The company makes a 1-for-4 rights issue at 6.00 and the investor takes up all their rights. What is the theoretical value of their holding afterwards?",
+   "options": {
+    "A": "22,500",
+    "B": "21,000",
+    "C": "18,000",
+    "D": "15,000"
+   },
+   "explanation": "The investor buys 500 new shares for 3,000. TERP = (4 × 9.00 + 6.00) ÷ 5 = 8.40, and 2,500 × 8.40 = 21,000 (the original 18,000 plus the 3,000 paid)."
+  },
+  "ar": {
+   "stem": "يملك مستثمر 2,000 سهم يُتداول كل منها بسعر 9.00. أعلنت الشركة إصدار حقوق بنسبة سهم لكل أربعة بسعر 6.00، واكتتب المستثمر في جميع حقوقه. ما القيمة النظرية لحيازته بعد ذلك؟",
+   "options": {
+    "A": "22,500",
+    "B": "21,000",
+    "C": "18,000",
+    "D": "15,000"
+   },
+   "explanation": "يشتري المستثمر 500 سهم جديد بمبلغ 3,000. السعر النظري = (4 × 9.00 + 6.00) ÷ 5 = 8.40، و2,500 × 8.40 = 21,000 (أي 18,000 الأصلية مضافًا إليها 3,000 المدفوعة)."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-03-162",
+  "exam": "CME-1A",
+  "chapter": 3,
+  "topic": "3.3 Corporate actions",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 3.1.6",
+  "answer": "B",
+  "en": {
+   "stem": "An investor holds 3,600 shares. The company announces a 1-for-6 rights issue. How many new shares may the investor buy?",
+   "options": {
+    "A": "360",
+    "B": "600",
+    "C": "720",
+    "D": "6,000"
+   },
+   "explanation": "One new share for every six held: 3,600 ÷ 6 = 600."
+  },
+  "ar": {
+   "stem": "يملك مستثمر 3,600 سهم، وأعلنت الشركة إصدار حقوق بنسبة سهم لكل ستة أسهم. كم سهمًا جديدًا يحق للمستثمر شراؤه؟",
+   "options": {
+    "A": "360",
+    "B": "600",
+    "C": "720",
+    "D": "6,000"
+   },
+   "explanation": "سهم جديد لكل ستة أسهم: 3,600 ÷ 6 = 600."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-03-163",
+  "exam": "CME-1A",
+  "chapter": 3,
+  "topic": "3.3 Corporate actions",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 3.1.6",
+  "answer": "B",
+  "en": {
+   "stem": "An investor holds 5,000 shares. The company makes a 1-for-5 rights issue at 3.50. How much must the investor pay to take up all their rights?",
+   "options": {
+    "A": "17,500",
+    "B": "3,500",
+    "C": "1,000",
+    "D": "700"
+   },
+   "explanation": "Entitlement = 5,000 ÷ 5 = 1,000 new shares; cost = 1,000 × 3.50 = 3,500."
+  },
+  "ar": {
+   "stem": "يملك مستثمر 5,000 سهم، وأعلنت الشركة إصدار حقوق بنسبة سهم لكل خمسة بسعر 3.50. كم يجب أن يدفع المستثمر للاكتتاب في جميع حقوقه؟",
+   "options": {
+    "A": "17,500",
+    "B": "3,500",
+    "C": "1,000",
+    "D": "700"
+   },
+   "explanation": "الأحقية = 5,000 ÷ 5 = 1,000 سهم جديد؛ والتكلفة = 1,000 × 3.50 = 3,500."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-03-164",
+  "exam": "CME-1A",
+  "chapter": 3,
+  "topic": "3.3 Corporate actions",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 3.1.6",
+  "answer": "A",
+  "en": {
+   "stem": "In a rights issue, a shareholder does nothing. What normally happens, depending on market practice?",
+   "options": {
+    "A": "The company's advisers sell the rights and pass on the proceeds after charges",
+    "B": "The shareholder's existing shares are cancelled",
+    "C": "The rights are converted into preference shares",
+    "D": "The shareholder is forced to buy the new shares"
+   },
+   "explanation": "If the investor does nothing, the company's advisers will sell the rights at the best available price and pass on the proceeds after charges, subject to local market practice."
+  },
+  "ar": {
+   "stem": "في إصدار حقوق، لم يتخذ مساهم أي إجراء. ما الذي يحدث عادة، بحسب ممارسات السوق؟",
+   "options": {
+    "A": "يبيع مستشارو الشركة الحقوق ويحولون العائد بعد خصم الرسوم",
+    "B": "تُلغى أسهم المساهم القائمة",
+    "C": "تُحوَّل الحقوق إلى أسهم ممتازة",
+    "D": "يُلزم المساهم بشراء الأسهم الجديدة"
+   },
+   "explanation": "إذا لم يتخذ المستثمر أي إجراء يبيع مستشارو الشركة الحقوق بأفضل سعر متاح ويحولون العائد إليه بعد خصم الرسوم، وفقًا لممارسات السوق المحلية."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1A-03-165",
+  "exam": "CME-1A",
+  "chapter": 3,
+  "topic": "3.3 Corporate actions",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 3.1.6",
+  "answer": "D",
+  "en": {
+   "stem": "A rights entitlement is described as 'renounceable'. What does this mean?",
+   "options": {
+    "A": "It can only be exercised by institutions",
+    "B": "It must be taken up in full",
+    "C": "It expires on the announcement date",
+    "D": "It is transferable and can be sold to another investor"
+   },
+   "explanation": "A renounceable rights entitlement is transferable, so it can be sold and has a value because it allows purchase at a discount."
+  },
+  "ar": {
+   "stem": "وُصف حق الاكتتاب بأنه 'قابل للتنازل' (renounceable). ماذا يعني ذلك؟",
+   "options": {
+    "A": "أنه لا يمارسه إلا المؤسسات",
+    "B": "أنه يجب الاكتتاب فيه بالكامل",
+    "C": "أنه ينتهي في تاريخ الإعلان",
+    "D": "أنه قابل للتحويل ويمكن بيعه لمستثمر آخر"
+   },
+   "explanation": "الحق القابل للتنازل قابل للتحويل، فيمكن بيعه وتكون له قيمة لأنه يتيح الشراء بسعر مخفض."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-03-166",
+  "exam": "CME-1A",
+  "chapter": 3,
+  "topic": "3.3 Corporate actions",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 3.1.6",
+  "answer": "C",
+  "en": {
+   "stem": "What happens when shares go 'ex-rights'?",
+   "options": {
+    "A": "The shares stop trading until settlement",
+    "B": "The rights are automatically exercised",
+    "C": "The shares and the rights trade as two separate instruments",
+    "D": "The rights issue is cancelled"
+   },
+   "explanation": "Going ex-rights is the point at which the shares and the rights are traded as two separate instruments, and the share price adjusts."
+  },
+  "ar": {
+   "stem": "ماذا يحدث عندما يُتداول السهم 'بدون حقوق' (ex-rights)؟",
+   "options": {
+    "A": "يتوقف تداول السهم حتى التسوية",
+    "B": "تُمارس الحقوق تلقائيًا",
+    "C": "يُتداول السهم والحق بوصفهما أداتين منفصلتين",
+    "D": "يُلغى إصدار الحقوق"
+   },
+   "explanation": "التداول بدون حقوق هو اللحظة التي يُتداول فيها السهم والحق كأداتين منفصلتين، ويتعدل سعر السهم."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-03-167",
+  "exam": "CME-1A",
+  "chapter": 3,
+  "topic": "3.3 Corporate actions",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 3.1.7",
+  "answer": "A",
+  "en": {
+   "stem": "Why is the ex-rights price described as 'theoretical'?",
+   "options": {
+    "A": "The actual price will also depend on supply and demand",
+    "B": "It is only used for tax",
+    "C": "It is set by the regulator",
+    "D": "It ignores the subscription price"
+   },
+   "explanation": "The calculated price is theoretical because the actual market price will also be determined by supply and demand."
+  },
+  "ar": {
+   "stem": "لماذا يُوصف السعر بعد الحقوق بأنه 'نظري'؟",
+   "options": {
+    "A": "لأن السعر الفعلي يتحدد أيضًا بالعرض والطلب",
+    "B": "لأنه يُستخدم للأغراض الضريبية فقط",
+    "C": "لأن الجهة التنظيمية تحدده",
+    "D": "لأنه يتجاهل سعر الاكتتاب"
+   },
+   "explanation": "السعر المحسوب نظري لأن السعر الفعلي في السوق يتحدد أيضًا بالعرض والطلب."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-03-168",
+  "exam": "CME-1A",
+  "chapter": 3,
+  "topic": "3.3 Corporate actions",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 3.1.6",
+  "answer": "C",
+  "en": {
+   "stem": "How might a company's share price react when a rights issue is first announced?",
+   "options": {
+    "A": "It always doubles",
+    "B": "It must rise by the amount of the discount",
+    "C": "It may fall until the market assesses the reasons for the issue",
+    "D": "It is frozen until the issue closes"
+   },
+   "explanation": "The initial response may be a fall; the price could recover if the market likes the purpose, such as sensible expansion, or fall further if it does not."
+  },
+  "ar": {
+   "stem": "كيف قد يتفاعل سعر سهم الشركة عند الإعلان الأول عن إصدار حقوق؟",
+   "options": {
+    "A": "يتضاعف دائمًا",
+    "B": "يجب أن يرتفع بمقدار الخصم",
+    "C": "قد ينخفض حتى يقيّم السوق أسباب الإصدار",
+    "D": "يُجمَّد حتى إغلاق الإصدار"
+   },
+   "explanation": "قد يكون رد الفعل الأولي انخفاضًا، ثم قد يتعافى السعر إذا اقتنع السوق بالغرض كالتوسع المدروس، أو ينخفض أكثر إذا لم يقتنع."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-03-169",
+  "exam": "CME-1A",
+  "chapter": 3,
+  "topic": "3.3 Corporate actions",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 3.1.6",
+  "answer": "A",
+  "en": {
+   "stem": "A company sets its rights issue price too high. What is the main risk?",
+   "options": {
+    "A": "The issue may fail to raise the funds, which could be costly for the underwriters",
+    "B": "The company will have to pay a naked dividend",
+    "C": "Shareholders will receive too many shares",
+    "D": "The share price will automatically double"
+   },
+   "explanation": "If the offer price is too high, the cash call might fail to raise the necessary funds, which is embarrassing and potentially costly for any institution that underwrote the issue."
+  },
+  "ar": {
+   "stem": "حددت شركة سعر إصدار الحقوق مرتفعًا أكثر من اللازم. ما الخطر الرئيس؟",
+   "options": {
+    "A": "قد يفشل الإصدار في جمع الأموال، مما قد يكلف متعهدي التغطية",
+    "B": "ستضطر الشركة إلى دفع توزيعات مكشوفة",
+    "C": "سيحصل المساهمون على أسهم أكثر من اللازم",
+    "D": "سيتضاعف سعر السهم تلقائيًا"
+   },
+   "explanation": "إذا كان سعر الطرح مرتفعًا أكثر من اللازم فقد يفشل الإصدار في جمع الأموال المطلوبة، وهو أمر محرج وقد يكون مكلفًا لأي مؤسسة تعهدت بتغطية الإصدار."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-03-170",
+  "exam": "CME-1A",
+  "chapter": 3,
+  "topic": "3.3 Corporate actions",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 3.1.6",
+  "answer": "B",
+  "en": {
+   "stem": "In which markets is the open offer commonly used as a variation on the rights issue?",
+   "options": {
+    "A": "Only markets without stock exchanges",
+    "B": "Many European, Middle Eastern and Far East markets",
+    "C": "Only the US",
+    "D": "Only bond markets"
+   },
+   "explanation": "Open offers are used in many European, Middle Eastern and Far East markets as a variation on the rights issue."
+  },
+  "ar": {
+   "stem": "في أي الأسواق يُستخدم الطرح المفتوح عادة بديلًا عن إصدار الحقوق؟",
+   "options": {
+    "A": "الأسواق التي لا توجد فيها بورصات فقط",
+    "B": "كثير من الأسواق الأوروبية والشرق أوسطية وأسواق الشرق الأقصى",
+    "C": "الولايات المتحدة فقط",
+    "D": "أسواق السندات فقط"
+   },
+   "explanation": "تُستخدم الطروحات المفتوحة في كثير من الأسواق الأوروبية والشرق أوسطية وأسواق الشرق الأقصى بديلًا عن إصدار الحقوق."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-03-171",
+  "exam": "CME-1A",
+  "chapter": 3,
+  "topic": "3.3 Corporate actions",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 3.1.6",
+  "answer": "A",
+  "en": {
+   "stem": "In a normal open offer, can a shareholder apply for more shares than their pro rata entitlement?",
+   "options": {
+    "A": "No, although an offer can be structured to allow excess applications that may be scaled back",
+    "B": "Yes, always, with no limit",
+    "C": "Only if they sell their entitlement first",
+    "D": "Only if they are an underwriter"
+   },
+   "explanation": "In a normal open offer holders cannot apply for more than their entitlement, but the offer can be structured to allow this, with scaling back if oversubscribed."
+  },
+  "ar": {
+   "stem": "في الطرح المفتوح العادي، هل يجوز للمساهم طلب أسهم تزيد على حصته النسبية؟",
+   "options": {
+    "A": "لا، وإن كان يمكن هيكلة الطرح للسماح بطلبات إضافية قد تُخفَّض",
+    "B": "نعم، دائمًا ودون حد",
+    "C": "فقط إذا باع أحقيته أولًا",
+    "D": "فقط إذا كان متعهد تغطية"
+   },
+   "explanation": "في الطرح المفتوح العادي لا يجوز للمساهمين طلب أكثر من أحقيتهم، لكن يمكن هيكلة الطرح للسماح بذلك مع التخفيض في حال زيادة الطلب."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-03-172",
+  "exam": "CME-1A",
+  "chapter": 3,
+  "topic": "3.3 Corporate actions",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 3.1.7",
+  "answer": "C",
+  "en": {
+   "stem": "A share trades at 16.00. The company makes a 1-for-3 bonus issue (European convention). What is the theoretical ex-bonus price?",
+   "options": {
+    "A": "5.33",
+    "B": "10.67",
+    "C": "12.00",
+    "D": "13.33"
+   },
+   "explanation": "Three shares worth 48.00 become four shares, so the ex-bonus price = 48.00 ÷ 4 = 12.00."
+  },
+  "ar": {
+   "stem": "يُتداول سهم بسعر 16.00، وأعلنت الشركة إصدار أسهم منحة بنسبة سهم لكل ثلاثة أسهم (الصيغة الأوروبية). ما السعر النظري بعد المنحة؟",
+   "options": {
+    "A": "5.33",
+    "B": "10.67",
+    "C": "12.00",
+    "D": "13.33"
+   },
+   "explanation": "ثلاثة أسهم قيمتها 48.00 تصبح أربعة أسهم، فيكون السعر النظري بعد المنحة = 48.00 ÷ 4 = 12.00."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-03-173",
+  "exam": "CME-1A",
+  "chapter": 3,
+  "topic": "3.3 Corporate actions",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 3.1.7",
+  "answer": "C",
+  "en": {
+   "stem": "A share trades at 30.00. The company makes a 1-for-5 bonus issue (European convention). What is the theoretical ex-bonus price?",
+   "options": {
+    "A": "6.00",
+    "B": "24.00",
+    "C": "25.00",
+    "D": "36.00"
+   },
+   "explanation": "Five shares worth 150.00 become six, so the ex-bonus price = 150.00 ÷ 6 = 25.00."
+  },
+  "ar": {
+   "stem": "يُتداول سهم بسعر 30.00، وأعلنت الشركة إصدار أسهم منحة بنسبة سهم لكل خمسة أسهم (الصيغة الأوروبية). ما السعر النظري بعد المنحة؟",
+   "options": {
+    "A": "6.00",
+    "B": "24.00",
+    "C": "25.00",
+    "D": "36.00"
+   },
+   "explanation": "خمسة أسهم قيمتها 150.00 تصبح ستة أسهم، فيكون السعر النظري بعد المنحة = 150.00 ÷ 6 = 25.00."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-03-174",
+  "exam": "CME-1A",
+  "chapter": 3,
+  "topic": "3.3 Corporate actions",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 3.1.7",
+  "answer": "A",
+  "en": {
+   "stem": "An investor holds 900 shares trading at 14.00. The company makes a 1-for-2 bonus issue (European convention). What are the investor's holding and its theoretical value afterwards?",
+   "options": {
+    "A": "1,350 shares worth 12,600",
+    "B": "1,800 shares worth 12,600",
+    "C": "1,350 shares worth 18,900",
+    "D": "1,350 shares worth 6,300"
+   },
+   "explanation": "The investor receives 450 free shares, giving 1,350. The ex-bonus price is 14.00 × 2/3 = 9.33, so the holding is still worth 12,600: a bonus issue does not change total value in theory."
+  },
+  "ar": {
+   "stem": "يملك مستثمر 900 سهم يُتداول كل منها بسعر 14.00. أعلنت الشركة إصدار أسهم منحة بنسبة سهم لكل سهمين (الصيغة الأوروبية). ما حيازة المستثمر وقيمتها النظرية بعد ذلك؟",
+   "options": {
+    "A": "1,350 سهمًا بقيمة 12,600",
+    "B": "1,800 سهم بقيمة 12,600",
+    "C": "1,350 سهمًا بقيمة 18,900",
+    "D": "1,350 سهمًا بقيمة 6,300"
+   },
+   "explanation": "يحصل المستثمر على 450 سهمًا مجانيًا فتصبح حيازته 1,350 سهمًا. السعر بعد المنحة = 14.00 × 2/3 = 9.33، فتبقى القيمة 12,600؛ إذ لا تغير أسهم المنحة القيمة الإجمالية نظريًا."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-03-175",
+  "exam": "CME-1A",
+  "chapter": 3,
+  "topic": "3.3 Corporate actions",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 3.1.6",
+  "answer": "C",
+  "en": {
+   "stem": "A bonus issue is sometimes offered instead of what?",
+   "options": {
+    "A": "A takeover bid",
+    "B": "An AGM",
+    "C": "A cash dividend",
+    "D": "A rights issue"
+   },
+   "explanation": "A bonus issue is generally a means of returning value to shareholders and is sometimes offered in lieu of a cash dividend."
+  },
+  "ar": {
+   "stem": "يُقدَّم إصدار أسهم المنحة أحيانًا بديلًا عن ماذا؟",
+   "options": {
+    "A": "عرض الاستحواذ",
+    "B": "الجمعية العامة السنوية",
+    "C": "التوزيعات النقدية",
+    "D": "إصدار الحقوق"
+   },
+   "explanation": "يُعد إصدار أسهم المنحة عمومًا وسيلة لإعادة القيمة إلى المساهمين، ويُقدَّم أحيانًا بديلًا عن التوزيعات النقدية."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-03-176",
+  "exam": "CME-1A",
+  "chapter": 3,
+  "topic": "3.3 Corporate actions",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 3.1.6",
+  "answer": "A",
+  "en": {
+   "stem": "What type of corporate action is a bonus issue?",
+   "options": {
+    "A": "Mandatory",
+    "B": "Mandatory with options",
+    "C": "Discretionary",
+    "D": "Voluntary"
+   },
+   "explanation": "A bonus issue gives shareholders extra shares without any action or payment on their part, so it is a mandatory corporate action."
+  },
+  "ar": {
+   "stem": "ما نوع الإجراء المؤسسي الذي يمثله إصدار أسهم المنحة؟",
+   "options": {
+    "A": "إلزامي",
+    "B": "إلزامي مع خيارات",
+    "C": "تقديري",
+    "D": "اختياري"
+   },
+   "explanation": "يمنح إصدار أسهم المنحة المساهمين أسهمًا إضافية دون أي إجراء أو دفع من جانبهم، لذا فهو إجراء مؤسسي إلزامي."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-03-177",
+  "exam": "CME-1A",
+  "chapter": 3,
+  "topic": "3.3 Corporate actions",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 3.1.6",
+  "answer": "C",
+  "en": {
+   "stem": "A share trades at 45.00 and the company splits each share into three. What is the theoretical price of each new share?",
+   "options": {
+    "A": "135.00",
+    "B": "42.00",
+    "C": "15.00",
+    "D": "9.00"
+   },
+   "explanation": "In a stock split each share is divided, so the theoretical price is 45.00 ÷ 3 = 15.00 and the total value is unchanged."
+  },
+  "ar": {
+   "stem": "يُتداول سهم بسعر 45.00، وقررت الشركة تجزئة كل سهم إلى ثلاثة أسهم. ما السعر النظري لكل سهم جديد؟",
+   "options": {
+    "A": "135.00",
+    "B": "42.00",
+    "C": "15.00",
+    "D": "9.00"
+   },
+   "explanation": "في تجزئة الأسهم يُقسَّم كل سهم، فيكون السعر النظري 45.00 ÷ 3 = 15.00 وتبقى القيمة الإجمالية دون تغيير."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-03-178",
+  "exam": "CME-1A",
+  "chapter": 3,
+  "topic": "3.3 Corporate actions",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 3.1.6",
+  "answer": "A",
+  "en": {
+   "stem": "An investor holds 40,000 shares trading at 0.25. The company consolidates every 20 shares into one. What does the investor hold afterwards, in theory?",
+   "options": {
+    "A": "2,000 shares at 5.00 each",
+    "B": "800,000 shares at 0.0125 each",
+    "C": "2,000 shares at 0.25 each",
+    "D": "20,000 shares at 0.50 each"
+   },
+   "explanation": "In a reverse split, 40,000 ÷ 20 = 2,000 shares and the price becomes 0.25 × 20 = 5.00, so the holding is still worth 10,000."
+  },
+  "ar": {
+   "stem": "يملك مستثمر 40,000 سهم يُتداول كل منها بسعر 0.25. قررت الشركة دمج كل 20 سهمًا في سهم واحد. ماذا يملك المستثمر بعد ذلك نظريًا؟",
+   "options": {
+    "A": "2,000 سهم بسعر 5.00 للسهم",
+    "B": "800,000 سهم بسعر 0.0125 للسهم",
+    "C": "2,000 سهم بسعر 0.25 للسهم",
+    "D": "20,000 سهم بسعر 0.50 للسهم"
+   },
+   "explanation": "في الدمج العكسي يصبح عدد الأسهم 40,000 ÷ 20 = 2,000 سهم ويصبح السعر 0.25 × 20 = 5.00، فتبقى قيمة الحيازة 10,000."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-03-179",
+  "exam": "CME-1A",
+  "chapter": 3,
+  "topic": "3.3 Corporate actions",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 3.1.6",
+  "answer": "C",
+  "en": {
+   "stem": "What is one of the main reasons for a stock split?",
+   "options": {
+    "A": "To raise new capital from shareholders",
+    "B": "To reduce the number of shareholders",
+    "C": "To reduce the price per share and make the shares more marketable",
+    "D": "To avoid paying dividends"
+   },
+   "explanation": "A split is typically done when the share price has risen significantly, to reduce the price per share and make the shares more marketable."
+  },
+  "ar": {
+   "stem": "ما أحد الأسباب الرئيسة لتجزئة الأسهم؟",
+   "options": {
+    "A": "جمع رأس مال جديد من المساهمين",
+    "B": "تقليل عدد المساهمين",
+    "C": "خفض سعر السهم الواحد لجعل الأسهم أكثر قابلية للتداول",
+    "D": "تجنب دفع التوزيعات"
+   },
+   "explanation": "تُجرى التجزئة عادة بعد ارتفاع سعر السهم ارتفاعًا كبيرًا، لخفض سعر السهم الواحد وجعل الأسهم أكثر قابلية للتداول."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-03-180",
+  "exam": "CME-1A",
+  "chapter": 3,
+  "topic": "3.3 Corporate actions",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 3.1.6",
+  "answer": "B",
+  "en": {
+   "stem": "What is an interim dividend?",
+   "options": {
+    "A": "A dividend paid only after the company is wound up",
+    "B": "A dividend declared by directors and paid part-way through the financial year",
+    "C": "The final dividend approved at the AGM",
+    "D": "A dividend paid in new shares"
+   },
+   "explanation": "The interim dividend is declared by the directors and paid roughly halfway through the year; the final dividend follows shareholder approval at the AGM."
+  },
+  "ar": {
+   "stem": "ما التوزيع المرحلي؟",
+   "options": {
+    "A": "توزيع لا يُدفع إلا بعد تصفية الشركة",
+    "B": "توزيع يعلنه مجلس الإدارة ويُدفع في أثناء السنة المالية",
+    "C": "التوزيع النهائي المعتمد في الجمعية العامة السنوية",
+    "D": "توزيع يُدفع في صورة أسهم جديدة"
+   },
+   "explanation": "يعلن مجلس الإدارة التوزيع المرحلي ويُدفع في منتصف السنة تقريبًا، أما التوزيع النهائي فيُدفع بعد موافقة المساهمين في الجمعية العامة السنوية."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-03-181",
+  "exam": "CME-1A",
+  "chapter": 3,
+  "topic": "3.3 Corporate actions",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 3.1.6",
+  "answer": "A",
+  "en": {
+   "stem": "A share trades at 5.40 cum-dividend. The declared dividend is 0.12. All else equal, what should the price be when it goes ex-dividend?",
+   "options": {
+    "A": "5.28",
+    "B": "5.34",
+    "C": "5.40",
+    "D": "5.52"
+   },
+   "explanation": "On the ex-dividend date new buyers are no longer entitled to the dividend, so the price should fall by the dividend: 5.40 − 0.12 = 5.28."
+  },
+  "ar": {
+   "stem": "يُتداول سهم بسعر 5.40 شاملًا التوزيعات (cum-dividend)، والتوزيع المعلن 0.12. مع ثبات العوامل الأخرى، كم ينبغي أن يكون السعر عند تداوله بدون توزيعات؟",
+   "options": {
+    "A": "5.28",
+    "B": "5.34",
+    "C": "5.40",
+    "D": "5.52"
+   },
+   "explanation": "في تاريخ التداول بدون توزيعات لا يستحق المشترون الجدد التوزيع، فينبغي أن ينخفض السعر بمقداره: 5.40 − 0.12 = 5.28."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-03-182",
+  "exam": "CME-1A",
+  "chapter": 3,
+  "topic": "3.3 Company meetings",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 3.1.8",
+  "answer": "C",
+  "en": {
+   "stem": "What is the annual general meeting called in the US?",
+   "options": {
+    "A": "Proxy meeting",
+    "B": "General assembly of creditors",
+    "C": "Stockholders' meeting",
+    "D": "Board meeting"
+   },
+   "explanation": "The name varies by country: general meeting, general assembly, and in the US a stockholders' meeting."
+  },
+  "ar": {
+   "stem": "ما اسم الجمعية العامة السنوية في الولايات المتحدة؟",
+   "options": {
+    "A": "اجتماع الوكلاء",
+    "B": "الجمعية العامة للدائنين",
+    "C": "اجتماع حملة الأسهم (stockholders' meeting)",
+    "D": "اجتماع مجلس الإدارة"
+   },
+   "explanation": "يختلف الاسم من بلد لآخر: اجتماع عام، أو جمعية عامة، وفي الولايات المتحدة اجتماع حملة الأسهم."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-03-183",
+  "exam": "CME-1A",
+  "chapter": 3,
+  "topic": "3.3 Company meetings",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 3.1.8",
+  "answer": "B",
+  "en": {
+   "stem": "A proposal to change a company's constitution receives 880,000 votes in favour out of 1,200,000 votes cast. What is the outcome?",
+   "options": {
+    "A": "It passes, because more than 70% voted in favour",
+    "B": "It fails, because about 73% is below the 75% needed",
+    "C": "It passes, because more than 50% voted in favour",
+    "D": "It fails, because unanimity is needed"
+   },
+   "explanation": "A constitutional change needs a special resolution, generally at least 75% of those voting. 880,000 ÷ 1,200,000 ≈ 73.3%, so it fails."
+  },
+  "ar": {
+   "stem": "حصل مقترح لتعديل النظام الأساسي لشركة على 880,000 صوت مؤيد من أصل 1,200,000 صوت. ما النتيجة؟",
+   "options": {
+    "A": "يُعتمد، لأن أكثر من 70% صوتوا بالموافقة",
+    "B": "يُرفض، لأن نحو 73% أقل من 75% المطلوبة",
+    "C": "يُعتمد، لأن أكثر من 50% صوتوا بالموافقة",
+    "D": "يُرفض، لأن الإجماع مطلوب"
+   },
+   "explanation": "يتطلب تعديل النظام الأساسي قرارًا خاصًا بأغلبية 75% على الأقل من الأصوات عمومًا، و880,000 ÷ 1,200,000 ≈ 73.3%، فيُرفض المقترح."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-03-184",
+  "exam": "CME-1A",
+  "chapter": 3,
+  "topic": "3.4 Primary and secondary markets",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 3.1.9",
+  "answer": "C",
+  "en": {
+   "stem": "Why might a company's founders welcome an IPO in which their own shares are offered to the public?",
+   "options": {
+    "A": "It removes all disclosure obligations",
+    "B": "It protects the company from takeover",
+    "C": "It gives them an exit route to convert their holdings into cash",
+    "D": "It guarantees higher dividends"
+   },
+   "explanation": "If the shares offered are the founders', the IPO offers them an exit route and a means to convert their holdings into cash."
+  },
+  "ar": {
+   "stem": "لماذا قد يرحب مؤسسو شركة بطرح عام أولي تُعرض فيه أسهمهم على الجمهور؟",
+   "options": {
+    "A": "لأنه يلغي جميع التزامات الإفصاح",
+    "B": "لأنه يحمي الشركة من الاستحواذ",
+    "C": "لأنه يوفر لهم مخرجًا لتحويل حيازاتهم إلى نقد",
+    "D": "لأنه يضمن توزيعات أعلى"
+   },
+   "explanation": "إذا كانت الأسهم المطروحة أسهم المؤسسين فإن الطرح العام الأولي يوفر لهم مخرجًا ووسيلة لتحويل حيازاتهم إلى نقد."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-03-185",
+  "exam": "CME-1A",
+  "chapter": 3,
+  "topic": "3.5 Depositary receipts",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 3.1.10",
+  "answer": "A",
+  "en": {
+   "stem": "In what form and currency are ADRs issued?",
+   "options": {
+    "A": "Bearer form, denominated in US dollars",
+    "B": "Bearer form, denominated in euros",
+    "C": "Registered form, denominated in the issuer's local currency",
+    "D": "Partly paid form, in any currency"
+   },
+   "explanation": "ADRs are dollar-denominated and issued in bearer form, with a depository bank as the registered shareholder; dividends are also paid in US dollars."
+  },
+  "ar": {
+   "stem": "بأي شكل وعملة تُصدر شهادات الإيداع الأمريكية؟",
+   "options": {
+    "A": "لحاملها ومقومة بالدولار الأمريكي",
+    "B": "لحاملها ومقومة باليورو",
+    "C": "اسمية ومقومة بالعملة المحلية للمصدر",
+    "D": "مدفوعة جزئيًا وبأي عملة"
+   },
+   "explanation": "تُصدر شهادات الإيداع الأمريكية لحاملها ومقومة بالدولار، ويكون البنك المودع هو المساهم المسجل، وتُدفع التوزيعات بالدولار أيضًا."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-03-186",
+  "exam": "CME-1A",
+  "chapter": 3,
+  "topic": "3.5 Depositary receipts",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 3.1.10",
+  "answer": "A",
+  "en": {
+   "stem": "Each GDR of a company represents 25 ordinary shares. An investor holds 40 GDRs. How many underlying shares do they represent?",
+   "options": {
+    "A": "1,000",
+    "B": "625",
+    "C": "160",
+    "D": "65"
+   },
+   "explanation": "Each GDR represents 25 shares, so 40 × 25 = 1,000 underlying shares."
+  },
+  "ar": {
+   "stem": "تمثل كل شهادة إيداع عالمية لشركة 25 سهمًا عاديًا، ويملك مستثمر 40 شهادة. كم سهمًا أساسيًا تمثلها؟",
+   "options": {
+    "A": "1,000",
+    "B": "625",
+    "C": "160",
+    "D": "65"
+   },
+   "explanation": "تمثل كل شهادة 25 سهمًا، إذن 40 × 25 = 1,000 سهم أساسي."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-03-187",
+  "exam": "CME-1A",
+  "chapter": 3,
+  "topic": "3.6 Trading systems",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 3.1.12",
+  "answer": "C",
+  "en": {
+   "stem": "Which is an example of a quote-driven equity trading system?",
+   "options": {
+    "A": "Turquoise",
+    "B": "The NYSE floor auction",
+    "C": "NASDAQ",
+    "D": "SETS on the LSE"
+   },
+   "explanation": "NASDAQ is given as an example of a quote-driven system using market makers; SETS and the NYSE auction are order-driven, and Turquoise is an MTF."
+  },
+  "ar": {
+   "stem": "أي مما يلي مثال على نظام تداول أسهم قائم على الأسعار المعروضة (quote-driven)؟",
+   "options": {
+    "A": "Turquoise",
+    "B": "مزاد قاعة بورصة نيويورك",
+    "C": "ناسداك",
+    "D": "نظام SETS في بورصة لندن"
+   },
+   "explanation": "ناسداك مثال على نظام قائم على الأسعار المعروضة يعتمد على صانعي السوق، أما SETS ومزاد بورصة نيويورك فهما قائمان على الأوامر، وTurquoise منصة تداول متعددة الأطراف."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-03-188",
+  "exam": "CME-1A",
+  "chapter": 3,
+  "topic": "3.7 Indices",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 3.1.11",
+  "answer": "A",
+  "en": {
+   "stem": "In an equal-weighted index, what is assumed about each constituent?",
+   "options": {
+    "A": "An equal investment in each stock, so the same % move in any share has the same impact",
+    "B": "Shares held by governments are excluded",
+    "C": "Larger companies have a bigger influence",
+    "D": "Only the share price matters, as in the DJIA"
+   },
+   "explanation": "An equal-weighted index assumes an equal investment in each stock, so a given percentage rise or fall in any constituent has an equal impact on the index."
+  },
+  "ar": {
+   "stem": "في المؤشر متساوي الأوزان، ما الافتراض بشأن كل سهم مكوِّن؟",
+   "options": {
+    "A": "استثمار متساوٍ في كل سهم، فيكون للتغير بالنسبة المئوية نفسها في أي سهم الأثر ذاته",
+    "B": "تُستبعد الأسهم التي تملكها الحكومات",
+    "C": "للشركات الأكبر تأثير أكبر",
+    "D": "سعر السهم وحده هو المهم كما في مؤشر داو جونز"
+   },
+   "explanation": "يفترض المؤشر متساوي الأوزان استثمارًا متساويًا في كل سهم، فيكون لأي ارتفاع أو انخفاض بنسبة معينة في أي سهم الأثر نفسه على المؤشر."
+  },
+  "status": "draft",
+  "origin": "reworded"
+ },
+ {
+  "id": "1A-03-189",
+  "exam": "CME-1A",
+  "chapter": 3,
+  "topic": "3.8 Clearing and settlement",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 3.1.15",
+  "answer": "D",
+  "en": {
+   "stem": "What is 'book-entry transfer' in settlement?",
+   "options": {
+    "A": "Recording trades in a broker's diary",
+    "B": "Paying for shares by cheque",
+    "C": "Posting share certificates to the registrar",
+    "D": "Changing electronic ownership records instead of issuing new certificates"
+   },
+   "explanation": "Electronic systems achieve delivery versus payment through book-entry transfer, changing electronic records of ownership rather than issuing new share certificates."
+  },
+  "ar": {
+   "stem": "ما 'التحويل القيدي' (book-entry transfer) في التسوية؟",
+   "options": {
+    "A": "تسجيل الصفقات في دفتر الوسيط",
+    "B": "دفع قيمة الأسهم بشيك",
+    "C": "إرسال شهادات الأسهم بالبريد إلى المسجل",
+    "D": "تعديل سجلات الملكية الإلكترونية بدلًا من إصدار شهادات جديدة"
+   },
+   "explanation": "تحقق الأنظمة الإلكترونية التسليم مقابل الدفع عبر التحويل القيدي، أي تعديل سجلات الملكية الإلكترونية بدلًا من إصدار شهادات أسهم جديدة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-03-190",
+  "exam": "CME-1A",
+  "chapter": 3,
+  "topic": "3.8 Clearing and settlement",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 3.1.14",
+  "answer": "A",
+  "en": {
+   "stem": "What is the process called when a CCP steps in between the buyer and seller so that they remain anonymous to each other?",
+   "options": {
+    "A": "Novation",
+    "B": "Consolidation",
+    "C": "Dematerialisation",
+    "D": "Immobilisation"
+   },
+   "explanation": "A CCP becomes the buyer to every seller and the seller to every buyer; this process is known as novation."
+  },
+  "ar": {
+   "stem": "ما اسم العملية التي يتدخل فيها الطرف المقابل المركزي بين المشتري والبائع بحيث يبقى كل منهما مجهولًا للآخر؟",
+   "options": {
+    "A": "الإحلال (novation)",
+    "B": "الدمج",
+    "C": "التحويل إلى الصيغة الإلكترونية",
+    "D": "التجميد في الإيداع"
+   },
+   "explanation": "يصبح الطرف المقابل المركزي مشتريًا لكل بائع وبائعًا لكل مشترٍ، وتُعرف هذه العملية بالإحلال."
+  },
+  "status": "draft",
+  "origin": "new"
+ }
+]

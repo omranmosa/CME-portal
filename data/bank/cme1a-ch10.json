@@ -1,0 +1,2274 @@
+[
+ {
+  "id": "1A-10-001",
+  "exam": "CME-1A",
+  "chapter": 10,
+  "topic": "10.1 Budgeting and borrowing",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 10.1.1",
+  "answer": "D",
+  "en": {
+   "stem": "Which is a benefit of budgeting?",
+   "options": {
+    "A": "Guaranteed investment returns",
+    "B": "Never needing to borrow",
+    "C": "Avoiding all tax",
+    "D": "Being less likely to end up in debt"
+   },
+   "explanation": "Budgeting makes a person less likely to fall into debt or be caught out by unexpected costs, more likely to have a good credit rating, and able to spot savings."
+  },
+  "ar": {
+   "stem": "ما فائدة إعداد الميزانية؟",
+   "options": {
+    "A": "عوائد استثمارية مضمونة",
+    "B": "عدم الحاجة للاقتراض أبدًا",
+    "C": "تجنب كل الضرائب",
+    "D": "تقليل احتمال الوقوع في الديون"
+   },
+   "explanation": "تقلل الميزانية احتمال الوقوع في الديون أو المفاجأة بتكاليف غير متوقعة، وتزيد فرص التصنيف الائتماني الجيد، وتساعد على اكتشاف مجالات التوفير."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-10-002",
+  "exam": "CME-1A",
+  "chapter": 10,
+  "topic": "10.1 Budgeting and borrowing",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 10.1.1",
+  "answer": "B",
+  "en": {
+   "stem": "A client has several debts. Which should they usually pay off first?",
+   "options": {
+    "A": "The smallest debt",
+    "B": "The debt charging the highest rate of interest",
+    "C": "The mortgage",
+    "D": "The oldest debt"
+   },
+   "explanation": "A budget highlights loans and card balances, and it usually makes sense to pay off the debt with the highest interest rate first."
+  },
+  "ar": {
+   "stem": "لدى عميل عدة ديون. أيها يسدده أولًا عادة؟",
+   "options": {
+    "A": "أصغر دين",
+    "B": "الدين ذو أعلى سعر فائدة",
+    "C": "القرض العقاري",
+    "D": "أقدم دين"
+   },
+   "explanation": "تكشف الميزانية القروض وأرصدة البطاقات، ومن المنطقي عادة سداد الدين ذي أعلى سعر فائدة أولًا."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-10-003",
+  "exam": "CME-1A",
+  "chapter": 10,
+  "topic": "10.1 Budgeting and borrowing",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 10.1.1",
+  "answer": "D",
+  "en": {
+   "stem": "After budgeting, what should a person's first savings goal usually be?",
+   "options": {
+    "A": "A high-risk share portfolio",
+    "B": "Buying a second home",
+    "C": "Paying off the mortgage early",
+    "D": "An emergency reserve for unexpected bills"
+   },
+   "explanation": "Savings goals start with an emergency reserve for unexpected bills. As savings grow, the person can move on to an investment plan or pension contributions."
+  },
+  "ar": {
+   "stem": "بعد إعداد الميزانية، ما الهدف الادخاري الأول عادة؟",
+   "options": {
+    "A": "محفظة أسهم عالية المخاطر",
+    "B": "شراء منزل ثانٍ",
+    "C": "سداد القرض العقاري مبكرًا",
+    "D": "احتياطي طوارئ للفواتير غير المتوقعة"
+   },
+   "explanation": "تبدأ أهداف الادخار باحتياطي طوارئ للفواتير غير المتوقعة، ومع نمو المدخرات ينتقل الشخص إلى خطة استثمار أو اشتراكات تقاعد."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-10-004",
+  "exam": "CME-1A",
+  "chapter": 10,
+  "topic": "10.1 Budgeting and borrowing",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 10.1.1",
+  "answer": "D",
+  "en": {
+   "stem": "What is a 'good debt'?",
+   "options": {
+    "A": "Borrowing for a holiday",
+    "B": "A debt that never has to be repaid",
+    "C": "Any debt with a low monthly payment",
+    "D": "A sensible investment in the person's financial future that leaves them better off long term"
+   },
+   "explanation": "A good debt is a sensible investment in the person's financial future and should leave them better off long term. Bad debts drain wealth, are unaffordable and will not pay for themselves."
+  },
+  "ar": {
+   "stem": "ما 'الدين الجيد'؟",
+   "options": {
+    "A": "الاقتراض لقضاء عطلة",
+    "B": "دين لا يجب سداده أبدًا",
+    "C": "أي دين بقسط شهري منخفض",
+    "D": "استثمار معقول في المستقبل المالي للشخص يجعله أفضل حالًا على المدى الطويل"
+   },
+   "explanation": "الدين الجيد استثمار معقول في المستقبل المالي ويجب أن يجعل الشخص أفضل حالًا على المدى الطويل، أما الديون السيئة فتستنزف الثروة ولا يمكن تحملها ولا تغطي تكلفتها."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-10-005",
+  "exam": "CME-1A",
+  "chapter": 10,
+  "topic": "10.1 Budgeting and borrowing",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 10.1.1",
+  "answer": "A",
+  "en": {
+   "stem": "When comparing borrowing options, which should a client consider?",
+   "options": {
+    "A": "The APR, total amount repayable and penalties for late payment",
+    "B": "Only the first monthly payment",
+    "C": "Only the lender's brand",
+    "D": "Only the length of the loan"
+   },
+   "explanation": "Clients should consider the interest rate and APR, the total to be repaid, penalties for missed or late payments, and the weekly or monthly cost and whether it may vary."
+  },
+  "ar": {
+   "stem": "عند مقارنة خيارات الاقتراض، ماذا يجب أن يراعي العميل؟",
+   "options": {
+    "A": "معدل النسبة السنوية والمبلغ الإجمالي المسدد وغرامات التأخير",
+    "B": "القسط الشهري الأول فقط",
+    "C": "علامة المقرض التجارية فقط",
+    "D": "مدة القرض فقط"
+   },
+   "explanation": "يجب أن يراعي العميل سعر الفائدة ومعدل النسبة السنوية والمبلغ الإجمالي المسدد وغرامات التأخر أو عدم السداد والتكلفة الأسبوعية أو الشهرية واحتمال تغيرها."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-10-006",
+  "exam": "CME-1A",
+  "chapter": 10,
+  "topic": "10.1 Protection",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 10.1.1",
+  "answer": "D",
+  "en": {
+   "stem": "What does critical illness cover pay?",
+   "options": {
+    "A": "Mortgage payments during unemployment",
+    "B": "A regular income while unable to work",
+    "C": "Medical bills only",
+    "D": "A lump sum if the person is diagnosed with a covered critical illness"
+   },
+   "explanation": "Critical illness cover pays a lump sum, normally tax-free, if the person is diagnosed with one of the defined critical illnesses. The cover then ends."
+  },
+  "ar": {
+   "stem": "ماذا يدفع تأمين الأمراض الخطيرة؟",
+   "options": {
+    "A": "أقساط القرض العقاري أثناء البطالة",
+    "B": "دخلًا منتظمًا أثناء العجز عن العمل",
+    "C": "الفواتير الطبية فقط",
+    "D": "مبلغًا مقطوعًا عند تشخيص مرض خطير مشمول بالتغطية"
+   },
+   "explanation": "يدفع تأمين الأمراض الخطيرة مبلغًا مقطوعًا، معفى عادة من الضريبة، عند تشخيص أحد الأمراض الخطيرة المحددة، ثم تنتهي التغطية."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-10-007",
+  "exam": "CME-1A",
+  "chapter": 10,
+  "topic": "10.1 Protection",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 10.1.1",
+  "answer": "D",
+  "en": {
+   "stem": "What does income protection insurance provide?",
+   "options": {
+    "A": "Cover for home contents",
+    "B": "A pension at retirement",
+    "C": "A lump sum on death",
+    "D": "A regular income when a person cannot work for a long period due to sickness or incapacity"
+   },
+   "explanation": "Income protection pays an income benefit when a person cannot work for a prolonged period due to sickness or incapacity. Because it may pay for a long time, premiums are relatively expensive."
+  },
+  "ar": {
+   "stem": "ماذا يوفر تأمين حماية الدخل؟",
+   "options": {
+    "A": "تغطية لمحتويات المنزل",
+    "B": "معاشًا عند التقاعد",
+    "C": "مبلغًا مقطوعًا عند الوفاة",
+    "D": "دخلًا منتظمًا عندما يعجز الشخص عن العمل فترة طويلة بسبب المرض أو العجز"
+   },
+   "explanation": "يدفع تأمين حماية الدخل دخلًا عندما يعجز الشخص عن العمل فترة طويلة بسبب المرض أو العجز، ولأنه قد يدفع لمدة طويلة تكون أقساطه مرتفعة نسبيًا."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-10-008",
+  "exam": "CME-1A",
+  "chapter": 10,
+  "topic": "10.1 Protection",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 10.1.1",
+  "answer": "C",
+  "en": {
+   "stem": "How does choosing a longer deferred period affect income protection premiums?",
+   "options": {
+    "A": "Premiums are higher",
+    "B": "The policy becomes tax-deductible",
+    "C": "Premiums are lower",
+    "D": "Premiums are unchanged"
+   },
+   "explanation": "Benefits start after a waiting period called the deferred period. The longer the deferred period chosen, the lower the premiums."
+  },
+  "ar": {
+   "stem": "كيف يؤثر اختيار فترة انتظار أطول على أقساط تأمين حماية الدخل؟",
+   "options": {
+    "A": "ترتفع الأقساط",
+    "B": "تصبح الوثيقة قابلة للخصم الضريبي",
+    "C": "تنخفض الأقساط",
+    "D": "لا تتغير الأقساط"
+   },
+   "explanation": "تبدأ المنافع بعد فترة انتظار تسمى الفترة المؤجلة، وكلما طالت الفترة المختارة انخفضت الأقساط."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-10-009",
+  "exam": "CME-1A",
+  "chapter": 10,
+  "topic": "10.1 Protection",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 10.1.1",
+  "answer": "B",
+  "en": {
+   "stem": "What proportion of pre-tax earnings does income protection typically pay?",
+   "options": {
+    "A": "Over 100%",
+    "B": "50–75%",
+    "C": "100%",
+    "D": "10–25%"
+   },
+   "explanation": "The income is generally 50–75% of pre-tax earnings, allowing for state benefits and the fact that the policy income is not taxed."
+  },
+  "ar": {
+   "stem": "ما النسبة التي يدفعها تأمين حماية الدخل عادة من الدخل قبل الضريبة؟",
+   "options": {
+    "A": "أكثر من 100%",
+    "B": "50–75%",
+    "C": "100%",
+    "D": "10–25%"
+   },
+   "explanation": "يكون الدخل عادة 50–75% من الدخل قبل الضريبة، مراعاة للإعانات الحكومية ولأن دخل الوثيقة غير خاضع للضريبة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-10-010",
+  "exam": "CME-1A",
+  "chapter": 10,
+  "topic": "10.1 Protection",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 10.1.1",
+  "answer": "C",
+  "en": {
+   "stem": "What is mortgage payment protection designed to do?",
+   "options": {
+    "A": "Repay the whole mortgage on death",
+    "B": "Lower the mortgage interest rate",
+    "C": "Keep mortgage payments going if the borrower cannot work due to accident, sickness or unemployment",
+    "D": "Pay for repairs to the home"
+   },
+   "explanation": "Mortgage payment protection covers short-term problems, keeping payments going if the borrower cannot work due to accident, sickness or unemployment until they find work."
+  },
+  "ar": {
+   "stem": "ما الغرض من تأمين حماية أقساط القرض العقاري؟",
+   "options": {
+    "A": "سداد كامل القرض عند الوفاة",
+    "B": "خفض سعر فائدة القرض",
+    "C": "استمرار سداد الأقساط إذا عجز المقترض عن العمل بسبب حادث أو مرض أو بطالة",
+    "D": "دفع تكاليف إصلاح المنزل"
+   },
+   "explanation": "يغطي تأمين حماية الأقساط المشكلات قصيرة الأجل، فيستمر سداد الأقساط إذا عجز المقترض عن العمل بسبب حادث أو مرض أو بطالة حتى يجد عملًا."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-10-011",
+  "exam": "CME-1A",
+  "chapter": 10,
+  "topic": "10.1 Protection",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 10.1.1",
+  "answer": "A",
+  "en": {
+   "stem": "Why should mortgage payment protection be reviewed regularly?",
+   "options": {
+    "A": "Cover is level, so it may not match payments as mortgage rates change",
+    "B": "It covers only fixed rate mortgages",
+    "C": "Premiums fall every year",
+    "D": "It expires after one claim"
+   },
+   "explanation": "Protection is on a level basis, so it needs regular review so cover reflects payments as mortgage rates move. Benefits may also be reduced for other income or capped."
+  },
+  "ar": {
+   "stem": "لماذا يجب مراجعة تأمين حماية أقساط القرض العقاري بانتظام؟",
+   "options": {
+    "A": "لأن التغطية ثابتة فقد لا تطابق الأقساط مع تغير أسعار الفائدة",
+    "B": "لأنها تغطي القروض بسعر ثابت فقط",
+    "C": "لأن الأقساط تنخفض كل عام",
+    "D": "لأنها تنتهي بعد مطالبة واحدة"
+   },
+   "explanation": "التغطية ثابتة، لذا تحتاج مراجعة منتظمة لتعكس الأقساط مع تغير أسعار الفائدة، وقد تُخفض المنافع بسبب دخل آخر أو يُحدد لها سقف."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-10-012",
+  "exam": "CME-1A",
+  "chapter": 10,
+  "topic": "10.1 Protection",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 10.1.1",
+  "answer": "A",
+  "en": {
+   "stem": "What is a key point to check with personal accident and sickness policies?",
+   "options": {
+    "A": "The exclusions and limits, such as waiting periods of 30 or 60 days",
+    "B": "That they pay for life",
+    "C": "That premiums are fixed for 25 years",
+    "D": "That they cover pre-existing conditions in all cases"
+   },
+   "explanation": "These policies are relatively cheap, but exclusions and limits must be checked: cover may be capped, waiting periods may be 30 or 60 days, and claims may be refused for pre-existing conditions."
+  },
+  "ar": {
+   "stem": "ما النقطة الرئيسية التي يجب التحقق منها في وثائق الحوادث والمرض الشخصية؟",
+   "options": {
+    "A": "الاستثناءات والحدود، مثل فترات الانتظار 30 أو 60 يومًا",
+    "B": "أنها تدفع مدى الحياة",
+    "C": "أن الأقساط ثابتة 25 سنة",
+    "D": "أنها تغطي الحالات السابقة في كل الأحوال"
+   },
+   "explanation": "هذه الوثائق رخيصة نسبيًا، لكن يجب فحص الاستثناءات والحدود: قد تكون التغطية محدودة، وفترة الانتظار 30 أو 60 يومًا، وقد تُرفض المطالبات بسبب حالات سابقة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-10-013",
+  "exam": "CME-1A",
+  "chapter": 10,
+  "topic": "10.1 Protection",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 10.1.1",
+  "answer": "B",
+  "en": {
+   "stem": "What is the purpose of long-term care cover?",
+   "options": {
+    "A": "To pay off a mortgage on death",
+    "B": "To provide funds to meet the cost of care in later life",
+    "C": "To replace salary during short illnesses",
+    "D": "To cover hospital bills abroad"
+   },
+   "explanation": "Long-term care cover provides funds for the cost of care in later life, such as nursing home care. Premiums are expensive and benefits are normally paid as income."
+  },
+  "ar": {
+   "stem": "ما الغرض من تأمين الرعاية طويلة الأجل؟",
+   "options": {
+    "A": "سداد القرض العقاري عند الوفاة",
+    "B": "توفير أموال لتغطية تكاليف الرعاية في مرحلة متأخرة من العمر",
+    "C": "تعويض الراتب أثناء الأمراض القصيرة",
+    "D": "تغطية فواتير المستشفيات في الخارج"
+   },
+   "explanation": "يوفر تأمين الرعاية طويلة الأجل أموالًا لتكاليف الرعاية في مرحلة متأخرة من العمر، مثل دور الرعاية، وأقساطه مرتفعة ومنافعه تُدفع عادة كدخل."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-10-014",
+  "exam": "CME-1A",
+  "chapter": 10,
+  "topic": "10.1 Protection",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 10.1.1",
+  "answer": "B",
+  "en": {
+   "stem": "A business wants money to be available so the remaining owners can buy a deceased partner's share. What protection fits?",
+   "options": {
+    "A": "Household cover",
+    "B": "Business insurance providing a payment on the death of a major shareholder or partner",
+    "C": "Private medical insurance",
+    "D": "Mortgage payment protection"
+   },
+   "explanation": "Business protection can pay out on the death of a major shareholder or partner so the others can buy their share and the estate can pass the funds to the family."
+  },
+  "ar": {
+   "stem": "تريد شركة توفير مال ليتمكن الشركاء الباقون من شراء حصة شريك متوفى. ما الحماية المناسبة؟",
+   "options": {
+    "A": "تأمين المنزل",
+    "B": "تأمين أعمال يدفع مبلغًا عند وفاة مساهم رئيسي أو شريك",
+    "C": "التأمين الطبي الخاص",
+    "D": "تأمين حماية أقساط القرض العقاري"
+   },
+   "explanation": "يمكن لتأمين الأعمال أن يدفع عند وفاة مساهم رئيسي أو شريك ليشتري الباقون حصته وتنتقل الأموال إلى أسرته عبر التركة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-10-015",
+  "exam": "CME-1A",
+  "chapter": 10,
+  "topic": "10.1 Investment and saving",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 10.1.1",
+  "answer": "D",
+  "en": {
+   "stem": "What is compound interest?",
+   "options": {
+    "A": "Interest paid only on the original sum",
+    "B": "Interest charged on overdrafts",
+    "C": "A fixed fee for opening an account",
+    "D": "Interest earned on previously earned interest as well as the original sum"
+   },
+   "explanation": "When interest is added to an account it starts earning interest too. This interest on interest makes a big difference over the long term."
+  },
+  "ar": {
+   "stem": "ما الفائدة المركبة؟",
+   "options": {
+    "A": "فائدة تُدفع على المبلغ الأصلي فقط",
+    "B": "فائدة تُفرض على السحب على المكشوف",
+    "C": "رسم ثابت لفتح حساب",
+    "D": "فائدة تُكتسب على الفوائد السابقة إضافة إلى المبلغ الأصلي"
+   },
+   "explanation": "عندما تُضاف الفائدة إلى الحساب تبدأ هي أيضًا بتحقيق فائدة، وهذه الفائدة على الفائدة تُحدث فرقًا كبيرًا على المدى الطويل."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-10-016",
+  "exam": "CME-1A",
+  "chapter": 10,
+  "topic": "10.1 Investment and saving",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 10.1.1",
+  "answer": "A",
+  "en": {
+   "stem": "What is the main difference between saving and investing?",
+   "options": {
+    "A": "Investing involves more risk and no guarantee of getting money back",
+    "B": "Saving is only for retirement",
+    "C": "Saving always earns more",
+    "D": "Investing has no charges"
+   },
+   "explanation": "Saving is putting money aside without risk, usually earning interest. Investing commits money to funds or shares hoping for gain, with more risk and no guarantee of getting it back."
+  },
+  "ar": {
+   "stem": "ما الفرق الرئيسي بين الادخار والاستثمار؟",
+   "options": {
+    "A": "الاستثمار ينطوي على مخاطر أكبر ودون ضمان استرداد المال",
+    "B": "الادخار للتقاعد فقط",
+    "C": "الادخار يحقق دائمًا عائدًا أكبر",
+    "D": "الاستثمار بلا رسوم"
+   },
+   "explanation": "الادخار وضع المال جانبًا دون مخاطر مع فائدة عادة، أما الاستثمار فوضع المال في صناديق أو أسهم أملًا في الربح، مع مخاطر أكبر ودون ضمان استرداده."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-10-017",
+  "exam": "CME-1A",
+  "chapter": 10,
+  "topic": "10.1 Investment and saving",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 10.1.1",
+  "answer": "B",
+  "en": {
+   "stem": "When are investment products generally suitable for an individual?",
+   "options": {
+    "A": "When they have outstanding credit card debt",
+    "B": "When they already have enough cash savings for three to six months",
+    "C": "As soon as they start work, before any savings",
+    "D": "Only after retirement"
+   },
+   "explanation": "Investments are typically for the longer term and are generally suitable once the person has cash savings to last three to six months."
+  },
+  "ar": {
+   "stem": "متى تكون المنتجات الاستثمارية مناسبة للفرد عمومًا؟",
+   "options": {
+    "A": "عندما تكون لديه ديون بطاقات قائمة",
+    "B": "عندما يملك بالفعل مدخرات نقدية تكفي من ثلاثة إلى ستة أشهر",
+    "C": "فور بدء العمل وقبل أي ادخار",
+    "D": "بعد التقاعد فقط"
+   },
+   "explanation": "الاستثمارات عادة طويلة الأجل وتناسب الشخص عمومًا بعد أن يملك مدخرات نقدية تكفيه من ثلاثة إلى ستة أشهر."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-10-018",
+  "exam": "CME-1A",
+  "chapter": 10,
+  "topic": "10.1 Investment and saving",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 10.1.1",
+  "answer": "B",
+  "en": {
+   "stem": "A savings account advertises a top rate. Which caution applies?",
+   "options": {
+    "A": "Tax treatment is the same for all accounts",
+    "B": "The rate may include a temporary bonus and drop to an uncompetitive rate later",
+    "C": "Savings accounts never have withdrawal penalties",
+    "D": "Advertised rates are always guaranteed for life"
+   },
+   "explanation": "Many top rates include bonuses for three, six or 12 months, after which the account may switch to an uncompetitive rate. Penalties, limits and tax treatment also matter."
+  },
+  "ar": {
+   "stem": "حساب ادخار يعلن أعلى عائد في السوق. أي تحذير ينطبق؟",
+   "options": {
+    "A": "المعاملة الضريبية واحدة لكل الحسابات",
+    "B": "قد يتضمن العائد مكافأة مؤقتة ثم ينخفض لاحقًا إلى معدل غير تنافسي",
+    "C": "حسابات الادخار لا تفرض غرامات سحب أبدًا",
+    "D": "المعدلات المعلنة مضمونة مدى الحياة"
+   },
+   "explanation": "تتضمن كثير من أعلى المعدلات مكافآت لثلاثة أو ستة أو 12 شهرًا، ثم قد يتحول الحساب إلى معدل غير تنافسي، كما تهم الغرامات والحدود والمعاملة الضريبية."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-10-019",
+  "exam": "CME-1A",
+  "chapter": 10,
+  "topic": "10.1 Later-life and estate planning",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 10.1.1",
+  "answer": "A",
+  "en": {
+   "stem": "What effect does delaying the start of retirement saving have?",
+   "options": {
+    "A": "The fund grows much less because of lost compounding, so more must be saved later",
+    "B": "The fund grows more because of higher later salaries",
+    "C": "No effect if the same total is saved",
+    "D": "Pensions become tax-free"
+   },
+   "explanation": "Compounding rewards early saving. Saving US$1,000 a year at 5% for 40 years builds about US$126,840, but for only 30 years about US$69,761."
+  },
+  "ar": {
+   "stem": "ما أثر تأخير بدء الادخار للتقاعد؟",
+   "options": {
+    "A": "ينمو الصندوق أقل بكثير بسبب فقدان أثر التراكم، فيجب ادخار المزيد لاحقًا",
+    "B": "ينمو الصندوق أكثر بسبب ارتفاع الرواتب لاحقًا",
+    "C": "لا أثر إذا ادُّخر المجموع نفسه",
+    "D": "تصبح المعاشات معفاة من الضريبة"
+   },
+   "explanation": "يكافئ التراكم الادخار المبكر، فادخار 1,000 دولار سنويًا بعائد 5% لمدة 40 سنة يبني نحو 126,840 دولارًا، أما لمدة 30 سنة فنحو 69,761 دولارًا فقط."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-10-020",
+  "exam": "CME-1A",
+  "chapter": 10,
+  "topic": "10.1 Later-life and estate planning",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 10.1.1",
+  "answer": "D",
+  "en": {
+   "stem": "What is estate planning concerned with?",
+   "options": {
+    "A": "Choosing a mortgage",
+    "B": "Maximising income during working life",
+    "C": "Budgeting monthly expenses",
+    "D": "Ensuring wealth passes to the intended beneficiaries as tax-efficiently as possible"
+   },
+   "explanation": "Estate planning makes sure wealth passes to intended beneficiaries tax-efficiently: deciding who inherits and what steps can reduce estate taxes on death."
+  },
+  "ar": {
+   "stem": "بماذا يهتم تخطيط التركات؟",
+   "options": {
+    "A": "اختيار قرض عقاري",
+    "B": "تعظيم الدخل خلال الحياة العملية",
+    "C": "إعداد ميزانية المصاريف الشهرية",
+    "D": "ضمان انتقال الثروة إلى المستفيدين المقصودين بأكبر كفاءة ضريبية ممكنة"
+   },
+   "explanation": "يضمن تخطيط التركات انتقال الثروة إلى المستفيدين المقصودين بكفاءة ضريبية، بتحديد الورثة والخطوات التي تقلل ضرائب التركة عند الوفاة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-10-021",
+  "exam": "CME-1A",
+  "chapter": 10,
+  "topic": "10.1 Later-life and estate planning",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 10.1.1",
+  "answer": "D",
+  "en": {
+   "stem": "What happens when a person dies without a will?",
+   "options": {
+    "A": "Their closest friend inherits",
+    "B": "Their estate goes to the bank",
+    "C": "The estate is frozen forever",
+    "D": "They die intestate and intestacy rules decide who inherits"
+   },
+   "explanation": "A person who dies without a will dies intestate, and intestacy rules decide who inherits, possibly not as the person would have wanted."
+  },
+  "ar": {
+   "stem": "ماذا يحدث عندما يتوفى شخص دون وصية؟",
+   "options": {
+    "A": "يرثه أقرب أصدقائه",
+    "B": "تذهب تركته للبنك",
+    "C": "تُجمد التركة للأبد",
+    "D": "يُعد متوفى دون وصية وتحدد قواعد الإرث القانونية الورثة"
+   },
+   "explanation": "من يتوفى دون وصية يُعد متوفى دون وصية، وتحدد قواعد الإرث القانونية الورثة، وربما بخلاف ما كان سيريده."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-10-022",
+  "exam": "CME-1A",
+  "chapter": 10,
+  "topic": "10.1 Later-life and estate planning",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 10.1.1",
+  "answer": "C",
+  "en": {
+   "stem": "A client owns property in two countries. What does good estate planning suggest?",
+   "options": {
+    "A": "One will covering everything, written at home",
+    "B": "No will, as intestacy rules apply everywhere",
+    "C": "Separate wills in each country, drafted by local specialists",
+    "D": "Transferring all property to the bank"
+   },
+   "explanation": "Where overseas assets, especially property, are held, separate wills should be made in each country, generally drafted by a specialist in that jurisdiction."
+  },
+  "ar": {
+   "stem": "يملك عميل عقارات في دولتين. ماذا يقترح التخطيط الجيد للتركة؟",
+   "options": {
+    "A": "وصية واحدة تغطي كل شيء تُكتب في البلد الأم",
+    "B": "لا وصية لأن قواعد الإرث تنطبق في كل مكان",
+    "C": "وصية منفصلة في كل دولة يصوغها متخصصون محليون",
+    "D": "نقل كل العقارات إلى البنك"
+   },
+   "explanation": "عند امتلاك أصول في الخارج، خاصة العقارات، ينبغي كتابة وصية منفصلة في كل دولة يصوغها عادة متخصص في تلك الدولة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-10-023",
+  "exam": "CME-1A",
+  "chapter": 10,
+  "topic": "10.1 Later-life and estate planning",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 10.1.1",
+  "answer": "D",
+  "en": {
+   "stem": "Why is a will particularly important for a family with young children?",
+   "options": {
+    "A": "It guarantees the children a pension",
+    "B": "It removes all inheritance tax",
+    "C": "It is required to open a bank account",
+    "D": "It can set out who looks after the children and how money is managed for them"
+   },
+   "explanation": "A properly drafted will can provide for who would look after the children, who would invest money until they come of age, and how essential costs such as school fees are met."
+  },
+  "ar": {
+   "stem": "لماذا تُعد الوصية مهمة بشكل خاص لأسرة لديها أطفال صغار؟",
+   "options": {
+    "A": "تضمن للأطفال معاشًا",
+    "B": "تلغي كل ضريبة الإرث",
+    "C": "مطلوبة لفتح حساب مصرفي",
+    "D": "يمكن أن تحدد من يرعى الأطفال وكيف تُدار أموالهم"
+   },
+   "explanation": "الوصية المصاغة جيدًا يمكن أن تحدد من يرعى الأطفال ومن يستثمر أموالهم حتى بلوغهم وكيف تُغطى النفقات الأساسية مثل الرسوم الدراسية."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-10-024",
+  "exam": "CME-1A",
+  "chapter": 10,
+  "topic": "10.1 Tax planning and offshore",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 10.1.1",
+  "answer": "C",
+  "en": {
+   "stem": "What is the difference between tax avoidance and tax evasion?",
+   "options": {
+    "A": "Evasion is legal if disclosed later",
+    "B": "Both are illegal",
+    "C": "Avoidance uses legal means with full disclosure, evasion uses illegal means",
+    "D": "Both are legal"
+   },
+   "explanation": "Tax avoidance is generally the legal use of the tax system to reduce tax, with full disclosure to the authorities. Tax evasion is avoiding tax by illegal means."
+  },
+  "ar": {
+   "stem": "ما الفرق بين تجنب الضريبة والتهرب الضريبي؟",
+   "options": {
+    "A": "التهرب قانوني إذا أُفصح عنه لاحقًا",
+    "B": "كلاهما غير قانوني",
+    "C": "التجنب يستخدم وسائل قانونية مع إفصاح كامل، والتهرب يستخدم وسائل غير قانونية",
+    "D": "كلاهما قانوني"
+   },
+   "explanation": "تجنب الضريبة هو عمومًا الاستخدام القانوني للنظام الضريبي لتقليل الضريبة مع إفصاح كامل للسلطات، أما التهرب فهو تجنب الضريبة بوسائل غير قانونية."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-10-025",
+  "exam": "CME-1A",
+  "chapter": 10,
+  "topic": "10.1 Tax planning and offshore",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 10.1.1",
+  "answer": "D",
+  "en": {
+   "stem": "What does 'tax mitigation' refer to?",
+   "options": {
+    "A": "Hiding income from the tax authority",
+    "B": "Paying tax late",
+    "C": "Any scheme that flouts the spirit of the law",
+    "D": "Reducing tax in ways expressly endorsed by tax legislation"
+   },
+   "explanation": "Tax mitigation means acceptable tax planning that minimises liabilities in ways expressly endorsed by legislation. Avoidance that flouts the spirit of the law is seen by some as unacceptable."
+  },
+  "ar": {
+   "stem": "إلامَ يشير 'تخفيف الضريبة'؟",
+   "options": {
+    "A": "إخفاء الدخل عن مصلحة الضرائب",
+    "B": "دفع الضريبة متأخرًا",
+    "C": "أي ترتيب يخالف روح القانون",
+    "D": "تقليل الضريبة بطرق يقرها التشريع الضريبي صراحة"
+   },
+   "explanation": "تخفيف الضريبة يعني التخطيط الضريبي المقبول الذي يقلل الالتزامات بطرق يقرها التشريع صراحة، أما التجنب المخالف لروح القانون فيراه البعض غير مقبول."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-10-026",
+  "exam": "CME-1A",
+  "chapter": 10,
+  "topic": "10.1 Tax planning and offshore",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 10.1.1",
+  "answer": "D",
+  "en": {
+   "stem": "Under a worldwide system of taxation, what are residents taxed on?",
+   "options": {
+    "A": "Only income sent home",
+    "B": "Only income arising in the country",
+    "C": "Only property in the country",
+    "D": "Income and gains wherever they arise"
+   },
+   "explanation": "Under a worldwide system, residents are taxed on worldwide income and gains wherever they arise. The US, UK, Australia, Germany, Italy and Japan use this approach."
+  },
+  "ar": {
+   "stem": "في نظام الضريبة العالمي، على ماذا يُفرض الضريبة على المقيمين؟",
+   "options": {
+    "A": "الدخل المحوّل إلى الدولة فقط",
+    "B": "الدخل الناشئ داخل الدولة فقط",
+    "C": "العقارات داخل الدولة فقط",
+    "D": "الدخل والأرباح أينما نشأت"
+   },
+   "explanation": "في النظام العالمي يُفرض على المقيمين ضريبة على دخلهم وأرباحهم أينما نشأت، وتطبقه الولايات المتحدة وبريطانيا وأستراليا وألمانيا وإيطاليا واليابان."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-10-027",
+  "exam": "CME-1A",
+  "chapter": 10,
+  "topic": "10.1 Tax planning and offshore",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 10.1.1",
+  "answer": "A",
+  "en": {
+   "stem": "Some territorial tax systems extend tax to overseas income only in one case. Which?",
+   "options": {
+    "A": "When the income or gain is remitted to the country of residence",
+    "B": "When it exceeds a set amount",
+    "C": "When it comes from property",
+    "D": "When the resident is a company"
+   },
+   "explanation": "Territorial systems tax only domestic income and gains, but some extend the tax base to overseas income and gains if they are remitted to the country of residence."
+  },
+  "ar": {
+   "stem": "بعض الأنظمة الضريبية الإقليمية تمد الضريبة إلى الدخل الخارجي في حالة واحدة فقط. ما هي؟",
+   "options": {
+    "A": "عندما يُحوَّل الدخل أو الربح إلى دولة الإقامة",
+    "B": "عندما يتجاوز مبلغًا محددًا",
+    "C": "عندما يأتي من عقار",
+    "D": "عندما يكون المقيم شركة"
+   },
+   "explanation": "تفرض الأنظمة الإقليمية الضريبة على الدخل والأرباح المحلية فقط، لكن بعضها يمتد إلى الدخل والأرباح الخارجية إذا حُوّلت إلى دولة الإقامة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-10-028",
+  "exam": "CME-1A",
+  "chapter": 10,
+  "topic": "10.3 Legal persons and capacity",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 10.3.1",
+  "answer": "A",
+  "en": {
+   "stem": "What is a legal person?",
+   "options": {
+    "A": "An individual or entity recognised as having legal rights and obligations",
+    "B": "Only a human being over 18",
+    "C": "A lawyer acting for a client",
+    "D": "Only a registered company"
+   },
+   "explanation": "A legal person is an individual or entity recognised as having legal rights and obligations, such as entering contracts, suing and being sued. Companies, partnerships and trusts are examples."
+  },
+  "ar": {
+   "stem": "ما الشخص الاعتباري أو القانوني؟",
+   "options": {
+    "A": "فرد أو كيان معترف بأن له حقوقًا والتزامات قانونية",
+    "B": "الإنسان فوق 18 عامًا فقط",
+    "C": "محامٍ يعمل لعميل",
+    "D": "الشركة المسجلة فقط"
+   },
+   "explanation": "الشخص القانوني فرد أو كيان معترف بأن له حقوقًا والتزامات، مثل إبرام العقود والمقاضاة، ومن أمثلته الشركات والشراكات والصناديق الائتمانية."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-10-029",
+  "exam": "CME-1A",
+  "chapter": 10,
+  "topic": "10.3 Legal persons and capacity",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 10.3.1",
+  "answer": "D",
+  "en": {
+   "stem": "In the UK, what is the status of a contract made by a minor (under 18)?",
+   "options": {
+    "A": "Void from the start",
+    "B": "Binding on both parties immediately",
+    "C": "Illegal",
+    "D": "Binding on the adult but voidable by the minor"
+   },
+   "explanation": "A minor's contract is binding on the adult but voidable by the minor before 18 and shortly after. Once the minor turns 18 and ratifies it, it binds both parties."
+  },
+  "ar": {
+   "stem": "في بريطانيا، ما وضع العقد الذي يبرمه قاصر (دون 18)؟",
+   "options": {
+    "A": "باطل من البداية",
+    "B": "ملزم للطرفين فورًا",
+    "C": "غير قانوني",
+    "D": "ملزم للطرف البالغ وقابل للإبطال من القاصر"
+   },
+   "explanation": "عقد القاصر ملزم للطرف البالغ وقابل للإبطال من القاصر قبل 18 وبعدها بفترة قصيرة، وبعد بلوغه 18 وإقراره يصبح ملزمًا للطرفين."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-10-030",
+  "exam": "CME-1A",
+  "chapter": 10,
+  "topic": "10.3 Legal persons and capacity",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 10.3.1",
+  "answer": "C",
+  "en": {
+   "stem": "What happens to an ordinary power of attorney if the donor loses mental capacity?",
+   "options": {
+    "A": "It continues unchanged",
+    "B": "It becomes a lasting power of attorney",
+    "C": "It is automatically revoked",
+    "D": "It passes to the bank"
+   },
+   "explanation": "An ordinary POA ends at a set time or on the donor's request and is automatically revoked if the donor loses mental capacity. A lasting POA is needed for that situation."
+  },
+  "ar": {
+   "stem": "ماذا يحدث للوكالة العادية إذا فقد الموكل أهليته العقلية؟",
+   "options": {
+    "A": "تستمر دون تغيير",
+    "B": "تصبح وكالة دائمة",
+    "C": "تُلغى تلقائيًا",
+    "D": "تنتقل إلى البنك"
+   },
+   "explanation": "تنتهي الوكالة العادية في وقت محدد أو بطلب الموكل، وتُلغى تلقائيًا إذا فقد أهليته العقلية، ولهذه الحالة تلزم وكالة دائمة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-10-031",
+  "exam": "CME-1A",
+  "chapter": 10,
+  "topic": "10.3 Legal persons and capacity",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 10.3.1",
+  "answer": "A",
+  "en": {
+   "stem": "A person wants someone to manage their affairs if they later lose mental capacity. What should they execute?",
+   "options": {
+    "A": "A lasting power of attorney",
+    "B": "An ordinary power of attorney",
+    "C": "A will",
+    "D": "A trust deed"
+   },
+   "explanation": "A lasting power of attorney (a durable power of attorney in the US) lets someone act if the donor no longer has capacity to decide for themselves."
+  },
+  "ar": {
+   "stem": "يريد شخص أن يدير آخر شؤونه إذا فقد أهليته العقلية لاحقًا. ماذا ينبغي أن يحرر؟",
+   "options": {
+    "A": "وكالة دائمة",
+    "B": "وكالة عادية",
+    "C": "وصية",
+    "D": "صك صندوق ائتماني"
+   },
+   "explanation": "تتيح الوكالة الدائمة لشخص التصرف إذا لم يعد الموكل قادرًا على اتخاذ قراراته بنفسه."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-10-032",
+  "exam": "CME-1A",
+  "chapter": 10,
+  "topic": "10.3 Legal persons and capacity",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 10.3.1",
+  "answer": "C",
+  "en": {
+   "stem": "Who administers a deceased person's estate when they left a will naming someone to do so?",
+   "options": {
+    "A": "The deceased's bank",
+    "B": "The trustee in bankruptcy",
+    "C": "The executor, who applies for a grant of probate",
+    "D": "The administrator, who applies for letters of administration"
+   },
+   "explanation": "Where a will appoints someone, that person is the executor and applies for a grant of probate. Without a will, an administrator applies for a grant of letters of administration."
+  },
+  "ar": {
+   "stem": "من يدير تركة متوفى ترك وصية تعين شخصًا لذلك؟",
+   "options": {
+    "A": "بنك المتوفى",
+    "B": "أمين التفليسة",
+    "C": "منفذ الوصية الذي يتقدم بطلب إثبات الوصية",
+    "D": "مدير التركة الذي يتقدم بطلب خطابات الإدارة"
+   },
+   "explanation": "إذا عينت الوصية شخصًا فهو منفذ الوصية ويتقدم بطلب إثبات الوصية، ودون وصية يتقدم مدير التركة بطلب خطابات الإدارة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-10-033",
+  "exam": "CME-1A",
+  "chapter": 10,
+  "topic": "10.3 Legal persons and capacity",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 10.3.1",
+  "answer": "C",
+  "en": {
+   "stem": "Why must a personal representative obtain a grant of representation?",
+   "options": {
+    "A": "To become the beneficiary",
+    "B": "To pay inheritance tax",
+    "C": "To prove their authority so financial institutions will act on their instructions",
+    "D": "To close the deceased's will"
+   },
+   "explanation": "The grant of probate or letters of administration bears the court's seal and is official proof of appointment. Once registered with a firm, it can take instructions on the assets."
+  },
+  "ar": {
+   "stem": "لماذا يجب أن يحصل الممثل الشخصي على أمر تمثيل؟",
+   "options": {
+    "A": "ليصبح مستفيدًا",
+    "B": "لدفع ضريبة الإرث",
+    "C": "لإثبات صلاحيته فتتعامل المؤسسات المالية مع تعليماته",
+    "D": "لإغلاق وصية المتوفى"
+   },
+   "explanation": "يحمل إثبات الوصية أو خطابات الإدارة ختم المحكمة وهو دليل رسمي على التعيين، وبعد تسجيله لدى المؤسسة يمكنها قبول التعليمات بشأن الأصول."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-10-034",
+  "exam": "CME-1A",
+  "chapter": 10,
+  "topic": "10.3 Legal persons and capacity",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 10.3.1",
+  "answer": "D",
+  "en": {
+   "stem": "In a trust, who is the person that creates it?",
+   "options": {
+    "A": "The beneficiary",
+    "B": "The executor",
+    "C": "The trustee",
+    "D": "The settlor"
+   },
+   "explanation": "The settlor creates the trust and gives property to the trustee, who looks after it for the beneficiaries."
+  },
+  "ar": {
+   "stem": "في الصندوق الائتماني، من الشخص الذي ينشئه؟",
+   "options": {
+    "A": "المستفيد",
+    "B": "منفذ الوصية",
+    "C": "الأمين",
+    "D": "المنشئ (الواقف)"
+   },
+   "explanation": "المنشئ هو من ينشئ الصندوق الائتماني ويعطي الأموال للأمين الذي يرعاها لصالح المستفيدين."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-10-035",
+  "exam": "CME-1A",
+  "chapter": 10,
+  "topic": "10.3 Legal persons and capacity",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 10.3.1",
+  "answer": "B",
+  "en": {
+   "stem": "Who is the legal owner of assets held in a trust?",
+   "options": {
+    "A": "The settlor",
+    "B": "The trustees",
+    "C": "The beneficiaries",
+    "D": "The court"
+   },
+   "explanation": "Assets transferred into a trust are legally owned by the trustees, who hold them on the trust's terms for the beneficiaries and can contract on the trust's behalf."
+  },
+  "ar": {
+   "stem": "من المالك القانوني للأصول المحتفظ بها في صندوق ائتماني؟",
+   "options": {
+    "A": "المنشئ",
+    "B": "الأمناء",
+    "C": "المستفيدون",
+    "D": "المحكمة"
+   },
+   "explanation": "الأصول المنقولة إلى الصندوق الائتماني يملكها الأمناء قانونيًا، ويحتفظون بها وفق شروطه لصالح المستفيدين ويستطيعون التعاقد نيابة عنه."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-10-036",
+  "exam": "CME-1A",
+  "chapter": 10,
+  "topic": "10.3 Legal persons and capacity",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 10.3.1",
+  "answer": "C",
+  "en": {
+   "stem": "What does 'limited liability' mean for a company's shareholders?",
+   "options": {
+    "A": "They are not liable for anything",
+    "B": "Their dividends are capped",
+    "C": "Their liability is limited to the amount they invested",
+    "D": "They are liable for all company debts"
+   },
+   "explanation": "A company has a legal personality separate from its members, so shareholders' liability is restricted to the amount of their investment."
+  },
+  "ar": {
+   "stem": "ماذا تعني 'المسؤولية المحدودة' لمساهمي الشركة؟",
+   "options": {
+    "A": "ليسوا مسؤولين عن أي شيء",
+    "B": "توزيعاتهم محددة بسقف",
+    "C": "مسؤوليتهم محدودة بمقدار ما استثمروه",
+    "D": "مسؤولون عن كل ديون الشركة"
+   },
+   "explanation": "للشركة شخصية قانونية مستقلة عن أعضائها، فتكون مسؤولية المساهمين محدودة بمقدار استثمارهم."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-10-037",
+  "exam": "CME-1A",
+  "chapter": 10,
+  "topic": "10.3 Legal persons and capacity",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 10.3.1",
+  "answer": "C",
+  "en": {
+   "stem": "In a UK limited partnership, what must be true?",
+   "options": {
+    "A": "It is a separate legal entity like a company",
+    "B": "It cannot have more than two partners",
+    "C": "At least one general partner has unlimited liability",
+    "D": "All partners have limited liability"
+   },
+   "explanation": "In a limited partnership at least one partner, the general partner, has unlimited liability, while the others have limited liability."
+  },
+  "ar": {
+   "stem": "في الشراكة المحدودة البريطانية، ماذا يجب أن يتحقق؟",
+   "options": {
+    "A": "كيان قانوني مستقل كالشركة",
+    "B": "لا يتجاوز عدد الشركاء اثنين",
+    "C": "شريك عام واحد على الأقل مسؤوليته غير محدودة",
+    "D": "كل الشركاء مسؤوليتهم محدودة"
+   },
+   "explanation": "في الشراكة المحدودة يكون لشريك واحد على الأقل، وهو الشريك العام، مسؤولية غير محدودة، بينما مسؤولية الآخرين محدودة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-10-038",
+  "exam": "CME-1A",
+  "chapter": 10,
+  "topic": "10.3 Legal persons and capacity",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 10.3.1",
+  "answer": "A",
+  "en": {
+   "stem": "How does a limited liability partnership (LLP) differ from a conventional partnership?",
+   "options": {
+    "A": "An LLP is a separate legal entity and can hold property in its own name",
+    "B": "An LLP has unlimited liability for all partners",
+    "C": "An LLP cannot make a profit",
+    "D": "An LLP needs no partnership agreement"
+   },
+   "explanation": "A conventional partnership is not separate from its owners and cannot hold property in its name. An LLP is a corporate form, a separate legal entity that can hold land and property."
+  },
+  "ar": {
+   "stem": "كيف تختلف الشراكة ذات المسؤولية المحدودة عن الشراكة التقليدية؟",
+   "options": {
+    "A": "الشراكة ذات المسؤولية المحدودة كيان قانوني مستقل ويمكنها تملك العقار باسمها",
+    "B": "مسؤولية كل الشركاء فيها غير محدودة",
+    "C": "لا يمكنها تحقيق ربح",
+    "D": "لا تحتاج اتفاقية شراكة"
+   },
+   "explanation": "الشراكة التقليدية ليست منفصلة عن أصحابها ولا تتملك العقار باسمها، أما الشراكة ذات المسؤولية المحدودة فشكل مؤسسي وكيان مستقل يمكنه تملك الأراضي والعقارات."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-10-039",
+  "exam": "CME-1A",
+  "chapter": 10,
+  "topic": "10.3 Legal persons and capacity",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 10.3.1",
+  "answer": "A",
+  "en": {
+   "stem": "An agent exceeds their authority when contracting with a third party. What is the general position?",
+   "options": {
+    "A": "The principal is not bound and the agent is personally liable for breach of warranty of authority",
+    "B": "The contract is automatically valid for everyone",
+    "C": "The third party bears all the loss",
+    "D": "The principal is always bound"
+   },
+   "explanation": "If an agent exceeds their authority, the principal is generally not bound and the agent is personally liable to the third party. Common law may sometimes extend the authority to protect an innocent third party."
+  },
+  "ar": {
+   "stem": "تجاوز وكيل صلاحيته عند التعاقد مع طرف ثالث. ما الوضع العام؟",
+   "options": {
+    "A": "لا يلتزم الموكل ويكون الوكيل مسؤولًا شخصيًا عن الإخلال بضمان الصلاحية",
+    "B": "يصبح العقد صحيحًا تلقائيًا للجميع",
+    "C": "يتحمل الطرف الثالث كل الخسارة",
+    "D": "يلتزم الموكل دائمًا"
+   },
+   "explanation": "إذا تجاوز الوكيل صلاحيته فلا يلتزم الموكل عمومًا ويكون الوكيل مسؤولًا شخصيًا تجاه الطرف الثالث، وقد يمدد القانون العام الصلاحية أحيانًا لحماية طرف ثالث حسن النية."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-10-040",
+  "exam": "CME-1A",
+  "chapter": 10,
+  "topic": "10.3 Property and ownership",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 10.3.1",
+  "answer": "D",
+  "en": {
+   "stem": "Which is an example of real property?",
+   "options": {
+    "A": "Shares",
+    "B": "A car",
+    "C": "Furniture",
+    "D": "Land and buildings"
+   },
+   "explanation": "Real property is immovable property fixed to one location: land, buildings, crops and mineral rights. Personal property is movable, such as vehicles, furniture, shares and bonds."
+  },
+  "ar": {
+   "stem": "أي مما يلي مثال على الملكية العقارية (الثابتة)؟",
+   "options": {
+    "A": "الأسهم",
+    "B": "سيارة",
+    "C": "أثاث",
+    "D": "الأراضي والمباني"
+   },
+   "explanation": "الملكية العقارية ممتلكات ثابتة في موقع واحد: الأراضي والمباني والمحاصيل وحقوق المعادن، أما الملكية الشخصية فمنقولة مثل السيارات والأثاث والأسهم والسندات."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-10-041",
+  "exam": "CME-1A",
+  "chapter": 10,
+  "topic": "10.3 Property and ownership",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 10.3.1",
+  "answer": "A",
+  "en": {
+   "stem": "Are shares and bonds real property or personal property?",
+   "options": {
+    "A": "Personal property (intangible)",
+    "B": "Neither",
+    "C": "Real property if held long term",
+    "D": "Real property"
+   },
+   "explanation": "Personal property includes movable possessions, both tangible items such as furniture and vehicles and intangible items such as bonds and shares."
+  },
+  "ar": {
+   "stem": "هل الأسهم والسندات ملكية عقارية أم شخصية؟",
+   "options": {
+    "A": "ملكية شخصية (غير ملموسة)",
+    "B": "لا هذه ولا تلك",
+    "C": "ملكية عقارية إذا احتُفظ بها طويلًا",
+    "D": "ملكية عقارية"
+   },
+   "explanation": "تشمل الملكية الشخصية الممتلكات المنقولة، الملموسة كالأثاث والسيارات وغير الملموسة كالسندات والأسهم."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-10-042",
+  "exam": "CME-1A",
+  "chapter": 10,
+  "topic": "10.3 Property and ownership",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 10.3.1",
+  "answer": "D",
+  "en": {
+   "stem": "A joint account holder dies. What usually happens to their share?",
+   "options": {
+    "A": "It passes under the deceased's will",
+    "B": "It goes to the bank",
+    "C": "It is frozen until probate is granted",
+    "D": "It passes automatically to the surviving joint owner"
+   },
+   "explanation": "With joint ownership the surviving owner takes the deceased's share automatically. They register the death certificate and the asset moves into their sole name, with no grant of probate needed."
+  },
+  "ar": {
+   "stem": "توفي صاحب حساب مشترك. ماذا يحدث لحصته عادة؟",
+   "options": {
+    "A": "تنتقل وفق وصية المتوفى",
+    "B": "تذهب للبنك",
+    "C": "تُجمد حتى صدور إثبات الوصية",
+    "D": "تنتقل تلقائيًا إلى الشريك الباقي في الملكية"
+   },
+   "explanation": "في الملكية المشتركة يأخذ المالك الباقي حصة المتوفى تلقائيًا، فيسجل شهادة الوفاة وينتقل الأصل إلى اسمه وحده دون حاجة لإثبات الوصية."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-10-043",
+  "exam": "CME-1A",
+  "chapter": 10,
+  "topic": "10.3 Property and ownership",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 10.3.1",
+  "answer": "B",
+  "en": {
+   "stem": "Two people own land as tenants in common. One dies. What happens to their share?",
+   "options": {
+    "A": "It passes automatically to the other owner",
+    "B": "It passes under their will or the intestacy rules, not automatically to the other owner",
+    "C": "It is cancelled",
+    "D": "It is shared equally with the state"
+   },
+   "explanation": "Under tenancy in common, shares may be equal or unequal, and a deceased owner's share does not pass automatically to the survivor. It passes under their will or the intestacy rules."
+  },
+  "ar": {
+   "stem": "يملك شخصان أرضًا كملاك على الشيوع. توفي أحدهما. ماذا يحدث لحصته؟",
+   "options": {
+    "A": "تنتقل تلقائيًا للمالك الآخر",
+    "B": "تنتقل وفق وصيته أو قواعد الإرث، لا تلقائيًا للمالك الآخر",
+    "C": "تُلغى",
+    "D": "تُقسم بالتساوي مع الدولة"
+   },
+   "explanation": "في الملكية على الشيوع قد تكون الحصص متساوية أو غير متساوية، ولا تنتقل حصة المتوفى تلقائيًا للباقي بل وفق وصيته أو قواعد الإرث."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-10-044",
+  "exam": "CME-1A",
+  "chapter": 10,
+  "topic": "10.3 Insolvency and scams",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 10.3.1",
+  "answer": "B",
+  "en": {
+   "stem": "When is a business or individual insolvent?",
+   "options": {
+    "A": "When profits fall",
+    "B": "When liabilities exceed assets or debts cannot be paid as they fall due",
+    "C": "When they miss one dividend",
+    "D": "When they have a mortgage"
+   },
+   "explanation": "Insolvency is where liabilities exceed assets, or debts cannot be repaid as they fall due. Bankruptcy applies only to individuals."
+  },
+  "ar": {
+   "stem": "متى يكون الشخص أو المنشأة معسرًا؟",
+   "options": {
+    "A": "عندما تنخفض الأرباح",
+    "B": "عندما تتجاوز الالتزامات الأصول أو يتعذر سداد الديون عند استحقاقها",
+    "C": "عندما تفوتهم توزيعات مرة واحدة",
+    "D": "عندما يكون لديهم قرض عقاري"
+   },
+   "explanation": "الإعسار هو تجاوز الالتزامات للأصول أو العجز عن سداد الديون عند استحقاقها، أما الإفلاس فينطبق على الأفراد فقط."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-10-045",
+  "exam": "CME-1A",
+  "chapter": 10,
+  "topic": "10.3 Insolvency and scams",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 10.3.1",
+  "answer": "C",
+  "en": {
+   "stem": "To whom does bankruptcy apply?",
+   "options": {
+    "A": "All types of business",
+    "B": "Only partnerships",
+    "C": "Only individuals",
+    "D": "Only limited companies"
+   },
+   "explanation": "Insolvency describes all kinds of financial failure, but bankruptcy applies only to individuals, not partnerships or limited companies."
+  },
+  "ar": {
+   "stem": "على من ينطبق الإفلاس؟",
+   "options": {
+    "A": "كل أنواع المنشآت",
+    "B": "الشراكات فقط",
+    "C": "الأفراد فقط",
+    "D": "الشركات المحدودة فقط"
+   },
+   "explanation": "يصف الإعسار كل أنواع الإخفاق المالي، أما الإفلاس فينطبق على الأفراد فقط لا الشراكات أو الشركات المحدودة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-10-046",
+  "exam": "CME-1A",
+  "chapter": 10,
+  "topic": "10.3 Insolvency and scams",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 10.3.1",
+  "answer": "D",
+  "en": {
+   "stem": "How long does bankruptcy usually last if the individual cooperates?",
+   "options": {
+    "A": "Three months",
+    "B": "Five years",
+    "C": "Seven years",
+    "D": "One year"
+   },
+   "explanation": "Bankruptcy usually lasts for a year if the individual cooperates with the official receiver or their trustee in bankruptcy."
+  },
+  "ar": {
+   "stem": "كم تستمر حالة الإفلاس عادة إذا تعاون الفرد؟",
+   "options": {
+    "A": "ثلاثة أشهر",
+    "B": "خمس سنوات",
+    "C": "سبع سنوات",
+    "D": "سنة واحدة"
+   },
+   "explanation": "يستمر الإفلاس عادة سنة إذا تعاون الفرد مع الحارس القضائي أو أمين التفليسة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-10-047",
+  "exam": "CME-1A",
+  "chapter": 10,
+  "topic": "10.3 Insolvency and scams",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 10.3.1",
+  "answer": "A",
+  "en": {
+   "stem": "What happens in a company liquidation?",
+   "options": {
+    "A": "Its assets are sold, creditors paid, and it is struck off and ceases to exist",
+    "B": "Its directors take over its debts",
+    "C": "An administrator tries to rescue it as a going concern",
+    "D": "Its shares are suspended for a month"
+   },
+   "explanation": "Liquidation legally ends a company. A liquidator sells assets, pays creditors and distributes any remaining capital to shareholders, and the company is struck off the register."
+  },
+  "ar": {
+   "stem": "ماذا يحدث في تصفية الشركة؟",
+   "options": {
+    "A": "تُباع أصولها ويُسدد للدائنين وتُشطب فتنتهي قانونيًا",
+    "B": "يتحمل أعضاء مجلس الإدارة ديونها",
+    "C": "يحاول مدير إنقاذها كمنشأة عاملة",
+    "D": "تُعلق أسهمها شهرًا"
+   },
+   "explanation": "التصفية تنهي الشركة قانونيًا، فيبيع المصفي الأصول ويسدد للدائنين ويوزع أي رأس مال متبقٍ على المساهمين، وتُشطب الشركة من السجل."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-10-048",
+  "exam": "CME-1A",
+  "chapter": 10,
+  "topic": "10.3 Insolvency and scams",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 10.3.1",
+  "answer": "D",
+  "en": {
+   "stem": "What is an administrator's aim when a company goes into administration?",
+   "options": {
+    "A": "To close the company immediately",
+    "B": "To pay shareholders first",
+    "C": "To list the company on an exchange",
+    "D": "To restore viability, realise assets for a creditor, or sell the business as a going concern"
+   },
+   "explanation": "An administrator takes control and plans to restore viability with creditors, realise assets to pay a particular creditor, or sell the business as a going concern if that raises more than liquidation."
+  },
+  "ar": {
+   "stem": "ما هدف المدير عند دخول الشركة في الإدارة القضائية؟",
+   "options": {
+    "A": "إغلاق الشركة فورًا",
+    "B": "الدفع للمساهمين أولًا",
+    "C": "إدراج الشركة في البورصة",
+    "D": "استعادة قدرتها على الاستمرار، أو بيع أصول لسداد دائن، أو بيع النشاط كمنشأة عاملة"
+   },
+   "explanation": "يتولى المدير السيطرة ويخطط لاستعادة قدرة الشركة على الاستمرار بالتفاهم مع الدائنين، أو بيع أصول لسداد دائن معين، أو بيع النشاط كمنشأة عاملة إذا كان ذلك يحقق أكثر من التصفية."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-10-049",
+  "exam": "CME-1A",
+  "chapter": 10,
+  "topic": "10.3 Insolvency and scams",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 10.3.1",
+  "answer": "A",
+  "en": {
+   "stem": "In the US, which body investigates scams relating to securities and investments?",
+   "options": {
+    "A": "The Securities and Exchange Commission (SEC)",
+    "B": "OLAF",
+    "C": "Action Fraud",
+    "D": "The Federal Reserve"
+   },
+   "explanation": "In the US the SEC investigates securities and investment scams, and the Federal Trade Commission handles consumer fraud and identity theft. In the UK scams go to Action Fraud."
+  },
+  "ar": {
+   "stem": "في الولايات المتحدة، أي جهة تحقق في عمليات الاحتيال المتعلقة بالأوراق المالية والاستثمارات؟",
+   "options": {
+    "A": "هيئة الأوراق المالية والبورصات (SEC)",
+    "B": "المكتب الأوروبي لمكافحة الاحتيال",
+    "C": "Action Fraud",
+    "D": "الاحتياطي الفيدرالي"
+   },
+   "explanation": "في الولايات المتحدة تحقق هيئة الأوراق المالية في احتيال الأوراق المالية والاستثمار، وتتولى لجنة التجارة الفيدرالية احتيال المستهلكين وسرقة الهوية، وفي بريطانيا يُبلّغ Action Fraud."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-10-050",
+  "exam": "CME-1A",
+  "chapter": 10,
+  "topic": "10.2 Advice process",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 10.2.1",
+  "answer": "B",
+  "en": {
+   "stem": "What is the first stage of the financial planning process?",
+   "options": {
+    "A": "Review the investments",
+    "B": "Determine the client's requirements",
+    "C": "Select suitable products",
+    "D": "Revise the strategy"
+   },
+   "explanation": "The stages are: determine requirements, formulate a strategy, implement it with suitable products, revisit the investments, and periodically revisit objectives and revise the strategy."
+  },
+  "ar": {
+   "stem": "ما المرحلة الأولى في عملية التخطيط المالي؟",
+   "options": {
+    "A": "مراجعة الاستثمارات",
+    "B": "تحديد متطلبات العميل",
+    "C": "اختيار المنتجات المناسبة",
+    "D": "تعديل الاستراتيجية"
+   },
+   "explanation": "المراحل هي: تحديد المتطلبات، وصياغة الاستراتيجية، وتنفيذها بمنتجات مناسبة، ومراجعة الاستثمارات، ومراجعة الأهداف دوريًا وتعديل الاستراتيجية."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-10-051",
+  "exam": "CME-1A",
+  "chapter": 10,
+  "topic": "10.2 Advice process",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 10.2.1",
+  "answer": "A",
+  "en": {
+   "stem": "What duty does an adviser owe to their client?",
+   "options": {
+    "A": "A fiduciary duty requiring the highest standards and respect for the client's trust",
+    "B": "No duty once the product is sold",
+    "C": "A duty to maximise the firm's sales",
+    "D": "Only a duty to execute orders"
+   },
+   "explanation": "Whatever the service, an adviser has a fiduciary duty to observe the highest standards of conduct and respect the confidence and trust in the relationship, acting in the client's best interest."
+  },
+  "ar": {
+   "stem": "ما الواجب الذي يدين به المستشار لعميله؟",
+   "options": {
+    "A": "واجب ائتماني يتطلب أعلى المعايير واحترام ثقة العميل",
+    "B": "لا واجب بعد بيع المنتج",
+    "C": "واجب تعظيم مبيعات الشركة",
+    "D": "واجب تنفيذ الأوامر فقط"
+   },
+   "explanation": "أيًا كانت الخدمة، على المستشار واجب ائتماني بالالتزام بأعلى معايير السلوك واحترام الثقة في العلاقة والعمل لمصلحة العميل الفضلى."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-10-052",
+  "exam": "CME-1A",
+  "chapter": 10,
+  "topic": "10.2 Advice process",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 10.2.1",
+  "answer": "A",
+  "en": {
+   "stem": "Which communication technique should an adviser use in a fact-find interview?",
+   "options": {
+    "A": "A mix of open and closed questions, everyday language and checking understanding",
+    "B": "Letting the client control the pace entirely",
+    "C": "Only closed yes/no questions",
+    "D": "Technical jargon to show expertise"
+   },
+   "explanation": "Good techniques include building rapport, stating the meeting's purpose, mixing open and closed questions, using everyday terms, checking understanding and guiding the pace. Listening matters most."
+  },
+  "ar": {
+   "stem": "أي أسلوب تواصل ينبغي أن يستخدمه المستشار في مقابلة جمع المعلومات؟",
+   "options": {
+    "A": "مزيج من الأسئلة المفتوحة والمغلقة ولغة يومية والتحقق من الفهم",
+    "B": "ترك العميل يتحكم في الإيقاع كليًا",
+    "C": "أسئلة مغلقة بنعم أو لا فقط",
+    "D": "المصطلحات الفنية لإظهار الخبرة"
+   },
+   "explanation": "من الأساليب الجيدة بناء الألفة وتوضيح هدف الاجتماع والمزج بين الأسئلة المفتوحة والمغلقة واستخدام لغة يومية والتحقق من الفهم وتوجيه الإيقاع، والأهم الإصغاء."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-10-053",
+  "exam": "CME-1A",
+  "chapter": 10,
+  "topic": "10.2 Advice process",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 10.2.1",
+  "answer": "A",
+  "en": {
+   "stem": "What is the 'know your customer' (KYC) requirement in advice?",
+   "options": {
+    "A": "Gathering sufficient information about the client to give suitable advice",
+    "B": "Verifying the client's employer",
+    "C": "Asking only for the client's name",
+    "D": "Checking the client's social media"
+   },
+   "explanation": "A firm must obtain sufficient information about its customers to give suitable advice. This is generally called the know your customer (KYC) requirement."
+  },
+  "ar": {
+   "stem": "ما متطلب 'اعرف عميلك' في تقديم المشورة؟",
+   "options": {
+    "A": "جمع معلومات كافية عن العميل لتقديم مشورة مناسبة",
+    "B": "التحقق من صاحب عمل العميل",
+    "C": "طلب اسم العميل فقط",
+    "D": "فحص حسابات العميل على وسائل التواصل"
+   },
+   "explanation": "يجب على الشركة الحصول على معلومات كافية عن عملائها لتقديم مشورة مناسبة، وهو ما يسمى عمومًا متطلب 'اعرف عميلك'."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-10-054",
+  "exam": "CME-1A",
+  "chapter": 10,
+  "topic": "10.2 Advice process",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 10.2.1",
+  "answer": "B",
+  "en": {
+   "stem": "Which of these is part of the information an adviser should gather?",
+   "options": {
+    "A": "Only the client's current account balance",
+    "B": "Tax status, liquidity needs and investment preferences such as ethical restrictions",
+    "C": "The client's neighbours' income",
+    "D": "The client's political views"
+   },
+   "explanation": "Advisers gather personal and financial details, objectives, risk tolerance, liquidity and time horizons, tax status and investment preferences including restrictions and ethical considerations."
+  },
+  "ar": {
+   "stem": "أي مما يلي من المعلومات التي يجب أن يجمعها المستشار؟",
+   "options": {
+    "A": "رصيد الحساب الجاري فقط",
+    "B": "الوضع الضريبي واحتياجات السيولة وتفضيلات الاستثمار كالقيود الأخلاقية",
+    "C": "دخل جيران العميل",
+    "D": "الآراء السياسية للعميل"
+   },
+   "explanation": "يجمع المستشار البيانات الشخصية والمالية والأهداف وتحمل المخاطر والسيولة والآفاق الزمنية والوضع الضريبي وتفضيلات الاستثمار بما فيها القيود والاعتبارات الأخلاقية."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-10-055",
+  "exam": "CME-1A",
+  "chapter": 10,
+  "topic": "10.2 Risk profiling",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 10.2.1",
+  "answer": "C",
+  "en": {
+   "stem": "What is a client's 'capacity for loss'?",
+   "options": {
+    "A": "Their past investment losses",
+    "B": "Their willingness to accept fluctuations",
+    "C": "Their actual financial ability to absorb losses from an investment",
+    "D": "Their opinion of investment risk"
+   },
+   "explanation": "Capacity for loss is the client's actual ability to absorb financial losses. Risk tolerance is their willingness to accept fluctuations, and attitude to risk is their opinion of the risks."
+  },
+  "ar": {
+   "stem": "ما 'القدرة على تحمل الخسارة' لدى العميل؟",
+   "options": {
+    "A": "خسائره الاستثمارية السابقة",
+    "B": "استعداده لقبول التقلبات",
+    "C": "قدرته المالية الفعلية على امتصاص خسائر استثمار ما",
+    "D": "رأيه في مخاطر الاستثمار"
+   },
+   "explanation": "القدرة على تحمل الخسارة هي القدرة الفعلية للعميل على امتصاص الخسائر المالية، أما تحمل المخاطر فهو استعداده لقبول التقلبات، والموقف من المخاطر رأيه فيها."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-10-056",
+  "exam": "CME-1A",
+  "chapter": 10,
+  "topic": "10.2 Risk profiling",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 10.2.1",
+  "answer": "C",
+  "en": {
+   "stem": "What is a client's 'risk tolerance'?",
+   "options": {
+    "A": "Their wealth relative to liabilities",
+    "B": "Their legal capacity to invest",
+    "C": "Their willingness to accept fluctuations in value without wanting to sell immediately",
+    "D": "The maximum loss the regulator allows"
+   },
+   "explanation": "Risk tolerance is a personality characteristic: the client's willingness to accept a level of fluctuation in investment value without feeling an immediate urge to sell."
+  },
+  "ar": {
+   "stem": "ما 'تحمل المخاطر' لدى العميل؟",
+   "options": {
+    "A": "ثروته مقارنة بالتزاماته",
+    "B": "أهليته القانونية للاستثمار",
+    "C": "استعداده لقبول تقلبات القيمة دون رغبة فورية في البيع",
+    "D": "أقصى خسارة تسمح بها الجهة الرقابية"
+   },
+   "explanation": "تحمل المخاطر سمة شخصية: استعداد العميل لقبول قدر من التقلب في قيمة استثماراته دون رغبة فورية في البيع."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-10-057",
+  "exam": "CME-1A",
+  "chapter": 10,
+  "topic": "10.2 Risk profiling",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 10.2.1",
+  "answer": "C",
+  "en": {
+   "stem": "Which of these is an objective factor in a client's risk profile?",
+   "options": {
+    "A": "Their comfort with risk",
+    "B": "Their preferred type of investment",
+    "C": "The timescale over which they can invest",
+    "D": "How they react to bad decisions"
+   },
+   "explanation": "Objective factors include timescale, commitments, wealth, life-cycle stage and age. Subjective factors include financial knowledge, comfort with risk, preferred investments and approach to bad decisions."
+  },
+  "ar": {
+   "stem": "أي مما يلي عامل موضوعي في ملف مخاطر العميل؟",
+   "options": {
+    "A": "ارتياحه للمخاطرة",
+    "B": "نوع الاستثمار المفضل لديه",
+    "C": "المدى الزمني الذي يمكنه الاستثمار خلاله",
+    "D": "طريقة تعامله مع القرارات الخاطئة"
+   },
+   "explanation": "العوامل الموضوعية تشمل المدى الزمني والالتزامات والثروة ومرحلة الحياة والعمر، والذاتية تشمل المعرفة المالية والارتياح للمخاطرة والاستثمارات المفضلة والتعامل مع القرارات الخاطئة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-10-058",
+  "exam": "CME-1A",
+  "chapter": 10,
+  "topic": "10.2 Risk profiling",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 10.2.1",
+  "answer": "C",
+  "en": {
+   "stem": "A client needs money in 12 months to pay a known bill. What level of risk suits these funds?",
+   "options": {
+    "A": "High risk, to maximise growth",
+    "B": "Any risk, since 12 months is long enough",
+    "C": "Low risk, as there is little justification for high risk over such a short period",
+    "D": "Derivatives, to hedge the bill"
+   },
+   "explanation": "Timescale shapes risk. There is little justification for a high-risk investment for money needed to meet a liability due in 12 months."
+  },
+  "ar": {
+   "stem": "يحتاج عميل مالًا بعد 12 شهرًا لدفع فاتورة معروفة. ما مستوى المخاطر المناسب لهذه الأموال؟",
+   "options": {
+    "A": "مخاطر عالية لتعظيم النمو",
+    "B": "أي مستوى لأن 12 شهرًا مدة كافية",
+    "C": "مخاطر منخفضة، إذ لا مبرر للمخاطرة العالية في مدة قصيرة كهذه",
+    "D": "المشتقات للتحوط من الفاتورة"
+   },
+   "explanation": "يحدد المدى الزمني مستوى المخاطر، ولا مبرر للاستثمار عالي المخاطر لأموال مطلوبة لسداد التزام يستحق بعد 12 شهرًا."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-10-059",
+  "exam": "CME-1A",
+  "chapter": 10,
+  "topic": "10.2 Risk profiling",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 10.2.1",
+  "answer": "B",
+  "en": {
+   "stem": "A wealthy client is financially able to take high risk but is cautious by nature. What is the likely outcome?",
+   "options": {
+    "A": "Only derivatives",
+    "B": "Lower-risk investments may have to be selected, as volatility would unsettle them",
+    "C": "High-risk investments regardless of their feelings",
+    "D": "No investment at all"
+   },
+   "explanation": "Objective factors may allow higher risk, but if the client is cautious by nature and would find volatility unsettling, adviser and client may have to accept lower-risk investments."
+  },
+  "ar": {
+   "stem": "عميل ثري قادر ماليًا على المخاطرة العالية لكنه حذر بطبعه. ما النتيجة المرجحة؟",
+   "options": {
+    "A": "المشتقات فقط",
+    "B": "قد يلزم اختيار استثمارات أقل مخاطرة لأن التقلبات ستقلقه",
+    "C": "استثمارات عالية المخاطر بغض النظر عن مشاعره",
+    "D": "لا استثمار إطلاقًا"
+   },
+   "explanation": "قد تسمح العوامل الموضوعية بمخاطرة أعلى، لكن إذا كان العميل حذرًا بطبعه وتقلقه التقلبات فقد يتعين على المستشار والعميل قبول استثمارات أقل مخاطرة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-10-060",
+  "exam": "CME-1A",
+  "chapter": 10,
+  "topic": "10.2 Risk profiling",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 10.2.1",
+  "answer": "C",
+  "en": {
+   "stem": "How does a client's investment aim typically change as retirement approaches?",
+   "options": {
+    "A": "From income toward high-risk growth",
+    "B": "It does not change",
+    "C": "From long-term growth toward locking in gains and then secure income",
+    "D": "Toward more borrowing"
+   },
+   "explanation": "In their 30s or 40s a client saving for retirement aims for long-term growth. Near retirement they seek to lock in growth, and once retired they look for secure income."
+  },
+  "ar": {
+   "stem": "كيف يتغير هدف العميل الاستثماري عادة مع اقتراب التقاعد؟",
+   "options": {
+    "A": "من الدخل إلى نمو عالي المخاطر",
+    "B": "لا يتغير",
+    "C": "من النمو طويل الأجل إلى تثبيت المكاسب ثم دخل آمن",
+    "D": "نحو مزيد من الاقتراض"
+   },
+   "explanation": "في الثلاثينيات أو الأربعينيات يسعى العميل المدخر للتقاعد إلى نمو طويل الأجل، وقرب التقاعد يسعى لتثبيت المكاسب، وبعد التقاعد يبحث عن دخل آمن."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-10-061",
+  "exam": "CME-1A",
+  "chapter": 10,
+  "topic": "10.2 Suitability, disclosure and rights",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 10.2.1",
+  "answer": "B",
+  "en": {
+   "stem": "A firm offers a client trading in contracts for difference without advice. What test must it apply?",
+   "options": {
+    "A": "No test is needed",
+    "B": "Appropriateness",
+    "C": "A credit check only",
+    "D": "Suitability"
+   },
+   "explanation": "Advice and discretionary management require a suitability assessment. For other services, such as trading derivatives like CFDs, the firm must ensure they are appropriate for the client."
+  },
+  "ar": {
+   "stem": "تعرض شركة على عميل تداول عقود الفروقات دون مشورة. أي اختبار يجب أن تطبقه؟",
+   "options": {
+    "A": "لا يلزم أي اختبار",
+    "B": "الملاءمة للخدمة (المناسبة)",
+    "C": "فحص ائتماني فقط",
+    "D": "الملاءمة الاستثمارية (التناسب)"
+   },
+   "explanation": "تتطلب المشورة والإدارة التقديرية تقييم التناسب، أما الخدمات الأخرى مثل تداول المشتقات كعقود الفروقات فيجب على الشركة التأكد من ملاءمتها للعميل."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-10-062",
+  "exam": "CME-1A",
+  "chapter": 10,
+  "topic": "10.2 Suitability, disclosure and rights",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 10.2.1",
+  "answer": "A",
+  "en": {
+   "stem": "After assessing suitability, what should the firm give the client?",
+   "options": {
+    "A": "A report explaining why the recommendation is suitable",
+    "B": "Nothing in writing",
+    "C": "A copy of the firm's accounts",
+    "D": "Only a contract note"
+   },
+   "explanation": "Having assessed suitability, the firm should give the client a report setting out why it concluded the recommended transaction is suitable."
+  },
+  "ar": {
+   "stem": "بعد تقييم التناسب، ماذا يجب أن تقدم الشركة للعميل؟",
+   "options": {
+    "A": "تقريرًا يوضح سبب مناسبة التوصية",
+    "B": "لا شيء كتابيًا",
+    "C": "نسخة من حسابات الشركة",
+    "D": "إشعار تنفيذ فقط"
+   },
+   "explanation": "بعد تقييم التناسب ينبغي أن تقدم الشركة للعميل تقريرًا يوضح لماذا رأت أن الصفقة الموصى بها مناسبة."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-10-063",
+  "exam": "CME-1A",
+  "chapter": 10,
+  "topic": "10.2 Suitability, disclosure and rights",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 10.2.1",
+  "answer": "A",
+  "en": {
+   "stem": "Which is an example of material information an adviser must disclose?",
+   "options": {
+    "A": "Charges, cancellation rights and early encashment penalties",
+    "B": "Other clients' holdings",
+    "C": "The firm's staff salaries",
+    "D": "The adviser's home address"
+   },
+   "explanation": "Material information includes charges, cancellation rights, early encashment penalties, risk warnings and special terms, so the client can make a fully informed decision."
+  },
+  "ar": {
+   "stem": "أي مما يلي مثال على المعلومات الجوهرية التي يجب أن يفصح عنها المستشار؟",
+   "options": {
+    "A": "الرسوم وحقوق الإلغاء وغرامات الاسترداد المبكر",
+    "B": "استثمارات العملاء الآخرين",
+    "C": "رواتب موظفي الشركة",
+    "D": "عنوان منزل المستشار"
+   },
+   "explanation": "تشمل المعلومات الجوهرية الرسوم وحقوق الإلغاء وغرامات الاسترداد المبكر وتحذيرات المخاطر والشروط الخاصة، ليتخذ العميل قرارًا مستنيرًا تمامًا."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-10-064",
+  "exam": "CME-1A",
+  "chapter": 10,
+  "topic": "10.2 Suitability, disclosure and rights",
+  "difficulty": 1,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 10.2.1",
+  "answer": "C",
+  "en": {
+   "stem": "What is a 'cooling-off' period?",
+   "options": {
+    "A": "A lock-in on a hedge fund",
+    "B": "A pause in trading after a big price move",
+    "C": "A period after buying certain products when the client can decide whether to proceed or cancel",
+    "D": "A delay before a trade settles"
+   },
+   "explanation": "For certain investment or insurance products, clients are entitled to a period of reflection, known as the cooling-off period, during which they can cancel."
+  },
+  "ar": {
+   "stem": "ما 'فترة التراجع'؟",
+   "options": {
+    "A": "فترة حجز في صندوق تحوط",
+    "B": "توقف التداول بعد تحرك سعري كبير",
+    "C": "فترة بعد شراء منتجات معينة يقرر فيها العميل المضي أو الإلغاء",
+    "D": "تأخير قبل تسوية الصفقة"
+   },
+   "explanation": "يحق للعملاء في بعض المنتجات الاستثمارية أو التأمينية فترة للتفكير تسمى فترة التراجع يمكنهم خلالها الإلغاء."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-10-065",
+  "exam": "CME-1A",
+  "chapter": 10,
+  "topic": "10.2 Suitability, disclosure and rights",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 10.2.1",
+  "answer": "B",
+  "en": {
+   "stem": "If a right to cancel exists, what must the firm tell the client?",
+   "options": {
+    "A": "Only the product's past returns",
+    "B": "Its existence, duration, conditions and what happens if it is not used",
+    "C": "Only that the product cannot be cancelled",
+    "D": "Nothing unless asked"
+   },
+   "explanation": "The firm must give clear written notice of the right to cancel, its duration, conditions including any amount payable, what happens if it is not exercised, and other practical details."
+  },
+  "ar": {
+   "stem": "إذا وُجد حق الإلغاء، ماذا يجب أن تبلغ الشركة العميل؟",
+   "options": {
+    "A": "العوائد السابقة للمنتج فقط",
+    "B": "وجوده ومدته وشروطه وما يحدث إذا لم يُستخدم",
+    "C": "أن المنتج غير قابل للإلغاء فقط",
+    "D": "لا شيء ما لم يُسأل"
+   },
+   "explanation": "يجب أن تقدم الشركة إشعارًا كتابيًا واضحًا بحق الإلغاء ومدته وشروطه بما فيها أي مبلغ مستحق، وما يحدث إذا لم يُمارس، وأي تفاصيل عملية أخرى."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-10-066",
+  "exam": "CME-1A",
+  "chapter": 10,
+  "topic": "10.2 Suitability, disclosure and rights",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 10.2.1",
+  "answer": "A",
+  "en": {
+   "stem": "How often should a periodic suitability assessment be carried out, where agreed?",
+   "options": {
+    "A": "At least annually, more often for higher-risk clients or instruments",
+    "B": "Every five years",
+    "C": "Once, at the start",
+    "D": "Only when the client complains"
+   },
+   "explanation": "A periodic assessment of continued suitability should be at least annual, with frequency increased for the client's risk profile and the instruments recommended."
+  },
+  "ar": {
+   "stem": "كم مرة يجب إجراء تقييم التناسب الدوري، عند الاتفاق عليه؟",
+   "options": {
+    "A": "مرة سنويًا على الأقل، وأكثر للعملاء أو الأدوات الأعلى مخاطرة",
+    "B": "كل خمس سنوات",
+    "C": "مرة واحدة في البداية",
+    "D": "فقط عند شكوى العميل"
+   },
+   "explanation": "يجب أن يكون التقييم الدوري لاستمرار التناسب سنويًا على الأقل، مع زيادة التكرار بحسب ملف مخاطر العميل والأدوات الموصى بها."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-10-067",
+  "exam": "CME-1A",
+  "chapter": 10,
+  "topic": "10.2 Suitability, disclosure and rights",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 10.2.1",
+  "answer": "B",
+  "en": {
+   "stem": "Which event would most likely trigger a review of a client's financial plan?",
+   "options": {
+    "A": "The adviser changes offices",
+    "B": "The client has a child or receives an inheritance",
+    "C": "A public holiday",
+    "D": "The firm updates its logo"
+   },
+   "explanation": "Plans change with tax rules, employment, market performance and life events such as marriage, divorce, inheritance or a child, which may change needs and attitudes to risk."
+  },
+  "ar": {
+   "stem": "أي حدث يستدعي على الأرجح مراجعة الخطة المالية للعميل؟",
+   "options": {
+    "A": "انتقال المستشار إلى مكتب آخر",
+    "B": "إنجاب العميل طفلًا أو حصوله على ميراث",
+    "C": "عطلة رسمية",
+    "D": "تحديث الشركة لشعارها"
+   },
+   "explanation": "تتغير الخطط مع الأنظمة الضريبية والوظيفة وأداء السوق وأحداث الحياة كالزواج والطلاق والميراث وإنجاب طفل، مما قد يغير الاحتياجات والموقف من المخاطر."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-10-068",
+  "exam": "CME-1A",
+  "chapter": 10,
+  "topic": "10.1 Later-life and estate planning",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 10.1.1",
+  "answer": "A",
+  "en": {
+   "stem": "A client wants a retirement income of US$25,000 a year from their fund and expects it to return 4% a year. Using the simple method, how large must the fund be?",
+   "options": {
+    "A": "US$625,000",
+    "B": "US$500,000",
+    "C": "US$100,000",
+    "D": "US$1,250,000"
+   },
+   "explanation": "The income must equal 4% of the fund, so fund = income ÷ return = US$25,000 ÷ 0.04 = US$625,000."
+  },
+  "ar": {
+   "stem": "يريد عميل دخلًا تقاعديًا قدره 25,000 دولار سنويًا من صندوقه ويتوقع عائدًا 4% سنويًا. بالطريقة المبسطة، كم يجب أن يكون حجم الصندوق؟",
+   "options": {
+    "A": "625,000 دولار",
+    "B": "500,000 دولار",
+    "C": "100,000 دولار",
+    "D": "1,250,000 دولار"
+   },
+   "explanation": "يجب أن يساوي الدخل 4% من الصندوق، فالصندوق = الدخل ÷ العائد = 25,000 ÷ 0.04 = 625,000 دولار."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-10-069",
+  "exam": "CME-1A",
+  "chapter": 10,
+  "topic": "10.1 Later-life and estate planning",
+  "difficulty": 2,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 10.1.1",
+  "answer": "A",
+  "en": {
+   "stem": "A client wants a retirement income of US$30,000 a year from their fund and expects it to return 5% a year. Using the simple method, how large must the fund be?",
+   "options": {
+    "A": "US$600,000",
+    "B": "US$1,200,000",
+    "C": "US$500,000",
+    "D": "US$150,000"
+   },
+   "explanation": "The income must equal 5% of the fund, so fund = income ÷ return = US$30,000 ÷ 0.05 = US$600,000."
+  },
+  "ar": {
+   "stem": "يريد عميل دخلًا تقاعديًا قدره 30,000 دولار سنويًا من صندوقه ويتوقع عائدًا 5% سنويًا. بالطريقة المبسطة، كم يجب أن يكون حجم الصندوق؟",
+   "options": {
+    "A": "600,000 دولار",
+    "B": "1,200,000 دولار",
+    "C": "500,000 دولار",
+    "D": "150,000 دولار"
+   },
+   "explanation": "يجب أن يساوي الدخل 5% من الصندوق، فالصندوق = الدخل ÷ العائد = 30,000 ÷ 0.05 = 600,000 دولار."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-10-070",
+  "exam": "CME-1A",
+  "chapter": 10,
+  "topic": "10.1 Later-life and estate planning",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 10.1.1",
+  "answer": "B",
+  "en": {
+   "stem": "A client wants a retirement income of US$40,000 a year from their fund and expects it to return 4% a year. Using the simple method, how large must the fund be?",
+   "options": {
+    "A": "US$800,000",
+    "B": "US$1,000,000",
+    "C": "US$160,000",
+    "D": "US$2,000,000"
+   },
+   "explanation": "The income must equal 4% of the fund, so fund = income ÷ return = US$40,000 ÷ 0.04 = US$1,000,000."
+  },
+  "ar": {
+   "stem": "يريد عميل دخلًا تقاعديًا قدره 40,000 دولار سنويًا من صندوقه ويتوقع عائدًا 4% سنويًا. بالطريقة المبسطة، كم يجب أن يكون حجم الصندوق؟",
+   "options": {
+    "A": "800,000 دولار",
+    "B": "1,000,000 دولار",
+    "C": "160,000 دولار",
+    "D": "2,000,000 دولار"
+   },
+   "explanation": "يجب أن يساوي الدخل 4% من الصندوق، فالصندوق = الدخل ÷ العائد = 40,000 ÷ 0.04 = 1,000,000 دولار."
+  },
+  "status": "draft",
+  "origin": "new"
+ },
+ {
+  "id": "1A-10-071",
+  "exam": "CME-1A",
+  "chapter": 10,
+  "topic": "10.1 Later-life and estate planning",
+  "difficulty": 3,
+  "syllabus_edition": "1A Ed.18",
+  "source_rule": "1A 10.1.1",
+  "answer": "A",
+  "en": {
+   "stem": "A client wants a retirement income of US$18,000 a year from their fund and expects it to return 3% a year. Using the simple method, how large must the fund be?",
+   "options": {
+    "A": "US$600,000",
+    "B": "US$54,000",
+    "C": "US$450,000",
+    "D": "US$1,200,000"
+   },
+   "explanation": "The income must equal 3% of the fund, so fund = income ÷ return = US$18,000 ÷ 0.03 = US$600,000."
+  },
+  "ar": {
+   "stem": "يريد عميل دخلًا تقاعديًا قدره 18,000 دولار سنويًا من صندوقه ويتوقع عائدًا 3% سنويًا. بالطريقة المبسطة، كم يجب أن يكون حجم الصندوق؟",
+   "options": {
+    "A": "600,000 دولار",
+    "B": "54,000 دولار",
+    "C": "450,000 دولار",
+    "D": "1,200,000 دولار"
+   },
+   "explanation": "يجب أن يساوي الدخل 3% من الصندوق، فالصندوق = الدخل ÷ العائد = 18,000 ÷ 0.03 = 600,000 دولار."
+  },
+  "status": "draft",
+  "origin": "new"
+ }
+]
