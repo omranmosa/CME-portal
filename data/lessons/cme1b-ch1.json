@@ -1,0 +1,68 @@
+{
+  "exam": "CME-1B", "chapter": 1,
+  "title_en": "Introduction to the Capital Market Authority",
+  "title_ar": "مقدمة عن هيئة السوق المالية",
+  "minutes": 12,
+  "overview_en": "This chapter sets out the legal base of the Saudi market: the Capital Market Law, what counts as a security, what the CMA does, and the roles of the Exchange, the dispute committees and the Depository Center. It carries about 7 of the 50 exam questions, and many of them test exact numbers.",
+  "overview_ar": "يعرض هذا الفصل الأساس النظامي للسوق السعودية: نظام السوق المالية، وما يُعدّ ورقة مالية، ودور الهيئة، وأدوار السوق ولجان الفصل في المنازعات ومركز الإيداع. له نحو 7 أسئلة من أصل 50، وكثير منها يختبر أرقامًا محددة.",
+  "sections": [
+    {
+      "id": "law-and-cma",
+      "topics": ["1 Introduction", "capital-market-law", "cma-status", "cma-objectives", "1.2 Capital Market Authority", "cma-responsibilities", "cma-disclosure", "regulation-process", "cma-and-central-bank"],
+      "title_en": "The Capital Market Law and the CMA",
+      "title_ar": "نظام السوق المالية والهيئة",
+      "body_en": "The Saudi market traded informally from 1950. The **Capital Market Law** (Royal Decree M/30, 2/6/1424H, 31 July 2003) gave it a formal legal framework and created the **Capital Market Authority (CMA)**.\n\n- The CMA is a **fully independent government body** that reports directly to the **Prime Minister**, not to the Ministry of Finance or the Central Bank.\n- Its job is to **regulate and develop** the market by issuing rules and regulations under the Law.\n- Its aims: a sound investment environment, investor confidence, strong transparency and disclosure, and protection from illegal practices.\n\n**What the CMA regulates:**\n- the issue of securities, at issue and for as long as they stay listed\n- all market participants, including brokers and the Exchange itself\n- investor protection against fraud, insider trading and manipulation\n- disclosure about securities, issuers, and dealings by major shareholders and insiders\n- pledging securities as collateral\n\nNew or amended regulations are normally **published in draft first**, and each states its **effective date**. On anything that could affect monetary conditions, the CMA works with the **Saudi Central Bank**.",
+      "body_ar": "عملت السوق السعودية بشكل غير رسمي منذ عام 1950، ثم أرسى **نظام السوق المالية** (المرسوم الملكي م/30 بتاريخ 2/6/1424هـ الموافق 31 يوليو 2003م) إطارها النظامي وأنشأ **هيئة السوق المالية**.\n\n- الهيئة **جهة حكومية مستقلة تمامًا** ترتبط مباشرة **برئيس مجلس الوزراء**، لا بوزارة المالية ولا بالبنك المركزي.\n- مهمتها **تنظيم السوق وتطويرها** بإصدار القواعد واللوائح التنفيذية للنظام.\n- أهدافها: بيئة استثمار ملائمة، وتعزيز الثقة، وترسيخ الشفافية والإفصاح، وحماية المستثمرين من الممارسات غير النظامية.\n\n**ما تنظمه الهيئة:**\n- إصدار الأوراق المالية، عند الإصدار وطوال مدة إدراجها\n- جميع المشاركين في السوق، ومنهم الوسطاء والسوق نفسها\n- حماية المستثمرين من الاحتيال والتداول بناءً على معلومات داخلية والتلاعب\n- الإفصاح عن الأوراق المالية والمُصدرين وتعاملات كبار المساهمين والمطلعين\n- رهن الأوراق المالية ضمانًا\n\nتُنشر اللوائح الجديدة أو المعدّلة عادةً **في صورة مسودة أولًا**، وتحدد كل لائحة **تاريخ نفاذها**. وفيما قد يؤثر في الوضع النقدي تعمل الهيئة بالتنسيق مع **البنك المركزي السعودي**."
+    },
+    {
+      "id": "securities",
+      "topics": ["1.1 Securities", "securities-definition", "securities-exclusions", "new-instruments", "foreign-markets"],
+      "title_en": "What is a security",
+      "title_ar": "ما الورقة المالية",
+      "body_en": "Under the Law, a **security** is any of these:\n- convertible and tradeable **shares** of companies\n- tradeable **debt instruments** issued by companies, the government or public bodies\n- **units** of investment funds\n- instruments giving **profit participation rights** or rights in a distribution of assets\n\nThe CMA Board can add a new instrument to these categories, or exempt one, judging by market safety and investor protection.\n\n**Not securities:** cheques and other commercial bills, bills of exchange, order notes, documentary credits, money transfers, instruments traded only between banks, and insurance policies.\n\n**Foreign markets:** securities listed or traded on a regulated market outside the Kingdom are **not covered by the Law**, even if the order is placed from inside the Kingdom, unless the CMA has agreed otherwise with the foreign regulator.",
+      "body_ar": "وفق النظام، **الورقة المالية** هي أي مما يلي:\n- **أسهم** الشركات القابلة للتحويل والتداول\n- **أدوات الدين** القابلة للتداول التي تصدرها الشركات أو الحكومة أو الجهات العامة\n- **وحدات** صناديق الاستثمار\n- الأدوات التي تمثل **حقوق المشاركة في الأرباح** أو حقوقًا في توزيع الأصول\n\nولمجلس الهيئة أن يضيف أداة جديدة إلى هذه الفئات أو أن يستثني أداة، بحسب أثرها في سلامة السوق وحماية المستثمرين.\n\n**ليست أوراقًا مالية:** الشيكات وغيرها من الأوراق التجارية، والكمبيالات، والسندات لأمر، والاعتمادات المستندية، والحوالات النقدية، والأدوات المتداولة بين البنوك حصرًا، ووثائق التأمين.\n\n**الأسواق الأجنبية:** الأوراق المالية المدرجة أو المتداولة في سوق منظمة خارج المملكة **لا يشملها النظام** حتى لو صدر الأمر من داخل المملكة، ما لم تتفق الهيئة مع الجهة الرقابية الأجنبية على خلاف ذلك."
+    },
+    {
+      "id": "powers",
+      "topics": ["investigation-powers", "trading-suspension", "cma-powers", "whistleblowing"],
+      "title_en": "The CMA's powers",
+      "title_ar": "صلاحيات الهيئة",
+      "body_en": "**Investigations.** CMA members and employees named by the Board can **subpoena witnesses**, **take evidence**, and **require any documents**, whoever holds them. Requested information must be provided promptly.\n\n**Suspending trading.** The CMA can suspend trading in a security for **up to one business day** on its own. Anything longer needs the **Minister of Finance's** approval.\n\n**Other powers include:**\n- approving, cancelling or suspending the listing of Saudi securities, at home or abroad\n- setting **maximum or minimum brokerage commissions**\n- approving fees of the Exchange, the Depository Center and the Clearing Center, and approving their rules\n- setting standards for auditors and for financial reports\n- running a **whistleblowing** mechanism, with rewards and protection for whistleblowers\n- setting professional standards, **minimum capital** and collateral for brokerage firms",
+      "body_ar": "**التحقيق.** لأعضاء الهيئة وموظفيها الذين يسميهم المجلس **استدعاء الشهود** و**أخذ الأدلة** و**طلب أي مستندات** أيًّا كان حائزها، ويجب تقديم المعلومات المطلوبة دون تأخير.\n\n**تعليق التداول.** للهيئة تعليق تداول ورقة مالية **مدة لا تتجاوز يوم عمل واحدًا** بقرار منها، وما زاد على ذلك يتطلب موافقة **وزير المالية**.\n\n**ومن صلاحياتها أيضًا:**\n- الموافقة على إدراج الأوراق المالية السعودية أو إلغائه أو تعليقه، داخل المملكة أو خارجها\n- تحديد **الحد الأعلى أو الأدنى لعمولات الوساطة**\n- اعتماد رسوم السوق ومركز الإيداع ومركز المقاصة، واعتماد لوائحها\n- وضع معايير المحاسبين القانونيين والتقارير المالية\n- وضع آلية **للإبلاغ عن المخالفات** ومكافأة المبلّغين وحمايتهم\n- تحديد المعايير المهنية **والحد الأدنى لرأس المال** والضمانات لشركات الوساطة"
+    },
+    {
+      "id": "exchange-disputes",
+      "topics": ["1.3 The Exchange", "exchange-objectives", "exchange-governance", "1.3 Dispute Resolution", "crsd-composition", "crsd-members", "crsd-independence", "crsd-timeline", "crsd-appeals", "crsd-enforcement", "crsd-evidence", "crsd-jurisdiction"],
+      "title_en": "The Exchange and dispute resolution",
+      "title_ar": "السوق والفصل في المنازعات",
+      "body_en": "**The Exchange** is the licensed stock exchange of the Kingdom. Its main aim is a **fair, efficient and transparent** market. It sets membership rules, listing rules and a code of conduct. Members of its board must be **approved by the CMA before election**, and it may not distribute cash or dividends in kind without Board approval.\n\n**Committee for the Resolution of Securities Disputes (CRSD)** handles disputes involving the CMA, the Exchange, the Depository Center and the Clearing Center. It can investigate, subpoena, award damages and impose sanctions.\n\n| Rule | Number to remember |\n|---|---|\n| Members per circuit | 3 regular + 1 substitute |\n| Appointed by | Royal Decree |\n| Term | 3 years, renewable |\n| Independence | no interest with the parties, family to the 4th degree |\n| File with the CMA first, then wait | 90 days |\n| Committee starts hearing the claim within | 14 days |\n| Appeal deadline | 30 days from notification |\n\nAppeals go to the **Appeal Committee**, built the same way. Its decisions are **final** and are enforced by the government body that enforces court judgments. **Any form of evidence** is admissible, including emails, faxes, phone recordings and computer data.",
+      "body_ar": "**السوق المالية** هي السوق المرخص لها بتداول الأوراق المالية في المملكة، وهدفها الرئيس سوق **عادلة وكفؤة وشفافة**. تضع قواعد العضوية وقواعد الإدراج وقواعد السلوك. ويجب أن **توافق الهيئة على أعضاء مجلس إدارتها قبل انتخابهم**، ولا يجوز لها توزيع أرباح نقدية أو عينية دون موافقة المجلس.\n\n**لجنة الفصل في منازعات الأوراق المالية** تنظر في المنازعات المتعلقة بالهيئة والسوق ومركز الإيداع ومركز المقاصة، ولها التحقيق والاستدعاء والحكم بالتعويض وفرض العقوبات.\n\n| القاعدة | الرقم المطلوب حفظه |\n|---|---|\n| أعضاء كل دائرة | 3 أعضاء أصليين + عضو احتياطي |\n| التعيين | بأمر ملكي |\n| مدة العضوية | 3 سنوات قابلة للتجديد |\n| الاستقلال | لا مصلحة مع الأطراف حتى الدرجة الرابعة من الأقارب |\n| تقديم الشكوى للهيئة أولًا ثم الانتظار | 90 يومًا |\n| بدء اللجنة النظر في الدعوى خلال | 14 يومًا |\n| مهلة الاستئناف | 30 يومًا من الإبلاغ |\n\nيُستأنف أمام **لجنة الاستئناف** المشكّلة بالطريقة نفسها، وقراراتها **نهائية** وتنفذها الجهة الحكومية المختصة بتنفيذ الأحكام القضائية. و**تُقبل الأدلة بجميع أشكالها**، ومنها البريد الإلكتروني والفاكس والتسجيلات الهاتفية والبيانات الحاسوبية."
+    },
+    {
+      "id": "depository",
+      "topics": ["1.4 The Securities Depository Center", "depository-center", "depository-corrections", "depository-liability"],
+      "title_en": "The Securities Depository Center",
+      "title_ar": "مركز إيداع الأوراق المالية",
+      "body_en": "The **Depository Center** is the **only** body that registers ownership of securities traded on the Exchange. It keeps records of ownership, settlement, clearing, and pledges or other claims. Its register is **conclusive proof** of ownership.\n\n- Ownership is registered once the Center has **verified the ownership documents**. Changes are recorded promptly.\n- If ownership is in doubt, or registration could harm a third party, it may register **on a preliminary basis** and then decide the final entry.\n- Requests to correct an error must be **in writing** to the Center's manager or the person appointed. The registered owner is told of the proposed change.\n- The Center is **liable** for losses caused by proven negligence or misconduct of its staff. Compensation can be cut or removed if the investor contributed to the error or could have avoided it.",
+      "body_ar": "**مركز الإيداع** هو الجهة **الوحيدة** التي تسجّل ملكية الأوراق المالية المتداولة في السوق، ويحتفظ بسجلات الملكية والتسوية والمقاصة والرهون وغيرها من الحقوق. وسجله **دليل قاطع** على الملكية.\n\n- تُسجَّل الملكية بعد أن **يتحقق المركز من مستندات الملكية**، ويُقيَّد أي تغيير فيها دون تأخير.\n- إذا ثار شك في الملكية أو كان التسجيل قد يضر بالغير، فله التسجيل **بصفة مبدئية** ثم البت في القيد النهائي.\n- تُقدَّم طلبات تصحيح الأخطاء **كتابةً** إلى مدير المركز أو الشخص المعيّن لذلك، ويُبلَّغ المالك المسجّل بالتعديل المقترح.\n- المركز **مسؤول** عن الضرر الناتج عن إهمال أو سوء سلوك ثابت من موظفيه، ويجوز تخفيض التعويض أو إسقاطه إذا أسهم المستثمر في الخطأ أو كان بوسعه تجنّبه."
+    }
+  ],
+  "key_facts": [
+    {"en": "Capital Market Law: Royal Decree M/30, 31 July 2003", "ar": "نظام السوق المالية: المرسوم الملكي م/30، 31 يوليو 2003م"},
+    {"en": "The CMA reports to the Prime Minister", "ar": "ترتبط الهيئة برئيس مجلس الوزراء"},
+    {"en": "CMA trading suspension: up to 1 business day; longer needs the Minister of Finance", "ar": "تعليق التداول: حتى يوم عمل واحد، وما زاد يحتاج موافقة وزير المالية"},
+    {"en": "CRSD: 90 days at the CMA first, hearing within 14 days, appeal within 30 days", "ar": "لجنة الفصل: 90 يومًا لدى الهيئة أولًا، والنظر خلال 14 يومًا، والاستئناف خلال 30 يومًا"},
+    {"en": "Committee members: Royal Decree, 3-year renewable term", "ar": "أعضاء اللجنة: بأمر ملكي لمدة 3 سنوات قابلة للتجديد"},
+    {"en": "Insurance policies and bills of exchange are not securities", "ar": "وثائق التأمين والكمبيالات ليست أوراقًا مالية"}
+  ],
+  "exam_tips_en": [
+    "Watch the reporting line: Prime Minister, not Minister of Finance. The Minister of Finance appears only in longer trading suspensions.",
+    "Foreign-listed securities are outside the Law even if the order comes from Riyadh.",
+    "90, 14, 30: file with the CMA and wait 90 days, the committee starts within 14, appeal within 30."
+  ],
+  "exam_tips_ar": [
+    "انتبه لجهة الارتباط: رئيس مجلس الوزراء لا وزير المالية، ووزير المالية يظهر فقط في تعليق التداول لأكثر من يوم.",
+    "الأوراق المدرجة في الخارج خارج نطاق النظام حتى لو صدر الأمر من الرياض.",
+    "90 ثم 14 ثم 30: تقدّم للهيئة وانتظر 90 يومًا، وتبدأ اللجنة خلال 14 يومًا، والاستئناف خلال 30 يومًا."
+  ]
+}

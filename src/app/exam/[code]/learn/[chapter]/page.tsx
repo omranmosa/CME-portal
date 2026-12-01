@@ -2,6 +2,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { getDict, type Locale } from "@/lib/i18n";
 import { getLesson } from "@/lib/lessons";
+import { getUser } from "@/lib/supabase/server";
 import { startSession } from "@/lib/actions";
 import { Md } from "@/components/md";
 
@@ -11,6 +12,9 @@ export default async function LessonPage({ params, searchParams }: { params: Pro
   const { t, locale } = await getDict();
   const lesson = await getLesson(code, Number(chapter));
   if (!lesson) notFound();
+  const { supabase } = await getUser();
+  const { data: access } = await supabase.rpc("has_access", { p_exam: code });
+  const locked = !access;
   const other: Locale = locale === "ar" ? "en" : "ar";
   const both = sp.both === "1";
   const L = <T extends object>(o: T, k: string, lang: Locale = locale) => (o as Record<string, string>)[`${k}_${lang}`];
@@ -31,11 +35,18 @@ export default async function LessonPage({ params, searchParams }: { params: Pro
 
       <nav className="card flex flex-wrap gap-2 text-sm">
         {lesson.sections.map((s, i) => (
-          <a key={s.id} href={`#${s.id}`} className="rounded-full bg-black/5 px-3 py-1 hover:bg-brand-50">{i + 1}. {L(s, "title")}</a>
+          <a key={s.id} href={locked ? "/pricing" : `#${s.id}`} className="rounded-full bg-black/5 px-3 py-1 hover:bg-brand-50">{i + 1}. {L(s, "title")}</a>
         ))}
       </nav>
 
-      {lesson.sections.map((s, i) => (
+      {locked && (
+        <div className="card space-y-3 text-center">
+          <p className="text-black/70">{t.lessonLocked}</p>
+          <Link href="/pricing" className="btn-primary">{t.unlock}</Link>
+        </div>
+      )}
+
+      {!locked && lesson.sections.map((s, i) => (
         <section key={s.id} id={s.id} className="card scroll-mt-20 space-y-4">
           <h2 className="text-xl font-bold">{i + 1}. {L(s, "title")}</h2>
           <Md text={L(s, "body")} />
@@ -56,6 +67,7 @@ export default async function LessonPage({ params, searchParams }: { params: Pro
         </section>
       ))}
 
+      {!locked && <>
       <section className="card space-y-3 border-brand-500/30 bg-brand-50/40">
         <h2 className="text-lg font-bold">{t.keyFacts}</h2>
         <ul className="list-disc space-y-1.5 ps-5 marker:text-brand-500">
@@ -75,6 +87,7 @@ export default async function LessonPage({ params, searchParams }: { params: Pro
         <input type="hidden" name="chapter" value={lesson.chapter} /><input type="hidden" name="count" value="20" />
         <button className="btn-primary px-6 py-3 text-base">{t.practiceChapter}</button>
       </form>
+      </>}
     </div>
   );
 }

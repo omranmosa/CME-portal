@@ -1,0 +1,44 @@
+{
+  "exam": "CME-1B", "chapter": 3,
+  "title_en": "Licensing and Authorisation", "title_ar": "الترخيص",
+  "minutes": 6,
+  "overview_en": "This short chapter covers how a firm gets a CMA licence and what it must keep doing to hold on to it. It carries only about 2 of the 50 exam questions, almost always on legal form, minimum capital, or fit and proper.",
+  "overview_ar": "يتناول هذا الفصل القصير كيف تحصل الشركة على ترخيص الهيئة، وما يجب عليها للمحافظة عليه. له نحو سؤالين فقط من أصل 50، وغالبًا ما يكونان عن الشكل النظامي أو الحد الأدنى لرأس المال أو شرط الملاءمة.",
+  "sections": [
+    {
+      "id": "applying",
+      "topics": ["3 Overview", "3.1 Application", "3.1 Legal form", "3.1 Close links"],
+      "title_en": "Applying for a licence", "title_ar": "طلب الترخيص",
+      "body_en": "Anyone who wants to carry on securities business in the Kingdom must be **licensed before starting**. The rules are in the **Capital Market Institutions Regulations**.\n\n- The applicant must be **established in the Kingdom**, with its management and head office there.\n- **Arranging and advising:** any legal form is allowed.\n- **Dealing, managing and custody:** the firm must be one of these:\n    1. a subsidiary of a local bank\n    2. a joint stock company\n    3. a subsidiary of a Saudi joint stock company in financial services\n    4. a subsidiary of a foreign financial institution licensed under the Banking Control Law\n\n**Close links.** If the applicant has close links with other persons, the CMA must be satisfied about their integrity, systemic status, record and financial soundness, and that the links will not get in the way of effective supervision.\n\nThe application covers controllers, close links, planned activities, financial statements and registered persons. The applicant is **subject to the Regulations from the moment it applies**.",
+      "body_ar": "كل من يريد ممارسة أعمال الأوراق المالية في المملكة يجب أن **يحصل على الترخيص قبل البدء**، والقواعد في **لائحة مؤسسات السوق المالية**.\n\n- يجب أن يكون مقدم الطلب **مؤسسًا في المملكة** وإدارته ومركزه الرئيس فيها.\n- **الترتيب وتقديم المشورة:** يُقبل أي شكل نظامي.\n- **التعامل والإدارة والحفظ:** يجب أن تكون الشركة أحد ما يلي:\n    1. شركة تابعة لبنك محلي\n    2. شركة مساهمة\n    3. شركة تابعة لشركة مساهمة سعودية تعمل في الخدمات المالية\n    4. شركة تابعة لمؤسسة مالية أجنبية مرخصة وفق نظام مراقبة البنوك\n\n**الروابط الوثيقة.** إن كانت لمقدم الطلب روابط وثيقة بأشخاص آخرين، فيجب أن تطمئن الهيئة إلى نزاهتهم ووضعهم وسجلهم وسلامتهم المالية، وألا تعيق تلك الروابط الرقابة الفعالة.\n\nيتضمن الطلب بيانات المسيطرين والروابط الوثيقة والأنشطة المقترحة والقوائم المالية والأشخاص المسجلين. و**يخضع مقدم الطلب للائحة منذ لحظة تقديمه**."
+    },
+    {
+      "id": "capital",
+      "topics": ["3.1 Minimum capital"],
+      "title_en": "Minimum paid-up capital", "title_ar": "الحد الأدنى لرأس المال المدفوع",
+      "body_en": "| Activity | Minimum paid-up capital |\n|---|---|\n| **Dealing** | SAR 50 million |\n| **Custody** | SAR 50 million |\n| **Managing** investments and operating funds | SAR 20 million |\n| **Managing** investments only | enough to cover one year's expected expenses |\n| **Arranging** and **advising** | enough to cover one year's expenses |\n\nA simple way to remember it: the activities that hold or move client assets (dealing and custody) need the most capital.",
+      "body_ar": "| النشاط | الحد الأدنى لرأس المال المدفوع |\n|---|---|\n| **التعامل** | 50 مليون ريال |\n| **الحفظ** | 50 مليون ريال |\n| **الإدارة** وتشغيل الصناديق | 20 مليون ريال |\n| **الإدارة** فقط | ما يغطي المصاريف المتوقعة لسنة |\n| **الترتيب** و**تقديم المشورة** | ما يغطي مصاريف سنة |\n\nطريقة سهلة للحفظ: الأنشطة التي تحتفظ بأصول العملاء أو تحرّكها (التعامل والحفظ) تحتاج أعلى رأس مال."
+    },
+    {
+      "id": "fit-proper",
+      "topics": ["3.2 Fit and proper"],
+      "title_en": "Staying fit and proper", "title_ar": "استمرار الملاءمة",
+      "body_en": "A licence is not a one-off test. A Capital Market Institution must be **fit and proper at all times** for the business it is licensed to do.\n\nThe CMA looks closely at the people who work for the firm: its employees, officers and agents. It considers:\n- **skills, experience and competence**, including suitable qualifications\n- **integrity**, sound judgement and diligence\n- whether anyone has committed **fraud** or another dishonest offence, or broken securities law",
+      "body_ar": "الترخيص ليس اختبارًا لمرة واحدة، فعلى مؤسسة السوق المالية أن تكون **ملائمة ومناسبة في جميع الأوقات** للأعمال المرخص لها بها.\n\nوتنظر الهيئة في الأشخاص العاملين لدى الشركة من موظفين ومسؤولين ووكلاء، ومن ذلك:\n- **المهارات والخبرة والكفاءة**، ومنها المؤهلات المناسبة\n- **النزاهة** وسلامة التقدير والحرص\n- هل ارتكب أحدهم **احتيالًا** أو جريمة مخلة بالأمانة أو خالف نظام الأوراق المالية"
+    }
+  ],
+  "key_facts": [
+    {"en": "Dealing and custody: SAR 50 million", "ar": "التعامل والحفظ: 50 مليون ريال"},
+    {"en": "Managing with fund operation: SAR 20 million", "ar": "الإدارة وتشغيل الصناديق: 20 مليون ريال"},
+    {"en": "Arranging and advising: one year's expenses, any legal form", "ar": "الترتيب وتقديم المشورة: مصاريف سنة، وأي شكل نظامي"},
+    {"en": "Applicants fall under the Regulations as soon as they apply", "ar": "يخضع مقدم الطلب للائحة فور تقديمه"}
+  ],
+  "exam_tips_en": [
+    "Legal form restrictions apply only to dealing, managing and custody.",
+    "Fit and proper is ongoing, not just at application."
+  ],
+  "exam_tips_ar": [
+    "قيود الشكل النظامي تنطبق فقط على التعامل والإدارة والحفظ.",
+    "شرط الملاءمة مستمر، وليس عند تقديم الطلب فقط."
+  ]
+}
