@@ -8,6 +8,11 @@ function inline(text: string) {
   );
 }
 
+/** Keep single line breaks inside a paragraph (used for formulas and worked examples). */
+function lines_(ls: string[]) {
+  return ls.map((l, j) => <Fragment key={j}>{j > 0 && <br />}{inline(l)}</Fragment>);
+}
+
 export function Md({ text }: { text: string }) {
   const blocks = text.trim().split(/\n\s*\n/);
   return (
@@ -33,14 +38,14 @@ export function Md({ text }: { text: string }) {
           const List = ordered ? "ol" : "ul";
           return (
             <div key={i} className="space-y-2">
-              {intro.length > 0 && <p>{inline(intro.join(" "))}</p>}
+              {intro.length > 0 && <p>{lines_(intro)}</p>}
               <List className={`space-y-1 ps-5 ${ordered ? "list-decimal" : "list-disc"} marker:text-brand-500`}>
                 {items.map((l, j) => <li key={j}>{inline(l.replace(/^\s*(-|\d+\.)\s/, ""))}</li>)}
               </List>
             </div>
           );
         }
-        return <p key={i}>{inline(b.replace(/\n/g, " "))}</p>;
+        return <p key={i}>{lines_(lines)}</p>;
       })}
     </div>
   );
