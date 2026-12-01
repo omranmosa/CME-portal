@@ -1,12 +1,15 @@
 import { NextResponse } from "next/server";
+
+export const dynamic = "force-dynamic";
+export const maxDuration = 60;
 import { readFile, readdir } from "node:fs/promises";
 import path from "node:path";
 import { createClient } from "@supabase/supabase-js";
 
 // One-time import of data/bank/*.json into the questions table.
 // Calls a token-protected database function, so no service key is needed here.
-export async function POST(req: Request) {
-  const token = req.headers.get("x-seed-token");
+export async function GET(req: Request) {
+  const token = new URL(req.url).searchParams.get("token");
   if (!token) return NextResponse.json({ error: "missing token" }, { status: 401 });
   const db = createClient(process.env.NEXT_PUBLIC_SUPABASE_URL!, process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY!);
   const dir = path.join(process.cwd(), "data", "bank");
