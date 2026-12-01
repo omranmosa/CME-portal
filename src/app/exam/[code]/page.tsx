@@ -5,6 +5,7 @@ import { getUser } from "@/lib/supabase/server";
 import { chapterAccuracy, readiness, type ChapterStat, type Exam } from "@/lib/data";
 import { startSession } from "@/lib/actions";
 import { Bar, Ring } from "@/components/ui";
+import { lessonChapters } from "@/lib/lessons";
 
 export default async function ExamPage({ params, searchParams }: { params: Promise<{ code: string }>; searchParams: Promise<{ empty?: string }> }) {
   const { code } = await params;
@@ -23,6 +24,7 @@ export default async function ExamPage({ params, searchParams }: { params: Promi
   const { count: bmCount } = await supabase.from("bookmarks").select("question_id, questions!inner(exam)", { count: "exact", head: true })
     .eq("user_id", user!.id).eq("questions.exam", code);
 
+  const lessons = await lessonChapters(code, stats.map((s) => s.chapter));
   const weakest = [...stats].filter((s) => s.answered > 0).sort((a, b) => (chapterAccuracy(a) ?? 1) - (chapterAccuracy(b) ?? 1))[0];
 
   return (
@@ -83,6 +85,7 @@ export default async function ExamPage({ params, searchParams }: { params: Promi
                   <div className="text-xs text-black/40">{s.seen}/{s.bank_count} {t.seen} · {s.mock_count}/{e.question_count} {t.mock}</div>
                 </div>
                 <div className="flex flex-wrap items-center gap-2">
+                  {lessons.has(s.chapter) && <Link href={`/exam/${code}/learn/${s.chapter}`} className="btn-primary">{t.lesson}</Link>}
                   <Link href={`/exam/${code}/study?chapter=${s.chapter}`} className="btn-ghost">{t.study}</Link>
                   <form action={startSession} className="flex items-center gap-2">
                     <input type="hidden" name="exam" value={code} /><input type="hidden" name="mode" value="practice" />

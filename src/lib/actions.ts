@@ -21,6 +21,7 @@ export async function startSession(formData: FormData) {
   const mode = String(formData.get("mode")) as "practice" | "mock" | "adaptive" | "review" | "bookmarks";
   const chapter = Number(formData.get("chapter") || 0);
   const difficulty = Number(formData.get("difficulty") || 0);
+  const topics = String(formData.get("topics") || "").split("||").filter(Boolean);
   const count = Math.min(Math.max(Number(formData.get("count") || 10), 5), 50);
 
   // PostgREST caps a response at 1,000 rows, so page through.
@@ -28,6 +29,7 @@ export async function startSession(formData: FormData) {
   for (let from = 0; ; from += 1000) {
     let q = supabase.from("questions").select("id, chapter, difficulty").eq("exam", exam);
     if (chapter) q = q.eq("chapter", chapter);
+    if (topics.length) q = q.in("topic", topics);
     const { data } = await q.order("id").range(from, from + 999);
     pool.push(...(data ?? []));
     if (!data || data.length < 1000) break;

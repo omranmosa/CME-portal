@@ -128,6 +128,11 @@ const en = {
   seen: "seen",
   studyDesc: "Read questions with answers and explanations.",
   showAnswer: "Show answer",
+  lesson: "Lesson",
+  practiceSection: "Practise this section",
+  practiceChapter: "Practise this chapter (20 questions)",
+  keyFacts: "Key facts to remember",
+  examTips: "Exam tips",
   footer: "Independent study material. Not affiliated with the CMA, the Financial Academy or CISI.",
 };
 
@@ -254,6 +259,11 @@ const ar: Dict = {
   seen: "تمت رؤيتها",
   studyDesc: "اقرأ الأسئلة مع الإجابات والتوضيحات.",
   showAnswer: "أظهر الإجابة",
+  lesson: "الدرس",
+  practiceSection: "تدرّب على هذا القسم",
+  practiceChapter: "تدرّب على هذا الفصل (20 سؤالًا)",
+  keyFacts: "حقائق أساسية للحفظ",
+  examTips: "نصائح للاختبار",
   footer: "مادة دراسية مستقلة، غير تابعة لهيئة السوق المالية أو الأكاديمية المالية أو CISI.",
 };
 
