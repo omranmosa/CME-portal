@@ -1,0 +1,72 @@
+{
+  "exam": "CME-1B", "chapter": 5,
+  "title_en": "Anti-Money Laundering and Counter-Terrorist Financing", "title_ar": "مكافحة غسل الأموال وتمويل الإرهاب",
+  "minutes": 12,
+  "overview_en": "Worth about 5 of the 50 exam questions. You need the money laundering offences, how firms assess risk and do due diligence, what to do with suspicions, how long to keep records, and the penalties under the AML Law and the CFT Law.",
+  "overview_ar": "لهذا الفصل نحو 5 أسئلة من أصل 50. تحتاج فيه إلى معرفة جرائم غسل الأموال، وكيف تقيّم الشركات المخاطر وتطبق العناية الواجبة، وما تفعله عند الاشتباه، ومدة حفظ السجلات، والعقوبات في نظام مكافحة غسل الأموال ونظام مكافحة جرائم الإرهاب وتمويله.",
+  "sections": [
+    {
+      "id": "offences",
+      "topics": ["5.1 Money laundering offences"],
+      "title_en": "What counts as money laundering", "title_ar": "ما الذي يُعد غسلًا للأموال",
+      "body_en": "Money laundering is dealing with funds that come from a crime so that they look legitimate. The crime that produced the money is the **predicate offence**. In the Kingdom this is any act punishable under **Shariah or statutory law**.\n\nA person commits an offence if, knowing the funds are proceeds of crime, they:\n- **convert or transfer** the funds to hide their source or help someone avoid the consequences\n- **acquire, possess or use** the funds\n- **conceal or disguise** their true nature, source, movement or ownership\n- **take part** in any of the above: attempting, helping, advising, conspiring or facilitating",
+      "body_ar": "غسل الأموال هو التعامل مع أموال متحصلة من جريمة لإظهارها بمظهر مشروع. والجريمة التي نتجت عنها الأموال هي **الجريمة الأصلية**، وهي في المملكة أي فعل معاقب عليه **شرعًا أو نظامًا**.\n\nيرتكب الشخص الجريمة إذا قام، مع علمه بأن الأموال متحصلات جريمة، بما يلي:\n- **تحويلها أو نقلها** لإخفاء مصدرها أو لمساعدة شخص على الإفلات من العقوبة\n- **اكتسابها أو حيازتها أو استخدامها**\n- **إخفاء أو تمويه** حقيقتها أو مصدرها أو حركتها أو ملكيتها\n- **المشاركة** في أي مما سبق: بالشروع أو المساعدة أو التحريض أو الاتفاق أو التسهيل"
+    },
+    {
+      "id": "risk-cdd",
+      "topics": ["5.2 Risk assessment", "5.2 Customer due diligence"],
+      "title_en": "Risk assessment and customer due diligence", "title_ar": "تقييم المخاطر والعناية الواجبة تجاه العملاء",
+      "body_en": "**Risk-based approach.** A firm must identify, assess and document its money laundering risks, looking at five factors: **customers, countries or geographic areas, products and services, transactions, and delivery channels**. The result decides the level of due diligence: **simplified, standard or enhanced**.\n\n**When CDD is required:**\n- before opening an account or starting a business relationship\n- before an occasional transaction or wire transfer for someone with no relationship\n- whenever money laundering is **suspected, whatever the amount**\n- when there are **doubts** about information obtained earlier\n\n**Beneficial owner** of a legal person: whoever owns **25% or more**. If no one does, whoever controls it by other means. As a last resort, the **senior managing official**.\n\n**Enhanced due diligence (EDD)** is required for higher-risk situations, and always for relationships with persons from **high-risk countries**.\n\nIf a firm **cannot complete CDD**, it must not open the account, start the relationship or carry out the transaction. **Anonymous, numbered or obviously fictitious accounts are prohibited.**",
+      "body_ar": "**النهج القائم على المخاطر.** يجب على الشركة تحديد مخاطر غسل الأموال وتقييمها وتوثيقها وفق خمسة عوامل: **العملاء، والدول أو المناطق الجغرافية، والمنتجات والخدمات، والعمليات، وقنوات تقديم الخدمة**. وتحدد النتيجة مستوى العناية الواجبة: **مبسطة أو عادية أو مشددة**.\n\n**متى تجب العناية الواجبة:**\n- قبل فتح الحساب أو بدء علاقة العمل\n- قبل تنفيذ عملية عارضة أو حوالة لشخص لا تربطه علاقة بالشركة\n- عند **الاشتباه** في غسل الأموال، **مهما كان المبلغ**\n- عند **الشك** في صحة المعلومات التي جُمعت سابقًا\n\n**المستفيد الحقيقي** من الشخص الاعتباري: من يملك **25% أو أكثر**، فإن لم يوجد فمن يسيطر عليه بوسائل أخرى، وكملاذ أخير **المسؤول الإداري الأعلى**.\n\n**العناية الواجبة المشددة** مطلوبة في الحالات عالية المخاطر، ودائمًا في العلاقات مع أشخاص من **دول عالية المخاطر**.\n\nإذا **تعذر إكمال العناية الواجبة** فلا يجوز فتح الحساب ولا بدء العلاقة ولا تنفيذ العملية. و**يُحظر فتح حسابات مجهولة أو مرقمة أو بأسماء وهمية واضحة**."
+    },
+    {
+      "id": "peps",
+      "topics": ["5.2 PEPs", "5.2 Correspondent relationships"],
+      "title_en": "PEPs and correspondent relationships", "title_ar": "الأشخاص السياسيون ممثلو المخاطر وعلاقات المراسلة",
+      "body_en": "**Politically exposed persons (PEPs)** hold or held a prominent public role. The rules also cover their **family members up to the second degree** and close associates.\n\nFor a **foreign PEP**, the firm must:\n1. get **senior management approval** before starting or continuing the relationship\n2. establish the **source of wealth and source of funds**\n3. apply **enhanced ongoing monitoring**\n\nThe same steps apply to a **domestic PEP** (or someone at an international organisation) **when assessed as higher risk**.\n\n**Correspondent relationships.** Before a cross-border correspondent relationship, the firm must understand the respondent's business, check its reputation and supervision, check for any money laundering investigations, assess its AML controls, agree who is responsible for what, and get **senior management approval**.\n\nA **shell bank** is registered in a country but has **no physical presence** there. A firm must never deal with a shell bank, or with a respondent that lets shell banks use its accounts.",
+      "body_ar": "**الأشخاص السياسيون ممثلو المخاطر** هم من يشغلون أو شغلوا وظيفة عامة بارزة، وتشمل الأحكام **أفراد أسرهم حتى الدرجة الثانية** والمقربين منهم.\n\nفي حالة **الشخص السياسي الأجنبي** يجب على الشركة:\n1. الحصول على **موافقة الإدارة العليا** قبل بدء العلاقة أو الاستمرار فيها\n2. التحقق من **مصدر الثروة ومصدر الأموال**\n3. تطبيق **مراقبة مستمرة مشددة**\n\nوتنطبق الخطوات نفسها على **الشخص السياسي المحلي** (أو من يشغل منصبًا في منظمة دولية) **إذا قُيّم بأنه عالي المخاطر**.\n\n**علاقات المراسلة.** قبل إقامة علاقة مراسلة عابرة للحدود يجب فهم نشاط المؤسسة المستجيبة، والتحقق من سمعتها وجودة الرقابة عليها، ومن وجود أي تحقيقات في غسل الأموال، وتقييم ضوابطها، وتحديد مسؤوليات كل طرف، والحصول على **موافقة الإدارة العليا**.\n\n**البنك الصوري** مسجل في دولة **دون وجود فعلي** فيها. ولا يجوز التعامل مع بنك صوري، ولا مع مؤسسة مستجيبة تسمح للبنوك الصورية باستخدام حساباتها."
+    },
+    {
+      "id": "monitoring",
+      "topics": ["5.3 Monitoring and reporting", "5.6 Record keeping"],
+      "title_en": "Monitoring, reporting and records", "title_ar": "المراقبة والإبلاغ والسجلات",
+      "body_en": "**Ongoing monitoring.** Firms must check that transactions match what they know about the customer, their business, risk profile and, where needed, source of funds. They must look closely at **complex or unusually large transactions** and unusual patterns with **no clear economic or legal purpose**.\n\n**Reporting.** Proof is not needed. Any suspicion, or **reasonable grounds to suspect**, that funds are proceeds of crime must be reported to the **General Directorate of Financial Intelligence (GDFI)**, with all relevant details. The firm must answer any follow-up requests promptly and fully.\n\n**Record keeping (AML and CFT):**\n- transaction records: **10 years** from the date of the transaction or account closure\n- due diligence documents: at least **10 years** after the relationship ends\n- longer if the authorities require it for an investigation or prosecution\n- records must allow transactions to be **reconstructed** and be available on request",
+      "body_ar": "**المراقبة المستمرة.** يجب التحقق من توافق العمليات مع ما تعرفه الشركة عن العميل ونشاطه وملف مخاطره، ومصدر أمواله عند الحاجة. ويجب فحص **العمليات المعقدة أو الكبيرة بشكل غير معتاد** والأنماط غير المعتادة التي **ليس لها غرض اقتصادي أو نظامي واضح**.\n\n**الإبلاغ.** لا يُشترط وجود دليل. أي اشتباه، أو **أسباب معقولة للاشتباه**، في أن الأموال متحصلات جريمة يجب إبلاغه إلى **الإدارة العامة للتحريات المالية** مع جميع التفاصيل ذات الصلة، والاستجابة لأي طلب معلومات إضافية بسرعة وبشكل كامل.\n\n**حفظ السجلات (غسل الأموال وتمويل الإرهاب):**\n- سجلات العمليات: **10 سنوات** من تاريخ العملية أو إغلاق الحساب\n- وثائق العناية الواجبة: **10 سنوات** على الأقل بعد انتهاء العلاقة\n- مدة أطول إذا طلبت السلطات ذلك لغرض تحقيق أو ادعاء\n- يجب أن تسمح السجلات **بإعادة تركيب العمليات** وأن تُتاح عند الطلب"
+    },
+    {
+      "id": "penalties",
+      "topics": ["5.4 AML penalties"],
+      "title_en": "AML penalties", "title_ar": "عقوبات غسل الأموال",
+      "body_en": "**Regulatory sanctions on a firm** that breaches the AML Law: a fine of up to **SAR 5 million per violation**, plus measures such as a written warning, an order to take specific action, removing or replacing directors or managers, and restricting, suspending or **revoking the licence**.\n\n**Criminal penalties for the offence:**\n\n| Case | Prison | Fine |\n|---|---|---|\n| Natural person | **2 to 10 years** | up to **SAR 5m** |\n| Aggravated (e.g. organised crime, use of violence, public office, minors) | **3 to 15 years** | up to **SAR 7m** |\n| Mitigated (offender reports before the authorities know) | **1 to 7 years** | up to **SAR 3m** |\n| Legal person | n/a | up to **SAR 50m**, and at least **double** the laundered funds |\n\nA convicted **Saudi** gets a **travel ban** equal to the prison term. A **non-Saudi** is **deported** and may not return. The proceeds and tools of the crime are confiscated.",
+      "body_ar": "**الجزاءات التنظيمية على الشركة** المخالفة لنظام مكافحة غسل الأموال: غرامة تصل إلى **5 ملايين ريال عن كل مخالفة**، إضافة إلى تدابير مثل الإنذار الكتابي، والأمر باتخاذ إجراء محدد، وعزل أعضاء مجلس الإدارة أو المديرين أو استبدالهم، وتقييد الترخيص أو تعليقه أو **إلغائه**.\n\n**العقوبات الجزائية على الجريمة:**\n\n| الحالة | السجن | الغرامة |\n|---|---|---|\n| الشخص الطبيعي | **من 2 إلى 10 سنوات** | حتى **5 ملايين ريال** |\n| الحالات المشددة (مثل الجريمة المنظمة أو العنف أو استغلال الوظيفة العامة أو القُصّر) | **من 3 إلى 15 سنة** | حتى **7 ملايين ريال** |\n| الحالات المخففة (إبلاغ الجاني قبل علم السلطات) | **من سنة إلى 7 سنوات** | حتى **3 ملايين ريال** |\n| الشخص الاعتباري | لا ينطبق | حتى **50 مليون ريال**، وبما لا يقل عن **ضعف** قيمة الأموال المغسولة |\n\nيُمنع **السعودي** المدان من **السفر** مدة مساوية لمدة السجن، ويُ**بعد غير السعودي** عن المملكة ولا يُسمح له بالعودة. وتُصادر المتحصلات والوسائل المستخدمة في الجريمة."
+    },
+    {
+      "id": "cft",
+      "topics": ["5.5 CFT Law", "5.7 CFT penalties"],
+      "title_en": "Counter-terrorist financing", "title_ar": "مكافحة تمويل الإرهاب",
+      "body_en": "The **Combating Terrorism Crimes and its Financing Law** puts similar duties on firms:\n- assess and document terrorist financing risk using the **same five factors** as AML: customers, countries, products and services, transactions, and delivery channels\n- apply due diligence matched to risk, with **EDD for persons from high-risk countries**\n- keep records for **10 years**, as under AML\n\n**Penalty:** a firm that breaches the CFT Law or its regulations can be fined up to **SAR 5 million per violation** by the Authority, plus other measures such as warnings and licence action.",
+      "body_ar": "يفرض **نظام مكافحة جرائم الإرهاب وتمويله** على الشركات واجبات مشابهة:\n- تقييم مخاطر تمويل الإرهاب وتوثيقها وفق **العوامل الخمسة نفسها** المستخدمة في غسل الأموال: العملاء، والدول، والمنتجات والخدمات، والعمليات، وقنوات تقديم الخدمة\n- تطبيق عناية واجبة تتناسب مع المخاطر، مع **عناية مشددة للأشخاص من الدول عالية المخاطر**\n- حفظ السجلات **10 سنوات** كما في غسل الأموال\n\n**العقوبة:** يجوز للهيئة فرض غرامة تصل إلى **5 ملايين ريال عن كل مخالفة** على الشركة المخالفة لنظام مكافحة تمويل الإرهاب أو لوائحه، إضافة إلى تدابير أخرى مثل الإنذار والإجراءات على الترخيص."
+    }
+  ],
+  "key_facts": [
+    {"en": "Five risk factors: customers, countries, products and services, transactions, delivery channels", "ar": "عوامل المخاطر الخمسة: العملاء، والدول، والمنتجات والخدمات، والعمليات، وقنوات تقديم الخدمة"},
+    {"en": "Beneficial owner threshold: 25% or more", "ar": "حد المستفيد الحقيقي: 25% أو أكثر"},
+    {"en": "PEP family: up to the second degree", "ar": "أسرة الشخص السياسي: حتى الدرجة الثانية"},
+    {"en": "Suspicions go to the General Directorate of Financial Intelligence", "ar": "يُبلغ عن الاشتباه إلى الإدارة العامة للتحريات المالية"},
+    {"en": "Records: 10 years", "ar": "السجلات: 10 سنوات"},
+    {"en": "Firm fine under AML or CFT: up to SAR 5m per violation", "ar": "غرامة الشركة في غسل الأموال أو تمويل الإرهاب: حتى 5 ملايين ريال لكل مخالفة"},
+    {"en": "Legal person convicted of laundering: up to SAR 50m and at least double the funds", "ar": "الشخص الاعتباري المدان بغسل الأموال: حتى 50 مليون ريال وبما لا يقل عن ضعف الأموال"}
+  ],
+  "exam_tips_en": [
+    "CDD is required when money laundering is suspected regardless of the amount. Answers that mention a minimum threshold are wrong.",
+    "Reporting needs suspicion or reasonable grounds, not proof.",
+    "Senior management approval appears in two places: foreign PEPs and correspondent relationships.",
+    "Match the prison ranges carefully: 2–10 normal, 3–15 aggravated, 1–7 mitigated."
+  ],
+  "exam_tips_ar": [
+    "العناية الواجبة مطلوبة عند الاشتباه في غسل الأموال مهما كان المبلغ، والإجابات التي تذكر حدًا أدنى خاطئة.",
+    "يكفي للإبلاغ الاشتباه أو وجود أسباب معقولة، ولا يُشترط الدليل.",
+    "موافقة الإدارة العليا تظهر في موضعين: الشخص السياسي الأجنبي وعلاقات المراسلة.",
+    "طابق مدد السجن بعناية: 2–10 عادية، 3–15 مشددة، 1–7 مخففة."
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "exam": "CME-1B", "chapter": 6,
+  "title_en": "Prohibited Conduct", "title_ar": "السلوكيات المحظورة",
+  "minutes": 10,
+  "overview_en": "Worth about 7 of the 50 exam questions. It covers untrue statements and rumours, market manipulation, insider trading, and the sanctions available to the Committee and the Authority. Learn the numbers in section 3 well: they are tested with small calculations.",
+  "overview_ar": "لهذا الفصل نحو 7 أسئلة من أصل 50. يتناول البيانات غير الصحيحة والشائعات، والتلاعب بالسوق، والتداول بناءً على معلومات داخلية، والعقوبات المتاحة للجنة وللهيئة. احفظ أرقام القسم الثالث جيدًا لأنها تُختبر بعمليات حسابية بسيطة.",
+  "sections": [
+    {
+      "id": "statements",
+      "topics": ["6.1 Untrue statements", "6.1 Rumours", "6.1 Responsibility for statements"],
+      "title_en": "Untrue statements and rumours", "title_ar": "البيانات غير الصحيحة والشائعات",
+      "body_en": "An **untrue statement** is a false statement about a **material fact**, or **leaving out** a material fact, made to influence the price of a security or to get someone to trade in it. It can be spoken or written, and made by the person or by someone on their behalf.\n\nA **material fact** is information that would have changed the price at which a reasonable investor was willing to buy or sell, had they known the truth.\n\n**Rumours** are unverified reports. Some people pass them on innocently; others start or spread them knowingly to move the market. Example: a shareholder spreads a false takeover story, the price jumps, and they sell at a profit.\n\n**Claiming damages.** The claim must relate to a **purchase or sale** of a security. The claimant must show that:\n1. they **did not know** the statement was untrue, and\n2. they would **not have traded**, or would have traded at a **different price**, had they known.\n\nFor an untrue statement, it must also be shown that the maker **knew** it was untrue.",
+      "body_ar": "**البيان غير الصحيح** هو بيان كاذب عن **واقعة جوهرية**، أو **إغفال** واقعة جوهرية، بهدف التأثير على سعر ورقة مالية أو دفع شخص آخر إلى التداول فيها. وقد يكون شفهيًا أو كتابيًا، صادرًا من الشخص نفسه أو من ينوب عنه.\n\n**الواقعة الجوهرية** هي المعلومة التي كانت ستغير السعر الذي يقبل به المستثمر العادي للشراء أو البيع لو علم الحقيقة.\n\n**الشائعات** أخبار غير مؤكدة. بعض الناس ينقلونها بحسن نية، وآخرون يطلقونها أو ينشرونها عمدًا للتأثير على السوق. مثال: مساهم ينشر خبرًا كاذبًا عن استحواذ، فيرتفع السعر ويبيع هو بربح.\n\n**المطالبة بالتعويض.** يجب أن تتعلق المطالبة **بشراء أو بيع** ورقة مالية، وعلى المدعي أن يثبت:\n1. أنه **لم يكن يعلم** أن البيان غير صحيح\n2. أنه **ما كان ليتداول**، أو كان سيتداول **بسعر مختلف**، لو علم بذلك\n\nوفي البيان غير الصحيح يجب أيضًا إثبات أن من أدلى به **كان يعلم** بعدم صحته."
+    },
+    {
+      "id": "manipulation",
+      "topics": ["6.2 Market manipulation", "6.2 Insiders and inside information"],
+      "title_en": "Manipulation and insider trading", "title_ar": "التلاعب والتداول بناءً على معلومات داخلية",
+      "body_en": "**Market manipulation** is an intentional act that creates a **false or misleading impression** of the market, price or value of a security. Doing it, or getting others to do it, is prohibited. The three forms to know:\n1. any act meant to give a false impression of the **price or number of trades**\n2. a **series of trades** that creates real or apparent active trading, or pushes the price up or down\n3. a series of trades to **peg or stabilise** the price\n\n**Insider.** Someone who gets inside information through a **family, business or contractual relationship**.\n\n**Inside information** is information that:\n- is **not available to the public** and has not been disclosed, and\n- a normal person would realise would have a **material effect** on the price if it were known\n\nAn insider must not **trade** in the security, directly or indirectly, and must not **pass the information** to someone expecting them to trade.",
+      "body_ar": "**التلاعب بالسوق** فعل متعمد يعطي **انطباعًا كاذبًا أو مضللًا** عن السوق أو سعر الورقة المالية أو قيمتها. ويُحظر القيام به أو حث الآخرين عليه. والصور الثلاث المطلوبة:\n1. أي فعل يقصد به إعطاء انطباع كاذب عن **السعر أو عدد الصفقات**\n2. **سلسلة صفقات** تُحدث تداولًا نشطًا فعليًا أو ظاهريًا، أو ترفع السعر أو تخفضه\n3. سلسلة صفقات بهدف **تثبيت السعر أو استقراره**\n\n**الشخص المطلع** هو من يحصل على معلومات داخلية بحكم **علاقة أسرية أو علاقة عمل أو علاقة تعاقدية**.\n\n**المعلومات الداخلية** هي معلومات:\n- **غير متاحة للجمهور** ولم يُفصح عنها، و\n- يدرك الشخص العادي أن العلم بها سيكون له **أثر جوهري** على السعر\n\nولا يجوز للشخص المطلع **التداول** في الورقة المالية بشكل مباشر أو غير مباشر، ولا **نقل المعلومات** إلى شخص آخر يتوقع أن يتداول بناءً عليها."
+    },
+    {
+      "id": "sanctions",
+      "topics": ["6.3 CRSD sanctions", "6.3 Authority sanctions and licences"],
+      "title_en": "Sanctions by the Committee and the Authority", "title_ar": "عقوبات اللجنة والهيئة",
+      "body_en": "**Through the Committee for the Resolution of Securities Disputes (CRSD).** The Authority can take a person to the Committee, which may order:\n- a warning, stopping the act, or corrective steps\n- paying damages, or a penalty of up to **3 times** the gain made or loss avoided\n- suspending trading in the security\n- barring the person from acting as a broker, portfolio manager or adviser\n- seizing property, a **travel ban**, or a bar from working at supervised entities\n\nThe fine here is up to **SAR 25 million per violation**. Example: three violations can mean up to SAR 75 million.\n\n**Directly by the Authority.** Instead of going to the Committee, the Authority can warn, order corrective steps and fine up to **SAR 5 million per violation**.\n\n**Other licensed persons involved** can be reprimanded, with restrictions on activities or functions, suspension for up to **12 months**, or licence revocation. Before restricting or revoking, the Authority must give **notice and a hearing**. In urgent cases it may suspend a brokerage licence for up to **60 days** without notice or hearing.\n\nIllegal gains collected can fund **compensation funds**; payouts are approved by the Committee.",
+      "body_ar": "**عن طريق لجنة الفصل في منازعات الأوراق المالية.** يجوز للهيئة رفع دعوى أمام اللجنة، ولها أن تقرر:\n- الإنذار، أو وقف الفعل، أو اتخاذ إجراءات تصحيحية\n- دفع التعويض، أو غرامة تصل إلى **3 أمثال** المكاسب المحققة أو الخسائر المتجنبة\n- إيقاف تداول الورقة المالية\n- منع الشخص من العمل وسيطًا أو مدير محافظ أو مستشار استثمار\n- الحجز على الممتلكات والتنفيذ عليها، أو **المنع من السفر**، أو المنع من العمل لدى الجهات الخاضعة لإشراف الهيئة\n\nوالغرامة هنا تصل إلى **25 مليون ريال عن كل مخالفة**، فثلاث مخالفات قد تصل إلى 75 مليون ريال.\n\n**مباشرة من الهيئة.** بدلًا من اللجوء إلى اللجنة، يجوز للهيئة الإنذار، والإلزام بالإجراءات التصحيحية، وفرض غرامة تصل إلى **5 ملايين ريال عن كل مخالفة**.\n\n**الأشخاص المرخص لهم المشاركون** في المخالفة يجوز توجيه لوم إليهم، مع تقييد الأنشطة أو المهام، أو الإيقاف مدة أقصاها **12 شهرًا**، أو إلغاء الترخيص. وقبل التقييد أو الإلغاء يجب **الإشعار وإتاحة فرصة الاستماع**. وفي الحالات العاجلة يجوز إيقاف ترخيص الوساطة مدة أقصاها **60 يومًا** دون إشعار أو استماع.\n\nيجوز استخدام المكاسب غير المشروعة المحصلة لتمويل **صناديق تعويض**، وتعتمد اللجنة توزيع التعويضات."
+    },
+    {
+      "id": "damages",
+      "topics": ["6.3 Misstatement damages", "6.3 Unlicensed brokerage"],
+      "title_en": "Misstatement damages and unlicensed brokerage", "title_ar": "تعويض البيانات المضللة والوساطة دون ترخيص",
+      "body_en": "**Damages for a misstated or omitted material fact** = price paid **minus** the Exchange price just before the claim. The price paid counts only **up to the public offer price**.\n\nExample: an investor paid SAR 60, the offer price was SAR 50, and the price before the claim is SAR 35. Damages = 50 − 35 = **SAR 15**.\n\n**Defence.** If the defendant proves part of the fall came from something **unrelated** to the misstatement, damages are reduced by that part. Example: SAR 20 claimed, SAR 8 due to a market crash, so damages are **SAR 12**.\n\n**Brokerage without a licence** breaks the law, and:\n- any securities contract made by the unlicensed broker is **void**\n- the broker **cannot complain** against the other party\n- the other party may **cancel** the contract and get back their money or securities",
+      "body_ar": "**التعويض عن بيان جوهري مضلل أو مُغفل** = السعر المدفوع **ناقص** سعر السوق قبل رفع الدعوى مباشرة، ولا يُحتسب السعر المدفوع إلا **في حدود سعر الطرح العام**.\n\nمثال: دفع مستثمر 60 ريالًا، وسعر الطرح 50 ريالًا، والسعر قبل الدعوى 35 ريالًا. التعويض = 50 − 35 = **15 ريالًا**.\n\n**الدفاع.** إذا أثبت المدعى عليه أن جزءًا من الانخفاض يعود إلى سبب **لا علاقة له** بالبيان المضلل، يُخفض التعويض بقدر ذلك الجزء. مثال: المطالبة 20 ريالًا، منها 8 ريالات بسبب انهيار عام في السوق، فيكون التعويض **12 ريالًا**.\n\n**ممارسة الوساطة دون ترخيص** مخالفة للنظام، ويترتب عليها:\n- **بطلان** أي عقد أوراق مالية يبرمه الوسيط غير المرخص\n- **عدم جواز** أن يقيم الوسيط دعوى على الطرف الآخر\n- حق الطرف الآخر في **فسخ** العقد واسترداد أمواله أو أوراقه المالية"
+    }
+  ],
+  "key_facts": [
+    {"en": "Committee penalty: up to 3 times the gain made or loss avoided", "ar": "غرامة اللجنة: حتى 3 أمثال المكسب المحقق أو الخسارة المتجنبة"},
+    {"en": "Fine via the Committee: up to SAR 25m per violation", "ar": "الغرامة عبر اللجنة: حتى 25 مليون ريال لكل مخالفة"},
+    {"en": "Fine directly by the Authority: up to SAR 5m per violation", "ar": "الغرامة المباشرة من الهيئة: حتى 5 ملايين ريال لكل مخالفة"},
+    {"en": "Suspension with a reprimand: up to 12 months", "ar": "الإيقاف المصاحب للوم: حتى 12 شهرًا"},
+    {"en": "Urgent licence suspension without a hearing: up to 60 days", "ar": "الإيقاف العاجل للترخيص دون استماع: حتى 60 يومًا"},
+    {"en": "Contracts by an unlicensed broker are void", "ar": "عقود الوسيط غير المرخص باطلة"}
+  ],
+  "exam_tips_en": [
+    "Per-violation fines multiply: two violations handled by the Authority directly can reach SAR 10m.",
+    "In damages questions, cap the price paid at the public offer price before subtracting.",
+    "Pegging or stabilising a price through repeated orders is manipulation, even if the price does not move.",
+    "Suspension for 24 months is a common wrong answer; the limit is 12."
+  ],
+  "exam_tips_ar": [
+    "الغرامات لكل مخالفة تتضاعف: مخالفتان تعالجهما الهيئة مباشرة قد تصلان إلى 10 ملايين ريال.",
+    "في أسئلة التعويض، احسب السعر المدفوع في حدود سعر الطرح العام قبل الطرح.",
+    "تثبيت السعر أو استقراره بأوامر متكررة تلاعب، حتى لو لم يتحرك السعر.",
+    "الإيقاف 24 شهرًا إجابة خاطئة شائعة، والحد 12 شهرًا."
+  ]
+}
